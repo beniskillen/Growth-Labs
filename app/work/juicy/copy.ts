@@ -3,22 +3,22 @@ import type { CaseStudy } from "../types";
 export const study = {
   slug: "juicy",
   meta: {
-    title: "The RAW × Juicy — 100,000 tickets",
+    title: "Juicy Fest — 100,000 tickets",
     description:
-      "Operator seat inside The RAW. Juicy Fest as the category proof: 100,000 tickets, 44,000 of them in four hours, eight cities. Culture, talent and a live room, not an influencer roster.",
+      "Juicy Fest, built from a feeling. 100,000 tickets, 44,000 of them in four hours, eight cities. Culture first. Paid only on what was already moving.",
   },
   card: {
-    eyebrow: "Culture and talent · Partner venture",
-    title: "Juicy — Fill the room. Do not rent the face.",
+    eyebrow: "Culture and live · 2023",
+    title: "Juicy Fest — Built from a feeling.",
     oneLiner:
-      "I run the operating system beside Rah’s network. Juicy is the proof. 100,000 tickets. 44,000 in four hours. Eight cities. Not a media buy.",
+      "No reputation to start from. A seven-week launch, then 100,000 tickets. 44,000 of them in four hours. Paid came after the audience was already moving.",
     proof: "100,000 tickets · 44,000 in 4 hours · 8 cities",
   },
   hero: {
     eyebrow: "Category King · Culture",
     titleBefore: "100,000 tickets. 44,000 of them in four hours.",
-    titleEm: "That is a category, not a boost.",
-    lead: "The RAW is not an influencer agency, and I will not let it get introduced as one. Rah holds the network and the talent gravity. I hold the operator side: pipeline, scope, the way a brand actually buys the room. Juicy Fest is the moment that proves the category. People did not turn up because we outspent a media plan. They turned up because they already wanted to be there.",
+    titleEm: "The room was built before the spend.",
+    lead: "Juicy started as a concept, a dream and an idea. Rah held the talent. The launch made people feel late before a ticket existed. Paid came second, and only on creative the audience was already sharing. The aim was 2–3×, held until frequency was hit.",
     proof: [
       ["100,000", "Tickets. The size of the pull."],
       ["44,000 / 4 hrs", "The speed. Demand did the pushing."],
@@ -53,10 +53,10 @@ export const study = {
   },
   challenge: {
     eyebrow: "THE CHALLENGE",
-    title: "If you sell faces, you are in a price conversation.",
+    title: "No reputation, and a market that did not believe the room yet.",
     copy: [
-      "Influencer work is a commodity the moment the brand can swap the face. The RAW’s risk, if we ever talked like a roster, would be exactly that. Another deck. Another weekend. No category.",
-      "Festivals have the same leak when they are just a media buy with a lineup attached. You can spend your way to awareness and still feel an empty room.",
+      "Juicy Fest 2023 started with zero reputation and heavy doubt after covid. A lineup plus a media plan would have bought awareness and still risked an empty room.",
+      "The work was to make the feeling real first. Hype, FOMO and influencers. Then paid, only on the creative people were already sharing.",
     ],
     bullets: [
       "The market already knew how to buy a post. It did not need another agency to sell one.",
@@ -65,16 +65,16 @@ export const study = {
     ],
   },
   diagnosis: {
-    title: "Demand like that is pulled. It is not purchased one impression at a time.",
-    copy: "I do not take credit for the gravity. That sits with the talent and with Rah. What I will take credit for is refusing the generic frame, and building the commercial system around a room people already wanted. Culture, talent, activation. One offer. If any of those three is missing, you are back to renting reach.",
+    title: "The audience picked the creative. Paid then saturated it.",
+    copy: "Rah holds the talent and the network. The launch held the sequence. Paid held a narrow job: four-day bursts of $2,000 to $20,000, on creative that was already working, aimed at 2–3×, checked every four hours, and stopped when frequency was hit.",
     rule: "Do not sell the face. Sell the room the face makes real, and put a system under it.",
   },
   leaks: [
       {
         number: "01",
-        title: "Advertising leak — paying to be noticed",
-        body: "A media plan can buy awareness. It cannot make someone feel late if they are not in the room. Juicy’s speed is the opposite of rented attention.",
-        metric: "Reach without a place",
+        title: "Advertising leak — spend before the want",
+        body: "Paid did not open Juicy. It amplified films and influencer promos the audience was already moving. The April film had 587 shares from 86 likes. That is the creative you put money behind.",
+        metric: "Always-on spend",
       },
       {
         number: "02",
@@ -110,7 +110,7 @@ export const study = {
   ],
   thesis: {
     eyebrow: "THE THESIS",
-    title: "Juicy did not win by outspending anyone. It won because people already wanted in.",
+    title: "The want was built first. Paid was how the winning pieces got saturated.",
   },
   processIntro:
     "Say the roles out loud. Rah owns the network. I own the operating system around it. The festival is the proof, not a solo client of mine.",
