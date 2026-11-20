@@ -547,10 +547,10 @@ export function JuicyStudy() {
           <span className="section-index">_11</span>
           <Eyebrow>NEXT</Eyebrow>
         </div>
-        <h2 className="juicy-reveal">If the demand is still an idea, start here.</h2>
+        <h2 className="juicy-reveal">Got an idea, but not sure if the market wants it?</h2>
         <p>
-          Book a growth strategy session. Bring the offer, the audience, and
-          where the spend is going now.
+          Book a growth strategy session to apply this exact framework to your
+          situation to experience scientific growth for yourself.
         </p>
         <div className="button-row">
           <AuditButton>BOOK A GROWTH STRATEGY SESSION</AuditButton>
