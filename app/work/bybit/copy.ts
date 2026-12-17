@@ -2,6 +2,8 @@ import type { CaseStudy } from "../types";
 
 export const study = {
   slug: "bybit",
+  vertical: "launches" as const,
+  servicesUsed: ["KOL Affiliate BD", "CRM Pipeline install", "Demand Engine Build + Warm Outreach"],
   meta: {
     title: "Bybit — Stop chasing KOLs",
     description:

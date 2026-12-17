@@ -2,6 +2,13 @@ import type { CaseStudy } from "../types";
 
 export const study = {
   slug: "juicy",
+  vertical: "launches" as const,
+  servicesUsed: [
+    "Sponsorship Talent packaging",
+    "COO Ops systems",
+    "CRM Pipeline install",
+    "Category Kings",
+  ],
   meta: {
     title: "The RAW × Juicy — 100,000 tickets",
     description:

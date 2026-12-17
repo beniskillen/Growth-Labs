@@ -1,9 +1,9 @@
 import type { ReactNode } from "react";
 import {
-  AuditButton,
   Eyebrow,
   SectionHeading,
   SiteFrame,
+  StrategyCta,
   TrustBar,
 } from "../components";
 import { DualFunnel, LeakSchematic } from "./diagrams";
@@ -206,7 +206,7 @@ const comparison: [string, ReactNode, ReactNode][] = [
 ];
 
 function StrategyButton() {
-  return <AuditButton>BOOK A STRATEGY SESSION</AuditButton>;
+  return <StrategyCta>BOOK A STRATEGY SESSION</StrategyCta>;
 }
 
 function ProcessRail({

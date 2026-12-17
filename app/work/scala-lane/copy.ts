@@ -2,6 +2,8 @@ import type { CaseStudy } from "../types";
 
 export const study = {
   slug: "scala-lane",
+  vertical: "ecommerce" as const,
+  servicesUsed: ["Paid Ads partner", "Creative testing"],
   meta: {
     title: "Scala Lane — 9% click-through",
     description:

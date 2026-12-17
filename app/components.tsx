@@ -5,6 +5,42 @@ import { trustBrands } from "./brand";
 export const AUDIT_URL =
   "https://calendly.com/ben_killen/growth_strategy";
 
+/** Confirmed in Marketing notes (Notion). Same path as GHL Category Kings community. */
+export const CATEGORY_KINGS_URL =
+  "https://portal.growthlabsconsulting.xyz/communities/groups/category-kings";
+
+export function CategoryKingsLink({
+  children = "Or join Category Kings",
+}: {
+  children?: ReactNode;
+}) {
+  return (
+    <a
+      className="cta-community-link"
+      href={CATEGORY_KINGS_URL}
+      target="_blank"
+      rel="noreferrer"
+    >
+      {children}
+    </a>
+  );
+}
+
+export function StrategyCta({
+  children = "BOOK A STRATEGY SESSION",
+  className = "",
+}: {
+  children?: ReactNode;
+  className?: string;
+}) {
+  return (
+    <div className={`cta-cluster ${className}`.trim()}>
+      <AuditButton>{children}</AuditButton>
+      <CategoryKingsLink />
+    </div>
+  );
+}
+
 export function Mark() {
   return (
     <span className="mark" aria-hidden="true">
@@ -41,14 +77,18 @@ export function SiteHeader({
       ) : conversion ? null : (
         <nav className="site-nav" aria-label="Main navigation">
           <SiteLink href="/work/mtp-health">Work</SiteLink>
+          <SiteLink href="/mock">Mock home</SiteLink>
           <SiteLink href="/partners">Partners</SiteLink>
           <SiteLink href="/solutions">Solutions</SiteLink>
           <SiteLink href="/about">About</SiteLink>
         </nav>
       )}
-      <a className="button button-small" href={AUDIT_URL} target="_blank" rel="noreferrer">
-        <span>Get a growth strategy</span>
-      </a>
+      <div className="header-cta">
+        <a className="button button-small" href={AUDIT_URL} target="_blank" rel="noreferrer">
+          <span>Get a growth strategy</span>
+        </a>
+        <CategoryKingsLink>Join Category Kings</CategoryKingsLink>
+      </div>
     </header>
   );
 }
@@ -156,6 +196,7 @@ export function Footer({
             <SiteLink href="/work/mtp-health">Case Studies</SiteLink>
             {conversion ? null : (
               <>
+                <SiteLink href="/mock">Mock home</SiteLink>
                 <SiteLink href="/partners">Partners</SiteLink>
                 <SiteLink href="/solutions">Solutions</SiteLink>
                 <SiteLink href="/about">About</SiteLink>

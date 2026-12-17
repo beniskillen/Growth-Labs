@@ -53,6 +53,12 @@ test("server-renders the Category King home page", async () => {
   assert.doesNotMatch(html, /What exactly do I pay/);
   assert.doesNotMatch(html, /href="\/growth-partnership"/);
   assert.match(html, /BOOK A STRATEGY SESSION/);
+  assert.match(html, /Get a growth strategy/i);
+  assert.match(html, /Join Category Kings|Or join Category Kings/);
+  assert.match(
+    html,
+    /portal\.growthlabsconsulting\.xyz\/communities\/groups\/category-kings/,
+  );
   assert.match(html, /Category King System/);
   assert.match(
     html,
@@ -146,7 +152,9 @@ test("server-renders the case study index and the Fortem page", async () => {
   assert.match(indexHtml, /The same read/);
   assert.match(indexHtml, /href="\/work\/mtp-health"/);
   assert.match(indexHtml, /href="\/work\/fortem"/);
+  assert.match(indexHtml, /href="\/work\/youfoodz"/);
   assert.match(indexHtml, /Unofficial Run Club|Build the room/);
+  assert.match(indexHtml, /Or join Category Kings/);
 
   const fortem = await render("/work/fortem");
   assert.equal(fortem.status, 200);
@@ -156,6 +164,27 @@ test("server-renders the case study index and the Fortem page", async () => {
   assert.match(html, /not getting seen/);
   assert.match(html, />Home</);
   assert.match(html, /href="\/work"/);
+});
+
+test("server-renders YouFoodz and the mock three-vertical home", async () => {
+  const youfoodz = await render("/work/youfoodz");
+  assert.equal(youfoodz.status, 200);
+  const youHtml = await youfoodz.text();
+  assert.match(youHtml, /Freedom/);
+  assert.match(youHtml, /\$250m/);
+  assert.match(youHtml, /Launch-role|launch-role|launch team/i);
+  assert.match(youHtml, /Or join Category Kings/);
+
+  const mock = await render("/mock");
+  assert.equal(mock.status, 200);
+  const mockHtml = await mock.text();
+  assert.match(mockHtml, /Local Business/);
+  assert.match(mockHtml, /E-Commerce/);
+  assert.match(mockHtml, /Launches/);
+  assert.match(mockHtml, /YouFoodz/);
+  assert.match(mockHtml, /MTP Health/);
+  assert.match(mockHtml, /noindex/);
+  assert.match(mockHtml, /Strategy &amp; plan|Strategy & plan/);
 });
 
 test("serves a first-principles 404 that returns to the offer", async () => {
