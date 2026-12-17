@@ -57,7 +57,7 @@ test("server-renders the Category King home page", async () => {
   assert.match(html, /Join Category Kings|Or join Category Kings/);
   assert.match(
     html,
-    /portal\.growthlabsconsulting\.xyz\/communities\/groups\/category-kings/,
+    /portal\.growthlabsconsulting\.xyz\/communities\/groups\/category-kings\/about/,
   );
   assert.match(html, /Category King System/);
   assert.match(
@@ -171,7 +171,8 @@ test("server-renders YouFoodz and the mock three-vertical home", async () => {
   assert.equal(youfoodz.status, 200);
   const youHtml = await youfoodz.text();
   assert.match(youHtml, /Freedom/);
-  assert.match(youHtml, /\$250m/);
+  assert.match(youHtml, /\$21M/);
+  assert.match(youHtml, /monthly/i);
   assert.match(youHtml, /Launch-role|launch-role|launch team/i);
   assert.match(youHtml, /Or join Category Kings/);
 

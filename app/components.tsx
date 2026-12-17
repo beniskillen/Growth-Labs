@@ -7,7 +7,7 @@ export const AUDIT_URL =
 
 /** Confirmed in Marketing notes (Notion). Same path as GHL Category Kings community. */
 export const CATEGORY_KINGS_URL =
-  "https://portal.growthlabsconsulting.xyz/communities/groups/category-kings";
+  "https://portal.growthlabsconsulting.xyz/communities/groups/category-kings/about";
 
 export function CategoryKingsLink({
   children = "Or join Category Kings",

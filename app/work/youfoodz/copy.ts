@@ -2,8 +2,9 @@ import type { CaseStudy } from "../types";
 
 /**
  * YouFoodz — E-Commerce aesthetic lead.
- * Evidence: RAW Case Studies row (team launch-role). Do not invent ROAS/CPA.
- * $250m annual is the company revenue frame within four years — launch-team attribution only.
+ * Evidence: Psycho Strategy Media Kit PDF p.14 — freedom repositioning;
+ * $21M monthly revenue in 4 years. Team launch-role. No ROAS invented.
+ * Public naming: cleared by Ben 17 Dec 2026.
  */
 export const study = {
   slug: "youfoodz",
@@ -16,22 +17,22 @@ export const study = {
   meta: {
     title: "YouFoodz — Positioning beats product polish",
     description:
-      "RAW team launch-role on the YouFoodz repositioning: weight-loss meals to freedom. Company frame of $250m annual revenue within four years. Not a solo Growth Labs delivery claim.",
+      "Team launch-role on the YouFoodz repositioning: weight-loss meals to freedom. Psycho Strategy Media Kit: $21M monthly revenue in 4 years. Not a solo Growth Labs delivery claim.",
   },
   card: {
     eyebrow: "E-Commerce · Team launch-role",
     title: "YouFoodz — Sell freedom, not another meal tray",
     oneLiner:
-      "Part of the RAW launch team on the repositioning that mattered. Weight-loss meals became freedom. The company frame: $250m annual within four years. Launch-role only.",
-    proof: "$250m annual frame · 4 years · Launch-team seat",
+      "Part of the launch team on the repositioning that mattered. Weight-loss meals became freedom. Media kit: $21M monthly revenue in 4 years. Launch-role only.",
+    proof: "$21M monthly · 4 years · Launch-team seat",
   },
   hero: {
     eyebrow: "E-Commerce · Category proof",
     titleBefore: "The product was fine.",
     titleEm: "The category was wrong.",
-    lead: "YouFoodz is the E-Commerce lead on this site for a reason: it shows what happens when the offer stops selling a tray and starts selling a life. This is a RAW team launch-role case. People inside the crew sat on the repositioning. Growth Labs does not claim the P&L. The lesson is public and useful: positioning moves the market when the category story is broken.",
+    lead: "YouFoodz is the E-Commerce lead on this site for a reason: it shows what happens when the offer stops selling a tray and starts selling a life. This is a team launch-role case from the Psycho Strategy / RAW network kit. Growth Labs does not claim the P&L. The lesson is public and useful: positioning moves the market when the category story is broken.",
     proof: [
-      ["$250m", "Annual revenue frame within four years (company story)."],
+      ["$21M", "Monthly revenue in 4 years (Psycho Strategy Media Kit)."],
       ["4 years", "Window on that company frame."],
       ["Freedom", "The category shift: out of weight-loss, into lifestyle."],
       ["Launch team", "Attribution: part of the team — not founder or operator."],
@@ -39,11 +40,11 @@ export const study = {
     panelKicker: "THE MOVE",
     panelStat: "Freedom",
     panelLabel: "Not another diet meal.",
-    caption: "Team launch-role · RAW portfolio",
+    caption: "Team launch-role · Psycho Strategy Media Kit",
   },
   snapshot: {
     caption:
-      "Ready meals were crowded. Selling calories and macros put YouFoodz in a comparison war. The team move was to own a different sentence: freedom from cooking, not another diet plan. Numbers below are the company frame tied to that launch-era work — labelled clearly so they are not mistaken for a Growth Labs guarantee.",
+      "Ready meals were crowded. Selling calories and macros put YouFoodz in a comparison war. The team move was to own a different sentence: freedom from cooking, not another diet plan. The revenue figure below is from the Psycho Strategy Media Kit — labelled clearly so it is not mistaken for a Growth Labs guarantee.",
     rows: [
       {
         metric: "Category story",
@@ -53,12 +54,12 @@ export const study = {
       {
         metric: "Revenue / value",
         before: "Unknown · not claimed as a Growth Labs baseline.",
-        after: "$250m annual revenue within four years (company frame · launch-team only).",
+        after: "$21M monthly revenue in 4 years (Media Kit · launch-team only).",
       },
       {
         metric: "Attribution",
         before: "Would look like a solo agency win if written carelessly.",
-        after: "Projects from people within the RAW team. Launch-role language only.",
+        after: "Team launch-role. Never founded / operated / owned the P&L.",
       },
     ],
   },
@@ -67,7 +68,7 @@ export const study = {
     title: "A good product stuck in a crowded category sentence.",
     copy: [
       "Meal delivery is full of trays that look the same. When the offer is 'healthy meals for weight loss,' every competitor can undercut on price, calories or macros. The buyer is shopping a commodity.",
-      "The constraint was not kitchen capacity. It was the story the market heard. Until the category shifted, more ads would have bought more of the same comparison.",
+      "The kit also notes operational constraints (shelf life, refrigeration) that made the category fight harder — the positioning had to carry the offer, not the tray alone.",
     ],
     bullets: [
       "Category language invited price and macro comparisons.",
@@ -106,14 +107,14 @@ export const study = {
     ["One niche", "Busy people who care about health and hate cooking theatre."],
     ["One offer", "Freedom from the meal problem — not another weight-loss SKU."],
     ["One funnel", "Brand + launch demand into repeat purchase. Details stay with the company."],
-    ["One number", "$250m annual within four years — company frame, launch-team seat."],
+    ["One number", "$21M monthly in 4 years — Media Kit frame, launch-team seat."],
   ],
   thesis: {
     eyebrow: "THE THESIS",
     title: "In E-Commerce, the category sentence is the growth system.",
   },
   processIntro:
-    "What the public record supports: a repositioning from weight-loss meals to freedom, with people from the RAW team on the launch. What it does not support: Growth Labs as operator of YouFoodz, or Defiant-style ROAS numbers invented for this page.",
+    "What the Psycho Strategy Media Kit supports: a repositioning from weight-loss meals to freedom, with a launch-team seat, and $21M monthly revenue in 4 years. What it does not support: Growth Labs as operator of YouFoodz, or invented ROAS / CAC.",
   moves: [
     {
       code: "01",
@@ -136,7 +137,7 @@ export const study = {
       step: "Activate",
       title: "Launch with the new story",
       copy: [
-        "Launch-team work sat under that story. Public metrics beyond the company revenue frame are not claimed here.",
+        "Launch-team work sat under that story. Channel metrics beyond the Media Kit frame are not claimed here.",
       ],
     },
     {
@@ -144,7 +145,7 @@ export const study = {
       step: "Measure",
       title: "Keep the claim honest",
       copy: [
-        "Company frame: $250m annual within four years. Seat: launch team. Anything else stays unknown until cleared.",
+        "Media Kit: $21M monthly revenue in 4 years. Seat: launch team. ROAS and spend: unknown.",
       ],
     },
   ],
@@ -160,25 +161,25 @@ export const study = {
   ],
   resultsTitle: "What we can stand behind",
   results: [
-    "Public company frame: $250m annual revenue within four years of the launch-era repositioning.",
+    "Psycho Strategy Media Kit: $21M monthly revenue in 4 years after the freedom repositioning.",
     "Category shift documented: weight-loss meals → freedom.",
-    "Attribution locked: RAW team launch-role. Not a solo Growth Labs client win.",
-    "Unknown / not claimed here: ROAS, CAC, MER, email revenue, or Defiant Digital’s published YouFoodz ad metrics.",
+    "Attribution locked: team launch-role. Not a solo Growth Labs client win.",
+    "Unknown / not claimed: ROAS, CAC, MER, ad spend. Team-kit README extras not in PDF text are not published here.",
   ],
   now: {
     eyebrow: "HOW TO READ THIS",
     title: "Use it as an E-Commerce pattern, not a borrowed scoreboard.",
     intro:
-      "This page exists so Local, E-Commerce and Launches each have a clear proof shape. YouFoodz leads E-Commerce because the mechanism is clear: category first.",
+      "This page exists so Local, E-Commerce and Launches each have a clear proof shape. YouFoodz leads E-Commerce because the mechanism is clear: category first. Public naming cleared.",
     copy: [
-      "If you need paid-media proof for meal subscription brands, that lives in other agencies’ public case studies — not in Growth Labs’ evidence pack for this engagement.",
+      "Source path on Ben’s Mac: team-kit Psycho-Strategy-Media-Kit.pdf (and Sales copy). Prefer PDF-backed figures only.",
       "If you need a Growth Labs install pattern for E-Commerce, start with Strategy & plan, offer clarity, CRM journey, then creative and ads modules from the live GHL product set — scoped on the call.",
     ],
     facts: [
-      ["Attribution", "RAW team · launch-role"],
+      ["Attribution", "Team launch-role · Media Kit"],
       ["Primary lesson", "Category sentence before media spend"],
       ["Evidence gap", "Channel-level metrics unknown"],
-      ["Site role", "E-Commerce vertical lead"],
+      ["Site role", "E-Commerce vertical lead · naming OK"],
     ],
   },
   close: {
@@ -191,7 +192,7 @@ export const study = {
       ["01", "Wrong aisle", ["Weight-loss meals", "Commodity compare"]],
       ["02", "Named outcome", ["Freedom", "Life quality"]],
       ["03", "Launch seat", ["Team role", "Honest claim"]],
-      ["04", "Company frame", ["$250m annual", "Within 4 years"]],
+      ["04", "Company frame", ["$21M monthly", "Within 4 years"]],
     ],
   },
 } satisfies CaseStudy;

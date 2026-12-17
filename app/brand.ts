@@ -129,7 +129,7 @@ export const services = [
   },
   {
     code: "04 / CONTINUITY",
-    href: "https://portal.growthlabsconsulting.xyz/communities/groups/category-kings",
+    href: "https://portal.growthlabsconsulting.xyz/communities/groups/category-kings/about",
     id: "category-kings",
     title: "Category Kings",
     fit: "Operators who want the system without a full engagement yet.",
