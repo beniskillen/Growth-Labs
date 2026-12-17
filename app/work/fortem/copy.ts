@@ -13,6 +13,7 @@ export const study = {
     oneLiner:
       "I was running commercial. The craft was fine. We were not getting seen, and the click was not high enough. So we built Unofficial Run Club and let the buyer walk in.",
     proof: "$1.5M+ sales · 4 → 64k · ~1,000 runners a week",
+    image: "/work/fortem/hero.jpg",
   },
   hero: {
     eyebrow: "Category King · Creative agency",
@@ -29,7 +30,14 @@ export const study = {
     panelStat: "4 → 64k",
     panelLabel: "Unofficial Run Club. Owned reach.",
     caption: "Head of BD · Fortem Media",
+    image: "/work/fortem/hero.jpg",
   },
+  galleryTitle: "From the room — Fortem",
+  gallery: [
+    { src: "/work/fortem/hero.jpg", alt: "Fortem Media case hero" },
+    { src: "/work/fortem/featured.png", alt: "Fortem branded portrait — commercial seat" },
+    { src: "/work/fortem/headshot.jpg", alt: "Fortem headshot from the live case page" },
+  ],
   snapshot: {
     caption:
       "Fortem could already make work that sat next to serious brands. What it could not do, reliably, was get in front of the buyer who needed culture rather than another vendor. I owned the commercial side. The studio owned the craft. The gap between those two was the whole case.",

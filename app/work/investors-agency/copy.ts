@@ -13,6 +13,7 @@ export const study = {
     oneLiner:
       "The sentence was already good: financial freedom through investment-grade property. My seat was the system that made that sentence survive the sale.",
     proof: "Customer success as the growth system · Career seat · Firm-level deal history stays with the firm",
+    image: "/work/investors-agency/hero.jpg",
   },
   hero: {
     eyebrow: "Category King · Property",
@@ -29,7 +30,12 @@ export const study = {
     panelStat: "6 mo",
     panelLabel: "Success system. Not a deal tally.",
     caption: "Head of Growth · Nov 2022 – May 2023",
+    image: "/work/investors-agency/hero.jpg",
   },
+  galleryTitle: "From the room",
+  gallery: [
+    { src: "/work/investors-agency/hero.jpg", alt: "Investors Agency case hero" },
+  ],
   snapshot: {
     caption:
       "Buyers agencies blur. Same suburbs, same negotiation story, same portal. A firm can have done an enormous amount of work and still sound generic in the first five minutes. The category sentence was the advantage. The leak was whether the operation carried it.",

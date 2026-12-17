@@ -13,6 +13,7 @@ export const study = {
     oneLiner:
       "Full-service wealth is how a good firm disappears. We named one door: Mortgage Destroyer. $995 to enter. The pod is where the client goes next.",
     proof: "$995 entry · ~$67.6k five-year LTV · Founder hours as a designed output",
+    image: "/work/your-corner-360/hero.jpg",
   },
   hero: {
     eyebrow: "Category King · Advisory",
@@ -29,7 +30,12 @@ export const study = {
     panelStat: "$995",
     panelLabel: "Mortgage Destroyer. Then the pod.",
     caption: "Fractional growth lead · Your Corner 360",
+    image: "/work/your-corner-360/hero.jpg",
   },
+  galleryTitle: "From the room — Your Corner 360",
+  gallery: [
+    { src: "/work/your-corner-360/hero.jpg", alt: "Your Corner 360 case hero" },
+  ],
   snapshot: {
     caption:
       "I have sat with a lot of multi-service firms. The founder is excellent and exhausted, and the website lists everything they are allowed to do. The market does not hire a list. It hires a named outcome. This engagement is the install of that outcome, and the machine around it.",

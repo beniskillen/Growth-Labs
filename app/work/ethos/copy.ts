@@ -13,6 +13,7 @@ export const study = {
     oneLiner:
       "A serious combat gym, easy to confuse with a membership. We productised the outcome. The new line did $80k+ online in its first 12 months.",
     proof: "$80k+ online · High margin · Not another timetable",
+    image: "/work/ethos/floor.jpg",
   },
   hero: {
     eyebrow: "Category King · Fitness",
@@ -29,7 +30,13 @@ export const study = {
     panelStat: "$80k+",
     panelLabel: "Online. First 12 months. New product.",
     caption: "Head of Growth · Ethos Performance · 2021–2023",
+    image: "/work/ethos/floor.jpg",
   },
+  galleryTitle: "From the room — Ethos",
+  gallery: [
+    { src: "/work/ethos/floor.jpg", alt: "Ethos Performance training floor" },
+    { src: "/work/ethos/role.jpg", alt: "Ethos Performance — combat performance context" },
+  ],
   snapshot: {
     caption:
       "I have a bias here, because I have watched talented operators trap themselves in delivery. Ethos was excellent at the session and ordinary at the sentence. If a stranger cannot buy the outcome without already knowing the coach, you are still a generalist with good hands.",

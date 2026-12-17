@@ -6,6 +6,10 @@ import {
 } from "../components";
 import { SiteLink } from "../SiteLink";
 import { LeakSchematic } from "../offer/diagrams";
+import { AnimatedStat } from "./AnimatedStat";
+import { HeroMedia } from "./HeroMedia";
+import { HighlightBoard } from "./HighlightBoard";
+import { MediaGallery } from "./MediaGallery";
 import { Pathway } from "./Pathway";
 import type { CaseStudy } from "./types";
 
@@ -13,16 +17,35 @@ function StrategyButton() {
   return <AuditButton>BOOK A STRATEGY SESSION</AuditButton>;
 }
 
+function highlightsFromStudy(study: CaseStudy) {
+  if (study.highlights?.length) return study.highlights;
+  return study.hero.proof.map(([value, label]) => ({ value, label }));
+}
+
 export function CaseStudyPage({ study }: { study: CaseStudy }) {
+  const highlights = highlightsFromStudy(study);
+
   return (
     <SiteFrame className="work-page" homeOnly>
-      <section className="work-hero grid-bg">
+      <section className={`work-hero${study.hero.video ? " work-hero-cinematic" : " grid-bg"}`}>
+        {study.hero.video ? (
+          <div className="work-hero-backdrop" aria-hidden="true">
+            <HeroMedia
+              variant="backdrop"
+              video={study.hero.video}
+              poster={study.hero.poster || study.hero.image}
+              alt={`${study.card.title} hero`}
+            />
+          </div>
+        ) : null}
+
         <div className="work-hero-copy">
           <Eyebrow>{study.hero.eyebrow}</Eyebrow>
           <h1>
             {study.hero.titleBefore} <em>{study.hero.titleEm}</em>
           </h1>
           <p>{study.hero.lead}</p>
+          {study.teamNote ? <p className="work-team-note">{study.teamNote}</p> : null}
           <div className="button-row">
             <StrategyButton />
             <SiteLink className="text-link" href="/work">
@@ -30,24 +53,44 @@ export function CaseStudyPage({ study }: { study: CaseStudy }) {
             </SiteLink>
           </div>
         </div>
-        <figure className="work-hero-media work-hero-panel">
-          <div>
+
+        {!study.hero.video ? (
+          <HeroMedia
+            image={study.hero.image}
+            poster={study.hero.poster}
+            alt={study.card.title}
+            kicker={study.hero.panelKicker}
+            stat={study.hero.panelStat}
+            label={study.hero.panelLabel}
+            caption={study.hero.caption}
+          />
+        ) : (
+          <div className="work-hero-float-stat" aria-hidden="true">
             <span>{study.hero.panelKicker}</span>
-            <strong>{study.hero.panelStat}</strong>
+            <strong>
+              <AnimatedStat value={study.hero.panelStat} />
+            </strong>
             <p>{study.hero.panelLabel}</p>
           </div>
-          <figcaption>
-            <span>{study.hero.caption}</span>
-          </figcaption>
-        </figure>
+        )}
+
         <div className="hero-proof offer-proof work-proof" aria-label={`${study.card.title} proof`}>
           {study.hero.proof.map(([stat, label]) => (
-            <span key={stat}>
-              <strong>{stat}</strong> {label}
+            <span key={`${stat}-${label}`}>
+              <strong>
+                <AnimatedStat value={stat} />
+              </strong>{" "}
+              {label}
             </span>
           ))}
         </div>
       </section>
+
+      <HighlightBoard items={highlights} />
+
+      {study.gallery?.length ? (
+        <MediaGallery items={study.gallery} title={study.galleryTitle || "From the room"} />
+      ) : null}
 
       <section className="section offer-section">
         <SectionHeading

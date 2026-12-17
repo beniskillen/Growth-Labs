@@ -13,6 +13,7 @@ export const study = {
     oneLiner:
       "They did not need a prettier website. They needed the trust they had already earned to show up on a calendar. That is the install.",
     proof: "Method on the site · CRM · Warm outreach on a cadence",
+    image: "/work/futurealty/hero.jpg",
   },
   hero: {
     eyebrow: "Category King · Buyers agency",
@@ -29,7 +30,12 @@ export const study = {
     panelStat: "Warm",
     panelLabel: "The list they already own.",
     caption: "Growth implementation · Futurealty · 2026",
+    image: "/work/futurealty/hero.jpg",
   },
+  galleryTitle: "From the room",
+  gallery: [
+    { src: "/work/futurealty/hero.jpg", alt: "Futurealty case hero" },
+  ],
   snapshot: {
     caption:
       "A buyers agency lives or dies on being believed. Futurealty had the relationships. What it did not have was a structure that turned that equity into conversations. Paid acquisition would have been the expensive way to ignore a warm graph.",
