@@ -24057,5 +24057,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether clinical Pilates stays the named niche."
     ]
+  },
+  {
+    "slug": "dr-rachel-mascord",
+    "name": "Dr Rachel Mascord",
+    "vertical": "Dental",
+    "place": "Haberfield, NSW",
+    "fit": "91",
+    "site": "https://www.drrachelmascord.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Rachel Mascord. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Rachel-named Haberfield sole dentist is the wedge. Check-up/Airflow and cosmetic tiles still compete as equals.",
+    "lead": "Dr Rachel Mascord is a sole named dentist at 90 Ramsay Street, Haberfield NSW 2045. rachel@drrachelmascord.com.au; 0436 654 220 and 02 8034 1456. University of Sydney 1991 with first-class honours and the University Medal; 30+ years claimed. Holistic, gentle dentistry for the Inner West. Equal service tiles from check-up & Airflow clean and children's care through fillings, whitening, crowns, cosmetic, root canal, emergency and 3D scanning. By appointment only; available Monday–Saturday mornings. Fees not published. Google rating/count not on pages fetched. The constraint is one counted pathway strangers can choose — and a recall log.",
+    "kpis": [
+      [
+        "Dr Rachel Mascord",
+        "Sole dentist"
+      ],
+      [
+        "Haberfield base",
+        "Inner West"
+      ],
+      [
+        "Uni Medal 1991",
+        "Credential"
+      ],
+      [
+        "Airflow clean",
+        "Prevention door"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        86
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        57
+      ]
+    ],
+    "score_method": "Website 86: owner email, phones, address and about story public. Proof 72: tenure and University Medal; review count not confirmed. Offer clarity 40: many equal service tiles. Tracking 28: no public recall rate. Overall is a straight mean. Sole dentist treated as inside ICP.",
+    "search_lead": "Locals search dentist Haberfield and dentist Inner West Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Haberfield",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "Airflow clean dentist Sydney",
+        "Prevention door",
+        "Not measured"
+      ],
+      [
+        "gentle dentist Inner West",
+        "Anxiety door",
+        "Not measured"
+      ],
+      [
+        "children dentist Haberfield",
+        "Family door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West sole dentists",
+        "does": "Same chair race.",
+        "take": "Win on Rachel-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-dentist clinics",
+        "does": "Capacity race.",
+        "take": "Keep sole holistic care as measured promise."
+      },
+      {
+        "name": "Cosmetic-first practices",
+        "does": "Smile race.",
+        "take": "Name check-up/Airflow as counted hero."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, recall, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google count not confirmed. Recall unknown.",
+    "creative": "Honest angle is Rachel Haberfield sole dentist + Airflow prevention. Do not lead with a long cosmetic catalogue.",
+    "money": "No fees on pages fetched. Planning question: patients 7–14 months past a clean. Unknown.",
+    "money_assumptions": "Sole dentist with 30+ years treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Check-up, children, cosmetic, emergency equal.",
+        "desired": "Planning: check-up/Airflow as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email; appointment only.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Holistic care claimed.",
+        "desired": "Planning: named plan after first visit.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Prevention named.",
+        "desired": "Planning: patients due without a booked recall.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after completed course of care.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Rachel-named Haberfield trust is claimed. Equal tiles hide which pathway fills the diary.",
+    "start": [
+      "Pick check-up/Airflow as the only hero for 30 days.",
+      "Recall list: patients 7–14 months since a clean.",
+      "Same-day reply rule on rachel@.",
+      "Log next 10 emergencies that did not book."
+    ],
+    "one": "Name one pathway, count recall, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether children stay a named secondary door."
+    ]
+  },
+  {
+    "slug": "ballito-business-services",
+    "name": "Ballito Business Services",
+    "vertical": "Accounting",
+    "place": "Eastern Suburbs, NSW",
+    "fit": "90",
+    "site": "https://ballito.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Umi Bradford. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Umi-named Eastern Suburbs BAS bookkeeper is the wedge. Bookkeeping, GST/super, reporting and training still compete as equals.",
+    "lead": "Ballito Business Services is Umi Bradford's Eastern Suburbs bookkeeping and registered BAS agent practice. admin@ballito.com.au; 02 8098 0017. About page: 18 years running her own business after CA firm tax/business services, UK banks/commodities, and ERP/business analyst roles. Xero and MYOB support. Clients across hospitality, professional services, consulting, marketing, personal trainers and labour hire — mostly Coogee, Randwick, Waverley, Bondi corridor with some CBD/North Shore. Equal tiles: bookkeeping, GST and superannuation, reporting, training and support. Fees not published. The constraint is one counted pathway strangers can choose — and an enquiry-to-engage log.",
+    "kpis": [
+      [
+        "Umi Bradford",
+        "Owner / BAS agent"
+      ],
+      [
+        "Eastern Suburbs",
+        "Client corridor"
+      ],
+      [
+        "18 years own practice",
+        "Tenure"
+      ],
+      [
+        "Xero + MYOB",
+        "Software proof"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        82
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 82: owner story, email, phone and service menu public. Proof 70: tenure and CA/ERP background. Offer clarity 40: four equal tiles. Tracking 28: no public enquiry-to-engage rate. Overall is a straight mean. Owner-led bookkeeping practice treated as inside ICP.",
+    "search_lead": "Prospects search bookkeeper Randwick and BAS agent Eastern Suburbs Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "bookkeeper Randwick",
+        "Home corridor",
+        "Not measured"
+      ],
+      [
+        "BAS agent Coogee",
+        "BAS door",
+        "Not measured"
+      ],
+      [
+        "Xero bookkeeper Bondi",
+        "Xero door",
+        "Not measured"
+      ],
+      [
+        "MYOB bookkeeper Eastern Suburbs",
+        "MYOB door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Eastern Suburbs BAS agents",
+        "does": "Same lodgement race.",
+        "take": "Win on Umi-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "National bookkeeping brands",
+        "does": "Volume race.",
+        "take": "Keep Eastern Suburbs specialty as measured promise."
+      },
+      {
+        "name": "Accountant-only desks",
+        "does": "Compliance race.",
+        "take": "Name monthly bookkeeping + BAS as counted hero."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, diagnostic, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Enquiry-to-engage unknown.",
+    "creative": "Honest angle is Umi Eastern Suburbs BAS bookkeeper + Xero/MYOB. Do not lead with a four-tile equal menu.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that engaged. Unknown.",
+    "money_assumptions": "Owner-led BAS bookkeeper treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Bookkeeping, GST/super, reporting, training equal.",
+        "desired": "Planning: monthly bookkeeping or BAS as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never engaged.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Systems and reporting claimed.",
+        "desired": "Planning: named scope after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing monthly work implied.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after BAS/EOFY complete.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Umi-named Eastern Suburbs trust is claimed. Equal tiles hide which pathway fills the week.",
+    "start": [
+      "Pick monthly bookkeeping or BAS lodgement as the only hero for 30 days.",
+      "Log next 10 enquiries: engaged, stalled, or lost.",
+      "Same-day reply rule on admin@.",
+      "One referral ask after each completed engagement."
+    ],
+    "one": "Name one pathway, count enquiry-to-engage, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether hospitality clients stay the named niche."
+    ]
   }
 ]
