@@ -51841,5 +51841,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether team size needs a harder check before proposal."
     ]
+  },
+  {
+    "slug": "seymour-dental",
+    "name": "Seymour Dental",
+    "vertical": "Dental",
+    "place": "Dulwich Hill, NSW",
+    "fit": "90",
+    "site": "https://www.seymourdental.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Anthony Seymour. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Anthony-named Dulwich Hill dentist is the wedge. Family, cosmetic, ortho and emergency still compete as equals — soft staff check.",
+    "lead": "Seymour Dental is Dr Anthony Seymour's principal dental practice at 479 Marrickville Road, Dulwich Hill NSW 2203. info@seymourdental.com.au; (02) 9564 2397; seymourdental.com.au. Anthony graduated Sydney University 1985 and took over the Dulwich Hill practice in 1988. Soft check-band: site refers to expert staff; LinkedIn lists 1–10 employees. Fees not published on pages fetched. The constraint is one counted pathway strangers can choose — and a booking-to-return log.",
+    "kpis": [
+      [
+        "Anthony Seymour",
+        "Named principal"
+      ],
+      [
+        "Since ~1988",
+        "Tenure"
+      ],
+      [
+        "479 Marrickville Rd",
+        "Single site"
+      ],
+      [
+        "Sydney Uni 1985",
+        "Credential"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        74
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        38
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 74: clear contact and principal story. Proof 70: long tenure. Offer clarity 38: service doors equal. Tracking 28: no public return rate. Overall mean.",
+    "search_lead": "Locals search dentist Dulwich Hill and family dentist Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Dulwich Hill",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "family dentist Inner West",
+        "Family door",
+        "Not measured"
+      ],
+      [
+        "emergency dentist Dulwich Hill",
+        "Emergency door",
+        "Not measured"
+      ],
+      [
+        "cosmetic dentist Inner West",
+        "Cosmetic door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Dulwich Hill dentists",
+        "does": "Same tools race.",
+        "take": "Win on Anthony reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-dentist clinics",
+        "does": "Menu race.",
+        "take": "Keep principal continuity as measured."
+      },
+      {
+        "name": "Corporate dental brands",
+        "does": "Volume race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, return log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Booking-to-return unknown. Staff size soft.",
+    "creative": "Honest angle is Anthony as the Dulwich Hill dentist you see every visit. Do not invent equal service tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: first visits last month that rebooked. Unknown.",
+    "money_assumptions": "Principal dental practice with soft staff treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft check-band on staff.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Family, cosmetic, ortho and emergency equal.",
+        "desired": "Planning: family / recall as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Services listed; care plan not coded publicly.",
+        "desired": "Planning: named care plan after first visit.",
+        "demand": "One checklist.",
+        "ops": "Visit note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Continuity claimed; system not coded.",
+        "desired": "Planning: past patients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Patient list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed care block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Anthony-named principal trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick family / recall as the only hero for 30 days.",
+      "Log enquiry-to-book for two weeks.",
+      "Same-day reply rule on info@ / 9564 2397.",
+      "One referral ask after each care block."
+    ],
+    "one": "Name one pathway, count enquiry-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether staff size needs a harder check before proposal."
+    ]
+  },
+  {
+    "slug": "taylor-cope-osteopath",
+    "name": "Taylor Cope Osteopath",
+    "vertical": "Osteopathy",
+    "place": "Summer Hill, NSW",
+    "fit": "91",
+    "site": "https://www.taylorcopeosteo.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Taylor Cope. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Taylor-named Summer Hill osteopath is the wedge. Sports, chronic, neck/back and TMJ still compete as equals.",
+    "lead": "Taylor Cope Osteopath is Taylor Cope's solo registered osteopathy practice at 120 Smith Street, Summer Hill NSW 2130. hello@taylorcopeosteo.com.au; 0493 605 371; taylorcopeosteo.com.au. Site claims 5+ years experience in acute and chronic neuromusculoskeletal care with a focus on nervous system health and long-term symptom management. Fees not published on pages fetched. The constraint is one counted pathway strangers can choose — and a book-to-rebook log.",
+    "kpis": [
+      [
+        "Taylor Cope",
+        "Named principal"
+      ],
+      [
+        "120 Smith St",
+        "Single site"
+      ],
+      [
+        "5+ years claim",
+        "Tenure"
+      ],
+      [
+        "Solo clinic",
+        "Owner-operator"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        76
+      ],
+      [
+        "Proof",
+        58
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        50
+      ]
+    ],
+    "score_method": "Website 76: clear contact and positioning. Proof 58: tenure claim; thin review evidence this pass. Offer clarity 40: conditions equal. Tracking 28: no public rebook rate. Overall mean.",
+    "search_lead": "Locals search osteopath Summer Hill and osteopath Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "osteopath Summer Hill",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "osteopath Inner West",
+        "IW door",
+        "Not measured"
+      ],
+      [
+        "TMJ osteopath Sydney",
+        "Jaw door",
+        "Not measured"
+      ],
+      [
+        "back pain osteopath Ashfield",
+        "Back door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Summer Hill osteos",
+        "does": "Same tools race.",
+        "take": "Win on Taylor reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-practitioner clinics",
+        "does": "Menu race.",
+        "take": "Keep solo continuity as measured."
+      },
+      {
+        "name": "Physio / chiro peers",
+        "does": "Referral race.",
+        "take": "Own one counted hero condition."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, rebook log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Book-to-rebook unknown. Review count not confirmed this pass.",
+    "creative": "Honest angle is Taylor as the Summer Hill osteopath strangers can name. Do not invent equal condition tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: first visits last month that rebooked. Unknown.",
+    "money_assumptions": "Solo osteopathy practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Sports, chronic, neck/back, TMJ and desk pain equal.",
+        "desired": "Planning: desk / neck-shoulder as only hero for 30 days.",
+        "demand": "Other conditions one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Email / 0493 / booking.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Conditions listed; care plan not coded publicly.",
+        "desired": "Planning: named care plan after first visit.",
+        "demand": "One checklist.",
+        "ops": "Visit note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Continuity claimed; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed care block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Taylor-named solo trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick desk / neck-shoulder as the only hero for 30 days.",
+      "Log enquiry-to-book for two weeks.",
+      "Same-day reply rule on hello@ / 0493.",
+      "One referral ask after each care block."
+    ],
+    "one": "Name one pathway, count enquiry-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether TMJ stays a named secondary door."
+    ]
   }
 ]
