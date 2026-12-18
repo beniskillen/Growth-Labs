@@ -38553,5 +38553,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether second podiatrist changes fit."
     ]
+  },
+  {
+    "slug": "castlegate-accounting",
+    "name": "Castlegate Accounting",
+    "vertical": "Accounting",
+    "place": "Concord, NSW",
+    "fit": "88",
+    "site": "https://www.castlegate.net.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Ziad Azzi. Public site, 18 Dec 2026. Not sent. HARD check-band: named team + hundreds of families.",
+    "headline": "Ziad-named Concord principal is the wedge. Tax, accounting and financial advice still compete as equals.",
+    "lead": "Castlegate Accounting is Ziad Azzi's principal-director firm at Office 212, 43 Majors Bay Road, Concord NSW 2137. ziad@castlegate.net.au / ask@castlegate.net.au; (02) 9748 7899. ABN 38 099 999 863. Chartered Tax Advisor; Fellow Taxation Institute; MFAA. Started sole; now lists accountants Erisa, Hellen, Jaimee, Nes and Serena. HARD check-band on team size and \"hundreds of families\". The constraint is one counted pathway strangers can choose — and an enquiry-to-retainer log.",
+    "kpis": [
+      [
+        "Ziad Azzi",
+        "Principal Director"
+      ],
+      [
+        "Team · HARD check-band",
+        "Capacity"
+      ],
+      [
+        "Concord Majors Bay",
+        "Local base"
+      ],
+      [
+        "Tax + accounting",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        75
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 75: phone, email, address and principal bio public. Proof 55: longevity and associations claimed; thin review count on pages fetched. Offer clarity 55: tax/accounting/financial equal. Tracking 25: no public enquiry-to-retainer. Overall is a straight mean. HARD check-band on named team.",
+    "search_lead": "Locals search accountant Concord and tax agent Majors Bay Road. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Concord",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "tax agent Concord West",
+        "Tax door",
+        "Not measured"
+      ],
+      [
+        "business accountant Canada Bay",
+        "SME door",
+        "Not measured"
+      ],
+      [
+        "mortgage accountant Concord",
+        "Finance door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Concord accountants",
+        "does": "Same compliance race.",
+        "take": "Win on Ziad reply SLA and one named hero."
+      },
+      {
+        "name": "Franchise bookkeepers",
+        "does": "Volume race.",
+        "take": "Keep named principal as measured promise."
+      },
+      {
+        "name": "DIY tax apps",
+        "does": "Self-serve race.",
+        "take": "Name SME retainers or personal returns as counted hero if chosen."
+      },
+      {
+        "name": "World-class small accounting",
+        "does": "One pathway, retainer log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Team capacity may exceed ICP band. Enquiry-to-retainer unknown. Fee schedule not public.",
+    "creative": "Honest angle is Ziad as the Concord principal who grew from sole to team. Do not invent equal service tiles.",
+    "money": "No confirmed fee schedule. Planning question: enquiries last month that became retainers. Unknown.",
+    "money_assumptions": "Principal-led Concord firm treated as check-band vs A$200k–A$1.5M given named team size unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Tax, accounting and financial advice equal.",
+        "desired": "Planning: SME retainers or personal returns as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first meeting.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Client-first advice claimed.",
+        "desired": "Planning: named package after first consult.",
+        "demand": "One checklist.",
+        "ops": "Engagement sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing clients claimed; system not coded.",
+        "desired": "Planning: clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Review list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed year-end.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Ziad-named principal trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick SME retainers or personal returns as the only hero for 30 days.",
+      "Log enquiry-to-retainer for two weeks.",
+      "Same-day reply rule on ziad@ / 9748.",
+      "One referral ask after each completed year-end."
+    ],
+    "one": "Name one pathway, count enquiry-to-retainer, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether team size puts the firm outside ICP."
+    ]
+  },
+  {
+    "slug": "peries-and-co",
+    "name": "Peries and Co",
+    "vertical": "Accounting",
+    "place": "Concord, NSW",
+    "fit": "90",
+    "site": "",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Bernard Peries. Public directories + TPB, 18 Dec 2026. Not sent. Phone-only — no public email/website.",
+    "headline": "Bernard-named Concord tax agent is the wedge. Individual returns and business advice still compete as equals.",
+    "lead": "Peries and Co is Bernard Peries's tax agent practice at 77 Majors Bay Rd, Concord NSW 2137. Phone-only: 0410 883 557. No public email or website on directories fetched. TPB Reg #24905002 (registered since Dec 2012). Individual tax agent. Thin web presence. The constraint is one counted pathway strangers can choose — and an enquiry-to-retainer log.",
+    "kpis": [
+      [
+        "Bernard Peries",
+        "Tax agent"
+      ],
+      [
+        "Sole · phone-only",
+        "Capacity"
+      ],
+      [
+        "Concord Majors Bay",
+        "Local base"
+      ],
+      [
+        "Tax + advice",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        25
+      ],
+      [
+        "Proof",
+        45
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        20
+      ],
+      [
+        "Overall",
+        35
+      ]
+    ],
+    "score_method": "Website 25: phone and address via directories only; no owned site. Proof 45: TPB registration since 2012; ~2 Google reviews noted. Offer clarity 50: tax agent clear; service split thin. Tracking 20: no public enquiry-to-retainer. Overall is a straight mean. Phone-only contact.",
+    "search_lead": "Locals search tax agent Concord and accountant Majors Bay Road. Volumes not measured.",
+    "keywords": [
+      [
+        "tax agent Concord",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "accountant Concord",
+        "Local door",
+        "Not measured"
+      ],
+      [
+        "individual tax return Concord",
+        "Personal door",
+        "Not measured"
+      ],
+      [
+        "business tax Concord",
+        "Business door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Concord tax agents",
+        "does": "Same compliance race.",
+        "take": "Win on Bernard reply SLA and one named hero."
+      },
+      {
+        "name": "Larger Concord firms",
+        "does": "Team race.",
+        "take": "Keep sole agent continuity as measured promise."
+      },
+      {
+        "name": "DIY tax apps",
+        "does": "Self-serve race.",
+        "take": "Name individual returns as counted hero if chosen."
+      },
+      {
+        "name": "World-class small accounting",
+        "does": "One pathway, retainer log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "No public email. Enquiry-to-retainer unknown. Fee schedule not public.",
+    "creative": "Honest angle is Bernard as the Concord tax agent reachable by phone. Do not invent a website story.",
+    "money": "No confirmed fee schedule. Planning question: enquiries last month that became retainers. Unknown.",
+    "money_assumptions": "Sole Concord tax agent treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Individual and business tax equal; thin public story.",
+        "desired": "Planning: individual returns or SME as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone only.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first meeting.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Tax agent services assumed.",
+        "desired": "Planning: named package after first consult.",
+        "demand": "One checklist.",
+        "ops": "Engagement sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients assumed; system not coded.",
+        "desired": "Planning: clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Review list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed year-end.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Bernard-named sole-agent trust is thin online. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick individual returns or SME as the only hero for 30 days.",
+      "Log enquiry-to-retainer for two weeks.",
+      "Same-day reply rule on 0410.",
+      "One referral ask after each completed year-end."
+    ],
+    "one": "Name one pathway, count enquiry-to-retainer, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether thin web presence blocks outreach."
+    ]
   }
 ]
