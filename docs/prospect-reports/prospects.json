@@ -16809,5 +16809,307 @@
       "Rent roll size confirmation.",
       "Sales vs PM primary focus."
     ]
+  },
+  {
+    "slug": "lenata",
+    "name": "Lenata Property Buyers Agency",
+    "vertical": "Real estate",
+    "place": "Inner West, NSW",
+    "fit": "90",
+    "site": "https://lenata.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Leni Tzortzis. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Leni-named Inner West buyers advocate is the wedge. Owner-occupier and investment paths still compete as equals.",
+    "lead": "Lenata is Leni Tzortzis's independent boutique buyers agency in Sydney's Inner West. Principal Licensee in Charge (NSW 20543499; QLD 4852936). Phone 0403 331 121; hello@lenata.com.au. Acts only for buyers — end-to-end brief, search, due diligence, negotiation and settlement for busy, stuck or overwhelmed purchasers. Primary focus owner-occupiers in Sydney plus investment purchases; off/pre-market via relationships claimed. Fees discussed in an initial conversation — not published. Named testimonials (Katherine V, Maro C, Fiona B). Google rating/count not verified on this pass. The constraint is one counted ideal client strangers can choose — and a discovery-to-engaged log. Check-band on fee revenue.",
+    "kpis": [
+      [
+        "Leni Tzortzis",
+        "Principal licensee in charge"
+      ],
+      [
+        "Buyers only",
+        "Independent advocacy"
+      ],
+      [
+        "Inner West base",
+        "Sydney owner-occupier focus"
+      ],
+      [
+        "Named testimonials",
+        "Fees not published"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        90
+      ],
+      [
+        "Proof",
+        58
+      ],
+      [
+        "Offer clarity",
+        52
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        58
+      ]
+    ],
+    "score_method": "Website 90: principal, licence, email, phone and service model public. Proof 58: named testimonials; Google rating/count not verified. Offer clarity 52: buyers-only clear but OO/investment equal. Tracking 30: no public discovery-to-engaged rate. Overall is a straight mean. Boutique buyers agency treated as inside ICP (check-band).",
+    "search_lead": "Buyers search buyers agent Inner West Sydney and buyers advocate Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "buyers agent Inner West Sydney",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "buyers advocate Sydney",
+        "Category door",
+        "Not measured"
+      ],
+      [
+        "off market buyers agent Sydney",
+        "Access door",
+        "Not measured"
+      ],
+      [
+        "first home buyers agent Sydney",
+        "OO door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Property Principles / peer buyers agencies",
+        "does": "Buyer menus.",
+        "take": "Win on reply SLA and discovery-to-engaged."
+      },
+      {
+        "name": "Selling agents offering dual agency",
+        "does": "Conflict risk.",
+        "take": "Keep buyers-only as the measured promise."
+      },
+      {
+        "name": "DIY inspection grind",
+        "does": "Time cost.",
+        "take": "Win on end-to-end calm + early engagement."
+      },
+      {
+        "name": "World-class small advocacy shop",
+        "does": "One ideal client, diagnostic, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google rating/count not verified. Discovery-to-engaged rate unknown.",
+    "creative": "Honest angle is Leni + buyers-only Inner West calm. Do not lead with a long FAQ catalogue.",
+    "money": "Fees vary — discussed in initial conversation. Planning question: discovery chats last month that engaged. Unknown.",
+    "money_assumptions": "Boutique buyers agency treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Owner-occupier and investment equal beside education FAQs.",
+        "desired": "Planning: busy Inner West owner-occupier before inspections as only hero for 30 days.",
+        "demand": "Investment one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count discovery chats that never engaged.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Transparent fee conversation claim.",
+        "desired": "Planning: named brief after first chat.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Settlement end claim.",
+        "desired": "Planning: past clients due for next purchase without a booked chat.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Testimonials. Ask not coded.",
+        "desired": "Planning: ask after settlement.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Leni-named buyers-only trust is real. Equal OO/investment doors hide which pathway fills the week. Fee revenue is a check-band.",
+    "start": [
+      "Pick busy Inner West owner-occupier before inspections as the only hero for 30 days.",
+      "Log next 10 discovery chats: engaged, stalled, or lost.",
+      "Same-day reply rule on hello@.",
+      "One referral ask after each settlement."
+    ],
+    "one": "Name one ideal client, count discovery-to-engaged, and ask for the referral.",
+    "decisions": [
+      "Ideal client for the 30-day hero.",
+      "Fee packaging clarity for strangers."
+    ]
+  },
+  {
+    "slug": "survivor-training",
+    "name": "Survivor Training",
+    "vertical": "Education",
+    "place": "Sydney, NSW",
+    "fit": "89",
+    "site": "https://survivortraining.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Tony Coffey. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Tony-led paramedic first aid since 2003 is the wedge. Many HLTAID codes and suburb tiles still compete as equals.",
+    "lead": "Survivor Training was established in 2003 by principal facilitator Tony Coffey, a registered paramedic with a Diploma of Vocational Education and Training, delivering first aid and CPR across Sydney. Phones 1300 381 067 / 0402 296 067 / 0478 621 589; admin@survivortraining.com.au. Blended learning (online theory + short practical) with public courses at Sutherland, Mount Druitt, Fairfield and Bankstown; schools and onsite group training. Course menu includes HLTAID009–012, 014–016 and non-accredited resuscitation mask. Fast certificate turnaround and group discounts claimed. Tony also co-founded Survival Skills Vietnam (2014) — check-band on split focus. Fees not published on page fetched. Google rating/count not verified. The constraint is one counted ideal client strangers can book — and an enquiry-to-booked log.",
+    "kpis": [
+      [
+        "Tony Coffey",
+        "Paramedic principal since 2003"
+      ],
+      [
+        "Blended learning",
+        "Online + short practical"
+      ],
+      [
+        "Public course suburbs",
+        "Sutherland to Bankstown"
+      ],
+      [
+        "Schools + onsite",
+        "Group discounts claimed"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        86
+      ],
+      [
+        "Proof",
+        48
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 86: founder, emails, phones, courses and locations public. Proof 48: longevity + video content; Google rating/count not verified. Offer clarity 42: many HLTAID codes and suburbs equal. Tracking 30: no public enquiry-to-booked rate. Overall is a straight mean. Long-running paramedic trainer treated as inside ICP (check-band).",
+    "search_lead": "Organisations search first aid course Sutherland Sydney and HLTAID012 childcare first aid Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "first aid course Sutherland Sydney",
+        "Public course door",
+        "Not measured"
+      ],
+      [
+        "HLTAID011 Provide First Aid Sydney",
+        "Workplace door",
+        "Not measured"
+      ],
+      [
+        "HLTAID012 education care first aid",
+        "School door",
+        "Not measured"
+      ],
+      [
+        "onsite CPR training Sydney",
+        "Onsite door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Embrace / Frontline peers",
+        "does": "Course menus.",
+        "take": "Win on reply SLA and enquiry-to-booked."
+      },
+      {
+        "name": "National franchise trainers",
+        "does": "Scripted delivery.",
+        "take": "Keep Tony paramedic since 2003 as the measured promise."
+      },
+      {
+        "name": "Cheapest online refreshers",
+        "does": "Price race.",
+        "take": "Win on blended short practical + multi-suburb access."
+      },
+      {
+        "name": "World-class small trainer",
+        "does": "One ideal client, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google rating/count not verified. Enquiry-to-booked rate unknown. Vietnam social enterprise is a check-band.",
+    "creative": "Honest angle is Tony paramedic since 2003 + blended short practical. Do not lead with a suburb×course matrix.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Long-running Sydney first aid trainer treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Many HLTAID codes and suburb tiles equal.",
+        "desired": "Planning: schools HLTAID012 or workplaces HLTAID011 as only hero for 30 days.",
+        "demand": "Other courses one click down.",
+        "ops": "Tag audience."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / public course list.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Blended short practical claim.",
+        "desired": "Planning: named quote after first chat for groups.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Fast cert / refresher implied.",
+        "desired": "Planning: past clients due for CPR refresh without a booked date.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after course complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Tony-led since 2003 trust is real. Equal course/suburb tiles hide which pathway fills the week. Vietnam split focus is a check-band.",
+    "start": [
+      "Pick schools HLTAID012 or workplaces HLTAID011 as the only hero for 30 days.",
+      "Log next 10 enquiries: booked, quote-only, or lost.",
+      "Same-day reply rule on admin@.",
+      "One review ask after each completed course."
+    ],
+    "one": "Name one ideal client, count enquiry-to-booked, and ask for the review.",
+    "decisions": [
+      "Ideal client for the 30-day hero.",
+      "How much capacity Vietnam work takes from Sydney."
+    ]
   }
 ]
