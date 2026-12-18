@@ -57881,5 +57881,307 @@
       "Whether corporate/desk-worker pain becomes a named secondary door.",
       "Whether a first-visit pack should be written."
     ]
+  },
+  {
+    "slug": "tim-weissel-solicitor",
+    "name": "Tim Weissel Solicitor",
+    "vertical": "Professional services",
+    "place": "Concord, NSW",
+    "fit": "89",
+    "site": "https://timweisselsolicitor.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Tim Weissel. Public site, 18 Dec 2026. Not sent. Soft multi-practice-area + soft staff check.",
+    "headline": "Tim-named Concord solicitor is the wedge. Business, wills and conveyancing pathways still compete as equals — soft practice-area/staff check.",
+    "lead": "Tim Weissel Solicitor is Tim Weissel's senior solicitor and public notary practice at Suite 9, 103-115 Majors Bay Road, Concord NSW 2137. tim@tweissel.com.au; (02) 9736 3766; timweisselsolicitor.com.au. Soft check-band: practice areas span business law (including licensed post offices), wills/probate/estate succession and conveyancing/property; LinkedIn lists ~2 people. Fees and Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-instruct log.",
+    "kpis": [
+      [
+        "Tim Weissel",
+        "Named principal"
+      ],
+      [
+        "Concord Majors Bay Rd",
+        "Single office"
+      ],
+      [
+        "Public notary",
+        "Credential"
+      ],
+      [
+        "Business + wills + conveyancing",
+        "Offer soft"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        70
+      ],
+      [
+        "Proof",
+        58
+      ],
+      [
+        "Offer clarity",
+        36
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        48
+      ]
+    ],
+    "score_method": "Website 70: clear principal and contact. Proof 58: thin reviews this pass. Offer clarity 36: practice areas equal. Tracking 28: no public instruct rate. Overall mean.",
+    "search_lead": "Locals search solicitor Concord and conveyancing Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "solicitor Concord",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "conveyancing Concord",
+        "Conveyancing door",
+        "Not measured"
+      ],
+      [
+        "wills solicitor Inner West",
+        "Wills door",
+        "Not measured"
+      ],
+      [
+        "business lawyer Concord",
+        "Business door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Concord solicitors",
+        "does": "Same tools race.",
+        "take": "Win on Tim reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-partner firms",
+        "does": "Menu race.",
+        "take": "Keep principal continuity as measured."
+      },
+      {
+        "name": "Online conveyancers",
+        "does": "Price race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class small firm",
+        "does": "One pathway, instruct log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft multi-practice-area and soft staff. Fees not published. Enquiry-to-instruct unknown.",
+    "creative": "Honest angle is Tim as the Concord solicitor you deal with. Do not invent equal practice tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that instructed. Unknown.",
+    "money_assumptions": "Named Concord solicitor practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft practice-area/staff check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Services listed as equals.",
+        "desired": "Planning: one hero pathway for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Matter/care by engagement; pack not coded publicly.",
+        "desired": "Planning: named scope pack after first consult.",
+        "demand": "One checklist.",
+        "ops": "Intake note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Continuity claimed; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed matter/care block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Tim-named local trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick conveyancing as the only hero for 30 days.",
+      "Log enquiry-to-instruct for two weeks.",
+      "Same-day reply rule on tim@ / 9736.",
+      "One referral ask after each completed matter."
+    ],
+    "one": "Name one pathway, count enquiry-to-instruct, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether wills stay a named secondary door."
+    ]
+  },
+  {
+    "slug": "ifocus-optometrists",
+    "name": "iFocus Optometrists",
+    "vertical": "Optometry",
+    "place": "Ashfield, NSW",
+    "fit": "91",
+    "site": "https://ifocusoptom.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Shirley Wang. Public site, 18 Dec 2026. Not sent. Soft dispenser check.",
+    "headline": "Shirley-named Ashfield optometrist is the wedge. Children's vision, myopia control and eyewear pathways still compete as equals — soft dispenser check.",
+    "lead": "iFocus Optometrists is Shirley Wang's independent Ashfield optometry practice at Shop 1, 38 Hercules Street, Ashfield NSW 2131 (est. 2005). shirley.w@ifocusoptom.com / info@ifocusoptom.com; (02) 9716 5060 / 0468 880 083. B.Optom UNSW; 25+ years claimed; English, Mandarin and Cantonese. Soft check-band: optical dispenser San Yang listed alongside Shirley. Fees and Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and a booking-to-return log.",
+    "kpis": [
+      [
+        "Shirley Wang",
+        "Named optometrist"
+      ],
+      [
+        "Ashfield Hercules St",
+        "Single clinic"
+      ],
+      [
+        "Est. 2005",
+        "Tenure"
+      ],
+      [
+        "Soft dispenser",
+        "Team soft"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        78
+      ],
+      [
+        "Proof",
+        66
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 78: clear principal and contact. Proof 66: tenure. Offer clarity 48: pathways equal. Tracking 28: no public return rate. Overall mean.",
+    "search_lead": "Locals search optometrist Ashfield and myopia control Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "optometrist Ashfield",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "myopia control Ashfield",
+        "Kids door",
+        "Not measured"
+      ],
+      [
+        "children eye test Inner West",
+        "Paeds door",
+        "Not measured"
+      ],
+      [
+        "glasses Ashfield",
+        "Eyewear door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Ashfield optometry clinics",
+        "does": "Same tools race.",
+        "take": "Win on Shirley reply SLA and one named pathway."
+      },
+      {
+        "name": "Chain opticals",
+        "does": "Price race.",
+        "take": "Keep named continuity as measured."
+      },
+      {
+        "name": "Bulk-billing competitors",
+        "does": "Rebate race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, return log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft dispenser. Fees not published. Booking-to-return unknown.",
+    "creative": "Honest angle is Shirley as the Ashfield optometrist you deal with. Do not invent equal service tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: first visits last month that rebooked. Unknown.",
+    "money_assumptions": "Named Ashfield optometry practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft dispenser check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Services listed as equals.",
+        "desired": "Planning: one hero pathway for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Matter/care by engagement; pack not coded publicly.",
+        "desired": "Planning: named scope pack after first consult.",
+        "demand": "One checklist.",
+        "ops": "Intake note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Continuity claimed; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed matter/care block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Shirley-named local trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick children's myopia control as the only hero for 30 days.",
+      "Log enquiry-to-book for two weeks.",
+      "Same-day reply rule on shirley.w@ / 9716.",
+      "One referral ask after each care block."
+    ],
+    "one": "Name one pathway, count enquiry-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether contact lenses stay a named secondary door."
+    ]
   }
 ]
