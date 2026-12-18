@@ -1922,5 +1922,301 @@
       "Identity and role of the co-founder.",
       "Real new-patient source mix."
     ]
+  },
+  {
+    "slug": "norton-plumbing",
+    "name": "Norton Plumbing and Gas",
+    "vertical": "Trades",
+    "place": "Adelaide, SA",
+    "fit": "89",
+    "site": "https://norton-plumbing.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Josh Norton. Public site, about page, licence PGE358691 and review snippets, 18 Dec 2026. Not sent.",
+    "headline": "Fixed-price quotes are the promise. Eight service tiles still compete.",
+    "lead": "Norton Plumbing and Gas is owner-operated in Adelaide since November 2023. Josh Norton, licence PGE358691, publishes fixed-price quotes for small jobs, a written proposal for larger work, and 5.0 from 30 Google reviews. The homepage lists blocked drains, CCTV, burst pipes, gas, stormwater, maintenance, bathrooms and whole-house filtration as equals. The constraint is two offers that keep the diary full, not another tile.",
+    "kpis": [
+      [
+        "PGE358691",
+        "Plumbing and gas licence"
+      ],
+      [
+        "5.0 · 30",
+        "Google reviews on the site"
+      ],
+      [
+        "Since Nov 2023",
+        "Owner-operated"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        76
+      ],
+      [
+        "Reviews",
+        74
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 76: owner, licence, quote process, suburbs, phone and email are public. Offer clarity 42: eight equal services. Reviews 74: 30 at 5.0 is solid for a young firm; not a live Maps screenshot. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Small crew makes the ICP band plausible.",
+    "search_lead": "Demand is job-shaped. Pick the job reviews already prove.",
+    "keywords": [
+      [
+        "plumber Blackwood Adelaide",
+        "Hills suburbs named on the site",
+        "Not measured"
+      ],
+      [
+        "blocked drain Adelaide",
+        "First service tile",
+        "Not measured"
+      ],
+      [
+        "gas fitter Adelaide",
+        "Licence covers gas",
+        "Not measured"
+      ],
+      [
+        "bathroom renovation plumber Adelaide",
+        "Named renovation path",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Large Adelaide plumbing brands",
+        "does": "Call centres and same-day ads.",
+        "take": "Match the reply rule. Do not match the headcount."
+      },
+      {
+        "name": "Bathroom renovation firms",
+        "does": "One product, a showroom.",
+        "take": "Bathroom can be the project offer. Maintenance stays the base."
+      },
+      {
+        "name": "Emergency-only trucks",
+        "does": "After-hours call-outs.",
+        "take": "Keep emergency honest. Do not pretend 24/7 if hours are 7–4."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "Two offers and a missed-call text.",
+        "take": "Write those two."
+      }
+    ],
+    "capture_gap": "No published price list beyond fixed-price claim. Hours stated as 7am–4pm weekdays on the contact page. Team includes Tim and apprentices; utilisation unknown.",
+    "creative": "Reviews name Josh, speed, tidy, fair price. Use that. The angle is not eight services. It is Josh shows up, the price is fixed, the house is clean.",
+    "money": "No prices published. Planning question: quote requests last month that became booked jobs, and maintenance jobs that led to a second booking within 90 days. Unknown.",
+    "money_assumptions": "ICP band estimated for a young owner-operated crew. Bathroom renovations can spike revenue — confirm before treating as under A$1.5M forever.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Broad service list and suburb pages.",
+        "desired": "Planning: one job (blocked drains or gas) plus bathrooms as project.",
+        "demand": "Homepage leads with those two.",
+        "ops": "Tag every lead."
+      },
+      {
+        "title": "2 · Quote",
+        "now": "Fixed price for small jobs; written proposal for larger.",
+        "desired": "Planning: log time-to-quote and win/loss.",
+        "demand": "Missed-call text.",
+        "ops": "Quote template with a yes link."
+      },
+      {
+        "title": "3 · Booked job",
+        "now": "Josh schedules with a small team.",
+        "desired": "Planning: weekly capacity number.",
+        "demand": "None.",
+        "ops": "One calendar."
+      },
+      {
+        "title": "4 · Second job",
+        "now": "Reviews say people call again. No system.",
+        "desired": "Planning: maintenance date offered at job end.",
+        "demand": "One line on the invoice.",
+        "ops": "Date in the system."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "30 reviews. Ask not on homepage.",
+        "desired": "Planning: ask the day the job is done.",
+        "demand": "SMS review link.",
+        "ops": "Josh or the plumber on site."
+      }
+    ],
+    "constraint": "Eight tiles is a task list. Two offers plus a kept quote-time is a system.",
+    "start": [
+      "Log the next 10 quotes: time-to-quote and won or lost.",
+      "Promote blocked drains or gas plus bathrooms only for 30 days.",
+      "One missed-call text. Fixed-price sheet for small jobs.",
+      "Put the review ask on the last invoice line."
+    ],
+    "one": "Measure quote conversion on one maintenance job and one project job.",
+    "decisions": [
+      "Whether bathrooms are the growth bet or a distraction.",
+      "Crew capacity this month.",
+      "Real source mix: Google versus referral."
+    ]
+  },
+  {
+    "slug": "mura-studio",
+    "name": "Mura Studio",
+    "vertical": "Agency",
+    "place": "Sydney, NSW",
+    "fit": "87",
+    "site": "https://www.jeremymura.com/studio",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Jeremy Mura. Public studio page and review snippets, 18 Dec 2026. Not sent.",
+    "headline": "Jeremy is already the product. The service list still reads like an agency menu.",
+    "lead": "Mura Studio is a Sydney brand and web studio led end to end by Jeremy Mura. The site publishes 5.0 from 26 Google reviews, a claim of 100-plus businesses helped, 2 to 4 week launches, and a 50% deposit model. The same page offers branding, web, strategy, custom SaaS, migrations and motion. The constraint is a packaged way in for one ideal founder, not another capability tile.",
+    "kpis": [
+      [
+        "5.0 · 26",
+        "Google reviews on the studio page"
+      ],
+      [
+        "2–4 weeks",
+        "Typical launch claim"
+      ],
+      [
+        "hello@jeremymura.com",
+        "Direct studio email"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        72
+      ],
+      [
+        "Proof",
+        62
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        50
+      ]
+    ],
+    "score_method": "Website 72: principal access, process, payment terms and email are public; prices are not. Proof 62: 26 reviews and named client quotes; '100+ businesses' is their claim. Offer clarity 40: six equal capability areas. Tracking 24: no public enquiry-to-deposit rate. Overall is a straight mean. Solo-led studio fits the band if retainers stay modest — confirm.",
+    "search_lead": "Founders search brand and website together. Volumes not measured.",
+    "keywords": [
+      [
+        "brand designer Sydney",
+        "Primary job",
+        "Not measured"
+      ],
+      [
+        "website design for founders Sydney",
+        "Their stated audience",
+        "Not measured"
+      ],
+      [
+        "logo and website package Australia",
+        "Deposit model implies packages",
+        "Not measured"
+      ],
+      [
+        "freelance brand strategist Sydney",
+        "Lean studio positioning",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Mid-size Sydney agencies",
+        "does": "Teams and retainers.",
+        "take": "Do not out-menu them. Sell Jeremy plus a named package."
+      },
+      {
+        "name": "DIY website builders",
+        "does": "Speed and price.",
+        "take": "Your wedge is strategy-to-launch with one owner."
+      },
+      {
+        "name": "Specialist SaaS product studios",
+        "does": "Custom tools as the front door.",
+        "take": "Park SaaS behind brand+web unless that is the real revenue."
+      },
+      {
+        "name": "World-class boutique",
+        "does": "One ideal client, one diagnostic, one build package, one retainer.",
+        "take": "Write those four."
+      }
+    ],
+    "capture_gap": "No published package prices. No LinkedIn capture this pass. Location is Sydney-led remote; office address not on the studio fetch.",
+    "creative": "Client quotes already say senior hands, fast, collaborative. Use that. The angle is founders who want Jeremy, not a junior bench.",
+    "money": "Payment shape is public: 50% deposit, 50% on completion; retainers available. Planning question: of enquiries last quarter, how many paid a deposit, and how many became retainers. Unknown. Do not invent package fees.",
+    "money_assumptions": "ICP band estimated. '100+ businesses' since 2015 can hide a wide revenue range. Confirm before pursuit if retainers are large.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Portfolio and a capability menu.",
+        "desired": "Planning: one page for founders needing brand+web in 2–4 weeks.",
+        "demand": "Cut SaaS and motion off the hero.",
+        "ops": "Tag enquiries by package."
+      },
+      {
+        "title": "2 · Diagnostic booked",
+        "now": "Contact via email. Show rate unknown.",
+        "desired": "Planning: a named 45-minute diagnostic with a prep list.",
+        "demand": "One booking link.",
+        "ops": "Prep questions sent first."
+      },
+      {
+        "title": "3 · Deposit",
+        "now": "50% locks the calendar.",
+        "desired": "Planning: count diagnostics that did not deposit.",
+        "demand": "One follow-up the next day.",
+        "ops": "Owner of the open quote list."
+      },
+      {
+        "title": "4 · Retainer",
+        "now": "Ongoing support offered. Take-up unknown.",
+        "desired": "Planning: retainer offered at handoff, not months later.",
+        "demand": "One line in the completion email.",
+        "ops": "Fixed monthly scope written."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "26 reviews and strong quotes. Ask not coded.",
+        "desired": "Planning: ask at handoff.",
+        "demand": "Review link plus one intro ask.",
+        "ops": "On the completion checklist."
+      }
+    ],
+    "constraint": "Capabilities are a task list. A founder package with a diagnostic and a retainer ask is a system.",
+    "start": [
+      "Rewrite the hero for one client: founders who need brand and website in one build.",
+      "Name the diagnostic and send a prep list before every call.",
+      "Count last quarter's enquiries that never paid a deposit.",
+      "Add the retainer ask to the completion email."
+    ],
+    "one": "One founder package on the homepage, and a count of diagnostics that did not deposit.",
+    "decisions": [
+      "Whether custom SaaS is revenue or a distraction.",
+      "Published package price band Jeremy will allow.",
+      "Ideal industry vertical, if any."
+    ]
   }
 ]
