@@ -3106,5 +3106,301 @@
       "Whether Masi as founder owns recall ops.",
       "Real new-patient source mix (UTS vs local)."
     ]
+  },
+  {
+    "slug": "absolute-education",
+    "name": "Absolute Education",
+    "vertical": "Education",
+    "place": "Dee Why / North Curl Curl, NSW",
+    "fit": "88",
+    "site": "https://www.abed.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Peter Berginc (RTO 91521). Public site, published course prices and training.gov.au contact details, 18 Dec 2026. Not sent.",
+    "headline": "Prices and approvals are on the page. Owner-builder and White Card still compete as equals.",
+    "lead": "Absolute Education is RTO 91521, led by Peter Berginc, delivering online owner-builder and White Card courses with multi-state approvals. The site publishes from $240 for owner-builder packaging language, $175 CPD options, no up-front payment until you pass, and same-day certificates. Support runs 7am–midnight. The constraint is a coded path from one finished course to the next ticket, not another course tile.",
+    "kpis": [
+      [
+        "RTO 91521",
+        "Absolute Education Pty Ltd"
+      ],
+      [
+        "From $240 / $175",
+        "Owner-builder packaging / CPD points offer"
+      ],
+      [
+        "7am–midnight",
+        "Support hours claimed"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        70
+      ],
+      [
+        "Proof",
+        48
+      ],
+      [
+        "Offer clarity",
+        46
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        48
+      ]
+    ],
+    "score_method": "Website 70: RTO number, prices, approvals and phone/email are public. Proof 48: dated testimonials, no Google review count on the homepage fetch. Offer clarity 46: owner-builder, White Card and CPD as equals. Tracking 28: no public finish-to-next-course rate. Overall is a straight mean. Long-running online RTO can sit inside or above the band depending on volume — confirm before a long pursuit.",
+    "search_lead": "Demand is a licence deadline. Volumes not measured.",
+    "keywords": [
+      [
+        "NSW owner builder course online",
+        "Fair Trading approved claim",
+        "Not measured"
+      ],
+      [
+        "white card online NSW",
+        "Compulsory with owner-builder path",
+        "Not measured"
+      ],
+      [
+        "builder CPD points NSW",
+        "$175 CPD block on homepage",
+        "Not measured"
+      ],
+      [
+        "QLD owner builder course",
+        "Building Commission approved claim",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "ABE Education",
+        "does": "Owner-builder and CPD catalogue.",
+        "take": "Absolute already has RTO status. Win on finish rate and next-course ask."
+      },
+      {
+        "name": "State-specific CPD shops",
+        "does": "One licence, one reminder.",
+        "take": "Copy the reminder shape."
+      },
+      {
+        "name": "White Card specialists",
+        "does": "One short course.",
+        "take": "Bundle only after finish is measured."
+      },
+      {
+        "name": "World-class licence educator",
+        "does": "One path, finish nudge, next unit on certificate.",
+        "take": "Start with NSW owner-builder."
+      }
+    ],
+    "capture_gap": "No Google review count on fetch. Annual enrolment volume unknown. training.gov.au lists Peter Berginc as director.",
+    "creative": "Honest angle is same-day certificate, pay when you pass, multi-state approval. Insurance and partner noise should stay off the decision page.",
+    "money": "Published: from $240 owner-builder path language, $175 CPD. Planning question: start-to-finish rate and next-course purchase within 30 days. Unknown.",
+    "money_assumptions": "ICP band estimated. 18+ years as RTO can hide volume above A$1.5M. Confirm before pursuit.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-course homepage.",
+        "desired": "Planning: NSW owner-builder as front door.",
+        "demand": "Other courses one click down.",
+        "ops": "Tag state and course."
+      },
+      {
+        "title": "2 · Enrol",
+        "now": "Online, pay when you pass.",
+        "desired": "Planning: price and hours above the fold.",
+        "demand": "Cut clutter off that page.",
+        "ops": "Checkout asks state."
+      },
+      {
+        "title": "3 · Finish",
+        "now": "Same-day certificate claim. Finish rate unknown.",
+        "desired": "Planning: day-3 and day-10 nudge.",
+        "demand": "Two emails written.",
+        "ops": "Someone reads drop-off."
+      },
+      {
+        "title": "4 · Next ticket",
+        "now": "White Card and CPD as menu.",
+        "desired": "Planning: one next course on certificate email.",
+        "demand": "One button.",
+        "ops": "Map which cert leads where."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Testimonials exist. Ask not coded.",
+        "desired": "Planning: review ask in certificate email.",
+        "demand": "One link.",
+        "ops": "Only after finish."
+      }
+    ],
+    "constraint": "Catalogue is a task list. One licence path with finish rate and next step is a system.",
+    "start": [
+      "Put NSW owner-builder as the only front door for 30 days.",
+      "Measure finish rate for that course.",
+      "Certificate email: one next course + one review link.",
+      "If annual volume implies above A$1.5M, park as pattern."
+    ],
+    "one": "One course page, a finish nudge, and the next unit only after they pass.",
+    "decisions": [
+      "Actual annual revenue / enrolments.",
+      "Whether Peter still owns day-to-day delivery.",
+      "Google review baseline. Not on homepage fetch."
+    ]
+  },
+  {
+    "slug": "hana-property",
+    "name": "HANA Property",
+    "vertical": "Real estate",
+    "place": "Strathfield, NSW",
+    "fit": "87 · check band",
+    "site": "https://hanaproperty.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Chloe and Jacob Sopina. Public site, 18 Dec 2026. Homepage claims 652 properties leased historically and sales activity — rent-roll size may sit above A$1.5M. Treat fit as provisional. Not sent.",
+    "headline": "Husband-and-wife PM is the wedge. Sales still sits on the same homepage.",
+    "lead": "HANA Property is boutique Sydney property management run by Chloe and Jacob Sopina from Strathfield. The site publishes 5.0 on Google, free appraisals within one business day, instant rent payout, and a four-step switch. It also shows Jacob's sales track record and a 'thinking of selling' block. The constraint is one landlord path counted from appraisal to signed management — and confirming the rent roll is still inside the ICP band.",
+    "kpis": [
+      [
+        "5.0",
+        "Google rating claimed"
+      ],
+      [
+        "Husband & wife",
+        "Chloe and Jacob Sopina"
+      ],
+      [
+        "652 leased",
+        "Lifetime claim on homepage — check band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        78
+      ],
+      [
+        "Reviews",
+        70
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        57
+      ]
+    ],
+    "score_method": "Website 78: owners, process, phone, email and office are public; management fee % not on the hero fetch. Offer clarity 50: PM story is clear, then selling competes. Reviews 70: 5.0 claimed without a count on the hero. Tracking 30: no public appraisal-to-sign rate. Fit risk: 652 properties leased claim may mean a rent roll above A$1.5M.",
+    "search_lead": "Landlords search a switch or Inner West PM. Volumes not measured.",
+    "keywords": [
+      [
+        "property management Strathfield",
+        "Office suburb",
+        "Not measured"
+      ],
+      [
+        "change property manager Inner West Sydney",
+        "Switch path on site",
+        "Not measured"
+      ],
+      [
+        "rental appraisal Strathfield",
+        "Free appraisal CTA",
+        "Not measured"
+      ],
+      [
+        "Korean speaking property manager Sydney",
+        "Chloe fluent in Korean on the bio",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Sales-led agencies",
+        "does": "Management as leftover.",
+        "take": "Keep PM as the only hero if that is the business."
+      },
+      {
+        "name": "Large rent-roll brands",
+        "does": "Call centres.",
+        "take": "Match reply-time, not headcount."
+      },
+      {
+        "name": "Other husband-wife boutiques",
+        "does": "One point of contact.",
+        "take": "Differentiate on counted vacant days and appraisal conversion."
+      },
+      {
+        "name": "World-class boutique PM",
+        "does": "One path, vacant-day list, same-week lease review.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Management fee % not captured on hero. Review count not on hero. 652 leased is a lifetime-style claim — confirm active rent roll.",
+    "creative": "Reviews name Chloe and Jacob. Use one point of contact and instant rent. Do not lead with sales if PM is the engine.",
+    "money": "No management % on the pages fetched. Planning question: appraisals last month that signed, and vacant days this week. Unknown.",
+    "money_assumptions": "Check band: 652 leased may push revenue above ICP. Do not chase until Ben confirms rent-roll size.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "PM story plus selling block.",
+        "desired": "Planning: PM-only hero.",
+        "demand": "Sales one click down.",
+        "ops": "Tag appraisal vs sale."
+      },
+      {
+        "title": "2 · Appraisal to authority",
+        "now": "Appraisal in one business day.",
+        "desired": "Planning: count appraisals that never sign.",
+        "demand": "Next-morning follow-up.",
+        "ops": "Own the list."
+      },
+      {
+        "title": "3 · Onboarding",
+        "now": "Four-step switch.",
+        "desired": "Planning: days to live management, written.",
+        "demand": "None.",
+        "ops": "Shared checklist."
+      },
+      {
+        "title": "4 · Lease and stay",
+        "now": "Instant rent claim. Vacant list not public.",
+        "desired": "Planning: weekly vacant list.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "5.0 rating. Ask not coded.",
+        "desired": "Planning: ask after first settled lease.",
+        "demand": "Review link.",
+        "ops": "Lease checklist."
+      }
+    ],
+    "constraint": "Boutique access is real. Confirm band, then count appraisal-to-signed and vacant days.",
+    "start": [
+      "Confirm active properties under management vs 652 lifetime leased.",
+      "If inside band: list last 20 appraisals signed or not.",
+      "Weekly vacant list with next action.",
+      "Move selling off the first screen if PM is the pursuit."
+    ],
+    "one": "Confirm rent-roll band, then count appraisals that never signed.",
+    "decisions": [
+      "Active rent-roll size. Required.",
+      "Whether sales is a material revenue line.",
+      "Who owns the appraisal follow-up when both are on inspections."
+    ]
   }
 ]
