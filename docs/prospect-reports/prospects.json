@@ -26171,5 +26171,307 @@
       "Ideal line for the 30-day hero.",
       "Whether Books stays a named secondary door."
     ]
+  },
+  {
+    "slug": "pam-feingold-physiotherapy",
+    "name": "Pam Feingold Physiotherapy",
+    "vertical": "Physio",
+    "place": "Stanmore, NSW",
+    "fit": "91",
+    "site": "https://www.feingoldphysio.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Pam Feingold. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Pam-named sole Stanmore physiotherapist is the wedge. Musculoskeletal, sports and pelvic floor still compete as equals.",
+    "lead": "Pam Feingold Physiotherapy is Pam Feingold's sole-clinician private practice at Suite 3 / 170 Parramatta Road, Stanmore NSW 2048 (entrance on Northumberland Avenue; Annandale / Stanmore). info@feingoldphysio.com.au; (02) 9569 3330; mobile 0414 521 609. Established 2000. BSc Physiotherapy (1980) and Postgraduate Certificate in Pelvic Floor Physiotherapy (2010). Site names treatment and exercise programs; public profiles describe manual musculoskeletal and sports physiotherapy plus pelvic floor. Appointment-only hours 8am–6:30pm. Fees not published. The constraint is one counted pathway strangers can choose — and a new-enquiry to booked log.",
+    "kpis": [
+      [
+        "Pam Feingold",
+        "Sole clinician"
+      ],
+      [
+        "Est. 2000",
+        "Practice age"
+      ],
+      [
+        "Pelvic floor cert 2010",
+        "Named skill"
+      ],
+      [
+        "Stanmore rooms",
+        "Inner West"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        78
+      ],
+      [
+        "Proof",
+        58
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 78: email, phones, address and quals public. Proof 58: long practice history named; Google count not confirmed. Offer clarity 42: MSK/sports/pelvic equal. Tracking 28: no public enquiry-to-book rate. Overall is a straight mean. Sole physio treated as inside ICP.",
+    "search_lead": "Locals search physiotherapist Stanmore and pelvic floor physio Annandale. Volumes not measured.",
+    "keywords": [
+      [
+        "physiotherapist Stanmore",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "physio Annandale",
+        "Annandale door",
+        "Not measured"
+      ],
+      [
+        "pelvic floor physiotherapist Inner West Sydney",
+        "Pelvic door",
+        "Not measured"
+      ],
+      [
+        "sports physiotherapist Leichhardt",
+        "Sports door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West sole practices",
+        "does": "Same clinic race.",
+        "take": "Win on Pam reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-therapist clinics",
+        "does": "Volume race.",
+        "take": "Keep sole-clinician continuity as measured promise."
+      },
+      {
+        "name": "Gym physio desks",
+        "does": "Convenience race.",
+        "take": "Name return MSK as counted hero."
+      },
+      {
+        "name": "World-class small physio",
+        "does": "One pathway, book log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google count not confirmed. Enquiry-to-book unknown.",
+    "creative": "Honest angle is Pam alone since 2000 on Parramatta Road. Do not lead with equal MSK/sports/pelvic tiles.",
+    "money": "No fees on pages fetched. Planning question: new enquiries last month that booked. Unknown.",
+    "money_assumptions": "Sole physiotherapist since 2000 treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "MSK, sports and pelvic floor equal.",
+        "desired": "Planning: return MSK or pelvic floor as only hero for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / appointment only.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the diary."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Treatment + exercise claimed.",
+        "desired": "Planning: named pathway after first consult.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Exercise programs named.",
+        "desired": "Planning: past patients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after a clear outcome visit.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Pam-named sole trust is claimed. Equal service doors hide which pathway fills the diary.",
+    "start": [
+      "Pick return MSK or pelvic floor as the only hero for 30 days.",
+      "Log next 10 new enquiries: booked, stalled, or lost.",
+      "Same-day reply rule on info@ / mobile.",
+      "One referral ask after clear outcome visits."
+    ],
+    "one": "Name one pathway, count enquiry-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether pelvic floor stays secondary."
+    ]
+  },
+  {
+    "slug": "kmelectric-security",
+    "name": "Kmelectric & Security",
+    "vertical": "Trades",
+    "place": "Dulwich Hill, NSW",
+    "fit": "90",
+    "site": "https://kmelectric.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Ken Martin. Public site, 18 Dec 2026. Not sent. Check-band: multi-region coverage language.",
+    "headline": "Ken-named Dulwich Hill founder electrician is the wedge. Residential, commercial and security still compete as equals.",
+    "lead": "Kmelectric & Security is Ken Martin's founder electrical and security business based at 6 Grove Street, Dulwich Hill NSW 2203. info@kmelectric.com.au; 0405 838 383. NSW Electrical Licence 328154C; Security Master Licence 000109493; ACMA T49897; ABN 42 524 430 728. Site states Ken is a second-generation electrician with 20 years' experience; Sydney base since 2008. Services named: residential and commercial electrical, home alarms, CCTV, data cabling, 24/7 emergency. Coverage language includes Inner West, Eastern Suburbs and Southern Sydney. Fees not published. The constraint is one counted pathway strangers can choose — and a quote-to-book log. Check-band on multi-region coverage.",
+    "kpis": [
+      [
+        "Ken Martin",
+        "Founder"
+      ],
+      [
+        "Lic 328154C",
+        "Electrical"
+      ],
+      [
+        "Security master",
+        "Second licence"
+      ],
+      [
+        "Dulwich Hill base",
+        "Inner West"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        58
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 88: founder, email, phone, licences and address public. Proof 58: licence verify path; Google count not confirmed. Offer clarity 40: residential/commercial/security equal. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Founder electrician treated as inside ICP with check-band on multi-region language.",
+    "search_lead": "Locals search electrician Dulwich Hill and electrician Marrickville. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Dulwich Hill",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "electrician Marrickville",
+        "Marrickville door",
+        "Not measured"
+      ],
+      [
+        "home alarm installer Inner West Sydney",
+        "Security door",
+        "Not measured"
+      ],
+      [
+        "emergency electrician Dulwich Hill",
+        "Emergency door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West sole traders",
+        "does": "Same tools race.",
+        "take": "Win on Ken-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "Franchise electricians",
+        "does": "Volume race.",
+        "take": "Keep founder-on-tools as measured promise."
+      },
+      {
+        "name": "Security-only installers",
+        "does": "Category race.",
+        "take": "Name residential electrical as counted hero."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Quote-to-book unknown. Multi-region claim needs check-band vs ICP capacity.",
+    "creative": "Honest angle is Ken founder + Dulwich Hill licences. Do not lead with equal residential/commercial/security tiles.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Founder electrician since 2008 treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on multi-region coverage.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Residential, commercial and security equal.",
+        "desired": "Planning: residential switchboards or home security as only hero for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / form / 24/7.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Quote implied.",
+        "desired": "Planning: named scope after first visit.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Maintenance not coded.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after job complete.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Ken-named founder trust is claimed. Equal service doors hide which pathway fills the diary.",
+    "start": [
+      "Pick residential switchboards or home security as the only hero for 30 days.",
+      "Log next 10 quotes: booked, stalled, or lost.",
+      "Same-day reply rule on info@.",
+      "One referral ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether security stays secondary."
+    ]
   }
 ]
