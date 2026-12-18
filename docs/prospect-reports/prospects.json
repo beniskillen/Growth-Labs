@@ -15299,5 +15299,307 @@
       "Ideal job type for the 30-day hero.",
       "Service-reminder ownership."
     ]
+  },
+  {
+    "slug": "kingston-ect",
+    "name": "Kingston ECT",
+    "vertical": "Accounting",
+    "place": "Sydney CBD, NSW",
+    "fit": "87",
+    "site": "https://kingstonect.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Owen Ow. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Owen-direct CBD CPA is the wedge. Accounting, tax, systems, secretarial and super still compete as equals.",
+    "lead": "Kingston ECT is Owen Ow's boutique CPA practice at Suite 1004, Level 10, 309 Pitt Street, Sydney NSW 2000. Principal-direct advice claimed for SME and individual taxpayers. Phone (02) 9267 5633; owen@kingstonect.com.au. Owen: Bachelor of Business, CPA Australia since 1984, registered tax agent since 1990, 30+ years Australia and overseas; multilingual (Mandarin, Cantonese, Hokkian, Malay/Indonesian). Service doors: accounting, taxation, computer system setup, secretarial, superannuation. Team page lists Sangam Maharjan and Nga Tran (accountants) plus Hayley Huang (admin). Google reviews not found on this pass — thin public proof. Obligation-free first meeting claimed. Fees not published. The constraint is one counted ideal client strangers can choose — and a meeting-to-scope log. Check-band on practice size.",
+    "kpis": [
+      [
+        "Owen Ow",
+        "Principal CPA / tax agent"
+      ],
+      [
+        "Pitt Street CBD",
+        "Boutique principal-direct"
+      ],
+      [
+        "CPA since 1984",
+        "30+ years experience"
+      ],
+      [
+        "No Google reviews found",
+        "Thin public proof"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Proof",
+        35
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        48
+      ]
+    ],
+    "score_method": "Website 80: principal bio, email, phone and service menu public. Proof 35: no Google reviews found this pass. Offer clarity 45: five equal service doors. Tracking 30: no public meeting-to-scope rate. Overall is a straight mean. Boutique principal CPA treated as inside ICP (check-band).",
+    "search_lead": "Locals search accountant Sydney CBD and CPA Pitt Street Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Sydney CBD",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "CPA Pitt Street Sydney",
+        "Location door",
+        "Not measured"
+      ],
+      [
+        "tax agent SME Sydney",
+        "Tax door",
+        "Not measured"
+      ],
+      [
+        "Mandarin speaking accountant Sydney",
+        "Language door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "MS Accountants / Cantor / peers",
+        "does": "Principal-led menus.",
+        "take": "Win on reply SLA and meeting-to-scope."
+      },
+      {
+        "name": "Mid-tier CBD firms",
+        "does": "Junior hand-off.",
+        "take": "Keep Owen-direct as the measured promise."
+      },
+      {
+        "name": "Online lodgement brands",
+        "does": "Price race.",
+        "take": "Win on principal-direct + multilingual depth."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One audience, diagnostic, reply SLA.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google proof absent on this pass. Meeting-to-scope rate unknown.",
+    "creative": "Honest angle is Owen-direct CBD CPA. Do not lead with a five-tile catalogue.",
+    "money": "No fees on pages fetched. Planning question: free meetings last month that scoped. Unknown.",
+    "money_assumptions": "Boutique principal CBD CPA treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Accounting, tax, systems, secretarial and super equal.",
+        "desired": "Planning: SME tax + advice as only hero for 30 days.",
+        "demand": "Secretarial one click down.",
+        "ops": "Tag audience."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email; obligation-free meeting.",
+        "desired": "Planning: same-day reply; count meetings that never scoped.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Personalised advice claim.",
+        "desired": "Planning: named diagnostic after first meeting.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Long-term relationship implied.",
+        "desired": "Planning: past clients due without a booked chat.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "No Google reviews found. Ask not coded.",
+        "desired": "Planning: ask after lodgement/engagement close.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Owen-direct CBD trust is claimed. Equal doors hide which pathway fills the week. Public proof is thin.",
+    "start": [
+      "Pick SME tax + advice as the only hero for 30 days.",
+      "Log next 10 meetings: scoped, stalled, or lost.",
+      "Same-day reply rule on owen@.",
+      "One review ask after each completed engagement."
+    ],
+    "one": "Name one pathway, count meeting-to-scope, and ask for the review.",
+    "decisions": [
+      "Ideal client for the 30-day hero.",
+      "How to build public proof without inventing claims."
+    ]
+  },
+  {
+    "slug": "mcmahons-point-dental",
+    "name": "McMahons Point Dental",
+    "vertical": "Dental",
+    "place": "McMahons Point, NSW",
+    "fit": "91",
+    "site": "https://mcmahonspointhealth.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Edwina Toulmin. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Edwina-named Lower North Shore owner-principal is the wedge. Family and cosmetic still compete as equals.",
+    "lead": "McMahons Point Dental is Dr Edwina Toulmin's owner-principal practice at Level One, 142 Blues Point Road, McMahons Point NSW 2060, established 2015 (practising since 2010). Phone (02) 9460 1661; reception@mcmahonspointhealth.com.au. General family and cosmetic dentistry near North Sydney CBD with ferry/train/bus access claimed. Public listings name associates Dr Joyce and Dr Amelia. Credentials include Graduate Diploma in Dentistry, Bachelor of Oral Health, Graduate Diploma in Orthodontics and Graduate Diploma in Psychology. Google ~5.0 from ~134–136 reviews. Fees not published. Personal email for Edwina not public. The constraint is one counted ideal patient strangers can book — and a recall list after treatment. Check-band on associate capacity vs A$1.5M.",
+    "kpis": [
+      [
+        "Dr Edwina Toulmin",
+        "Principal dentist & owner"
+      ],
+      [
+        "Since 2015",
+        "McMahons Point practice"
+      ],
+      [
+        "~5.0 / ~135 reviews",
+        "Google proof"
+      ],
+      [
+        "Family + cosmetic",
+        "Equal doors"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        92
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        35
+      ],
+      [
+        "Overall",
+        66
+      ]
+    ],
+    "score_method": "Website 88: owner bio, phone, email and location public. Proof 92: Google ~5.0 from ~135 reviews. Offer clarity 50: family/cosmetic equal. Tracking 35: booking present; no public booking-to-show rate. Overall is a straight mean. Owner-principal Lower North Shore practice treated as inside ICP with check-band on associate capacity.",
+    "search_lead": "Locals search dentist McMahons Point and dentist North Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist McMahons Point",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "dentist North Sydney",
+        "Catchment door",
+        "Not measured"
+      ],
+      [
+        "family dentist Lower North Shore",
+        "Family door",
+        "Not measured"
+      ],
+      [
+        "cosmetic dentist McMahons Point",
+        "Cosmetic door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Roseville Fine / Chatswood Family peers",
+        "does": "Principal-led menus.",
+        "take": "Win on reply SLA and recall."
+      },
+      {
+        "name": "Multi-chair corporate groups",
+        "does": "Junior hand-off.",
+        "take": "Keep Edwina-direct as the measured promise."
+      },
+      {
+        "name": "Whitening chains",
+        "does": "Price race.",
+        "take": "Win on owner-principal + 5-star proof."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, recall, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Booking-to-show and recall rates unknown. Associate capacity is a check-band.",
+    "creative": "Honest angle is Edwina + Lower North Shore 5-star owner clinic. Do not lead with a two-tile catalogue.",
+    "money": "No fees on pages fetched. Planning question: new patients last month who booked a second visit. Unknown.",
+    "money_assumptions": "Owner-principal dental with associates treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on capacity.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Family and cosmetic equal.",
+        "desired": "Planning: family recall or new Lower North Shore patient as only hero for 30 days.",
+        "demand": "Cosmetic one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / web booking.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Patient-centred claim.",
+        "desired": "Planning: named plan after first exam.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Journey-through-stages claim.",
+        "desired": "Planning: past patients due without a booked recall.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "~135 reviews. Ask not coded.",
+        "desired": "Planning: ask after completed course.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Edwina-named Lower North Shore trust is real. Equal doors hide which pathway fills the week. Associate capacity is a check-band.",
+    "start": [
+      "Pick family recall or new Lower North Shore patient as the only hero for 30 days.",
+      "Log next 10 new enquiries: booked, stalled, or lost.",
+      "Same-day reply rule on reception@.",
+      "One review ask after each completed course."
+    ],
+    "one": "Name one pathway, count enquiry-to-booked, and ask for the review.",
+    "decisions": [
+      "Ideal patient for the 30-day hero.",
+      "Associate capacity vs Edwina-direct promise."
+    ]
   }
 ]
