@@ -14997,5 +14997,307 @@
       "Ideal job type for the 30-day hero.",
       "Surname confirmation for personalised outreach."
     ]
+  },
+  {
+    "slug": "roseville-fine-dentistry",
+    "name": "Roseville Fine Dentistry",
+    "vertical": "Dental",
+    "place": "Roseville, NSW",
+    "fit": "88",
+    "site": "https://www.rosevillefinedentistry.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Steven Segal. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Steven-named boutique Roseville principal is the wedge. Cleaning, whitening, children’s and cosmetic still compete as equals.",
+    "lead": "Roseville Fine Dentistry is Dr Steven Segal's boutique family practice at 96 Pacific Highway, Roseville NSW 2069. BDS Wits (1983), MBA Wits (1987); practised in Johannesburg 14 years before immigrating in 1998 and serving Sydney’s North Shore 20+ years. Phone (02) 9419 3307; steven@rfdentistry.com.au. Cleaning, whitening, children’s dentistry and cosmetic share equal doors with a personalised, gentle-visit claim. Google ~5.0 from 10 reviews — thin public proof. Fees not published. The constraint is one counted ideal patient strangers can book — and a recall list after treatment. Check-band on practice size.",
+    "kpis": [
+      [
+        "Dr Steven Segal",
+        "Principal / boutique owner"
+      ],
+      [
+        "20+ years Roseville",
+        "North Shore base"
+      ],
+      [
+        "~5.0 / 10 reviews",
+        "Thin Google proof"
+      ],
+      [
+        "Family + cosmetic menu",
+        "Equal doors"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        52
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 85: principal bio, email, phone and service menu public. Proof 52: Google ~5.0 from 10 reviews. Offer clarity 48: cleaning/whitening/children/cosmetic equal. Tracking 30: no public booking-to-show or recall rate. Overall is a straight mean. Boutique principal practice treated as inside ICP (check-band).",
+    "search_lead": "Locals search dentist Roseville and family dentist North Shore Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Roseville",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "family dentist North Shore Sydney",
+        "Family door",
+        "Not measured"
+      ],
+      [
+        "cosmetic dentist Roseville",
+        "Cosmetic door",
+        "Not measured"
+      ],
+      [
+        "children dentist Roseville",
+        "Kids door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Chatswood Family / Dentalini peers",
+        "does": "Principal-led menus.",
+        "take": "Win on reply SLA and recall."
+      },
+      {
+        "name": "Multi-chair corporate groups",
+        "does": "Junior hand-off.",
+        "take": "Keep Steven-direct as the measured promise."
+      },
+      {
+        "name": "Whitening chains",
+        "does": "Price race.",
+        "take": "Win on boutique principal care."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, recall, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google proof thin (10 reviews). Booking-to-show and recall rates unknown.",
+    "creative": "Honest angle is Steven + Roseville boutique principal. Do not lead with a four-tile catalogue.",
+    "money": "No fees on pages fetched. Planning question: new patients last month who booked a second visit. Unknown.",
+    "money_assumptions": "Boutique principal dental practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Cleaning, whitening, children’s and cosmetic equal.",
+        "desired": "Planning: family recall or gentle first visit as only hero for 30 days.",
+        "demand": "Cosmetic one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Personalised approach claim.",
+        "desired": "Planning: named plan after first exam.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Families return year after year claim.",
+        "desired": "Planning: past patients due without a booked recall.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "10 reviews. Ask not coded.",
+        "desired": "Planning: ask after completed course.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Steven-named Roseville trust is real. Equal doors hide which pathway fills the week. Practice size is a check-band.",
+    "start": [
+      "Pick family recall or gentle first visit as the only hero for 30 days.",
+      "Log next 10 new enquiries: booked, stalled, or lost.",
+      "Same-day reply rule on steven@.",
+      "One review ask after each completed course."
+    ],
+    "one": "Name one pathway, count enquiry-to-booked, and ask for the review.",
+    "decisions": [
+      "Ideal patient for the 30-day hero.",
+      "Recall interval ownership."
+    ]
+  },
+  {
+    "slug": "alpine-air-electrical",
+    "name": "Alpine Air & Electrical",
+    "vertical": "Trades",
+    "place": "Northern Beaches, NSW",
+    "fit": "89",
+    "site": "https://alpineairandelectrical.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Tim Graham. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Tim-named dual-qualified Beaches AC electrician is the wedge. Install, service, repair and electrical still compete as equals.",
+    "lead": "Alpine Air & Electrical is Tim Graham's owner-led air conditioning and electrical business on Sydney’s Northern Beaches. Dual-qualified AC mechanic and electrician with 20+ years; local Beaches upbringing claimed. Phone 0407 041 493; tim@alpineairandelectrical.com.au. AC install, service and repair plus residential/commercial electrical; Mitsubishi Electric authorised business partner claimed. Named local testimonials (Tony Cromer, Bo Wheeler Heights, Cathy Avalon, Georgia Wheeler Heights). Office staffed part-time with text/email preferred. Google rating/count not verified on this pass. Fees not published. The constraint is one counted job type strangers can choose — and a quote-to-won log. Check-band on team size.",
+    "kpis": [
+      [
+        "Tim Graham",
+        "Owner AC + electrician"
+      ],
+      [
+        "20+ years",
+        "Northern Beaches local"
+      ],
+      [
+        "Mitsubishi Electric",
+        "Authorised partner claim"
+      ],
+      [
+        "Named local quotes",
+        "Neighbour proof"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        86
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        59
+      ]
+    ],
+    "score_method": "Website 86: owner, email, phone and service depth public. Proof 70: named local testimonials; Google rating/count not verified. Offer clarity 48: AC install/service/repair/electrical equal. Tracking 30: no public quote-to-won rate. Overall is a straight mean. Owner-led Beaches trade shop treated as inside ICP (check-band).",
+    "search_lead": "Locals search air conditioning Northern Beaches and electrician Dee Why. Volumes not measured.",
+    "keywords": [
+      [
+        "air conditioning Northern Beaches",
+        "AC door",
+        "Not measured"
+      ],
+      [
+        "electrician Northern Beaches",
+        "Electrical door",
+        "Not measured"
+      ],
+      [
+        "split system install Dee Why",
+        "Install door",
+        "Not measured"
+      ],
+      [
+        "Mitsubishi Electric installer Northern Beaches",
+        "Brand door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Ziggys / Power Play / peer tradies",
+        "does": "Owner-led menus.",
+        "take": "Win on reply SLA and quote-to-won."
+      },
+      {
+        "name": "Franchise AC brands",
+        "does": "Dispatcher hand-off.",
+        "take": "Keep Tim-direct as the measured promise."
+      },
+      {
+        "name": "Cheapest-quote vans",
+        "does": "Price race.",
+        "take": "Win on dual ticket + named neighbour proof."
+      },
+      {
+        "name": "World-class small trade shop",
+        "does": "One job type, quote SLA, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google rating/count not verified. Quote-to-won rate unknown.",
+    "creative": "Honest angle is Tim dual-ticket + Beaches neighbour proof. Do not lead with a four-tile catalogue.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that won. Unknown.",
+    "money_assumptions": "Owner-led Beaches AC/electrical shop treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on team size.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "AC install, service, repair and electrical equal.",
+        "desired": "Planning: split-system install or AC service as only hero for 30 days.",
+        "demand": "Electrical one click down.",
+        "ops": "Tag job type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / text / email; part-time office.",
+        "desired": "Planning: same-day reply; count enquiries that never quoted.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Expert advice claim.",
+        "desired": "Planning: named quote after first site chat.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat-customer praise.",
+        "desired": "Planning: past clients due for service without a booked job.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Named testimonials. Ask not coded.",
+        "desired": "Planning: ask after install/service complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Tim-named dual-ticket trust is real. Equal doors hide which pathway fills the week. Team size is a check-band.",
+    "start": [
+      "Pick split-system install or AC service as the only hero for 30 days.",
+      "Log next 10 enquiries: quoted, won, or lost.",
+      "Same-day reply rule on tim@.",
+      "One review ask after each completed install or service."
+    ],
+    "one": "Name one job type, count quote-to-won, and ask for the review.",
+    "decisions": [
+      "Ideal job type for the 30-day hero.",
+      "Service-reminder ownership."
+    ]
   }
 ]
