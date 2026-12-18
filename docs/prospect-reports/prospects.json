@@ -36439,5 +36439,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether Gymea base is acceptable for this ICP run."
     ]
+  },
+  {
+    "slug": "drummoyne-bay-plumbing",
+    "name": "Drummoyne Bay Plumbing",
+    "vertical": "Plumbing",
+    "place": "Rodd Point, NSW",
+    "fit": "90",
+    "site": "http://www.drummoynebay.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Gino Giangrasso. Public site + ABN, 18 Dec 2026. Not sent. Check-band: Pty Ltd capacity; GST not registered on ABN lookup.",
+    "headline": "Gino-named Drummoyne Bay head plumber is the wedge. Residential, commercial and renovations still compete as equals.",
+    "lead": "Drummoyne Bay Plumbing is Gino Giangrasso's practice at 64 Barnstaple Road, Rodd Point NSW 2046. gino@drummoynebay.com.au; 0411 140 319; office (02) 9713 8513. ABN 22 067 915 146 (Pty Ltd, active from 2000). Site claims 30+ years looking after Inner West homes and businesses; directory copy says Gino has 40+ years experience. The constraint is one counted pathway strangers can choose — and a discovery-to-booked-job log.",
+    "kpis": [
+      [
+        "Gino Giangrasso",
+        "Head plumber"
+      ],
+      [
+        "Pty Ltd · check-band",
+        "Capacity"
+      ],
+      [
+        "Rodd Point / Drummoyne",
+        "Local base"
+      ],
+      [
+        "30+ years claimed",
+        "Tenure"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        72
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 72: phone, email and local story public; thin service depth. Proof 55: long tenure claimed; thin review count on pages fetched. Offer clarity 55: residential, commercial and renovations equal. Tracking 25: no public discovery-to-job. Overall is a straight mean. Check-band on Pty Ltd capacity.",
+    "search_lead": "Locals search plumber Drummoyne and plumber Rodd Point. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Drummoyne",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "plumber Rodd Point",
+        "Suburb door",
+        "Not measured"
+      ],
+      [
+        "bathroom renovation plumber Canada Bay",
+        "Reno door",
+        "Not measured"
+      ],
+      [
+        "commercial plumber Five Dock",
+        "Commercial door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Canada Bay plumbers",
+        "does": "Same call-out race.",
+        "take": "Win on Gino reply SLA and one named hero."
+      },
+      {
+        "name": "24/7 emergency brands",
+        "does": "Speed race.",
+        "take": "Keep long-tenure local head plumber as measured promise."
+      },
+      {
+        "name": "Marketplace tradie ads",
+        "does": "Lead race.",
+        "take": "Name renovations or residential repairs as counted hero if chosen."
+      },
+      {
+        "name": "World-class small plumbing",
+        "does": "One pathway, job log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Crew size unresolved. Discovery-to-booked-job unknown. GST status unusual for active plumbing Pty Ltd — verify.",
+    "creative": "Honest angle is Gino as the Drummoyne Bay plumber who has been on the tools for decades. Do not invent equal service tiles.",
+    "money": "No confirmed average job value. Planning question: discoveries last month that booked. Unknown.",
+    "money_assumptions": "Long-tenure local practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on Pty Ltd capacity.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Residential, commercial and renovations equal.",
+        "desired": "Planning: residential repairs or bathroom reno as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count discoveries that never booked.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Quotes implied.",
+        "desired": "Planning: named fixed scope after first site visit.",
+        "demand": "One checklist.",
+        "ops": "Quote sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Long-term local claimed; system not coded.",
+        "desired": "Planning: past clients due without a booked service.",
+        "demand": "One reminder.",
+        "ops": "Simple list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Gino-named local tenure trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick residential repairs or bathroom reno as the only hero for 30 days.",
+      "Log discovery-to-booked-job for two weeks.",
+      "Same-day reply rule on gino@ / 0411.",
+      "One referral ask after each completed job."
+    ],
+    "one": "Name one pathway, count discovery-to-booked-job, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether Pty Ltd capacity changes sole-head fit."
+    ]
+  },
+  {
+    "slug": "sports-performance-physio",
+    "name": "Sports Performance Physio",
+    "vertical": "Physio",
+    "place": "Drummoyne, NSW",
+    "fit": "90",
+    "site": "https://www.sportsperformancephysio.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Adrian Tocchet. Public site, 18 Dec 2026. Not sent. Check-band: GIANTS Netball / AFLW elite roles vs private clinic capacity.",
+    "headline": "Adrian-named APA Titled sports physio is the wedge. ACL, ankle and return-to-sport still compete as equals.",
+    "lead": "Sports Performance Physio is Adrian Tocchet's Drummoyne clinic at Suite 13, 77 Victoria Road, Drummoyne NSW 2047. info@sportsperformancephysio.com.au; 0425 145 016. APA Titled Sports Physiotherapist; Master of Physiotherapy (Sydney) and Master of Sports Physiotherapy (La Trobe). Also physio for GIANTS Netball and GWS GIANTS AFLW — check-band on elite-sport capacity. Focus: ACL, ankle, tendinopathy, post-op and return-to-sport. The constraint is one counted pathway strangers can choose — and an enquiry-to-first-visit log.",
+    "kpis": [
+      [
+        "Adrian Tocchet",
+        "Principal on tools"
+      ],
+      [
+        "Sole clinic · check-band elite",
+        "Capacity"
+      ],
+      [
+        "Drummoyne",
+        "Local base"
+      ],
+      [
+        "APA Titled Sports",
+        "Credential"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        82
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        58
+      ]
+    ],
+    "score_method": "Website 82: phone, email, address and credentials public. Proof 70: titled sports physio + elite roles claimed. Offer clarity 55: ACL, ankle, tendinopathy and RTS still equal. Tracking 25: no public enquiry-to-first-visit. Overall is a straight mean. Check-band on elite-sport capacity.",
+    "search_lead": "Locals search sports physio Drummoyne and ACL rehab Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "sports physio Drummoyne",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "ACL rehab Inner West Sydney",
+        "ACL door",
+        "Not measured"
+      ],
+      [
+        "return to sport physiotherapist Sydney",
+        "RTS door",
+        "Not measured"
+      ],
+      [
+        "ankle injury physio Five Dock",
+        "Ankle door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Drummoyne physios",
+        "does": "Same clinic race.",
+        "take": "Win on Adrian reply SLA and one named hero."
+      },
+      {
+        "name": "Multi-practitioner sports clinics",
+        "does": "Roster race.",
+        "take": "Keep titled sole sports physio as measured promise."
+      },
+      {
+        "name": "Online physio ads",
+        "does": "Lead race.",
+        "take": "Name ACL or RTS as counted hero if chosen."
+      },
+      {
+        "name": "World-class small physio",
+        "does": "One pathway, visit log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Elite-sport roster vs private clinic capacity unresolved. Enquiry-to-first-visit unknown. Fee schedule not public.",
+    "creative": "Honest angle is Adrian as the titled sports physio who bridges injury to high performance. Do not invent equal condition tiles.",
+    "money": "No confirmed session fee on pages fetched. Planning question: enquiries last month that booked a first visit. Unknown.",
+    "money_assumptions": "Sole clinic lead treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on GIANTS capacity.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "ACL, ankle, tendinopathy and RTS equal.",
+        "desired": "Planning: ACL rehab or return-to-sport as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / online booking.",
+        "desired": "Planning: same-day reply; count enquiries that never booked a first visit.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Structured rehab claimed.",
+        "desired": "Planning: named package after first assessment.",
+        "demand": "One checklist.",
+        "ops": "Care plan sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Progression claimed; system not coded.",
+        "desired": "Planning: clients due without a booked revisit.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed rehab block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Adrian-named titled sports trust is claimed. Equal engines hide which pathway fills the week. Elite roster needs check-band.",
+    "start": [
+      "Pick ACL rehab or return-to-sport as the only hero for 30 days.",
+      "Log enquiry-to-first-visit for two weeks.",
+      "Same-day reply rule on info@ / 0425.",
+      "One referral ask after each completed rehab block."
+    ],
+    "one": "Name one pathway, count enquiry-to-first-visit, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether elite-sport roles change private-clinic fit."
+    ]
   }
 ]
