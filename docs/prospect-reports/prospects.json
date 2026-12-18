@@ -4586,5 +4586,301 @@
       "Google review baseline. Not on homepage fetch.",
       "Whether strata/commercial is material or a brochure line."
     ]
+  },
+  {
+    "slug": "flour-drum",
+    "name": "Flour Drum",
+    "vertical": "Hospitality",
+    "place": "Newtown, NSW",
+    "fit": "89",
+    "site": "https://flourdrum.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for John Ageletos (chef/co-owner). Public site, 18 Dec 2026. Press quotes are published; Google review count not on fetch. Not sent.",
+    "headline": "Press-backed bakery cafe is the wedge. Cafe covers, cookies and custom cakes still compete.",
+    "lead": "Flour Drum is a Newtown cafe and artisan bakery at 531 King Street, with chef/co-owner John Ageletos (@themoonlightbaker) making daily baked goods and custom celebration cakes. The site publishes daily 8am–4pm (kitchen closes 3pm), pet-friendly garden, Blind Coffee, and a wall of press (SMH Good Food mince pies, Time Out cookies, Broadsheet cafe lists). sales@flourdrum.com.au and (02) 9565 2822. Cafe, takeaway bakery and custom cakes share the homepage. The constraint is one counted path from call/walk-in to booked cover or cake deposit.",
+    "kpis": [
+      [
+        "John Ageletos",
+        "Chef/co-owner named"
+      ],
+      [
+        "Press wall",
+        "SMH / Time Out / Broadsheet"
+      ],
+      [
+        "Daily 8–4",
+        "Kitchen closes 3pm"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        74
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 74: owner, hours, phone, email and press are public; Google review count not on fetch. Proof 68: strong press wall. Offer clarity 48: cafe, cookies and custom cakes as equals. Tracking 28: no public booking or cake-deposit conversion. Overall is a straight mean. Single-venue Newtown bakery cafe sits inside the ICP band.",
+    "search_lead": "Locals search Newtown brunch and custom cake Newtown. Volumes not measured.",
+    "keywords": [
+      [
+        "best cafe Newtown pet friendly",
+        "Garden claim",
+        "Not measured"
+      ],
+      [
+        "custom celebration cake Newtown",
+        "John handmade cakes",
+        "Not measured"
+      ],
+      [
+        "best cookies Sydney Flour Drum",
+        "Time Out quote on site",
+        "Not measured"
+      ],
+      [
+        "brunch King Street Newtown book",
+        "Call-to-reserve path",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "King Street cafe strip",
+        "does": "Brunch queues.",
+        "take": "Win on booked garden covers and cake deposits."
+      },
+      {
+        "name": "Specialty cake studios",
+        "does": "One deposit path.",
+        "take": "Copy the deposit ask; keep cafe as feeder."
+      },
+      {
+        "name": "Beach Street peers",
+        "does": "Cafe plus events.",
+        "take": "Count one hero occasion first."
+      },
+      {
+        "name": "World-class bakery cafe",
+        "does": "One hero SKU, weekend book rate, cake deposit SLA.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Google review count not on fetch. Second co-owner name not on homepage. Cover capacity unknown.",
+    "creative": "Honest angle is handmade bakery, Scott Marsh mural, pet garden, press-backed mince pies/cookies. Do not lead with wine if bakery is the engine.",
+    "money": "No published cake or cover prices on the pages fetched. Planning question: weekend covers booked vs walk-away, and cake enquiries that never deposited. Unknown.",
+    "money_assumptions": "Single-venue Newtown cafe/bakery treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Cafe, cookies and cakes share the first screen.",
+        "desired": "Planning: one hero for 30 days (weekend brunch or custom cakes).",
+        "demand": "Other doors one click down.",
+        "ops": "Tag source."
+      },
+      {
+        "title": "2 · Book / order",
+        "now": "Call for reservations; cake pre-order named.",
+        "desired": "Planning: deposit within 48 hours on custom cakes.",
+        "demand": "Confirmation SMS.",
+        "ops": "Own the enquiry list."
+      },
+      {
+        "title": "3 · Serve",
+        "now": "Kitchen close 3pm. Cover/no-show unknown.",
+        "desired": "Planning: weekend booked vs walk-in vs no-show.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Repeat bakery",
+        "now": "Daily cookies/cakes. Loyalty ask not coded.",
+        "desired": "Planning: next-day bakery SMS to weekend diners.",
+        "demand": "One link.",
+        "ops": "Capture emails/phone at till."
+      },
+      {
+        "title": "5 · Press to review",
+        "now": "Press wall strong. Google ask not coded.",
+        "desired": "Planning: review ask after a settled custom cake.",
+        "demand": "Review link.",
+        "ops": "Cake handover checklist."
+      }
+    ],
+    "constraint": "Press is real. Three equal doors hide which path actually pays the week.",
+    "start": [
+      "Pick weekend brunch or custom cakes as the only hero for 30 days.",
+      "List last 20 cake enquiries: deposited or not.",
+      "Weekend: booked covers vs walk-away.",
+      "One review ask after a settled custom cake."
+    ],
+    "one": "Name one occasion, count the bookings, and make custom cakes earn a deposit within 48 hours.",
+    "decisions": [
+      "Second co-owner name and who owns the phone.",
+      "Google review baseline. Not on homepage fetch.",
+      "Whether custom cakes are material revenue or a side door."
+    ]
+  },
+  {
+    "slug": "vedd-tax",
+    "name": "VEDD Tax",
+    "vertical": "Accounting",
+    "place": "Sydney, NSW",
+    "fit": "89",
+    "site": "https://www.veddtax.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Vivian Song CPA. Public about page, 18 Dec 2026. RTA 25865359. Not sent.",
+    "headline": "CPA director on the file is the wedge. Industry list and property CGT still compete as equals.",
+    "lead": "VEDD Accounting & Taxation Services Pty Ltd (VEDD Tax) is led by director Vivian Song CPA, Registered Tax Agent 25865359, with 19+ years in accounting and tax and a Master of Professional Accounting from Wollongong. The site publishes free 15-minute consultations, specialisation in investment-property CGT, and industry experience across hospitality, IT, dentistry, healthcare, transport, building/construction and investment property. vivian@veddtax.com.au and 0452 235 428. The constraint is one measured path from consult to signed engagement for a named client type.",
+    "kpis": [
+      [
+        "Vivian Song CPA",
+        "Director named"
+      ],
+      [
+        "RTA 25865359",
+        "Tax agent number public"
+      ],
+      [
+        "15-min consult",
+        "Free first chat claimed"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        72
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        51
+      ]
+    ],
+    "score_method": "Website 72: director, credentials, phone and email are public; fees and Google review count not on fetch. Proof 55: CPA + RTA + years. Offer clarity 48: many industries as equals. Tracking 30: no public consult-to-signed rate. Overall is a straight mean. Boutique Sydney CPA practice sits inside the ICP band on public evidence.",
+    "search_lead": "Owners search tax agent Sydney CPA and investment property CGT accountant. Volumes not measured.",
+    "keywords": [
+      [
+        "CPA tax agent Sydney investment property",
+        "CGT specialty claimed",
+        "Not measured"
+      ],
+      [
+        "accountant for builders subcontractors Sydney",
+        "Construction industry listed",
+        "Not measured"
+      ],
+      [
+        "dentist accountant Sydney",
+        "Dentistry listed",
+        "Not measured"
+      ],
+      [
+        "free tax consultation Sydney",
+        "15-minute consult CTA",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Warren Smith / Vantage peers",
+        "does": "Boutique direct advisor.",
+        "take": "Win on one niche and counted close speed."
+      },
+      {
+        "name": "Mid-tier firms",
+        "does": "Juniors on the file.",
+        "take": "Keep Vivian on the first call; measure it."
+      },
+      {
+        "name": "Bookkeeping-only shops",
+        "does": "Compliance cheap.",
+        "take": "Do not compete on price; sell CGT/structure clarity."
+      },
+      {
+        "name": "World-class boutique tax",
+        "does": "One niche, reply SLA, signed engagement checklist.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google review count not on fetch. Active client count unknown.",
+    "creative": "Honest angle is CPA on the file, property CGT depth, free short consult. Avoid sounding like a generic SME accountant marketplace.",
+    "money": "No fees on the pages fetched. Planning question: free consults last month that signed. Unknown.",
+    "money_assumptions": "Director-led Sydney CPA boutique treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Industry list and CGT specialty share the page.",
+        "desired": "Planning: one niche hero for 30 days (property investors or builders).",
+        "demand": "Other industries one click down.",
+        "ops": "Tag niche."
+      },
+      {
+        "title": "2 · Consult",
+        "now": "Free 15-minute chat.",
+        "desired": "Planning: same-day reply; consults that never book.",
+        "demand": "Calendar optional.",
+        "ops": "Own the phone log."
+      },
+      {
+        "title": "3 · Engage",
+        "now": "Personalised attention claimed.",
+        "desired": "Planning: days from consult to signed engagement.",
+        "demand": "One proposal template.",
+        "ops": "Log open proposals."
+      },
+      {
+        "title": "4 · Delivery",
+        "now": "Holistic advice claim. Capacity unknown.",
+        "desired": "Planning: hours booked this week vs available.",
+        "demand": "None until full.",
+        "ops": "Simple weekly board."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Long-term relationships claimed. Ask not coded.",
+        "desired": "Planning: ask after first clean lodgement.",
+        "demand": "One intro email.",
+        "ops": "Checklist item."
+      }
+    ],
+    "constraint": "Director access is real. Industry catalogue hides which client type actually signs.",
+    "start": [
+      "Pick property investors or builders as the only hero for 30 days.",
+      "List last 20 free consults: signed, stalled, or lost.",
+      "Write a one-business-day reply SLA.",
+      "Count days from consult to signed engagement."
+    ],
+    "one": "Name one client type, count consult-to-signed, and keep Vivian on the first call.",
+    "decisions": [
+      "Average fee and active client count.",
+      "Whether bookkeeping is a real product or a brochure line.",
+      "Capacity in peak lodgement weeks."
+    ]
   }
 ]
