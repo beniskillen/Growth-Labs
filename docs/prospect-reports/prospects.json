@@ -17715,5 +17715,307 @@
       "Ideal job type for the 30-day hero.",
       "Whether to push Google proof before outreach."
     ]
+  },
+  {
+    "slug": "on-path-physio",
+    "name": "On Path Physio",
+    "vertical": "Physio",
+    "place": "McMahons Point, NSW",
+    "fit": "89",
+    "site": "https://onpathphysio.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Bill Kagaras. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Bill-named McMahons Point owner physio is the wedge. Many service tiles still compete as equals.",
+    "lead": "On Path Physio is Bill Kagaras's independent McMahons Point clinic at Shop 6/149 Blues Point Road, NSW 2060 (formerly Physio Inq McMahons Point). admin@onpathphysio.com.au; (02) 9189 1337. Bill is Senior Physiotherapist & Clinic Owner (Doctor of Physiotherapy, Macquarie). Site lists many equal doors: physiotherapy, sports, orthopaedic post-op, TMJ/jaw, home visit, dry needling, massage, lymphatic, Bonewise movement, DVA, workers compensation and NDIS. Team listed includes Bill, Tyron Low (APA Sports), Tamara (massage) and three client-relations roles — check-band on capacity. Google ~5.0 from ~46–58 reviews (sources vary). Fees not published. The constraint is one counted pathway strangers can book — and a booking-to-show log.",
+    "kpis": [
+      [
+        "Bill Kagaras",
+        "Owner + senior physio"
+      ],
+      [
+        "McMahons Point",
+        "North Sydney catchment"
+      ],
+      [
+        "~5.0 / ~46–58 reviews",
+        "Google proof"
+      ],
+      [
+        "Many equal doors",
+        "Service sprawl"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        90
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        35
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        59
+      ]
+    ],
+    "score_method": "Website 90: owner, email, phone, address and service menu public. Proof 80: Google ~5.0 from ~46–58 reviews. Offer clarity 35: many service tiles equal. Tracking 30: no public booking-to-show rate. Overall is a straight mean. Single-location boutique treated as inside ICP with check-band on team size.",
+    "search_lead": "Locals search physio McMahons Point and physio North Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "physio McMahons Point",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "physio North Sydney",
+        "Catchment",
+        "Not measured"
+      ],
+      [
+        "TMJ physio North Sydney",
+        "Jaw door",
+        "Not measured"
+      ],
+      [
+        "sports physio McMahons Point",
+        "Sports door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Franchise physio desks",
+        "does": "Brand race.",
+        "take": "Win on Bill-owner independence and reply SLA."
+      },
+      {
+        "name": "Peer North Sydney boutiques",
+        "does": "Similar menus.",
+        "take": "Win on booking-to-show and one named pathway."
+      },
+      {
+        "name": "Hospital outpatient desks",
+        "does": "Referral race.",
+        "take": "Keep TMJ or sports as measured promise."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Booking-to-show unknown. Team capacity is a check-band.",
+    "creative": "Honest angle is Bill owner after Physio Inq exit. Do not lead with a twelve-tile service grid.",
+    "money": "No fees on pages fetched. Planning question: new bookings last month that showed. Unknown.",
+    "money_assumptions": "Single McMahons Point clinic treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on team/capacity.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Many physio, sports, TMJ, massage and scheme doors equal.",
+        "desired": "Planning: TMJ/jaw or sports physio as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / hours published.",
+        "desired": "Planning: same-day reply; count bookings that never showed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Patient-centred claim.",
+        "desired": "Planning: named plan after first session.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Holistic / education claim.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "~46–58 reviews. Ask not coded.",
+        "desired": "Planning: ask after block complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Bill-named McMahons Point trust is real. Equal service tiles hide which pathway fills the week. Team capacity is a check-band.",
+    "start": [
+      "Pick TMJ/jaw or sports physio as the only hero for 30 days.",
+      "Log next 10 new bookings: showed, cancelled, or no-show.",
+      "Same-day reply rule on admin@.",
+      "One review ask after each completed block."
+    ],
+    "one": "Name one pathway, count booking-to-show, and ask for the review.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether team capacity changes ICP fit."
+    ]
+  },
+  {
+    "slug": "the-people-mechanic",
+    "name": "The People Mechanic Physiotherapy",
+    "vertical": "Physio",
+    "place": "North Turramurra, NSW",
+    "fit": "91",
+    "site": "https://thepeoplemechanicphysiotherapy.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Suzanne Smyth. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Suzie-named North Turramurra principal physio is the wedge. Hands-on therapy and movement classes still sit as equals.",
+    "lead": "The People Mechanic Physiotherapy is Suzanne (Suzie) Smyth's North Turramurra practice at Suite 4/245 Bobbin Head Road, NSW 2074 (above IGA/SPAR). Established 2024 by Suzanne after 23+ years as a physiotherapist (BAppSc Physio Hons I, University of Sydney 1999). admin@thepeoplemechanic.com.au; 0480 636 952. Offers hands-on therapy and movement classes with a whole-person approach claimed. Google ~5.0 from 20 reviews; site testimonials name Suzie repeatedly. Fees not published. The constraint is one counted pathway strangers can book — and a booking-to-show log.",
+    "kpis": [
+      [
+        "Suzanne Smyth",
+        "Principal / founder 2024"
+      ],
+      [
+        "North Turramurra",
+        "Upper North Shore"
+      ],
+      [
+        "~5.0 / 20 reviews",
+        "Google proof"
+      ],
+      [
+        "Hands-on + classes",
+        "Two doors"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        75
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        60
+      ]
+    ],
+    "score_method": "Website 88: founder, email, phone, address and offer public. Proof 75: Google ~5.0 from 20 reviews plus named testimonials. Offer clarity 48: hands-on vs movement classes equal. Tracking 30: no public booking-to-show rate. Overall is a straight mean. Founder studio treated as inside ICP.",
+    "search_lead": "Locals search physio Turramurra and physio North Turramurra. Volumes not measured.",
+    "keywords": [
+      [
+        "physio North Turramurra",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "physio Turramurra",
+        "Catchment",
+        "Not measured"
+      ],
+      [
+        "sports physio Pymble",
+        "Athlete door",
+        "Not measured"
+      ],
+      [
+        "physio St Ives Gordon",
+        "Suburb doors",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Franchise physio desks",
+        "does": "Volume race.",
+        "take": "Win on Suzie-principal and reply SLA."
+      },
+      {
+        "name": "Peer Upper North Shore boutiques",
+        "does": "Similar menus.",
+        "take": "Win on booking-to-show and named pathway."
+      },
+      {
+        "name": "Pilates-only studios",
+        "does": "Class race.",
+        "take": "Keep hands-on physio + classes as measured promise."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Booking-to-show unknown. Class vs hands-on mix not measured.",
+    "creative": "Honest angle is Suzie principal + North Turramurra. Do not lead with a vague whole-person slogan alone.",
+    "money": "No fees on pages fetched. Planning question: new bookings last month that showed. Unknown.",
+    "money_assumptions": "Founder North Turramurra practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Hands-on therapy and movement classes equal.",
+        "desired": "Planning: sports/athlete rehab or device-neck/back as only hero for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count bookings that never showed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Whole-person claim.",
+        "desired": "Planning: named plan after first session.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Family/repeat testimonials.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "20 reviews. Ask not coded.",
+        "desired": "Planning: ask after block complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Suzie-named North Turramurra trust is real. Equal doors hide which pathway fills the week.",
+    "start": [
+      "Pick sports/athlete rehab or device-neck/back as the only hero for 30 days.",
+      "Log next 10 new bookings: showed, cancelled, or no-show.",
+      "Same-day reply rule on admin@.",
+      "One review ask after each completed block."
+    ],
+    "one": "Name one pathway, count booking-to-show, and ask for the review.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Hands-on-first vs class-first entry."
+    ]
   }
 ]
