@@ -20131,5 +20131,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether crew size changes ICP check-band."
     ]
+  },
+  {
+    "slug": "optimal-dental-care",
+    "name": "Optimal Dental Care",
+    "vertical": "Dental",
+    "place": "Woollahra, NSW",
+    "fit": "92",
+    "site": "https://optimaldentalcare.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Anna Lee. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Anna-named Woollahra principal dentist is the wedge. Family exam, hygiene, implants and general care still compete as equals.",
+    "lead": "Optimal Dental Care is Dr Anna Lee's principal-led family dental practice at 31 Grosvenor Street, Woollahra NSW 2025 (near Bondi Junction). info@optimaldentalcare.com.au; (02) 9369 1022. Team listed: Dr Anna Lee (principal; BDS Syd, Grad Dip Implantology), Dr Kate Lee (associate), Rachel Pham (oral health therapist). Book online CTA; late Tuesday hours and Saturday by appointment. Practice claims word-of-mouth growth. Fees not published. Equal pathways across family, preventive and implant-capable general care. The constraint is one counted pathway strangers can choose — and a book-to-show log.",
+    "kpis": [
+      [
+        "Dr Anna Lee",
+        "Principal dentist"
+      ],
+      [
+        "Woollahra single site",
+        "Eastern Suburbs"
+      ],
+      [
+        "Book online",
+        "Capture present"
+      ],
+      [
+        "Word-of-mouth claim",
+        "Referral proof"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        92
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        35
+      ],
+      [
+        "Overall",
+        60
+      ]
+    ],
+    "score_method": "Website 92: principal, email, phone, address, team and book CTA public. Proof 70: word-of-mouth claim; Google count not confirmed. Offer clarity 42: family/general/implant pathways equal. Tracking 35: book online present; book-to-show not public. Overall is a straight mean. Single-site principal practice treated as inside ICP.",
+    "search_lead": "Locals search dentist Woollahra and family dentist Bondi Junction. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Woollahra",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "family dentist Bondi Junction",
+        "Family door",
+        "Not measured"
+      ],
+      [
+        "dental hygienist Woollahra",
+        "Hygiene door",
+        "Not measured"
+      ],
+      [
+        "implant dentist Eastern Suburbs Sydney",
+        "Implant door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Eastern Suburbs boutiques",
+        "does": "Same chair race.",
+        "take": "Win on Anna-principal reply SLA and one named pathway."
+      },
+      {
+        "name": "Corporate dental brands",
+        "does": "Volume race.",
+        "take": "Keep principal-led family care as measured promise."
+      },
+      {
+        "name": "Implant specialist desks",
+        "does": "Complex race.",
+        "take": "Name new family exam as counted hero first."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Book-to-show unknown. Google proof thin on pages fetched.",
+    "creative": "Honest angle is Anna principal + Woollahra family practice. Do not lead with an equal service grid.",
+    "money": "No fees on pages fetched. Planning question: new patient bookings last month that showed. Unknown.",
+    "money_assumptions": "Single-site principal dental practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Family, hygiene, implants, general equal.",
+        "desired": "Planning: new family patient exam or hygiene recall as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / book online.",
+        "desired": "Planning: same-day reply; count bookings that never showed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Comprehensive care claimed.",
+        "desired": "Planning: named treatment plan after first exam.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Family return implied.",
+        "desired": "Planning: past patients due without a booked recall.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Word-of-mouth claimed. Ask not coded.",
+        "desired": "Planning: ask after completed course of care.",
+        "demand": "Review / referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Anna-named Woollahra trust is real. Equal pathways hide which door fills the week.",
+    "start": [
+      "Pick new family patient exam or hygiene recall as the only hero for 30 days.",
+      "Log next 10 new bookings: showed, cancelled, or no-show.",
+      "Same-day reply rule on info@.",
+      "One review ask after each completed course of care."
+    ],
+    "one": "Name one pathway, count book-to-show, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether associate capacity changes offer focus."
+    ]
+  },
+  {
+    "slug": "annandale-village-dentistry",
+    "name": "Annandale Village Dentistry",
+    "vertical": "Dental",
+    "place": "Annandale, NSW",
+    "fit": "90",
+    "site": "https://www.annandalevillagedentistry.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Gordon Howe. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Gordon-named Annandale boutique principal is the wedge. Kids, preventive, cosmetic, implants and lifestyle medicine still compete as equals.",
+    "lead": "Annandale Village Dentistry is Dr Gordon Howe's boutique general dental practice at 72 Booth Street, Annandale NSW 2038, opened 2017 after prior Manly practice experience. smile@avdentistry.com.au; (02) 9660 6565. Associate dentists listed: Dr Ilana Fisher, Dr James Pomfret, Dr Emma Katz. QIP-accredited (claimed only accredited practice in Annandale). Kids entertainment / Child Dental Benefits Scheme, preventive, general, whitening, implants, cosmetic, dental lifestyle medicine, anxiety and emergencies appear as equal doors. Fees not published. The constraint is one counted pathway strangers can choose — and a book-to-show log. Check-band on multi-dentist roster vs single-principal ICP.",
+    "kpis": [
+      [
+        "Dr Gordon Howe",
+        "Principal / opened 2017"
+      ],
+      [
+        "Annandale single site",
+        "Inner West"
+      ],
+      [
+        "QIP accredited",
+        "Safety proof"
+      ],
+      [
+        "Multi-dentist roster",
+        "Check-band size"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        90
+      ],
+      [
+        "Proof",
+        75
+      ],
+      [
+        "Offer clarity",
+        38
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        58
+      ]
+    ],
+    "score_method": "Website 90: principal, email, phone, address, team and service menu public. Proof 75: QIP accreditation and kids focus. Offer clarity 38: many equal service doors. Tracking 30: no public book-to-show rate. Overall is a straight mean. Boutique single site treated as inside ICP with check-band on clinician count.",
+    "search_lead": "Locals search dentist Annandale and kids dentist Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Annandale",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "kids dentist Inner West Sydney",
+        "Kids door",
+        "Not measured"
+      ],
+      [
+        "family dentist Annandale",
+        "Family door",
+        "Not measured"
+      ],
+      [
+        "cosmetic dentist Annandale",
+        "Cosmetic door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West boutiques",
+        "does": "Same chair race.",
+        "take": "Win on Gordon-principal reply SLA and one named pathway."
+      },
+      {
+        "name": "Corporate dental brands",
+        "does": "Volume race.",
+        "take": "Keep boutique accredited care as measured promise."
+      },
+      {
+        "name": "Kids-only desks",
+        "does": "Family race.",
+        "take": "Name kids/new family exam as counted hero."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Book-to-show unknown. Clinician count is a check-band.",
+    "creative": "Honest angle is Gordon principal + Annandale boutique / kids. Do not lead with a ten-tile service grid.",
+    "money": "No fees on pages fetched. Planning question: new patient bookings last month that showed. Unknown.",
+    "money_assumptions": "Boutique single-site dental practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on multi-dentist roster.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Kids, preventive, cosmetic, implants, lifestyle equal.",
+        "desired": "Planning: kids exam or new family patient as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count bookings that never showed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Full-service menu claimed.",
+        "desired": "Planning: named treatment plan after first exam.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Family return implied.",
+        "desired": "Planning: past patients due without a booked recall.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Accreditation proof strong. Ask not coded.",
+        "desired": "Planning: ask after completed course of care.",
+        "demand": "Review / referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Gordon-named Annandale trust is real. Equal doors hide which pathway fills the week. Clinician count is a check-band.",
+    "start": [
+      "Pick kids exam or new family patient as the only hero for 30 days.",
+      "Log next 10 new bookings: showed, cancelled, or no-show.",
+      "Same-day reply rule on smile@.",
+      "One review ask after each completed course of care."
+    ],
+    "one": "Name one pathway, count book-to-show, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether multi-dentist roster changes ICP check-band."
+    ]
   }
 ]
