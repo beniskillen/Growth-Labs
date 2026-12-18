@@ -25567,5 +25567,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether strata stays secondary."
     ]
+  },
+  {
+    "slug": "gm-collective",
+    "name": "GM Collective",
+    "vertical": "Agency",
+    "place": "Leichhardt, NSW",
+    "fit": "90",
+    "site": "https://gmcollective.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Matt Caulfield. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Matt-named sole creative director is the wedge. Branding, web and ongoing creative still compete as equals.",
+    "lead": "GM Collective is Matt Caulfield's one-person design studio in Sydney's Inner West (postcode 2040 / Leichhardt). matt@gmcollective.com; 0410 338 480. Twenty years as an agency creative director; past CV names include Woolworths, Engineers Australia and UTS. Site promises one point of contact, fixed quote before work, and design with intent — branding, websites and ongoing creative. Published starting prices: brand identity from $4,500, website from $7,500, ongoing creative from $1,500/month. The constraint is one counted offer strangers can choose — and a consult-to-quote log.",
+    "kpis": [
+      [
+        "Matt Caulfield",
+        "Sole CD"
+      ],
+      [
+        "Fixed quote first",
+        "Pricing promise"
+      ],
+      [
+        "Inner West 2040",
+        "Home base"
+      ],
+      [
+        "From $4.5k brand",
+        "Published start"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        92
+      ],
+      [
+        "Proof",
+        62
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        58
+      ]
+    ],
+    "score_method": "Website 92: owner email, phone, pricing and process public. Proof 62: named past brands and recent case names; Google count not confirmed. Offer clarity 48: branding/web/ongoing equal. Tracking 30: no public consult-to-quote rate. Overall is a straight mean. Solo CD studio treated as inside ICP.",
+    "search_lead": "Owners search brand designer Inner West Sydney and website designer Leichhardt. Volumes not measured.",
+    "keywords": [
+      [
+        "brand designer Inner West Sydney",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "website designer Leichhardt",
+        "Web door",
+        "Not measured"
+      ],
+      [
+        "creative director for hire Sydney",
+        "Senior door",
+        "Not measured"
+      ],
+      [
+        "small business rebrand Sydney",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer solo studios",
+        "does": "Same CD race.",
+        "take": "Win on Matt reply SLA and one named offer."
+      },
+      {
+        "name": "Boutique agencies with teams",
+        "does": "Volume race.",
+        "take": "Keep one-person fixed-quote as measured promise."
+      },
+      {
+        "name": "Template / AI site builders",
+        "does": "Price race.",
+        "take": "Name conversion site as counted hero."
+      },
+      {
+        "name": "World-class small agency",
+        "does": "One offer, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Google count not confirmed. Consult-to-quote unknown. Capacity vs $7.5k web starts not public.",
+    "creative": "Honest angle is Matt alone on the brief + fixed quote. Do not lead with equal branding/web/retainer tiles.",
+    "money": "Starting prices published ($4.5k / $7.5k / $1.5k mo). Planning question: consults last month that became fixed quotes. Unknown.",
+    "money_assumptions": "Solo CD with published project fees treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Branding, web and ongoing creative equal.",
+        "desired": "Planning: brand identity or website rebuild as only hero for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Free consultation CTA.",
+        "desired": "Planning: same-day reply; count consults that never quoted.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Fixed quote before work claimed.",
+        "desired": "Planning: named scope after first consult.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing creative from $1.5k/mo.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after launch.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Matt-named senior trust is claimed. Equal offer tiles hide which pathway fills the month.",
+    "start": [
+      "Pick brand identity or website rebuild as the only hero for 30 days.",
+      "Log next 10 consults: quoted, stalled, or lost.",
+      "Same-day reply rule on matt@.",
+      "One referral ask after each launch."
+    ],
+    "one": "Name one offer, count consult-to-quote, and ask for the referral.",
+    "decisions": [
+      "Ideal offer for the 30-day hero.",
+      "Whether retainer stays a named secondary door."
+    ]
+  },
+  {
+    "slug": "blue-link-electrical",
+    "name": "Blue Link Electrical Services",
+    "vertical": "Trades",
+    "place": "Hurlstone Park, NSW",
+    "fit": "90",
+    "site": "https://bluelinkelectrical.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Matthew Testa. Public site, 18 Dec 2026. Not sent. Check-band: 142 Google reviews + Sydney-wide coverage.",
+    "headline": "Matt-named Hurlstone Park owner electrician is the wedge. Residential, strata, business and emergency still compete as equals.",
+    "lead": "Blue Link Electrical Services is Matthew Testa's owner-electrician business based in Hurlstone Park NSW (ABN 38 617 761 038). info@bluelinkelectrical.com.au; 0421 772 661. NSW Lic 332956C; ACMA cabler A056733; NSW security licence S00014414. Trading since January 2016. Site names switchboards as the priority service alongside residential, strata, business, emergency, home automation and data. Claims 5.0 from 142 Google reviews and Sydney-wide coverage including the Inner West. Fees not published. The constraint is one counted pathway strangers can choose — and a quote-to-book log. Check-band on review volume and Sydney-wide language.",
+    "kpis": [
+      [
+        "Matthew Testa",
+        "Owner on tools"
+      ],
+      [
+        "Lic 332956C",
+        "Electrical"
+      ],
+      [
+        "Switchboards priority",
+        "Named hero"
+      ],
+      [
+        "Since 2016",
+        "Trading age"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        92
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        44
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        59
+      ]
+    ],
+    "score_method": "Website 92: owner, licences, phone, email and priority service public. Proof 72: 142 Google reviews claimed; licence verify path. Offer clarity 44: residential/strata/business/emergency equal despite switchboard priority. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Owner electrician treated as inside ICP with check-band on review volume and Sydney-wide reach.",
+    "search_lead": "Locals search electrician Ashfield and electrician Hurlstone Park. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Hurlstone Park",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "electrician Ashfield",
+        "Ashfield door",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Inner West Sydney",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "strata electrician Marrickville",
+        "Strata door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West sole traders",
+        "does": "Same tools race.",
+        "take": "Win on Matt-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "Franchise electricians",
+        "does": "Volume race.",
+        "take": "Keep owner-on-tools as measured promise."
+      },
+      {
+        "name": "Strata-only contractors",
+        "does": "Contract race.",
+        "take": "Name switchboard upgrades as counted hero."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Quote-to-book unknown. 142 reviews + Sydney-wide claim need check-band vs ICP capacity.",
+    "creative": "Honest angle is Matt owner + switchboard priority + Hurlstone Park base. Do not lead with a multi-door equal menu.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Owner-operator electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on 142 reviews and Sydney-wide coverage.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Residential, strata, business and emergency equal despite switchboard priority.",
+        "desired": "Planning: switchboard upgrades as only hero for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / form / free quote.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Written quote claimed.",
+        "desired": "Planning: named scope after first visit.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Lifetime workmanship warranty claimed.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after job complete.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Matt-named owner trust is claimed. Equal service doors hide which pathway fills the diary.",
+    "start": [
+      "Pick switchboard upgrades as the only hero for 30 days.",
+      "Log next 10 quotes: booked, stalled, or lost.",
+      "Same-day reply rule on info@.",
+      "One referral ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether strata stays secondary."
+    ]
   }
 ]
