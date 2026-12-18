@@ -40365,5 +40365,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether published fees already solve offer clarity."
     ]
+  },
+  {
+    "slug": "tallysure",
+    "name": "Tallysure",
+    "vertical": "Accounting",
+    "place": "Russell Lea / Wareemba, NSW",
+    "fit": "78",
+    "site": "https://tallysure.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Anil Sharma. Public site, 18 Dec 2026. Not sent. HARD check-band: site claims 400+ active clients and Virtual CFO suite.",
+    "headline": "Anil-named Russell Lea principal is the wedge. Tax, Virtual CFO and advisory still compete as equals — capacity may exceed ICP.",
+    "lead": "Tallysure is Anil Sharma's FIPA FFA accounting and taxation practice (IPA lists 1 Sibbick Street, Russell Lea NSW 2046; site uses PO Box 3306 Wareemba). anil@tallysure.com.au / info@tallysure.com.au; 0412 942 500. Site claims 400+ active clients, Virtual CFO, taxation, bookkeeping, incorporation and business advisory. HARD check-band on client volume vs A$200k–A$1.5M ICP. The constraint is one counted pathway strangers can choose — and an enquiry-to-retainer log.",
+    "kpis": [
+      [
+        "Anil Sharma",
+        "Principal"
+      ],
+      [
+        "400+ clients · HARD check-band",
+        "Capacity"
+      ],
+      [
+        "Russell Lea / Wareemba",
+        "Local base"
+      ],
+      [
+        "Virtual CFO + tax",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Proof",
+        50
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        50
+      ]
+    ],
+    "score_method": "Website 80: phone, emails and service pages public; street address thinner (PO Box). Proof 50: named testimonials; 400+ client claim unverified. Offer clarity 45: many equal engines. Tracking 25: no public enquiry-to-retainer. Overall is a straight mean. HARD check-band on 400+ clients.",
+    "search_lead": "Locals search accountant Russell Lea and Virtual CFO Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Russell Lea",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "tax agent Wareemba",
+        "Tax door",
+        "Not measured"
+      ],
+      [
+        "Virtual CFO Sydney Inner West",
+        "CFO door",
+        "Not measured"
+      ],
+      [
+        "bookkeeper Drummoyne",
+        "Books door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Canada Bay accountants",
+        "does": "Same compliance race.",
+        "take": "Win on Anil reply SLA and one named hero."
+      },
+      {
+        "name": "Virtual CFO platforms",
+        "does": "Retainer race.",
+        "take": "Keep named principal as measured promise."
+      },
+      {
+        "name": "DIY tax apps",
+        "does": "Self-serve race.",
+        "take": "Name SME retainers as counted hero if chosen."
+      },
+      {
+        "name": "World-class small accounting",
+        "does": "One pathway, retainer log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "400+ client claim may put firm outside ICP. Enquiry-to-retainer unknown. Fee schedule not public.",
+    "creative": "Honest angle is Anil as the Russell Lea tax principal behind Tallysure. Do not invent equal Virtual CFO tiles until capacity is verified.",
+    "money": "No confirmed fee schedule. Planning question: enquiries last month that became retainers. Unknown.",
+    "money_assumptions": "HARD check-band vs A$200k–A$1.5M given 400+ client claim unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Tax, Virtual CFO, bookkeeping and advisory equal.",
+        "desired": "Planning: SME tax retainers as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Mobile / email.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first meeting.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Subscription and project services claimed.",
+        "desired": "Planning: named package after first consult.",
+        "demand": "One checklist.",
+        "ops": "Engagement sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Active clients claimed; system not coded.",
+        "desired": "Planning: clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Review list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Testimonials present; ask not coded.",
+        "desired": "Planning: ask after each completed year-end.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Anil-named principal trust is claimed. Capacity and equal engines hide which pathway fits ICP.",
+    "start": [
+      "Verify whether 400+ clients puts the firm outside ICP.",
+      "Pick SME tax retainers as the only hero for 30 days if inside band.",
+      "Log enquiry-to-retainer for two weeks.",
+      "Same-day reply rule on anil@ / 0412."
+    ],
+    "one": "Verify capacity, name one pathway, and count enquiry-to-retainer.",
+    "decisions": [
+      "Whether 400+ clients blocks outreach.",
+      "Ideal pathway for the 30-day hero if inside ICP."
+    ]
+  },
+  {
+    "slug": "gary-fifer-associates",
+    "name": "Gary E Fifer & Associates",
+    "vertical": "Accounting",
+    "place": "Haberfield, NSW",
+    "fit": "90",
+    "site": "https://www.izontax.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Gary Fifer. Public site, 18 Dec 2026. Not sent. Soft check-band: Associates naming since 1974 may imply more than sole.",
+    "headline": "Gary-named Haberfield principal is the wedge. SME accounting and tax still compete as equals.",
+    "lead": "Gary E Fifer & Associates is Gary E Fifer's public accounting and tax practice at 19 Northcote Street, Haberfield NSW 2045. gfifer@izontax.com.au; (02) 9798 0894 / 0418 974 054. Commenced 1974; FIPA FFA CTA FTIA JP. Site focuses on SME clients — accounting, taxation, management, systems, business structures, SMSF auditing and JP services. Soft check-band on Associates naming. The constraint is one counted pathway strangers can choose — and an enquiry-to-retainer log.",
+    "kpis": [
+      [
+        "Gary E Fifer",
+        "Principal"
+      ],
+      [
+        "Since 1974",
+        "Longevity"
+      ],
+      [
+        "Haberfield Northcote St",
+        "Local base"
+      ],
+      [
+        "SME tax + audit",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        70
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        51
+      ]
+    ],
+    "score_method": "Website 70: phone, email, address and services public. Proof 55: longevity since 1974; review volume not counted. Offer clarity 55: SME tax/accounting clear; many traditional services equal. Tracking 25: no public enquiry-to-retainer. Overall is a straight mean. Soft check-band Associates.",
+    "search_lead": "Locals search accountant Haberfield and tax agent Northcote Street. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Haberfield",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "tax agent Haberfield",
+        "Tax door",
+        "Not measured"
+      ],
+      [
+        "SMSF auditor Inner West",
+        "SMSF door",
+        "Not measured"
+      ],
+      [
+        "SME accountant Ashfield",
+        "SME door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Haberfield accountants",
+        "does": "Same compliance race.",
+        "take": "Win on Gary reply SLA and one named hero."
+      },
+      {
+        "name": "Larger Ashfield firms",
+        "does": "Team race.",
+        "take": "Keep principal-on-the-file as measured promise."
+      },
+      {
+        "name": "DIY tax apps",
+        "does": "Self-serve race.",
+        "take": "Name SME retainers as counted hero if chosen."
+      },
+      {
+        "name": "World-class small accounting",
+        "does": "One pathway, retainer log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Associates capacity unresolved. Enquiry-to-retainer unknown. Fee schedule not public.",
+    "creative": "Honest angle is Gary as the Haberfield accountant since 1974. Do not invent equal service tiles.",
+    "money": "No confirmed fee schedule. Planning question: enquiries last month that became retainers. Unknown.",
+    "money_assumptions": "Long-run Haberfield practice treated as inside A$200k–A$1.5M with soft check-band on Associates unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "SME accounting, tax, SMSF audit and JP equal.",
+        "desired": "Planning: SME tax retainers as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / mobile.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first meeting.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Full-service SME claimed.",
+        "desired": "Planning: named package after first consult.",
+        "demand": "One checklist.",
+        "ops": "Engagement sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing clients assumed; system not coded.",
+        "desired": "Planning: clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Review list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed year-end.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Gary-named principal trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick SME tax retainers as the only hero for 30 days.",
+      "Log enquiry-to-retainer for two weeks.",
+      "Same-day reply rule on gfifer@ / 9798.",
+      "One referral ask after each completed year-end."
+    ],
+    "one": "Name one pathway, count enquiry-to-retainer, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether Associates naming implies capacity outside ICP."
+    ]
   }
 ]
