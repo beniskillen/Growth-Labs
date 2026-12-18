@@ -54559,5 +54559,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether osteopathy stays a named secondary door."
     ]
+  },
+  {
+    "slug": "lucys-florist",
+    "name": "Lucy's Florist",
+    "vertical": "Retail",
+    "place": "Summer Hill, NSW",
+    "fit": "90",
+    "site": "https://lucysflorist.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Lucy Abednego. Public site and ABN, 18 Dec 2026. Not sent. Soft staff/family check.",
+    "headline": "Lucy-named Summer Hill florist is the wedge. Everyday, wedding and funeral flowers still compete as equals — soft staff check.",
+    "lead": "Lucy's Florist is Lucy Abednego's sole-trader florist at 43 Lackey Street, Summer Hill NSW 2130 (ABN 16 177 295 505; trading names Lucy's Florist / Summer Hill Florist and Gifts). info@lucysflorist.com; (02) 9799 2111; lucysflorist.com. Site claims Lucy opened in Summer Hill in 1985 after restaurant ownership and floristry study. Soft check-band: full-time and part-time staff with '97 years' combined experience claimed; adult children involved in branding, website and markets. Fees and Google review count not verified this pass. The constraint is one counted pathway strangers can choose — and an order-to-return log.",
+    "kpis": [
+      [
+        "Lucy Abednego",
+        "Named owner"
+      ],
+      [
+        "Since ~1985 Summer Hill",
+        "Tenure"
+      ],
+      [
+        "43 Lackey St",
+        "Single shop"
+      ],
+      [
+        "ABN since 2000",
+        "Credential"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        72
+      ],
+      [
+        "Proof",
+        74
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 72: clear shop and contact. Proof 74: tenure + ABN. Offer clarity 40: occasions equal. Tracking 28: no public order rate. Overall mean.",
+    "search_lead": "Locals search florist Summer Hill and flower delivery Ashfield. Volumes not measured.",
+    "keywords": [
+      [
+        "florist Summer Hill",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "flower delivery Ashfield",
+        "Delivery door",
+        "Not measured"
+      ],
+      [
+        "wedding flowers Inner West",
+        "Wedding door",
+        "Not measured"
+      ],
+      [
+        "funeral flowers Summer Hill",
+        "Funeral door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Summer Hill florists",
+        "does": "Same tools race.",
+        "take": "Win on Lucy reply SLA and one named pathway."
+      },
+      {
+        "name": "Online flower networks",
+        "does": "Volume race.",
+        "take": "Keep local continuity as measured."
+      },
+      {
+        "name": "Supermarket bunches",
+        "does": "Price race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class small florist",
+        "does": "One pathway, order log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Google review count not confirmed. Soft staff/family check. Order-to-return unknown.",
+    "creative": "Honest angle is Lucy as the Summer Hill florist behind the arrangements. Do not invent equal occasion tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: wedding enquiries last month that ordered. Unknown.",
+    "money_assumptions": "Independent neighbourhood florist treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft staff check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Everyday, wedding and funeral flowers equal.",
+        "desired": "Planning: one hero pathway for 30 days.",
+        "demand": "Other occasions one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / shop path.",
+        "desired": "Planning: same-day reply; count enquiries that never ordered.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Custom arrangements claimed; pack not coded.",
+        "desired": "Planning: named order pack after first wholesale or wedding enquiry.",
+        "demand": "One checklist.",
+        "ops": "Order note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat locals claimed; system not coded.",
+        "desired": "Planning: past customers due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Customer list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed wedding or funeral order.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Lucy-named local trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick everyday bouquets as the only hero for 30 days.",
+      "Log enquiry-to-order for two weeks.",
+      "Same-day reply rule on info@ / 9799.",
+      "One referral ask after each wedding order."
+    ],
+    "one": "Name one pathway, count enquiry-to-order, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether weddings stay a named secondary door."
+    ]
+  },
+  {
+    "slug": "ufc-podiatry",
+    "name": "UFC Podiatry",
+    "vertical": "Allied health",
+    "place": "Burwood, NSW",
+    "fit": "91",
+    "site": "https://www.ufcpodiatry.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Patrick Gallagher. Public site and ABN, 18 Dec 2026. Not sent.",
+    "headline": "Patrick-named Burwood podiatrist is the wedge. Nail care, heel pain and orthotics still compete as equals.",
+    "lead": "UFC Podiatry (Ultimate Foot Care Podiatry) is Patrick Gallagher's sole-trader podiatry practice at Suite 608, 11-15 Deane Street, Burwood NSW 2134 (ABN 68 670 658 142; GST from 2015). patrick.gallagher@ufcpodiatry.com.au; (02) 7252 3416; ufcpodiatry.com.au. University of Newcastle graduate 2012; 10+ years practice claimed. Site lists general lower-limb care from nail issues to heel pain. Fees and Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and a booking-to-return log.",
+    "kpis": [
+      [
+        "Patrick Gallagher",
+        "Named owner"
+      ],
+      [
+        "Burwood Deane St",
+        "Single site"
+      ],
+      [
+        "Grad 2012 · 10+ yrs",
+        "Tenure"
+      ],
+      [
+        "Sole trader ABN",
+        "Credential"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        70
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 70: clear owner and contact. Proof 68: ABN + tenure. Offer clarity 40: services equal. Tracking 28: no public return rate. Overall mean.",
+    "search_lead": "Locals search podiatrist Burwood and heel pain podiatrist Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "podiatrist Burwood",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "heel pain podiatrist Inner West",
+        "Heel door",
+        "Not measured"
+      ],
+      [
+        "ingrown toenail Burwood",
+        "Nail door",
+        "Not measured"
+      ],
+      [
+        "orthotics Burwood",
+        "Orthotics door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Burwood podiatrists",
+        "does": "Same tools race.",
+        "take": "Win on Patrick reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-podiatrist clinics",
+        "does": "Menu race.",
+        "take": "Keep sole continuity as measured."
+      },
+      {
+        "name": "Physio orthotic pathways",
+        "does": "Adjacent race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, return log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google review count not confirmed. Booking-to-return unknown.",
+    "creative": "Honest angle is Patrick as the Burwood podiatrist you see every visit. Do not invent equal service tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: first visits last month that rebooked. Unknown.",
+    "money_assumptions": "Sole Burwood podiatry treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Nail care, heel pain and orthotics equal.",
+        "desired": "Planning: one hero pathway for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Care by visit; plan not coded publicly.",
+        "desired": "Planning: named care plan after first visit.",
+        "demand": "One checklist.",
+        "ops": "Visit note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Continuity claimed; system not coded.",
+        "desired": "Planning: past patients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Patient list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed care block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Patrick-named local trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick heel pain as the only hero for 30 days.",
+      "Log enquiry-to-book for two weeks.",
+      "Same-day reply rule on patrick@ / 7252.",
+      "One referral ask after each care block."
+    ],
+    "one": "Name one pathway, count enquiry-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether nail surgery stays a named secondary door."
+    ]
   }
 ]
