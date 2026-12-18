@@ -20735,5 +20735,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether online coaching stays secondary for the month."
     ]
+  },
+  {
+    "slug": "ambient-electrical",
+    "name": "Ambient Electrical",
+    "vertical": "Trades",
+    "place": "Bronte, NSW",
+    "fit": "91",
+    "site": "https://www.easternsuburbselectrician.net.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Peter Stafford. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Peter-named Bronte owner-operator electrician is the wedge. Switchboards, EV chargers, lighting and emergency still compete as equals.",
+    "lead": "Ambient Electrical is Peter Stafford's owner-operator electrical business based at Unit 1/58 Brown Street, Bronte NSW 2024. ambientelectrical@hotmail.com; 0415 684 120. Trading since 2011; NSW contractor licence 237173C. No subcontractors claim — the person who quotes does the work. Serves Eastern Suburbs 24/7. Switchboard upgrades, EV chargers, feature/pool lighting, ceiling fans and security cameras appear as equal pathways. Site claims ~5.0 from ~139 Google reviews — check-band. Fees not published beyond clear quote before work. The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Peter Stafford",
+        "Owner on tools"
+      ],
+      [
+        "Bronte since 2011",
+        "Eastern Suburbs"
+      ],
+      [
+        "Lic 237173C",
+        "No subcontractors claim"
+      ],
+      [
+        "~139 reviews claimed",
+        "Check-band proof"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        92
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        61
+      ]
+    ],
+    "score_method": "Website 92: owner, phone, email, licence and service menu public. Proof 80: ~139 Google reviews claimed plus tenure. Offer clarity 40: equal service tiles. Tracking 30: no public quote-to-book rate. Overall is a straight mean. Owner-operator treated as inside ICP with check-band on review volume.",
+    "search_lead": "Locals search electrician Bronte and switchboard upgrade Eastern Suburbs. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Bronte",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Eastern Suburbs",
+        "Switchboard door",
+        "Not measured"
+      ],
+      [
+        "EV charger installer Bondi",
+        "EV door",
+        "Not measured"
+      ],
+      [
+        "emergency electrician Coogee",
+        "Emergency door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Eastern Suburbs sole traders",
+        "does": "Same tools race.",
+        "take": "Win on Peter-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "National electrical brands",
+        "does": "Volume race.",
+        "take": "Keep no-subcontractor promise as measured wedge."
+      },
+      {
+        "name": "Emergency call centres",
+        "does": "Speed race.",
+        "take": "Name 24/7 switchboard/emergency as counted hero."
+      },
+      {
+        "name": "World-class small electrician",
+        "does": "One pathway, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Quote-to-book unknown. Review volume is a check-band.",
+    "creative": "Honest angle is Peter owner-on-tools + Bronte since 2011. Do not lead with five equal service tiles.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Owner-operator electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on review volume.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Switchboards, EV, lighting, fans, cameras equal.",
+        "desired": "Planning: switchboard upgrade or emergency callout as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / form.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Quote before work claimed.",
+        "desired": "Planning: named scope after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat work implied.",
+        "desired": "Planning: past clients due without a booked maintenance date.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "~139 reviews claimed. Ask not coded.",
+        "desired": "Planning: ask after job complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Peter-named Bronte trust is real. Equal service tiles hide which pathway fills the week. Review volume is a check-band.",
+    "start": [
+      "Pick switchboard upgrade or emergency callout as the only hero for 30 days.",
+      "Log next 10 quotes: booked, stalled, or lost.",
+      "Same-day reply rule on ambientelectrical@.",
+      "One review ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the review.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether ~139 reviews changes ICP check-band."
+    ]
+  },
+  {
+    "slug": "ace-electrical-bourne",
+    "name": "All Communications Excellence",
+    "vertical": "Trades",
+    "place": "Earlwood, NSW",
+    "fit": "89",
+    "site": "https://www.aceelectrical.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Steve Bourne. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Steve-named Earlwood electrical–data owner is the wedge. Electrical, data/comms and home automation still compete as equals.",
+    "lead": "All Communications Excellence (ACE Electrical) is Steve Bourne's electrical and data contracting business based in Earlwood NSW 2206. steve@aceelectrical.com.au; 0450 920 043. NSW Electrical Contractor Licence 164709C; ABN 28 612 051 319; Austel licence claimed. Electrical, data & communications and home automation appear as equal doors. 24-hour emergency service claimed. Public reviews name Steve personally. Site uses team language in places — check-band on crew size. Fees not published. The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Steve Bourne",
+        "Owner / named in reviews"
+      ],
+      [
+        "Earlwood base",
+        "Inner West / South"
+      ],
+      [
+        "Lic 164709C",
+        "Electrical + data"
+      ],
+      [
+        "Team language",
+        "Check-band crew"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        57
+      ]
+    ],
+    "score_method": "Website 88: owner contact, phone, email, licences public. Proof 70: personal reviews and licence tenure. Offer clarity 40: three equal doors. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Owner-led treated as inside ICP with check-band on crew size.",
+    "search_lead": "Locals search electrician Earlwood and data cabling Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Earlwood",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Inner West Sydney",
+        "Switchboard door",
+        "Not measured"
+      ],
+      [
+        "data cabling Sydney Inner West",
+        "Data door",
+        "Not measured"
+      ],
+      [
+        "home automation electrician Sydney",
+        "Automation door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West electricians",
+        "does": "Same tools race.",
+        "take": "Win on Steve-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "National electrical brands",
+        "does": "Volume race.",
+        "take": "Keep personal Steve accountability as measured promise."
+      },
+      {
+        "name": "Data-only cabling firms",
+        "does": "Specialty race.",
+        "take": "Name switchboard or data as counted hero, not both."
+      },
+      {
+        "name": "World-class small electrician",
+        "does": "One pathway, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Quote-to-book unknown. Crew size is a check-band.",
+    "creative": "Honest angle is Steve owner + Earlwood electrical–data. Do not lead with three equal doors.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Owner-led electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on crew size.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Electrical, data, automation equal.",
+        "desired": "Planning: switchboard upgrade or data cabling as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Free quotations claimed.",
+        "desired": "Planning: named scope after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat landlord/agency work implied in reviews.",
+        "desired": "Planning: past clients due without a booked maintenance date.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Personal reviews strong. Ask not coded.",
+        "desired": "Planning: ask after job complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Steve-named Earlwood trust is real. Equal doors hide which pathway fills the week. Crew size is a check-band.",
+    "start": [
+      "Pick switchboard upgrade or data cabling as the only hero for 30 days.",
+      "Log next 10 quotes: booked, stalled, or lost.",
+      "Same-day reply rule on steve@.",
+      "One review ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the review.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether crew size changes ICP check-band."
+    ]
   }
 ]
