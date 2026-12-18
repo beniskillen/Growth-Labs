@@ -42177,5 +42177,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether multi-host locations put the practice outside ICP."
     ]
+  },
+  {
+    "slug": "body-movement-collective",
+    "name": "Body & Movement Collective",
+    "vertical": "Chiro",
+    "place": "Croydon, NSW",
+    "fit": "90",
+    "site": "https://www.bodymovementco.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Loren Kowal. Public site + Halaxy, 18 Dec 2026. Not sent. Check-band: multi-discipline clinic (physio Doris Ng + massage/PT/Pilates).",
+    "headline": "Loren-named Croydon founder chiro is the wedge. Pain relief, pole/aerials and rehab still compete as equals.",
+    "lead": "Body & Movement Collective is Loren Kowal's founder-led clinic at Shop 1, 586 Parramatta Road, Croydon NSW 2132. loren@bodymovementco.com.au / hello@bodymovementco.com.au; (02) 8739 9487. BChiroSc / MChiro Macquarie; AHPRA; dry needling and circus medicine. Site also lists physiotherapist Doris Ng plus massage, PT and Pilates — check-band multi-discipline capacity. The constraint is one counted pathway strangers can choose — and an enquiry-to-first-visit log.",
+    "kpis": [
+      [
+        "Loren Kowal",
+        "Founder chiro"
+      ],
+      [
+        "Doris Ng · check-band",
+        "Physio"
+      ],
+      [
+        "Croydon Parramatta Rd",
+        "Local base"
+      ],
+      [
+        "Pole · aerials · MSK",
+        "Niche"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        51
+      ]
+    ],
+    "score_method": "Website 80: phones, emails, address and team bios public. Proof 55: credentials and pole niche claimed; review volume not counted. Offer clarity 45: chiro/physio/massage/PT equal. Tracking 25: no public enquiry-to-first-visit. Overall is a straight mean. Check-band multi-discipline.",
+    "search_lead": "Locals search chiropractor Croydon and pole injury physio Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "chiropractor Croydon",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "pole injury physio Sydney",
+        "Niche door",
+        "Not measured"
+      ],
+      [
+        "sports chiro Inner West",
+        "Sports door",
+        "Not measured"
+      ],
+      [
+        "dry needling Croydon",
+        "Modality door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Croydon chiros",
+        "does": "Same clinic race.",
+        "take": "Win on Loren reply SLA and one named hero."
+      },
+      {
+        "name": "Multi-discipline clinics",
+        "does": "Roster race.",
+        "take": "Keep founder continuity as measured promise."
+      },
+      {
+        "name": "Online chiro ads",
+        "does": "Lead race.",
+        "take": "Name pole/aerials or MSK pain as counted hero if chosen."
+      },
+      {
+        "name": "World-class small chiro",
+        "does": "One pathway, visit log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Multi-discipline capacity unresolved. Enquiry-to-first-visit unknown. Fee schedule not public on pages fetched.",
+    "creative": "Honest angle is Loren as the Croydon founder chiro who understands pole and aerials. Do not invent equal modality tiles.",
+    "money": "No confirmed fee schedule. Planning question: enquiries last month that booked a first visit. Unknown.",
+    "money_assumptions": "Founder-led Croydon clinic treated as inside A$200k–A$1.5M with check-band on multi-discipline roster unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Chiro, physio, massage and PT equal.",
+        "desired": "Planning: pole/aerials or MSK pain as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / appointment-only.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first visit.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Individualised plans claimed.",
+        "desired": "Planning: named care path after first visit.",
+        "demand": "One checklist.",
+        "ops": "Visit sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Return care assumed; system not coded.",
+        "desired": "Planning: patients due without a booked return.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed care block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Loren-named founder trust is claimed. Equal engines and multi-discipline roster hide which pathway fills the week.",
+    "start": [
+      "Pick pole/aerials or MSK pain as the only hero for 30 days.",
+      "Log enquiry-to-first-visit for two weeks.",
+      "Same-day reply rule on loren@ / 8739.",
+      "One referral ask after each completed care block."
+    ],
+    "one": "Name one pathway, count enquiry-to-first-visit, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether multi-discipline roster puts the clinic outside ICP."
+    ]
+  },
+  {
+    "slug": "nu-trend-plumbing",
+    "name": "Nu-Trend Plumbing",
+    "vertical": "Plumbing",
+    "place": "South Hurstville / Inner West, NSW",
+    "fit": "88",
+    "site": "https://www.a-plumber-sydney.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Rick Karagiannis. Public site, 18 Dec 2026. Not sent. Check-band: dual directors Rick + Rob on tools; Sydney-wide coverage (~59 Google reviews).",
+    "headline": "Rick-named owner-plumber is the wedge. Blocked drains, hot water and emergencies still compete as equals.",
+    "lead": "Nu-Trend Plumbing (MRM Plumbing Services Pty Ltd) is co-directed by Rick Karagiannis and Rob — both licensed plumbers on the tools — from Unit 6/59-69 Halstead Street, South Hurstville NSW 2221, covering Inner West and six other Sydney regions. rick@a-plumber-sydney.com.au; 0401 165 779. NSW licence 217859C; ABN 89 478 782 763; since 2009; ~59 Google reviews at 5.0; claims 3,578+ jobs. Check-band on dual directors and Sydney-wide coverage. The constraint is one counted pathway strangers can choose — and a quote-to-booked-job log.",
+    "kpis": [
+      [
+        "Rick Karagiannis",
+        "Director on tools"
+      ],
+      [
+        "Rob · check-band",
+        "Co-director"
+      ],
+      [
+        "South Hurstville base",
+        "Workshop"
+      ],
+      [
+        "~59 reviews · Sydney-wide",
+        "Reach"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        56
+      ]
+    ],
+    "score_method": "Website 85: phone, email, address, prices and service pages public. Proof 70: 59 reviews, licence, longevity claimed. Offer clarity 45: drains/hot water/emergency equal. Tracking 25: no public quote-to-booked-job. Overall is a straight mean. Check-band dual directors + Sydney-wide.",
+    "search_lead": "Locals search plumber Inner West and blocked drains Lilyfield. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Inner West",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "blocked drains Lilyfield",
+        "Drain door",
+        "Not measured"
+      ],
+      [
+        "hot water plumber Balmain",
+        "Hot water door",
+        "Not measured"
+      ],
+      [
+        "emergency plumber Marrickville",
+        "Emergency door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West plumbers",
+        "does": "Same call-out race.",
+        "take": "Win on Rick reply SLA and one named hero."
+      },
+      {
+        "name": "Larger Sydney crews",
+        "does": "Scale race.",
+        "take": "Keep owners-on-tools as measured promise."
+      },
+      {
+        "name": "Lead-gen plumber ads",
+        "does": "Lead race.",
+        "take": "Name blocked drains or hot water as counted hero if chosen."
+      },
+      {
+        "name": "World-class small plumbing",
+        "does": "One pathway, job log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Dual-director and Sydney-wide capacity unresolved. Quote-to-booked-job unknown despite guide prices.",
+    "creative": "Honest angle is Rick as the director who turns up with Rob. Do not invent equal Sydney-region tiles.",
+    "money": "Guide prices public (e.g. blocked drains from $150). Planning question: quotes last month that became booked jobs. Unknown.",
+    "money_assumptions": "Two-director plumbing firm treated as inside A$200k–A$1.5M with check-band on Sydney-wide reach unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Drains, hot water and emergency equal.",
+        "desired": "Planning: blocked drains or hot water as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / quote form.",
+        "desired": "Planning: same-day reply; count quotes that never became booked jobs.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Fixed price before start claimed.",
+        "desired": "Planning: named package after diagnosis.",
+        "demand": "One checklist.",
+        "ops": "Job sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients assumed; system not coded.",
+        "desired": "Planning: past clients due without a booked service.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Rick-named owner-on-tools trust is claimed. Equal engines and Sydney-wide coverage hide which pathway fills the week.",
+    "start": [
+      "Pick blocked drains or hot water as the only hero for 30 days.",
+      "Log quote-to-booked-job for two weeks.",
+      "Same-day reply rule on rick@ / 0401.",
+      "One referral ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-booked-job, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether dual directors + Sydney-wide reach put the firm outside ICP."
+    ]
   }
 ]
