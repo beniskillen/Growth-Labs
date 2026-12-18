@@ -13487,5 +13487,307 @@
       "Published call-out fee if added later.",
       "Surname confirmation."
     ]
+  },
+  {
+    "slug": "branded-by-alicia",
+    "name": "Branded By Alicia",
+    "vertical": "Agency",
+    "place": "Caringbah, NSW",
+    "fit": "88",
+    "site": "https://brandedbyalicia.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Alicia. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Alicia-named Caringbah boutique ads and web is the wedge. Google Ads, Meta and websites still compete as equals.",
+    "lead": "Branded By Alicia is Alicia's Caringbah boutique digital marketing agency for NSW small businesses (2/12-14 Northumberland Drive), positioning as a Google Ads Partner with Meta ads and website design — no overseas outsourcing claim. alicia@brandedbyalicia.com.au / brandedbyalicia@gmail.com / 0424 858 938. Claims 5-star Google rated — star count not published. Surname not on pages fetched. The constraint is two counted offers strangers can buy — and an enquiry-to-scope log.",
+    "kpis": [
+      [
+        "Alicia",
+        "Owner (surname not on site)"
+      ],
+      [
+        "Caringbah",
+        "Sutherland Shire base"
+      ],
+      [
+        "Google Ads Partner claim",
+        "Paid search door"
+      ],
+      [
+        "5-star Google claim",
+        "Count not published"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        82
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        32
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 82: Caringbah address, phone and emails public; first name brand. Proof 55: 5-star claim without published count. Offer clarity 50: Google/Meta/web equal. Tracking 32: no public enquiry-to-scope rate. Overall is a straight mean. Boutique Sutherland Shire agency treated as inside the ICP band (check-band). Gmail secondary is a deliverability flag.",
+    "search_lead": "Locals search digital marketing agency Caringbah and Google Ads agency Sutherland Shire. Volumes not measured.",
+    "keywords": [
+      [
+        "digital marketing agency Caringbah",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "Google Ads agency Sutherland Shire",
+        "Paid search door",
+        "Not measured"
+      ],
+      [
+        "Meta ads agency Sydney small business",
+        "Meta door",
+        "Not measured"
+      ],
+      [
+        "website design Caringbah",
+        "Web door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Frankly / Think Local / peer boutiques",
+        "does": "Owner-named local agencies.",
+        "take": "Win on reply SLA and scope close rate."
+      },
+      {
+        "name": "Sydney CBD agency brands",
+        "does": "Junior hand-off / offshore.",
+        "take": "Keep Alicia-direct + no-offshore as the measured promise."
+      },
+      {
+        "name": "Freelance specialists",
+        "does": "Single-channel only.",
+        "take": "Time Google Ads + web as the two heroes."
+      },
+      {
+        "name": "World-class small agency shop",
+        "does": "Two offers, scope log, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Google star count not published. Surname not published. Enquiry-to-scope rate unknown.",
+    "creative": "Honest angle is Alicia + Caringbah boutique + Google/Meta/web. Do not lead with a four-tile catalogue.",
+    "money": "No retainers/fees on pages fetched. Planning question: enquiries last month that scoped. Unknown.",
+    "money_assumptions": "Boutique Sutherland Shire agency treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Google Ads, Meta, SEO and web equal.",
+        "desired": "Planning: Google Ads + websites only for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Scope",
+        "now": "Form / email / phone.",
+        "desired": "Planning: same-day reply; count chats that never scoped.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Deliver",
+        "now": "Boutique cares claim.",
+        "desired": "Planning: projects completed vs stalled this month.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Partner claim.",
+        "desired": "Planning: clients due for care renew without a booked slot.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "5-star claim. Ask not coded.",
+        "desired": "Planning: ask after settled project.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Alicia-direct boutique trust is real. Equal tiles hide which two offers pay the week.",
+    "start": [
+      "Pick Google Ads + websites as the only heroes for 30 days.",
+      "Log next 10 enquiries: scoped, stalled, or lost.",
+      "Same-day reply rule on alicia@.",
+      "One review ask after each settled project."
+    ],
+    "one": "Name two offers, count enquiry-to-scope, and ask for the review.",
+    "decisions": [
+      "Published starting package if added later.",
+      "Surname + Google review count baseline."
+    ]
+  },
+  {
+    "slug": "zoom-direct-media",
+    "name": "Zoom Direct Media",
+    "vertical": "Agency",
+    "place": "Hills District, NSW",
+    "fit": "90",
+    "site": "https://zoomdirectmedia.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Camelia Vasile. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Camelia-direct published-price strategist is the wedge. Email, SEO/ads, funnels and websites still compete as equals.",
+    "lead": "Zoom Direct Media is Camelia Vasile's Hills District solo strategist practice (founded 2004, Sydney since 2016) for email marketing, SEO/Google Ads, funnels and WordPress conversion work. Published Marketing Health Check $333; month-to-month retainers; prices on site. camelia@zoomdirectmedia.com.au / 0415 504 031. Named client quotes. The constraint is two counted offers strangers can buy — and a health-check-to-retainer log.",
+    "kpis": [
+      [
+        "Camelia Vasile",
+        "Founder & strategist"
+      ],
+      [
+        "$333 Health Check",
+        "Published entry offer"
+      ],
+      [
+        "Month-to-month",
+        "No 12-month lock-in claim"
+      ],
+      [
+        "Hills District",
+        "Sydney NW base"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        92
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        70
+      ],
+      [
+        "Tracking",
+        40
+      ],
+      [
+        "Overall",
+        69
+      ]
+    ],
+    "score_method": "Website 92: Camelia named, prices published, phone, email and process clear. Proof 72: named client quotes; Google rating/count not verified. Offer clarity 70: health check priced; four service doors still share. Tracking 40: free checks exist without a public close rate. Overall is a straight mean. Solo Hills strategist treated as inside the ICP band (check-band).",
+    "search_lead": "Locals search marketing agency Hills District Sydney and email marketing agency Castle Hill. Volumes not measured.",
+    "keywords": [
+      [
+        "marketing agency Hills District Sydney",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "email marketing agency Castle Hill",
+        "Email door",
+        "Not measured"
+      ],
+      [
+        "SEO agency Norwest Bella Vista",
+        "Search door",
+        "Not measured"
+      ],
+      [
+        "funnel builder Sydney small business",
+        "Funnel door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Branded By Alicia / RT / peer boutiques",
+        "does": "Owner-named agencies.",
+        "take": "Win on reply SLA and health-check close rate."
+      },
+      {
+        "name": "Retainer-first agencies",
+        "does": "12-month contracts.",
+        "take": "Keep published prices + month-to-month as the measured promise."
+      },
+      {
+        "name": "Email-only freelancers",
+        "does": "Single channel.",
+        "take": "Time email + health check as the two heroes."
+      },
+      {
+        "name": "World-class small agency shop",
+        "does": "Two offers, close log, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Google rating/count not verified. Health-check-to-retainer rate unknown.",
+    "creative": "Honest angle is Camelia-direct + $333 health check + published prices. Do not lead with a four-tile catalogue.",
+    "money": "Marketing Health Check $333 published. Planning question: health checks last month that became retainers. Unknown.",
+    "money_assumptions": "Solo Hills strategist treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Email, SEO/ads, funnels and websites equal.",
+        "desired": "Planning: health check + email only for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Scope",
+        "now": "20-min consult / $333 check.",
+        "desired": "Planning: same-day reply; count checks that never retained.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Deliver",
+        "now": "Camelia builds claim.",
+        "desired": "Planning: projects completed vs stalled this month.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Month-to-month claim.",
+        "desired": "Planning: clients due for renew without a booked slot.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Named quotes. Ask not coded.",
+        "desired": "Planning: ask after settled project.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Camelia-direct published pricing is real. Equal tiles hide which two offers pay the week.",
+    "start": [
+      "Pick health check + email as the only heroes for 30 days.",
+      "Log next 10 health checks: retained, stalled, or lost.",
+      "Same-day reply rule on camelia@.",
+      "One review ask after each settled project."
+    ],
+    "one": "Name two offers, count health-check-to-retainer, and ask for the review.",
+    "decisions": [
+      "Google review baseline.",
+      "Team vs solo capacity."
+    ]
   }
 ]
