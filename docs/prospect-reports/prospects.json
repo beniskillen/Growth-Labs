@@ -43687,5 +43687,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether missing public email blocks outreach."
     ]
+  },
+  {
+    "slug": "kafe-kooks",
+    "name": "Kafe Kooks",
+    "vertical": "Hospitality",
+    "place": "Ultimo, NSW",
+    "fit": "90",
+    "site": "https://kafekooks.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Andrew Ray. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Andrew-named Ultimo owner is the wedge. Roti retail and wraps still compete as equals.",
+    "lead": "Kafe Kooks is Andrew Ray's owner-operated roti restaurant at 63 Mountain Street, Ultimo NSW 2007, opened June 2021. andrew@kafekooks.com.au / info@kafekooks.com.au; 0480 336 869. Positions as Sydney's dedicated roti house; Roti Master Suresh makes dough in-house. Serves Ultimo, Broadway, Chippendale, Glebe, Pyrmont, Camperdown and Newtown. The constraint is one counted pathway strangers can choose — and a walk-in-to-repeat log.",
+    "kpis": [
+      [
+        "Andrew Ray",
+        "Owner"
+      ],
+      [
+        "Single-site Ultimo",
+        "Capacity"
+      ],
+      [
+        "Mountain St 63",
+        "Local base"
+      ],
+      [
+        "Roti-first menu",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 80: phones, emails, address and owner story public. Proof 55: owner narrative claimed; review volume not counted. Offer clarity 55: roti-first but many plates equal. Tracking 25: no public walk-in-to-repeat. Overall is a straight mean. Sole-owner cafe treated as inside ICP.",
+    "search_lead": "Locals search roti Ultimo and Malaysian breakfast Mountain Street. Volumes not measured.",
+    "keywords": [
+      [
+        "roti Ultimo",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "Kafe Kooks Mountain Street",
+        "Brand door",
+        "Not measured"
+      ],
+      [
+        "Malaysian breakfast Ultimo",
+        "Breakfast door",
+        "Not measured"
+      ],
+      [
+        "roti wrap Broadway",
+        "Wrap door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Ultimo cafes",
+        "does": "Same foot-traffic race.",
+        "take": "Win on Andrew reply SLA and one named hero."
+      },
+      {
+        "name": "Multi-site Asian cafes",
+        "does": "Scale race.",
+        "take": "Keep single-site roti house as measured promise."
+      },
+      {
+        "name": "Delivery apps",
+        "does": "Convenience race.",
+        "take": "Name roti canai or wraps as counted hero if chosen."
+      },
+      {
+        "name": "World-class small cafe",
+        "does": "One pathway, repeat log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Walk-in-to-repeat unknown. Catering pathway not coded on pages fetched.",
+    "creative": "Honest angle is Andrew as the Ultimo owner who built a roti house after SE Asia travel. Do not invent equal wrap tiles.",
+    "money": "No confirmed fee schedule. Planning question: new customers last month who returned within two weeks. Unknown.",
+    "money_assumptions": "Single-site Ultimo cafe treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Roti canai, wraps and curries equal.",
+        "desired": "Planning: roti canai or breakfast wraps as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / Uber Eats / Square.",
+        "desired": "Planning: same-day reply; count abandoned direct orders.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Menu public.",
+        "desired": "Planning: named hero offer after first visit.",
+        "demand": "One checklist.",
+        "ops": "Counter sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat locals assumed; system not coded.",
+        "desired": "Planning: regulars due without a next visit cue.",
+        "demand": "One reminder.",
+        "ops": "Regulars list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed catering order.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Andrew-named owner trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick roti canai or breakfast wraps as the only hero for 30 days.",
+      "Log walk-in-to-repeat for two weeks.",
+      "Same-day reply rule on andrew@ / 0480.",
+      "One referral ask after each completed catering order."
+    ],
+    "one": "Name one pathway, count walk-in-to-repeat, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether delivery apps dilute the hero."
+    ]
+  },
+  {
+    "slug": "akipan",
+    "name": "AKIPAN",
+    "vertical": "Hospitality",
+    "place": "Pyrmont, NSW",
+    "fit": "90",
+    "site": "https://www.akipan.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Kazuaki Ono. Public site + SMH, 18 Dec 2026. Not sent. Check-band: co-owned with wife Kana Ono; MEDIAXE INTERNATIONAL Pty Ltd.",
+    "headline": "Aki-named Pyrmont owner-baker is the wedge. Shokupan retail and cafe still compete as equals.",
+    "lead": "AKIPAN is Kazuaki (Aki) Ono's founder-led Japanese shokupan bakery at Shop 3/2-14 Bunn Street, Pyrmont NSW 2009, opened ~Jan–Feb 2023. akipan.sydney@gmail.com; 0433 776 073. Owner and head baker; co-owned with wife Kana Ono — check-band couple ownership. MEDIAXE INTERNATIONAL Pty Ltd. Focus on Hokkaido-flour milk loaves, honey toast and Japanese cafe items. The constraint is one counted pathway strangers can choose — and a walk-in-to-repeat log.",
+    "kpis": [
+      [
+        "Kazuaki Ono",
+        "Owner baker"
+      ],
+      [
+        "Kana Ono · check-band",
+        "Co-owner"
+      ],
+      [
+        "Bunn St Pyrmont",
+        "Local base"
+      ],
+      [
+        "Shokupan specialty",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        75
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        56
+      ]
+    ],
+    "score_method": "Website 75: phone and email via directories/site; brand site public. Proof 70: SMH coverage and owner tenure claimed. Offer clarity 55: shokupan-first but cafe items equal. Tracking 25: no public walk-in-to-repeat. Overall is a straight mean. Check-band couple ownership.",
+    "search_lead": "Locals search Japanese bakery Pyrmont and shokupan Bunn Street. Volumes not measured.",
+    "keywords": [
+      [
+        "Japanese bakery Pyrmont",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "shokupan Sydney",
+        "Shokupan door",
+        "Not measured"
+      ],
+      [
+        "honey toast Pyrmont",
+        "Honey toast door",
+        "Not measured"
+      ],
+      [
+        "AKIPAN Bunn Street",
+        "Brand door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Pyrmont bakeries",
+        "does": "Same retail race.",
+        "take": "Win on Aki reply SLA and one named hero."
+      },
+      {
+        "name": "Multi-site Asian bakeries",
+        "does": "Scale race.",
+        "take": "Keep single-site owner-baker as measured promise."
+      },
+      {
+        "name": "Cafe pastry cabinets",
+        "does": "Wholesale race.",
+        "take": "Name shokupan or honey toast as counted hero if chosen."
+      },
+      {
+        "name": "World-class small bakery",
+        "does": "One pathway, repeat log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Couple capacity unresolved. Walk-in-to-repeat unknown. Fee schedule not public on pages fetched.",
+    "creative": "Honest angle is Aki as the Pyrmont owner-baker of shokupan. Do not invent equal cafe tiles.",
+    "money": "No confirmed fee schedule. Planning question: new customers last month who returned within two weeks. Unknown.",
+    "money_assumptions": "Couple-owned single-site Pyrmont bakery treated as inside A$200k–A$1.5M with check-band on co-ownership unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Shokupan loaves and cafe items equal.",
+        "desired": "Planning: shokupan or honey toast as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / walk-in.",
+        "desired": "Planning: same-day reply; count missed catering enquiries.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Specialty bread claimed.",
+        "desired": "Planning: named package after first catering enquiry.",
+        "demand": "One checklist.",
+        "ops": "Order sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat locals assumed; system not coded.",
+        "desired": "Planning: regulars due without a next visit cue.",
+        "demand": "One reminder.",
+        "ops": "Regulars list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed catering order.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Aki-named owner-baker trust is covered in press. Equal engines and couple ownership hide which pathway fills the week.",
+    "start": [
+      "Pick shokupan or honey toast as the only hero for 30 days.",
+      "Log walk-in-to-repeat for two weeks.",
+      "Same-day reply rule on akipan.sydney@ / 0433.",
+      "One referral ask after each completed catering order."
+    ],
+    "one": "Name one pathway, count walk-in-to-repeat, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether couple ownership changes fit."
+    ]
   }
 ]
