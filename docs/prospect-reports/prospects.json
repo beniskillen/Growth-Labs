@@ -28587,5 +28587,307 @@
       "Ideal job type for the 30-day hero.",
       "Whether commercial stays secondary."
     ]
+  },
+  {
+    "slug": "optic-plumbing-solutions",
+    "name": "Optic Plumbing Solutions",
+    "vertical": "Trades",
+    "place": "Concord, NSW",
+    "fit": "91",
+    "site": "https://opticplumbingsolutions.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Jere Skorin. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Jere-named Concord plumber on every job is the wedge. Drains, hot water and burst pipes still compete as equals.",
+    "lead": "Optic Plumbing Solutions is Jere Skorin's family-run plumbing business on Clermont Avenue, Concord NSW 2137. opticplumbingsolutions@gmail.com; 0451 766 576. NSW licence 368355C; 15+ years trade. Owner on every job; $0 call-out on booked jobs; 24/7. Specialises in blocked drains, jet blasting, CCTV diagnostics, burst pipes, hot water replacement and gasfitting across Concord and Inner West. Fixed-price claim. Fees beyond call-out not published. The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Jere Skorin",
+        "Owner on tools"
+      ],
+      [
+        "Licence 368355C",
+        "NSW plumber"
+      ],
+      [
+        "$0 call-out booked",
+        "Pricing promise"
+      ],
+      [
+        "Concord base",
+        "Inner West"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        95
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        61
+      ]
+    ],
+    "score_method": "Website 95: email, phone, licence, owner story and $0 call-out public. Proof 68: 15+ years + fixed-price claim; Google count not confirmed. Offer clarity 50: drains/hot water/burst/gas equal. Tracking 30: no public quote-to-book rate. Overall is a straight mean. Owner plumber treated as inside ICP.",
+    "search_lead": "Locals search plumber Concord and blocked drain Five Dock. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Concord",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "blocked drain Five Dock",
+        "Drain door",
+        "Not measured"
+      ],
+      [
+        "hot water system Concord West",
+        "Hot water door",
+        "Not measured"
+      ],
+      [
+        "emergency plumber Inner West Sydney",
+        "Emergency door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West sole traders",
+        "does": "Same tools race.",
+        "take": "Win on Jere reply SLA and one named pathway."
+      },
+      {
+        "name": "Franchise plumbers",
+        "does": "Volume race.",
+        "take": "Keep owner-on-every-job as measured promise."
+      },
+      {
+        "name": "Lead-gen drain brands",
+        "does": "Marketing race.",
+        "take": "Name blocked drains as counted hero."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees beyond $0 call-out not published. Quote-to-book unknown. Google count not confirmed.",
+    "creative": "Honest angle is Jere alone from Concord on the tools. Do not lead with equal drains/hot-water tiles.",
+    "money": "$0 call-out on booked jobs named. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Owner plumber with local Concord base treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Drains, hot water, burst pipes and gas equal.",
+        "desired": "Planning: blocked drains or hot water as only hero for 30 days (+ emergency).",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag job type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / form / 15-min callback claim.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Fixed-price claim.",
+        "desired": "Planning: named scope after first call.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Photos with every job claimed.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Jere-named on-tools trust is claimed. Equal service tiles hide which pathway fills the diary.",
+    "start": [
+      "Pick blocked drains or hot water as the only hero for 30 days (+ emergency).",
+      "Log next 10 quotes: booked, stalled, or lost.",
+      "Same-day reply rule on optic@ / 0451.",
+      "One referral ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal job type for the 30-day hero.",
+      "Whether gas stays secondary."
+    ]
+  },
+  {
+    "slug": "kadmus-lebanese",
+    "name": "Kadmus Lebanese Restaurant",
+    "vertical": "Hospitality",
+    "place": "Drummoyne, NSW",
+    "fit": "88",
+    "site": "https://www.kadmus.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Ossama Yaakoub. Public site, 18 Dec 2026. Not sent. Check-band: ~1,240–1,269 Google reviews.",
+    "headline": "Ossama-named chef-owner Drummoyne Lebanese is the wedge. Dine-in, banquet and takeaway still compete as equals.",
+    "lead": "Kadmus Lebanese Restaurant is Ossama Yaakoub's chef-owned Lebanese restaurant at 105 Thompson St (Lyons Rd corner), Drummoyne NSW 2047. eat@kadmus.com.au; 02 9181 5151 / 02 9181 5161. Chef-owner since 2009. Google ~4.4 from ~1,240–1,269 reviews. Meze, grills, banquets and Lebanese sweets. Check-band: review volume may push revenue outside A$200k–A$1.5M. The constraint is one counted engine strangers can choose — and a weekday cover log.",
+    "kpis": [
+      [
+        "Ossama Yaakoub",
+        "Chef owner"
+      ],
+      [
+        "Since 2009",
+        "Tenure"
+      ],
+      [
+        "~4.4 · ~1,250 reviews",
+        "Proof"
+      ],
+      [
+        "Thompson St Drummoyne",
+        "Local base"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        78
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        60
+      ]
+    ],
+    "score_method": "Website 85: email, phones, address and booking form public. Proof 78: ~1,250 Google reviews + chef-owner since 2009. Offer clarity 48: dine-in/banquet/takeaway equal. Tracking 28: no public weekday return rate. Overall is a straight mean. Chef-owned restaurant treated as inside ICP with check-band on review volume.",
+    "search_lead": "Locals search Lebanese restaurant Drummoyne and banquet Drummoyne. Volumes not measured.",
+    "keywords": [
+      [
+        "Lebanese restaurant Drummoyne",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "banquet restaurant Drummoyne",
+        "Banquet door",
+        "Not measured"
+      ],
+      [
+        "mezze Drummoyne",
+        "Food door",
+        "Not measured"
+      ],
+      [
+        "Lebanese takeaway Inner West Sydney",
+        "Takeaway door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West Lebanese",
+        "does": "Same dinner race.",
+        "take": "Win on Ossama reply SLA and one named engine."
+      },
+      {
+        "name": "Chain Middle Eastern brands",
+        "does": "Volume race.",
+        "take": "Keep chef-owner since 2009 as measured promise."
+      },
+      {
+        "name": "Function venues",
+        "does": "Banquet race.",
+        "take": "Name weekday dinner or banquet as counted hero."
+      },
+      {
+        "name": "World-class small hospitality",
+        "does": "One engine, cover log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Menu prices not confirmed on pages fetched. Weekday return unknown. Capacity vs ~1,250 reviews unknown.",
+    "creative": "Honest angle is Ossama in the kitchen since 2009. Do not lead with equal dine-in/banquet tiles.",
+    "money": "No confirmed menu prices on pages fetched. Planning question: Mon–Thu covers vs weekend. Unknown.",
+    "money_assumptions": "Chef-owned single-site treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on ~1,250 reviews.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Dine-in, banquet and takeaway equal.",
+        "desired": "Planning: weekday dinner or banquet as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag booking type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / booking form.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Banquets named.",
+        "desired": "Planning: named banquet package after enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat not coded.",
+        "desired": "Planning: past diners due without a booked return.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after banquet or second visit.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Ossama-named chef-owner trust is claimed. Equal engines hide which pathway fills quieter nights.",
+    "start": [
+      "Pick weekday dinner or banquet as the only hero for 30 days.",
+      "Log Mon–Thu covers vs weekend for two weeks.",
+      "Same-day reply rule on eat@ / 02 9181.",
+      "One referral ask after each banquet."
+    ],
+    "one": "Name one engine, count weekday covers, and ask for the referral.",
+    "decisions": [
+      "Ideal engine for the 30-day hero.",
+      "Whether takeaway stays secondary."
+    ]
   }
 ]
