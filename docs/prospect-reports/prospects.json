@@ -73139,5 +73139,299 @@
       "Same-day reply SLA?",
       "Instruction log owner?"
     ]
+  },
+  {
+    "slug": "all-about-plumbing-and-gas",
+    "name": "All About Plumbing and Gas",
+    "vertical": "Trades",
+    "place": "Cairns, QLD",
+    "fit": "85",
+    "site": "https://www.allaboutplumbingandgas.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Paul Crooks. Firm site, 18 Dec 2026. Not sent. Soft multi-service check.",
+    "headline": "Paul-named Cairns owner plumber is the wedge. Soft equal plumbing and gas pathways still compete.",
+    "lead": "All About Plumbing and Gas is Paul Crooks's owner-operator practice servicing Cairns from Palm Cove to Gordonvale. paul@allaboutplumbingandgas.com.au; 0428 810 878. Soft check-band: multi-service (plumbing + gas fitting). QBCC 702382 claimed. Local family / 20+ years experience claimed. Solo named owner-operator. Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-quoted job log.",
+    "kpis": [
+      [
+        "Paul Crooks",
+        "Named owner"
+      ],
+      [
+        "Cairns Palm Cove–Gordonvale",
+        "Base"
+      ],
+      [
+        "QBCC 702382",
+        "Licence"
+      ],
+      [
+        "Soft plumbing+gas",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        52
+      ],
+      [
+        "Proof",
+        64
+      ],
+      [
+        "Offer clarity",
+        36
+      ],
+      [
+        "Tracking",
+        22
+      ],
+      [
+        "Overall",
+        44
+      ]
+    ],
+    "score_method": "Website 52: thin but named. Proof 64: named Paul. Offer clarity 36: equal plumbing/gas menu. Tracking 22: no public quote rate. Overall mean.",
+    "search_lead": "Locals search plumber Cairns and gas fitter Cairns. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Cairns",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "gas fitter Cairns",
+        "Gas door",
+        "Not measured"
+      ],
+      [
+        "blocked drain Cairns",
+        "Drain door",
+        "Not measured"
+      ],
+      [
+        "hot water plumber Cairns",
+        "Hot water door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Cairns plumbers",
+        "does": "Same suburb race.",
+        "take": "Win on Paul reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-crew plumbing firms",
+        "does": "Scale race.",
+        "take": "Keep named owner continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft multi-service. Enquiry-to-quoted-job unknown.",
+    "creative": "Honest angle is Paul as the Cairns plumber you deal with. Do not invent equal service tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that quoted. Unknown.",
+    "money_assumptions": "Named Cairns owner plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-service check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Plumbing and gas listed as equals.",
+        "desired": "Planning: one hero job type for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never quoted.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Job by call; pack not coded publicly.",
+        "desired": "Planning: named first-job scope after call.",
+        "demand": "One checklist.",
+        "ops": "Call note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-quoted job log Paul owns.",
+    "start": "Pick one hero job type for 30 days. Count enquiries that never quoted.",
+    "one": "Paul replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero job type for 30 days?",
+      "Same-day reply SLA?",
+      "Quote log owner?"
+    ]
+  },
+  {
+    "slug": "rollys-electrical",
+    "name": "Rolly's Electrical",
+    "vertical": "Trades",
+    "place": "Townsville / Garbutt, QLD",
+    "fit": "85",
+    "site": "https://rollyselectrical.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Ashley Robinson. Firm site, 18 Dec 2026. Not sent. Soft multi-service check.",
+    "headline": "Ashley-named Townsville owner electrician is the wedge. Soft equal electrical, AC and solar pathways still compete.",
+    "lead": "Rolly's Electrical is Ashley \"Rolly\" Robinson's owner practice at 47 Leyland St, Garbutt QLD 4814, established 2011. admin@rollyselectrical.com.au; 07 4723 3320. Soft check-band: multi-service (residential/commercial electrical, air conditioning, solar, smoke alarms, data, test & tag). Electrical contractors no. 83846 claimed. Solo named founder. Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-quoted job log.",
+    "kpis": [
+      [
+        "Ashley Robinson",
+        "Named owner"
+      ],
+      [
+        "Garbutt Townsville",
+        "Base"
+      ],
+      [
+        "Est. 2011",
+        "Tenure"
+      ],
+      [
+        "Soft multi-service",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        56
+      ],
+      [
+        "Proof",
+        66
+      ],
+      [
+        "Offer clarity",
+        32
+      ],
+      [
+        "Tracking",
+        22
+      ],
+      [
+        "Overall",
+        44
+      ]
+    ],
+    "score_method": "Website 56: clear owner site. Proof 66: named Ashley. Offer clarity 32: equal pathways. Tracking 22: no public quote rate. Overall mean.",
+    "search_lead": "Locals search electrician Townsville and solar electrician Townsville. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Townsville",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "air conditioning Townsville",
+        "AC door",
+        "Not measured"
+      ],
+      [
+        "solar electrician Townsville",
+        "Solar door",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Townsville",
+        "Upgrade door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Townsville electricians",
+        "does": "Same suburb race.",
+        "take": "Win on Ashley reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-crew electrical firms",
+        "does": "Scale race.",
+        "take": "Keep named owner continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft multi-service. Enquiry-to-quoted-job unknown.",
+    "creative": "Honest angle is Ashley as the Townsville electrician you deal with. Do not invent equal service tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that quoted. Unknown.",
+    "money_assumptions": "Named Townsville owner electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-service check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Electrical, AC and solar listed as equals.",
+        "desired": "Planning: one hero job type for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never quoted.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Job by call; pack not coded publicly.",
+        "desired": "Planning: named first-job scope after call.",
+        "demand": "One checklist.",
+        "ops": "Call note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-quoted job log Ashley owns.",
+    "start": "Pick one hero job type for 30 days. Count enquiries that never quoted.",
+    "one": "Ashley replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero job type for 30 days?",
+      "Same-day reply SLA?",
+      "Quote log owner?"
+    ]
   }
 ]
