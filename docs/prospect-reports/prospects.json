@@ -5474,5 +5474,301 @@
       "Google review baseline.",
       "Team size vs solo owner."
     ]
+  },
+  {
+    "slug": "aoh-tax-hub",
+    "name": "AOH Tax Hub",
+    "vertical": "Accounting",
+    "place": "Mont Albert, VIC",
+    "fit": "90",
+    "site": "https://aohtaxhub.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Arina Oh FCPA. Public site, 18 Dec 2026. Google reviews shown as 19 on homepage widget. Not sent.",
+    "headline": "Direct-to-Arina is the wedge. Individual, business and SMSF still compete as equals.",
+    "lead": "AOH Tax Hub is Arina Oh's Mont Albert practice (FCPA, Registered Tax Agent), offering one-on-one tax and accounting for individuals, businesses/investors and SMSFs. The site publishes a free 15-minute consultation, transparent pricing claim, reply within one business day, and a Google widget showing 19 reviews. arina@aohtaxhub.com.au and 0416 800 429. ABN 56 687 163 177. The constraint is one counted path from consult to signed engagement for a named client type.",
+    "kpis": [
+      [
+        "Arina Oh FCPA",
+        "Director / RTA"
+      ],
+      [
+        "19 Google reviews",
+        "Homepage widget"
+      ],
+      [
+        "15-min consult",
+        "Free first chat claimed"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        78
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        52
+      ],
+      [
+        "Tracking",
+        32
+      ],
+      [
+        "Overall",
+        57
+      ]
+    ],
+    "score_method": "Website 78: director, credentials, phone, email and office are public. Proof 68: 19 Google reviews on widget plus named testimonials. Offer clarity 52: three service pillars as equals. Tracking 32: no public consult-to-signed rate. Overall is a straight mean. Solo director boutique sits inside the ICP band.",
+    "search_lead": "Owners search tax agent Mont Albert and SMSF accountant Melbourne. Volumes not measured.",
+    "keywords": [
+      [
+        "tax agent Mont Albert Melbourne",
+        "Office suburb",
+        "Not measured"
+      ],
+      [
+        "SMSF accountant Melbourne personal",
+        "SMSF pillar named",
+        "Not measured"
+      ],
+      [
+        "FCPA tax agent Melbourne",
+        "FCPA claim",
+        "Not measured"
+      ],
+      [
+        "free tax consultation Melbourne",
+        "15-minute CTA",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "VEDD / Vantage peers",
+        "does": "Boutique direct advisor.",
+        "take": "Win on one niche and counted close speed."
+      },
+      {
+        "name": "Mid-tier firms",
+        "does": "Juniors on the file.",
+        "take": "Keep Arina on the first call; measure it."
+      },
+      {
+        "name": "Online tax apps",
+        "does": "Cheap returns.",
+        "take": "Do not compete on price; sell structure clarity."
+      },
+      {
+        "name": "World-class boutique tax",
+        "does": "One niche, reply SLA, signed engagement checklist.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published as numbers despite transparent pricing claim. Active client count unknown.",
+    "creative": "Honest angle is direct access, FCPA, 19 reviews, free short consult. Avoid sounding like a generic SMSF factory.",
+    "money": "No fee numbers on the pages fetched. Planning question: free consults last month that signed. Unknown.",
+    "money_assumptions": "Director-led Mont Albert boutique treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Three pillars equal.",
+        "desired": "Planning: one niche hero for 30 days (SME owners or SMSF).",
+        "demand": "Other pillars one click down.",
+        "ops": "Tag niche."
+      },
+      {
+        "title": "2 · Consult",
+        "now": "Free 15-minute chat; reply in one business day claimed.",
+        "desired": "Planning: count consults that never book.",
+        "demand": "None.",
+        "ops": "Own the phone log."
+      },
+      {
+        "title": "3 · Engage",
+        "now": "Personalised advice claimed.",
+        "desired": "Planning: days from consult to signed engagement.",
+        "demand": "One proposal template.",
+        "ops": "Log open proposals."
+      },
+      {
+        "title": "4 · Delivery",
+        "now": "One-on-one claim. Capacity unknown.",
+        "desired": "Planning: hours booked this week vs available.",
+        "demand": "None until full.",
+        "ops": "Simple weekly board."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "19 reviews. Ask not coded.",
+        "desired": "Planning: ask after first clean lodgement.",
+        "demand": "Review link.",
+        "ops": "Checklist item."
+      }
+    ],
+    "constraint": "Direct access is real. Three equal pillars hide which client type actually signs.",
+    "start": [
+      "Pick SME owners or SMSF as the only hero for 30 days.",
+      "List last 20 free consults: signed, stalled, or lost.",
+      "Write the one-business-day reply as a counted SLA.",
+      "Count days from consult to signed engagement."
+    ],
+    "one": "Name one client type, count consult-to-signed, and keep Arina on the first call.",
+    "decisions": [
+      "Published fee for an individual return vs business engagement.",
+      "Active client count.",
+      "Capacity in peak lodgement weeks."
+    ]
+  },
+  {
+    "slug": "heart-of-carlton",
+    "name": "The Heart of Carlton",
+    "vertical": "Hospitality",
+    "place": "Carlton, VIC",
+    "fit": "88",
+    "site": "https://www.theheartofcarlton.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Michael and Nadeen Kelly. Public site, 18 Dec 2026. Everything costs $4 claim. Not sent.",
+    "headline": "Everything-at-$4 is the wedge. The open question is covers counted, not another menu.",
+    "lead": "The Heart of Carlton is a Carlton cafe at 189 Elgin Street run by husband and wife Michael and Nadeen Kelly (17 years in Carlton). Michael builds the furniture by hand; Nadeen cooks onsite. The site publishes everything at $4 — baguettes, pasta, curries, toasties, smoothies, coffee — hours 6am–6pm Monday to Saturday, nadeenkelly@yahoo.com and 0402 598 786. Books and instruments sit in the room story. The constraint is one counted path from stranger to repeat cover, and whether $4 pricing still funds the week.",
+    "kpis": [
+      [
+        "Everything $4",
+        "Published price rule"
+      ],
+      [
+        "Michael & Nadeen",
+        "Husband-and-wife owners"
+      ],
+      [
+        "6am–6pm",
+        "Mon–Sat hours"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        70
+      ],
+      [
+        "Proof",
+        40
+      ],
+      [
+        "Offer clarity",
+        78
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        53
+      ]
+    ],
+    "score_method": "Website 70: owners, price rule, hours, phone and email are public; Google review count not on fetch. Offer clarity 78: the $4 rule is unusually clear. Proof 40: story strong, review metric absent. Tracking 25: no public cover or cost rate. Overall is a straight mean. Single-venue Carlton cafe sits inside the ICP band on public evidence.",
+    "search_lead": "Locals search cheap cafe Carlton and $4 lunch Carlton. Volumes not measured.",
+    "keywords": [
+      [
+        "$4 cafe Carlton Melbourne",
+        "Price rule is the wedge",
+        "Not measured"
+      ],
+      [
+        "cafe Elgin Street Carlton",
+        "Address wedge",
+        "Not measured"
+      ],
+      [
+        "husband wife cafe Carlton",
+        "Owners named",
+        "Not measured"
+      ],
+      [
+        "breakfast Carlton open 6am",
+        "Hours claim",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Carlton cafe strip",
+        "does": "$8–$18 breakfasts.",
+        "take": "Win on the $4 rule and counted return visits."
+      },
+      {
+        "name": "Flour Drum / Beach Street peers",
+        "does": "Press or evening doors.",
+        "take": "Do not add doors; count covers."
+      },
+      {
+        "name": "Community halls / church cafes",
+        "does": "Low price, unclear hours.",
+        "take": "Keep hours and $4 as the measured promise."
+      },
+      {
+        "name": "World-class single-price cafe",
+        "does": "One price, cover count, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Google review count not on fetch. Daily cover capacity and food cost % unknown. Yahoo email may hurt deliverability for outreach later.",
+    "creative": "Honest angle is $4 everything, handmade furniture, home-cooked Carlton. Do not add wine or evening service if lunch covers are the engine.",
+    "money": "Published: everything $4. Planning question: covers per day and food cost vs $4. Unknown.",
+    "money_assumptions": "Single-venue Carlton cafe treated as inside A$200k–A$1.5M unless Ben has contrary evidence; $4 pricing makes volume critical.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "$4 rule is clear.",
+        "desired": "Planning: keep $4 as the only hero message for 30 days.",
+        "demand": "No new menu doors.",
+        "ops": "Tag walk-in vs repeat."
+      },
+      {
+        "title": "2 · Serve",
+        "now": "6am–6pm Mon–Sat.",
+        "desired": "Planning: covers per hour band this week.",
+        "demand": "None until empty.",
+        "ops": "Simple clicker or till count."
+      },
+      {
+        "title": "3 · Cost",
+        "now": "Home-cooked claim. Cost % unknown.",
+        "desired": "Planning: food cost vs $4 written once.",
+        "demand": "None.",
+        "ops": "One weekly cost sheet."
+      },
+      {
+        "title": "4 · Return",
+        "now": "Community story. Return ask not coded.",
+        "desired": "Planning: one return reason (same seat, same dish).",
+        "demand": "None.",
+        "ops": "Observe regulars."
+      },
+      {
+        "title": "5 · Review",
+        "now": "No public review ask.",
+        "desired": "Planning: ask after a settled lunch.",
+        "demand": "Review link on a card.",
+        "ops": "Till checklist."
+      }
+    ],
+    "constraint": "The price rule is the product. Without cover and cost counts, $4 is a story not a system.",
+    "start": [
+      "Count covers each day for one week by morning vs afternoon.",
+      "Write food cost vs $4 once.",
+      "Keep the $4 rule as the only hero message.",
+      "One review ask after a settled lunch."
+    ],
+    "one": "Count covers and food cost against the $4 rule — then keep the rule.",
+    "decisions": [
+      "Whether $4 still covers labour and rent.",
+      "Google review baseline.",
+      "Whether books/instruments help or distract from covers."
+    ]
   }
 ]
