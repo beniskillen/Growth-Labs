@@ -18923,5 +18923,307 @@
       "Ideal offer for the 30-day hero.",
       "Whether capacity claim changes ICP fit."
     ]
+  },
+  {
+    "slug": "outfield-cafe",
+    "name": "Outfield Cafe",
+    "vertical": "Hospitality",
+    "place": "Ashfield, NSW",
+    "fit": "89",
+    "site": "https://www.outfield.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Caleb & Belinda Maynard. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Caleb-named Yeo Park picnic cafe is the wedge. Brunch, picnic catering and bakery still compete as equals.",
+    "lead": "Outfield Cafe is Caleb and Belinda Maynard's owner-operated neighbourhood cafe at 230 Victoria St, Ashfield NSW 2131, on the outfield of Yeo Park. info@outfield.com.au; +61 415 344 952. Opened ~2019 in a 1950s former baby health clinic. Seasonal brunch (opens/rolls/bowls), weekend focaccia, picnic catering via Outing Picnic & Catering Co, and a micro bakery with house jams/spreads. Google ~4.4 from ~339–342 reviews; SMH Good Food Essential Cafe Guide mention. Fees not published in detail. The constraint is one counted pathway strangers can choose — and a visit/catering enquiry-to-book log. Check-band on review volume.",
+    "kpis": [
+      [
+        "Caleb & Belinda Maynard",
+        "Owner-operators"
+      ],
+      [
+        "Yeo Park Ashfield",
+        "Inner West picnic cafe"
+      ],
+      [
+        "~4.4 / ~340 reviews",
+        "Google proof"
+      ],
+      [
+        "Brunch + catering + bakery",
+        "Equal doors"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        78
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        60
+      ]
+    ],
+    "score_method": "Website 88: owners, email, phone, address and offer menu public. Proof 78: Google ~4.4 from ~340 reviews plus Good Food mention. Offer clarity 42: brunch, catering and bakery equal. Tracking 30: no public enquiry-to-book rate. Overall is a straight mean. Single-site cafe treated as inside ICP with check-band on review volume.",
+    "search_lead": "Locals search cafe Ashfield and picnic cafe Inner West Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "cafe Ashfield",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "picnic cafe Inner West Sydney",
+        "Picnic door",
+        "Not measured"
+      ],
+      [
+        "brunch Yeo Park",
+        "Brunch door",
+        "Not measured"
+      ],
+      [
+        "catering picnic Ashfield",
+        "Catering door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West cafes",
+        "does": "Brunch race.",
+        "take": "Win on Yeo Park picnic wedge and reply SLA."
+      },
+      {
+        "name": "Chain brunch desks",
+        "does": "Volume race.",
+        "take": "Keep owner-local community as the measured promise."
+      },
+      {
+        "name": "Dedicated caterers",
+        "does": "Event race.",
+        "take": "Name picnic boxes as the counted hero."
+      },
+      {
+        "name": "World-class small cafe",
+        "does": "One pathway, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Menu prices not detailed. Enquiry-to-book unknown. Review volume is a check-band.",
+    "creative": "Honest angle is Caleb/Belinda + Yeo Park picnic. Do not lead with three equal revenue doors.",
+    "money": "No fees detailed on pages fetched. Planning question: catering enquiries last month that booked. Unknown.",
+    "money_assumptions": "Single Ashfield cafe treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on review volume.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Brunch, picnic catering and bakery equal.",
+        "desired": "Planning: weekend brunch or picnic catering boxes as only hero for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Email / phone / walk-in.",
+        "desired": "Planning: same-day reply; count catering enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Seasonal menu claim.",
+        "desired": "Planning: named picnic package after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Community locals implied.",
+        "desired": "Planning: past catering clients due without a booked date.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "~340 reviews. Ask not coded.",
+        "desired": "Planning: ask after picnic/catering complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Caleb/Belinda Yeo Park trust is real. Equal doors hide which pathway fills the week. Review volume is a check-band.",
+    "start": [
+      "Pick weekend brunch or picnic catering boxes as the only hero for 30 days.",
+      "Log next 10 catering enquiries: booked, stalled, or lost.",
+      "Same-day reply rule on info@.",
+      "One review ask after each completed picnic/catering job."
+    ],
+    "one": "Name one pathway, count enquiry-to-book, and ask for the review.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether ~340 reviews changes ICP check-band."
+    ]
+  },
+  {
+    "slug": "taguan-cafe",
+    "name": "Taguan Cafe",
+    "vertical": "Hospitality",
+    "place": "Darlington, NSW",
+    "fit": "90",
+    "site": "https://www.taguancafe.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Margo Flores & Vincent Baquiran. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Margo-named Darlington Filipino hideaway is the wedge. Comfort food, coffee/tea and community events still compete as equals.",
+    "lead": "Taguan Cafe is Jose Margo Flores and Vincent Mark Baquiran's Filipino comfort cafe at 274 Abercrombie St, Darlington NSW 2008. hi@taguancafe.com. Owners migrated from the Philippines; acquired/rebranded an existing cafe ~2024 after an earlier Taguan in Baguio and a Redfern chapter in coverage. SMH Good Food Essential Cafe; T2 Tea Cafe of the Year recognition noted. Google ~4.6 from ~357 reviews. Menu includes family-recipe adobo, pandesal, ube/matcha, toasties and coffee; community and events claimed. Fees not published. The constraint is one counted pathway strangers can choose — and a visit/enquiry-to-book log. Check-band on review volume.",
+    "kpis": [
+      [
+        "Margo Flores & Vincent Baquiran",
+        "Co-owners"
+      ],
+      [
+        "Darlington hideaway",
+        "Filipino comfort"
+      ],
+      [
+        "~4.6 / ~357 reviews",
+        "Google proof"
+      ],
+      [
+        "Good Food recognition",
+        "Press proof"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        85
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        61
+      ]
+    ],
+    "score_method": "Website 85: owners, email, address and hideaway story public. Proof 85: Google ~4.6 from ~357 reviews plus Good Food awards coverage. Offer clarity 45: food, drinks and events equal. Tracking 30: no public enquiry-to-book rate. Overall is a straight mean. Single-site cafe treated as inside ICP with check-band on review volume.",
+    "search_lead": "Locals search Filipino cafe Sydney and cafe Darlington. Volumes not measured.",
+    "keywords": [
+      [
+        "Filipino cafe Sydney",
+        "Cuisine door",
+        "Not measured"
+      ],
+      [
+        "cafe Darlington",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "adobo cafe Sydney",
+        "Signature door",
+        "Not measured"
+      ],
+      [
+        "brunch Redfern Darlington",
+        "Catchment",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer specialty cafes",
+        "does": "Brunch race.",
+        "take": "Win on Taguan hideaway story and reply SLA."
+      },
+      {
+        "name": "Filipino restaurants",
+        "does": "Dinner race.",
+        "take": "Keep cafe + community as the measured promise."
+      },
+      {
+        "name": "Event venues",
+        "does": "Hire race.",
+        "take": "Name events hire as counted secondary after brunch hero."
+      },
+      {
+        "name": "World-class small cafe",
+        "does": "One pathway, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Enquiry-to-book unknown. Review volume is a check-band.",
+    "creative": "Honest angle is Margo/Vincent Filipino hideaway. Do not lead with equal food/drinks/events tiles.",
+    "money": "No fees on pages fetched. Planning question: new visits/enquiries last month that returned or booked events. Unknown.",
+    "money_assumptions": "Single Darlington cafe treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on review volume.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Comfort food, coffee/tea and events equal.",
+        "desired": "Planning: weekend brunch booking or catering/events hire as only hero for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Email / walk-in.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Community hideaway claim.",
+        "desired": "Planning: named event package after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Diaspora + local community claimed.",
+        "desired": "Planning: past guests due without a booked return visit.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "~357 reviews. Ask not coded.",
+        "desired": "Planning: ask after brunch/event complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Margo/Vincent Darlington trust is real. Equal doors hide which pathway fills the week. Review volume is a check-band.",
+    "start": [
+      "Pick weekend brunch booking or catering/events hire as the only hero for 30 days.",
+      "Log next 10 enquiries: booked, stalled, or lost.",
+      "Same-day reply rule on hi@.",
+      "One review ask after each completed brunch/event."
+    ],
+    "one": "Name one pathway, count enquiry-to-book, and ask for the review.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether ~357 reviews changes ICP check-band."
+    ]
   }
 ]
