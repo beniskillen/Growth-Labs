@@ -47311,5 +47311,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether catering stays a named secondary door."
     ]
+  },
+  {
+    "slug": "painters-inner-west-bobby",
+    "name": "Painters Inner West",
+    "vertical": "Trades",
+    "place": "Inner West, NSW",
+    "fit": "90",
+    "site": "https://paintersinnerwest.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Bobby Nojad. Public site + ABN, 18 Dec 2026. Not sent.",
+    "headline": "Bobby-named Inner West owner painter is the wedge. Interior, exterior and heritage still compete as equals.",
+    "lead": "Painters Inner West is Bobby Nojad's owner-operated painting business covering Marrickville, Balmain, Newtown, Leichhardt, Ashfield and nearby suburbs. Phone-primary 0423 842 125; no public email on contact page fetched. NSW Lic 315254C; ABN 77 675 197 136. Site names Bobby as the person you speak to and claims 20+ years on tools with fixed-price quotes. Soft check-band for owner-operated team language. Fees not published. The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Bobby Nojad",
+        "Owner on tools / quote"
+      ],
+      [
+        "Lic 315254C",
+        "Painter"
+      ],
+      [
+        "Inner West focus",
+        "Geography"
+      ],
+      [
+        "20+ years claimed",
+        "Tenure"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        60
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 85: owner named, licence, ABN and phone public; email not on contact page. Proof 60: tenure claim; review volume not verified here. Offer clarity 42: interior/exterior/heritage equal. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Owner painter treated as inside ICP with soft team check-band.",
+    "search_lead": "Locals search painters Inner West and house painter Marrickville. Volumes not measured.",
+    "keywords": [
+      [
+        "painters Inner West",
+        "Home corridor",
+        "Not measured"
+      ],
+      [
+        "house painter Marrickville",
+        "Suburb door",
+        "Not measured"
+      ],
+      [
+        "heritage painter Balmain",
+        "Heritage door",
+        "Not measured"
+      ],
+      [
+        "interior painter Newtown",
+        "Interior door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West painters",
+        "does": "Same tools race.",
+        "take": "Win on Bobby reply SLA and one named pathway."
+      },
+      {
+        "name": "Franchise painters",
+        "does": "Volume race.",
+        "take": "Keep deal-with-Bobby promise as measured."
+      },
+      {
+        "name": "Brushworks / Nick",
+        "does": "Named-owner race.",
+        "take": "Differentiate on pathway, not personality alone."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "No public email. Fees not published. Quote-to-book unknown. Team size unclear.",
+    "creative": "Honest angle is Bobby as the Inner West owner you speak to on the quote call. Do not invent equal service tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Owner-operator painter with small team treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft check-band on team.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Interior, exterior and heritage equal.",
+        "desired": "Planning: heritage terraces or pre-sale refreshes as only hero for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone-primary.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Fixed-price on-site quote claimed.",
+        "desired": "Planning: named scope after first visit.",
+        "demand": "One checklist.",
+        "ops": "Quote sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients assumed; system not coded.",
+        "desired": "Planning: past clients due without a booked refresh cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Bobby-named owner trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick heritage terraces or pre-sale refreshes as the only hero for 30 days.",
+      "Log quote-to-book for two weeks.",
+      "Same-day reply rule on 0423.",
+      "One referral ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether a public email should be added for tracking."
+    ]
+  },
+  {
+    "slug": "balmain-chiro",
+    "name": "Balmain Chiro",
+    "vertical": "Chiropractic",
+    "place": "Balmain, NSW",
+    "fit": "90",
+    "site": "https://balmainchiro.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Caterina Massara. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Caterina-named Balmain principal chiro is the wedge. Sports, pregnancy and orthotics still compete as equals.",
+    "lead": "Balmain Chiro is Dr Caterina Massara's principal-owned practice at Suite 25a/2 Beattie Street, Balmain. admin@balmainchiro.com.au; (02) 9555 9099. Site names Caterina as PRINCIPAL CHIROPRACTOR / PRACTICE OWNER with Macquarie chiro degrees and past fitness industry background. Soft check-band: bio says she has owned and managed two Inner West health practices historically; current public footprint is the single Balmain site. Fees not published. The constraint is one counted pathway strangers can choose — and a new-patient-to-plan log.",
+    "kpis": [
+      [
+        "Dr Caterina Massara",
+        "Principal / owner"
+      ],
+      [
+        "Balmain Beattie St",
+        "Single site now"
+      ],
+      [
+        "Pregnancy / paediatric interest",
+        "Niche doors"
+      ],
+      [
+        "Athlete clients claimed",
+        "Proof angle"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        62
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 88: principal named, phone, email and address public. Proof 62: credentials and athlete claim; review volume not verified here. Offer clarity 40: sports/pregnancy/orthotics equal. Tracking 28: no public new-patient-to-plan rate. Overall is a straight mean. Principal chiro treated as inside ICP with soft past dual-practice check-band.",
+    "search_lead": "Locals search chiropractor Balmain and pregnancy chiropractor Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "chiropractor Balmain",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "pregnancy chiropractor Inner West",
+        "Pregnancy door",
+        "Not measured"
+      ],
+      [
+        "sports chiropractor Balmain",
+        "Sports door",
+        "Not measured"
+      ],
+      [
+        "orthotics Balmain",
+        "Orthotics door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Balmain / Rozelle chiros",
+        "does": "Same tools race.",
+        "take": "Win on Caterina reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-practitioner clinics",
+        "does": "Roster race.",
+        "take": "Keep principal-owner promise as measured."
+      },
+      {
+        "name": "Physio / osteo peers",
+        "does": "Category race.",
+        "take": "Name one counted door, not all modalities."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, plan log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. New-patient-to-plan unknown. Second-practice history unclear.",
+    "creative": "Honest angle is Caterina as the Balmain principal who owns the practice. Do not invent equal specialty tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: new patients last month who started a plan. Unknown.",
+    "money_assumptions": "Single-site principal chiro treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft check-band on past dual practices.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Sports, pregnancy and orthotics equal.",
+        "desired": "Planning: pregnancy / post-pregnancy care as only hero for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Techniques listed; plan not coded.",
+        "desired": "Planning: named care plan after first visit.",
+        "demand": "One checklist.",
+        "ops": "Visit sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Recall assumed; system not coded.",
+        "desired": "Planning: past patients due without a booked revisit cue.",
+        "demand": "One reminder.",
+        "ops": "Patient list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed plan block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Caterina-named principal trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick pregnancy / post-pregnancy care as the only hero for 30 days.",
+      "Log new-patient-to-plan for two weeks.",
+      "Same-day reply rule on admin@ / (02) 9555.",
+      "One referral ask after each completed plan block."
+    ],
+    "one": "Name one pathway, count new-patient-to-plan, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether past dual-practice history needs a harder check before proposal."
+    ]
   }
 ]
