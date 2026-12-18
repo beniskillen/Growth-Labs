@@ -22849,5 +22849,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether ~187 reviews changes ICP check-band."
     ]
+  },
+  {
+    "slug": "jd-bookworks",
+    "name": "JD Bookworks",
+    "vertical": "Accounting",
+    "place": "Randwick, NSW",
+    "fit": "90",
+    "site": "https://jdbookworks.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Jemima Delaney. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Jemima-named Randwick BAS agent is the wedge. Payroll, reconciliations and BAS lodgement still compete as equals.",
+    "lead": "JD Bookworks is Jemima Delaney's owner-led bookkeeping practice based in Randwick, NSW. jemima@jdbookworks.com.au. Established 2008; 19 years experience claimed with 16 years in construction companies and sole traders. Registered BAS agent; MYOB professional partner; Xero and NetSuite experience; Institute of Certified Bookkeepers member. Equal service tiles from payroll and invoicing through bank reconciliations, cash-flow reports and IAS/BAS lodgement. Fees not published. Phone not on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-engage log.",
+    "kpis": [
+      [
+        "Jemima Delaney",
+        "Owner / BAS agent"
+      ],
+      [
+        "Randwick base",
+        "Eastern Suburbs"
+      ],
+      [
+        "Est. 2008",
+        "Construction specialty"
+      ],
+      [
+        "MYOB + Xero",
+        "Software proof"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        86
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        38
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        56
+      ]
+    ],
+    "score_method": "Website 86: owner story, email and service menu public; phone missing. Proof 72: tenure, BAS agent and software credentials. Offer clarity 38: long equal service list. Tracking 28: no public enquiry-to-engage rate. Overall is a straight mean. Sole bookkeeper treated as inside ICP.",
+    "search_lead": "Prospects search bookkeeper Randwick and BAS agent construction Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "bookkeeper Randwick",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "BAS agent Eastern Suburbs Sydney",
+        "BAS door",
+        "Not measured"
+      ],
+      [
+        "construction bookkeeper Sydney",
+        "Construction door",
+        "Not measured"
+      ],
+      [
+        "MYOB bookkeeper Randwick",
+        "Software door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Eastern Suburbs BAS agents",
+        "does": "Same lodgement race.",
+        "take": "Win on Jemima-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "National bookkeeping brands",
+        "does": "Volume race.",
+        "take": "Keep construction/sole-trader specialty as measured promise."
+      },
+      {
+        "name": "Accountant-only desks",
+        "does": "Compliance race.",
+        "take": "Name monthly bookkeeping + BAS as counted hero."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, diagnostic, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Phone missing. Enquiry-to-engage unknown.",
+    "creative": "Honest angle is Jemima BAS agent + construction/sole-trader specialty. Do not lead with a long equal service list.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that engaged. Unknown.",
+    "money_assumptions": "Sole BAS-agent bookkeeper treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Payroll, invoicing, reconciliations, BAS equal.",
+        "desired": "Planning: construction bookkeeping or BAS lodgement as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Email only on site.",
+        "desired": "Planning: same-day reply; count enquiries that never engaged.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Custom needs claimed.",
+        "desired": "Planning: named scope after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing monthly work implied.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after BAS/EOFY complete.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Jemima-named Randwick trust is claimed. Equal service tiles hide which pathway fills the week.",
+    "start": [
+      "Pick construction bookkeeping or BAS lodgement as the only hero for 30 days.",
+      "Log next 10 enquiries: engaged, stalled, or lost.",
+      "Same-day reply rule on jemima@.",
+      "One referral ask after each completed engagement."
+    ],
+    "one": "Name one pathway, count enquiry-to-engage, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether construction niche stays the named focus."
+    ]
+  },
+  {
+    "slug": "guillaume-marchand-bookkeeping",
+    "name": "Guillaume Marchand Bookkeeping",
+    "vertical": "Accounting",
+    "place": "Newtown, NSW",
+    "fit": "90",
+    "site": "https://www.guillaumemarchand.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Guillaume Marchand. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Guillaume-named Newtown BAS agent is the wedge. Monthly bookkeeping, payroll and BAS still compete as equals.",
+    "lead": "Guillaume Marchand Bookkeeping is Guillaume Marchand's independent certified bookkeeping and registered BAS agent practice serving from Newtown NSW 2042 (PO Box 983). info@guillaumemarchand.com.au; 0415 213 365. Xero Advisor and Payroll certified; QuickBooks Online Advanced ProAdvisor; MYOB experience. Equal doors across day-to-day/month-end/EOFY bookkeeping, AR/AP, reconciliations, GST/BAS/IAS, payroll/STP/super and inventory. Former business owner 10+ years claimed. Fees not published. The constraint is one counted pathway strangers can choose — and an enquiry-to-engage log.",
+    "kpis": [
+      [
+        "Guillaume Marchand",
+        "BAS agent / bookkeeper"
+      ],
+      [
+        "Newtown base",
+        "Inner West"
+      ],
+      [
+        "Xero + QBO certified",
+        "Software proof"
+      ],
+      [
+        "Ex-business owner",
+        "Empathy claim"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        90
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        57
+      ]
+    ],
+    "score_method": "Website 90: name, email, phone, credentials and service menu public. Proof 70: certifications and ex-owner story. Offer clarity 40: many equal process tiles. Tracking 28: no public enquiry-to-engage rate. Overall is a straight mean. Sole practitioner treated as inside ICP.",
+    "search_lead": "Prospects search bookkeeper Newtown and BAS agent Inner West Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "bookkeeper Newtown",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "BAS agent Inner West Sydney",
+        "BAS door",
+        "Not measured"
+      ],
+      [
+        "Xero bookkeeper Newtown",
+        "Xero door",
+        "Not measured"
+      ],
+      [
+        "payroll bookkeeper Inner West",
+        "Payroll door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West BAS agents",
+        "does": "Same lodgement race.",
+        "take": "Win on Guillaume-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "National bookkeeping brands",
+        "does": "Volume race.",
+        "take": "Keep independent BAS agent as measured promise."
+      },
+      {
+        "name": "Software-only DIY tools",
+        "does": "Convenience race.",
+        "take": "Name monthly bookkeeping + BAS as counted hero."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, diagnostic, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Enquiry-to-engage unknown.",
+    "creative": "Honest angle is Guillaume independent BAS agent + Xero/QBO proof. Do not lead with a long equal process list.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that engaged. Unknown.",
+    "money_assumptions": "Sole BAS-agent bookkeeper treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Monthly, payroll, BAS, EOFY equal.",
+        "desired": "Planning: monthly bookkeeping or BAS lodgement as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never engaged.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Broad process menu claimed.",
+        "desired": "Planning: named scope after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing monthly work implied.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after BAS/EOFY complete.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Guillaume-named Newtown trust is claimed. Equal process tiles hide which pathway fills the week.",
+    "start": [
+      "Pick monthly bookkeeping or BAS lodgement as the only hero for 30 days.",
+      "Log next 10 enquiries: engaged, stalled, or lost.",
+      "Same-day reply rule on info@.",
+      "One referral ask after each completed engagement."
+    ],
+    "one": "Name one pathway, count enquiry-to-engage, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether Xero-first stays the named niche."
+    ]
   }
 ]
