@@ -44895,5 +44895,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether couple ownership changes fit."
     ]
+  },
+  {
+    "slug": "amy-melamet-chiro",
+    "name": "Dr Amy Melamet Chiropractor",
+    "vertical": "Chiro",
+    "place": "Randwick, NSW",
+    "fit": "91",
+    "site": "https://dramychiropractor.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Amy Melamet. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Amy-named Randwick sole chiro is the wedge. Women's health, pregnancy, kids and sports still compete as equals.",
+    "lead": "Dr Amy Melamet (B.Chir.Sc., M.Chir.) practises as a chiropractor at 4 Stanley Street, Randwick NSW 2031. amymelametchiro@gmail.com; 0413 794 889. Site names ~15 years' experience and casual academic teaching at Macquarie University for over 10 years. ACA member. Special interest claimed in women's health, pregnancy (Webster), postural correction, dry needling, kids and sports. HICAPS, Workers' Comp, DVA and EPC accepted. Fees not published. The constraint is one counted pathway strangers can choose — and an enquiry-to-first-visit log.",
+    "kpis": [
+      [
+        "Amy Melamet",
+        "Sole chiro"
+      ],
+      [
+        "Stanley St Randwick",
+        "Local base"
+      ],
+      [
+        "~15 years claimed",
+        "Tenure"
+      ],
+      [
+        "Webster / women's",
+        "Named interest"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        86
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        56
+      ]
+    ],
+    "score_method": "Website 86: name, address, phone, email and interests public; fees missing. Proof 68: tenure and Macquarie teaching claim; review volume not verified here. Offer clarity 42: women's/pregnancy/kids/sports equal. Tracking 28: booking form present; no public enquiry-to-first-visit rate. Overall is a straight mean. Sole chiro treated as inside ICP.",
+    "search_lead": "Locals search chiropractor Randwick and pregnancy chiropractor Eastern Suburbs. Volumes not measured.",
+    "keywords": [
+      [
+        "chiropractor Randwick",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "pregnancy chiropractor Coogee",
+        "Pregnancy door",
+        "Not measured"
+      ],
+      [
+        "kids chiropractor Bondi Junction",
+        "Kids door",
+        "Not measured"
+      ],
+      [
+        "sports chiropractor Maroubra",
+        "Sports door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Eastern Suburbs sole chiros",
+        "does": "Same clinic race.",
+        "take": "Win on Amy reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-chiro clinics",
+        "does": "Volume race.",
+        "take": "Keep sole-chiro as measured promise."
+      },
+      {
+        "name": "Pregnancy-only practices",
+        "does": "Niche race.",
+        "take": "Name Webster/pregnancy as counted hero if chosen."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, first-visit log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Enquiry-to-first-visit unknown.",
+    "creative": "Honest angle is Amy as the Randwick sole chiro with pregnancy/women's interest. Do not lead with equal kids/sports tiles.",
+    "money": "No fees on pages fetched. Planning question: new patients last month who returned within two weeks. Unknown.",
+    "money_assumptions": "Sole chiropractor treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Women's, pregnancy, kids and sports equal.",
+        "desired": "Planning: pregnancy/women's as only hero for 30 days.",
+        "demand": "Other interests one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / form.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first visit.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Holistic care claimed.",
+        "desired": "Planning: named care path after first visit.",
+        "demand": "One checklist.",
+        "ops": "Visit sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Recall assumed; system not coded.",
+        "desired": "Planning: patients due without a booked recall.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed care block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Amy-named sole-chiro trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick pregnancy/women's as the only hero for 30 days.",
+      "Log enquiry-to-first-visit for two weeks.",
+      "Same-day reply rule on amymelametchiro@ / 0413.",
+      "One referral ask after each completed care block."
+    ],
+    "one": "Name one pathway, count enquiry-to-first-visit, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether any unlisted associates change fit."
+    ]
+  },
+  {
+    "slug": "home-chiropractic-studio",
+    "name": "Home. Chiropractic Studio",
+    "vertical": "Chiro",
+    "place": "Paddington, NSW",
+    "fit": "90",
+    "site": "https://www.home-chiro.net/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Erin Hawken. Public site, 18 Dec 2026. Not sent. Check-band: locum Dr Andrew Paul listed.",
+    "headline": "Erin-named Paddington founder chiro is the wedge. All-ages, pregnancy and performance still compete as equals.",
+    "lead": "Home. Chiropractic Studio is Dr Erin Hawken's founder/principal practice at Shop 1, 160-162 Hargrave Street, Paddington NSW 2021. hello@home-chiro.net; 0404 121 361. BSc (Chiro) BChiro (Hons); AHPRA; Webster / paediatric certification; CAA, ASRF, ICPA. President of Paddington Chamber of Commerce claimed. Boutique hours Tue/Thu/Fri mornings and afternoons. Locum Dr Andrew Paul listed for cranial/SOT — check-band. Fees not published. The constraint is one counted pathway strangers can choose — and an enquiry-to-first-visit log.",
+    "kpis": [
+      [
+        "Erin Hawken",
+        "Founder principal"
+      ],
+      [
+        "Hargrave St Paddington",
+        "Boutique site"
+      ],
+      [
+        "20+ years claimed",
+        "Tenure"
+      ],
+      [
+        "Locum listed",
+        "Capacity"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        44
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        58
+      ]
+    ],
+    "score_method": "Website 88: founder named, address, phone, email and hours public. Proof 72: credentials, Chamber role and international career story. Offer clarity 44: all-ages/pregnancy/performance equal. Tracking 28: no public enquiry-to-first-visit rate. Overall is a straight mean. Principal chiro treated as inside ICP with check-band on locum.",
+    "search_lead": "Locals search chiropractor Paddington and pregnancy chiropractor Woollahra. Volumes not measured.",
+    "keywords": [
+      [
+        "chiropractor Paddington",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "pregnancy chiropractor Woollahra",
+        "Pregnancy door",
+        "Not measured"
+      ],
+      [
+        "chiropractor Edgecliff",
+        "Edgecliff door",
+        "Not measured"
+      ],
+      [
+        "family chiropractor Eastern Suburbs",
+        "Family door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Eastern Suburbs boutique chiros",
+        "does": "Same clinic race.",
+        "take": "Win on Erin reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-chiro clinics",
+        "does": "Volume race.",
+        "take": "Keep founder principal as measured promise."
+      },
+      {
+        "name": "Pregnancy-only practices",
+        "does": "Niche race.",
+        "take": "Name Webster/pregnancy as counted hero if chosen."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, first-visit log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Enquiry-to-first-visit unknown. Locum capacity unresolved — check-band.",
+    "creative": "Honest angle is Erin as the Paddington founder principal. Do not invent equal all-ages tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: new patients last month who returned within two weeks. Unknown.",
+    "money_assumptions": "Founder principal with occasional locum treated as inside A$200k–A$1.5M with check-band unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "All-ages, pregnancy and performance equal.",
+        "desired": "Planning: pregnancy/paediatric or adult performance as only hero for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email; limited boutique hours.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first visit.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "World-class care claimed.",
+        "desired": "Planning: named care path after first visit.",
+        "demand": "One checklist.",
+        "ops": "Visit sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Recall assumed; system not coded.",
+        "desired": "Planning: patients due without a booked recall.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed care block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Erin-named founder trust is claimed. Equal engines and locum capacity hide which pathway fills the week.",
+    "start": [
+      "Pick pregnancy/paediatric or adult performance as the only hero for 30 days.",
+      "Log enquiry-to-first-visit for two weeks.",
+      "Same-day reply rule on hello@ / 0404.",
+      "One referral ask after each completed care block."
+    ],
+    "one": "Name one pathway, count enquiry-to-first-visit, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether locum usage changes fit."
+    ]
   }
 ]
