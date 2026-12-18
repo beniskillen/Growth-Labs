@@ -8425,5 +8425,300 @@
       "Whether solar volume is material or brochure.",
       "Published call-out fee if added later."
     ]
+  },
+  {
+    "slug": "lve-physio",
+    "name": "LVE Physio",
+    "vertical": "Physio",
+    "place": "Port Melbourne, VIC",
+    "fit": "92",
+    "site": "https://www.lvephysio.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Julia Raptis. Public site, 18 Dec 2026. Owner email is Gmail — deliverability risk later. Not sent.",
+    "headline": "Women's and pelvic health under Julia's name is the wedge. Clinic and home visits still compete as equals.",
+    "lead": "LVE Physio is Julia Raptis' boutique women's and pelvic health practice at 405 Bay St, Port Melbourne, with portable equipment for clinic and home visits. Named for her mum Lynette Victoria Esposito. LVEphysio@gmail.com and 0414 377 412. Postgrad pelvic floor (Melbourne 2019), La Trobe physio 2011, APA member. The constraint is one counted pathway strangers can book — and a recall list after discharge — without diluting the women's-health wedge into a general menu.",
+    "kpis": [
+      [
+        "Julia Raptis",
+        "Founder / pelvic health physio"
+      ],
+      [
+        "Port Melbourne",
+        "405 Bay St"
+      ],
+      [
+        "Clinic + home",
+        "Portable equipment"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        82
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        70
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        59
+      ]
+    ],
+    "score_method": "Website 82: founder story, qualifications, phone, email and clinic address are public. Proof 55: personal story strong; Google rating/count not on fetch. Offer clarity 70: women's/pelvic health clearly named (stronger than peers). Tracking 28: no public finish or rebook rate. Overall is a straight mean. Boutique Port Melbourne physio sits inside the ICP band.",
+    "search_lead": "Locals search pelvic floor physio Port Melbourne and women's health physio Bay Street. Volumes not measured.",
+    "keywords": [
+      [
+        "pelvic floor physiotherapist Port Melbourne",
+        "Specialty wedge",
+        "Not measured"
+      ],
+      [
+        "women's health physio Bay Street Melbourne",
+        "Clinic home",
+        "Not measured"
+      ],
+      [
+        "home visit pelvic physio Melbourne",
+        "Mobile door",
+        "Not measured"
+      ],
+      [
+        "postnatal physio Port Melbourne",
+        "Motherhood story",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Multi-clinician women's health clinics",
+        "does": "Team model.",
+        "take": "Keep Julia-continuity as the measured promise."
+      },
+      {
+        "name": "General physio peers",
+        "does": "Condition menus.",
+        "take": "Do not dilute pelvic/women's wedge."
+      },
+      {
+        "name": "Hospital outpatient pelvic clinics",
+        "does": "Referral path.",
+        "take": "Win on access + finish rate."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, finish rate, recall.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google rating/count not on fetch. Gmail owner email is a later deliverability risk.",
+    "creative": "Honest angle is Julia + LVE story + Port Melbourne women's health. Do not broaden into general physio.",
+    "money": "No fees on pages fetched. Planning question: new assessments last month that finished a plan. Unknown.",
+    "money_assumptions": "Boutique sole women's-health physio treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Women's/pelvic + clinic/home.",
+        "desired": "Planning: postnatal OR pelvic pain as only hero for 30 days.",
+        "demand": "Other pathways one click down.",
+        "ops": "Tag pathway."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone, email, form.",
+        "desired": "Planning: same-day reply; count missed books.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Finish",
+        "now": "Evidence-based care claim.",
+        "desired": "Planning: assessments that completed a plan this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Recall",
+        "now": "Life-stage care. Due list not public.",
+        "desired": "Planning: discharged clients due for review.",
+        "demand": "One SMS/email.",
+        "ops": "Someone owns the list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Story-led brand. Ask not coded.",
+        "desired": "Planning: ask after settled block.",
+        "demand": "Review link.",
+        "ops": "Discharge checklist."
+      }
+    ],
+    "constraint": "Women's-health wedge is clear. Clinic vs home and pathway mix still uncounted.",
+    "start": [
+      "Pick postnatal or pelvic pain as the only hero for 30 days.",
+      "List last 20 new assessments: finished plan, stalled, or lost.",
+      "Export discharged clients due for a review.",
+      "One review ask after each settled block."
+    ],
+    "one": "Name one pathway, count finish rate, and recall discharged clients.",
+    "decisions": [
+      "Whether to contact via Gmail or find a clinic domain later.",
+      "Google review baseline.",
+      "Published initial consult fee."
+    ]
+  },
+  {
+    "slug": "splus-electrical",
+    "name": "S+ Electrical Services",
+    "vertical": "Trades",
+    "place": "Ringwood East, VIC",
+    "fit": "90",
+    "site": "https://www.spluselec.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Jeremy Stock. Public site, 18 Dec 2026. Homepage mentions a small team — confirm owner-on-tools mix. Not sent.",
+    "headline": "Jeremy answers and turns up is the wedge. Residential, commercial, telecom and emergency still compete as equals.",
+    "lead": "S+ Electrical Services is Jeremy Stock's Ringwood East electrical business (REC 34641, TITAB T58171). The site claims 73+ five-star reviews and 9+ years experience across Melbourne's eastern suburbs. Jeremy@spluselec.com.au and 0401 749 095. Residential, telecommunications, commercial and 24/7 emergency share the offer set; homepage also mentions a small team. The constraint is two counted offers that fill the diary — and a quote win/loss log.",
+    "kpis": [
+      [
+        "Jeremy Stock",
+        "Owner / licensed electrician"
+      ],
+      [
+        "REC 34641",
+        "Victorian licence"
+      ],
+      [
+        "73+ five-star",
+        "Reviews claimed"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        82
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        60
+      ]
+    ],
+    "score_method": "Website 82: owner, licences, phone, email and suburbs are public. Proof 80: 73+ five-star reviews claimed with named quotes. Offer clarity 48: four equal service doors. Tracking 28: no public quote win rate. Overall is a straight mean. Owner-led eastern suburbs sparky sits inside the ICP band.",
+    "search_lead": "Homeowners search electrician Ringwood and switchboard upgrade Croydon. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Ringwood East Melbourne",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Croydon Mitcham",
+        "Safety job",
+        "Not measured"
+      ],
+      [
+        "EV charger electrician eastern suburbs Melbourne",
+        "Named job type on site",
+        "Not measured"
+      ],
+      [
+        "emergency electrician Box Hill Doncaster",
+        "Catchment",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Thunderman / Nicholas peers",
+        "does": "Owner-led Melbourne sparkies.",
+        "take": "Win on reply SLA and quote close rate."
+      },
+      {
+        "name": "Franchise call-centre sparkies",
+        "does": "Dispatch model.",
+        "take": "Keep Jeremy-named as the measured promise."
+      },
+      {
+        "name": "Lighting specialists",
+        "does": "Niche installs.",
+        "take": "Time lighting as secondary hero."
+      },
+      {
+        "name": "World-class small trade shop",
+        "does": "Two offers, quote log, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Exact team size vs Jeremy-on-tools mix unclear. Quote-to-book rate unknown.",
+    "creative": "Honest angle is Jeremy + eastern suburbs + 73 reviews. Do not lead with a four-tile catalogue.",
+    "money": "No fees on pages fetched. Planning question: quotes last fortnight that became booked jobs. Unknown.",
+    "money_assumptions": "Owner-led Ringwood East electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Four equal doors.",
+        "desired": "Planning: switchboard + EV/lighting only for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag job type."
+      },
+      {
+        "title": "2 · Quote",
+        "now": "Phone and email.",
+        "desired": "Planning: same-day quote reply; win/loss log.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Deliver",
+        "now": "Quality claim.",
+        "desired": "Planning: jobs completed vs rescheduled this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Next job",
+        "now": "Repeat customers in reviews. System not coded.",
+        "desired": "Planning: one next-job ask on invoice.",
+        "demand": "Safety switch offer.",
+        "ops": "Invoice checklist."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "73+ reviews. Ask not coded.",
+        "desired": "Planning: ask after settled invoice.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Jeremy-named trust is real. Equal tiles hide which two offers pay the week.",
+    "start": [
+      "Pick two hero offers for 30 days (e.g. switchboard + EV).",
+      "Log next 10 quotes: won, lost, or stalled.",
+      "Same-day reply rule on quote requests.",
+      "One review ask after each settled invoice."
+    ],
+    "one": "Name two offers, count quote win rate, and ask for the review.",
+    "decisions": [
+      "Confirm team size vs Jeremy-on-tools.",
+      "Published call-out fee if added later."
+    ]
   }
 ]
