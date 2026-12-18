@@ -36741,5 +36741,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether elite-sport roles change private-clinic fit."
     ]
+  },
+  {
+    "slug": "dr-kim-wagstaffe",
+    "name": "Dr Kim Wagstaffe Dental",
+    "vertical": "Dental",
+    "place": "Balmain, NSW",
+    "fit": "90",
+    "site": "https://drkimwagstaffe.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Kim Wagstaffe. Public site, 18 Dec 2026. Not sent. Check-band: site plural 'dentists'; reviews name Kim + Charlene.",
+    "headline": "Kim-named Balmain principal dentist is the wedge. General, implants and cosmetic still compete as equals.",
+    "lead": "Dr Kim Wagstaffe's Balmain practice is at 445 Darling Street, Balmain NSW 2041. drkimw2@outlook.com; (02) 9810 1021. Reviews name Kim and Charlene as the long-term team patients return to. Site lists general, implants, cosmetic and whitening. Plural 'dentists' wording — check-band. The constraint is one counted pathway strangers can choose — and an enquiry-to-first-visit log.",
+    "kpis": [
+      [
+        "Kim Wagstaffe",
+        "Principal dentist"
+      ],
+      [
+        "Kim + Charlene · check-band",
+        "Capacity"
+      ],
+      [
+        "Balmain",
+        "Local base"
+      ],
+      [
+        "General + cosmetic",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        75
+      ],
+      [
+        "Proof",
+        65
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 75: phone, email, address and services public. Proof 65: long patient tenure in reviews; thin review volume counted on pages fetched. Offer clarity 55: four service tiles still equal. Tracking 25: no public enquiry-to-first-visit. Overall is a straight mean. Check-band on plural dentists wording.",
+    "search_lead": "Locals search dentist Balmain and cosmetic dentist Darling Street. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Balmain",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "family dentist Darling Street",
+        "Family door",
+        "Not measured"
+      ],
+      [
+        "dental implants Balmain",
+        "Implant door",
+        "Not measured"
+      ],
+      [
+        "teeth whitening Balmain",
+        "Whitening door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Balmain dentists",
+        "does": "Same chair race.",
+        "take": "Win on Kim reply SLA and one named hero."
+      },
+      {
+        "name": "Multi-dentist clinics",
+        "does": "Roster race.",
+        "take": "Keep named principal + Charlene continuity as measured promise."
+      },
+      {
+        "name": "Cosmetic dental ads",
+        "does": "Lead race.",
+        "take": "Name checkups or implants as counted hero if chosen."
+      },
+      {
+        "name": "World-class small dental",
+        "does": "One pathway, visit log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Associate dentist presence unresolved. Enquiry-to-first-visit unknown. Fee schedule not public.",
+    "creative": "Honest angle is Kim as the Balmain dentist patients stay with for years. Do not invent equal service tiles.",
+    "money": "No confirmed fee schedule on pages fetched. Planning question: enquiries last month that booked a first visit. Unknown.",
+    "money_assumptions": "Principal practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on plural dentists.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "General, implants, cosmetic and whitening equal.",
+        "desired": "Planning: family checkups or implants as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never booked a first visit.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Dental plan claimed.",
+        "desired": "Planning: named package after first exam.",
+        "demand": "One checklist.",
+        "ops": "Treatment plan sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Long-term patients claimed; system not coded.",
+        "desired": "Planning: patients due without a booked checkup.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed treatment plan.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Kim-named continuity trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick family checkups or implants as the only hero for 30 days.",
+      "Log enquiry-to-first-visit for two weeks.",
+      "Same-day reply rule on drkimw2@ / 9810.",
+      "One referral ask after each completed treatment plan."
+    ],
+    "one": "Name one pathway, count enquiry-to-first-visit, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether associate dentist presence changes fit."
+    ]
+  },
+  {
+    "slug": "tipo-00-balmain",
+    "name": "Tipo 00 Balmain",
+    "vertical": "Hospitality",
+    "place": "Balmain, NSW",
+    "fit": "89",
+    "site": "https://tipo00balmain.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Gianluigi Di Sarno. Public site + press, 18 Dec 2026. Not sent. Co-owned with Romano Pugliese — one named principal. Check-band: staff/training claimed.",
+    "headline": "Gigi-named Balmain pizzaiolo is the wedge. Dine-in, takeaway and specialty pies still compete as equals.",
+    "lead": "Tipo 00 Balmain is Gianluigi (Gigi) Di Sarno's pizzeria with co-owner Romano Pugliese at 413 Darling St, Balmain NSW 2041. info@tipo00balmain.com.au; (02) 9810 6759. Opened ~April 2022; Gigi is owner and head pizza chef (Neapolitan background). Evening hours; takeaway-led with alfresco. Couple/co-owned — one named principal OK. Check-band on team/staff training claims. The constraint is one counted pathway strangers can choose — and a first-visit-to-return log.",
+    "kpis": [
+      [
+        "Gianluigi Di Sarno",
+        "Owner / pizzaiolo"
+      ],
+      [
+        "Co-owned · check-band staff",
+        "Capacity"
+      ],
+      [
+        "Balmain Darling St",
+        "Local base"
+      ],
+      [
+        "Neapolitan pizza",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        75
+      ],
+      [
+        "Proof",
+        60
+      ],
+      [
+        "Offer clarity",
+        60
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 75: phone, email, address and origin story public. Proof 60: press coverage; thin review count on pages fetched. Offer clarity 60: pizza clearer than most; dine-in vs takeaway still compete. Tracking 25: no public first-visit-to-return. Overall is a straight mean. Check-band on staffing.",
+    "search_lead": "Locals search pizza Balmain and Neapolitan pizza Darling Street. Volumes not measured.",
+    "keywords": [
+      [
+        "pizza Balmain",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "Neapolitan pizza Darling Street",
+        "Style door",
+        "Not measured"
+      ],
+      [
+        "takeaway pizza Balmain",
+        "Takeaway door",
+        "Not measured"
+      ],
+      [
+        "dog friendly pizza Balmain",
+        "Alfresco door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Darling Street pizzerias",
+        "does": "Same evening race.",
+        "take": "Win on Gigi reply SLA and one named hero."
+      },
+      {
+        "name": "Chain pizza brands",
+        "does": "Convenience race.",
+        "take": "Keep named Neapolitan pizzaiolo as measured promise."
+      },
+      {
+        "name": "Delivery marketplace ads",
+        "does": "Platform race.",
+        "take": "Name weekday takeaway or specialty pie as counted hero if chosen."
+      },
+      {
+        "name": "World-class small hospitality",
+        "does": "One pathway, visit log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Staff size unresolved. First-visit-to-return unknown. Average ticket not public.",
+    "creative": "Honest angle is Gigi as the Balmain pizzaiolo from Vesuvius with Romano as partner. Do not invent equal channel tiles.",
+    "money": "No confirmed average ticket. Planning question: first visits last month that returned. Unknown.",
+    "money_assumptions": "Single-venue pizzeria treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on staffing.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Dine-in, takeaway and specialty pies equal.",
+        "desired": "Planning: weekday takeaway or signature pie as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag order type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Walk-in / phone / evening hours.",
+        "desired": "Planning: same-day reply on catering or group; count first visits that never returned.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Menu focused.",
+        "desired": "Planning: named catering package after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Enquiry sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Local regulars claimed; system not coded.",
+        "desired": "Planning: past customers due without a return visit.",
+        "demand": "One reminder.",
+        "ops": "Simple list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed catering or regular visit block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Gigi-named Neapolitan pizza trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick weekday takeaway or signature pie as the only hero for 30 days.",
+      "Log first-visit-to-return for two weeks.",
+      "Same-day reply rule on info@ / 9810.",
+      "One referral ask after each completed catering job."
+    ],
+    "one": "Name one pathway, count first-visit-to-return, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether takeaway leads over dine-in."
+    ]
   }
 ]
