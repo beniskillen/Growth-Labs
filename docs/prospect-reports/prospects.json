@@ -47915,5 +47915,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether host-clinic model needs a harder check before proposal."
     ]
+  },
+  {
+    "slug": "newtown-chiropractic-clinic",
+    "name": "Newtown Chiropractic Clinic",
+    "vertical": "Chiropractic",
+    "place": "Newtown, NSW",
+    "fit": "90",
+    "site": "https://www.newtownchiropracticclinic.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Sean Gilena. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Sean-named Newtown owner chiro is the wedge. Soft-tissue, rehab and founder locum weeks still compete as equals.",
+    "lead": "Newtown Chiropractic Clinic at 1/281 King Street, Newtown is owned by Dr Sean Gilena after a 2017 handover from founder Dr Trevor Osling (clinic since 1990). info@newtownchiropracticclinic.com.au; (02) 9550 6634. Soft check-band: massage therapist Guy on the roster and Trevor returns for locum weeks. Extended consultations and sports background claimed. Fees not published. The constraint is one counted pathway strangers can choose — and a new-patient-to-plan log.",
+    "kpis": [
+      [
+        "Dr Sean Gilena",
+        "Owner since 2017"
+      ],
+      [
+        "King St Newtown",
+        "Single site"
+      ],
+      [
+        "Clinic since 1990",
+        "Tenure brand"
+      ],
+      [
+        "Soft-tissue adjunct Guy",
+        "Roster check"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        60
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 88: owner named, phone, email and address public. Proof 60: 30-year clinic story; review volume not verified here. Offer clarity 42: soft-tissue/rehab/chiro equal. Tracking 28: no public new-patient-to-plan rate. Overall is a straight mean. Owner chiro treated as inside ICP with soft adjunct/locum check-band.",
+    "search_lead": "Locals search chiropractor Newtown and chiropractor King Street. Volumes not measured.",
+    "keywords": [
+      [
+        "chiropractor Newtown",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "chiropractor King Street Newtown",
+        "Street door",
+        "Not measured"
+      ],
+      [
+        "sports chiropractor Inner West",
+        "Sports door",
+        "Not measured"
+      ],
+      [
+        "back pain chiropractor Newtown",
+        "Pain door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Newtown chiros",
+        "does": "Same tools race.",
+        "take": "Win on Sean reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-practitioner clinics",
+        "does": "Roster race.",
+        "take": "Keep owner continuity as measured promise."
+      },
+      {
+        "name": "Physio / osteo peers",
+        "does": "Category race.",
+        "take": "Name one counted door."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, plan log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. New-patient-to-plan unknown. Locum/adjunct mix unclear.",
+    "creative": "Honest angle is Sean as the Newtown owner continuing a 1990 clinic. Do not invent equal modality tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: new patients last month who started a plan. Unknown.",
+    "money_assumptions": "Single-site owner chiro with light adjunct roster treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Soft-tissue, rehab and chiro equal.",
+        "desired": "Planning: back/neck pain as only hero for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / online book / 24-hour reception claim.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Extended consultations claimed; plan not coded.",
+        "desired": "Planning: named care plan after first visit.",
+        "demand": "One checklist.",
+        "ops": "Visit sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Recall assumed; system not coded.",
+        "desired": "Planning: past patients due without a booked revisit cue.",
+        "demand": "One reminder.",
+        "ops": "Patient list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed plan block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Sean-named owner trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick back/neck pain as the only hero for 30 days.",
+      "Log new-patient-to-plan for two weeks.",
+      "Same-day reply rule on info@ / (02) 9550.",
+      "One referral ask after each completed plan block."
+    ],
+    "one": "Name one pathway, count new-patient-to-plan, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether massage adjunct stays a named secondary door."
+    ]
+  },
+  {
+    "slug": "inner-west-remedial-sports-massage",
+    "name": "Inner West Remedial & Sports Massage",
+    "vertical": "Massage",
+    "place": "Leichhardt, NSW",
+    "fit": "91",
+    "site": "https://innerwestremedialsportsmassage.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Maurizio Bottaro. Public site + fees, 18 Dec 2026. Not sent.",
+    "headline": "Maurizio-named Leichhardt sole massage therapist is the wedge. Own clinic and Physio Lab host days still compete.",
+    "lead": "Inner West Remedial & Sports Massage is Maurizio Bottaro's sole remedial practice in Leichhardt. Phone-primary 0412 275 345; no public email on homepage fetched. Fees published: 60 minutes $120, 90 minutes $170; HICAPS / private health claimed. Soft check-band: also lists days at The Physio Lab on Norton Street. Tenure since late 1993 claimed. The constraint is one counted pathway strangers can choose — and a rebook rate log.",
+    "kpis": [
+      [
+        "Maurizio Bottaro",
+        "Sole therapist"
+      ],
+      [
+        "Leichhardt base",
+        "Inner West"
+      ],
+      [
+        "$120 / 60 min",
+        "Fee clarity"
+      ],
+      [
+        "Since 1993",
+        "Tenure"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        84
+      ],
+      [
+        "Proof",
+        58
+      ],
+      [
+        "Offer clarity",
+        70
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        60
+      ]
+    ],
+    "score_method": "Website 84: owner named, fees and phone public; email not on homepage. Proof 58: long tenure claim; review volume not verified. Offer clarity 70: fee menu clear; remedial vs sports equal. Tracking 28: no public rebook rate. Overall is a straight mean. Sole massage therapist treated as inside ICP with soft host-day check-band.",
+    "search_lead": "Locals search remedial massage Leichhardt and sports massage Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "remedial massage Leichhardt",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "sports massage Inner West",
+        "Sports door",
+        "Not measured"
+      ],
+      [
+        "massage therapist Leichhardt",
+        "Category door",
+        "Not measured"
+      ],
+      [
+        "deep tissue massage Newtown",
+        "Technique door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Leichhardt massage therapists",
+        "does": "Same tools race.",
+        "take": "Win on Maurizio reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-therapist clinics",
+        "does": "Roster race.",
+        "take": "Keep sole hands-only promise as measured."
+      },
+      {
+        "name": "Physio Lab host peers",
+        "does": "Room race.",
+        "take": "Name own-clinic pathway clearly."
+      },
+      {
+        "name": "World-class solo therapist",
+        "does": "One pathway, rebook log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "No public email. Rebook rate unknown. Host-day vs own-clinic mix unclear.",
+    "creative": "Honest angle is Maurizio as the old-school hands-only Leichhardt therapist. Do not invent equal technique tiles as the hero.",
+    "money": "60 min $120; 90 min $170 on site. Planning question: clients last month who rebooked. Unknown.",
+    "money_assumptions": "Sole remedial therapist treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft check-band on Physio Lab host days.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Remedial and sports equal.",
+        "desired": "Planning: remedial for desk/back pain as only hero for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / text primary.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Fee menu clear; plan not coded.",
+        "desired": "Planning: named follow-up after first visit.",
+        "demand": "One checklist.",
+        "ops": "Visit note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients assumed; system not coded.",
+        "desired": "Planning: past clients due without a booked rebook cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Maurizio-named sole trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick remedial for desk/back pain as the only hero for 30 days.",
+      "Log enquiry-to-book and rebook for two weeks.",
+      "Same-day reply rule on 0412.",
+      "One referral ask after each completed block."
+    ],
+    "one": "Name one pathway, count rebook rate, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether Physio Lab host days stay a named secondary door."
+    ]
   }
 ]
