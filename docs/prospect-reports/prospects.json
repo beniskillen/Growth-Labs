@@ -13185,5 +13185,307 @@
       "Rent roll size confirmation.",
       "Grow Google review baseline."
     ]
+  },
+  {
+    "slug": "dentalini",
+    "name": "Dentalini",
+    "vertical": "Dental",
+    "place": "Milsons Point, NSW",
+    "fit": "92",
+    "site": "https://www.dentalini.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Preeti Bharadwaj. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Preeti-named Lower North Shore owner care is the wedge. Implants and general dentistry still compete as equals.",
+    "lead": "Dentalini is Dr Preeti R. Bharadwaj's owner-principal practice at Suite 3, 118 Alfred St South, Milsons Point — owner since 2013. BDS (2004) plus Grad Dip Clin Dent (Oral Implants) University of Sydney; Hindi, Kannada and Tamil plus English. info@dentalini.com.au / (02) 8920 3000. Directory snapshot 4.9 from 122 Google reviews. The constraint is one counted pathway strangers can book — and a recall list after treatment.",
+    "kpis": [
+      [
+        "Dr Preeti Bharadwaj",
+        "Owner & principal since 2013"
+      ],
+      [
+        "Oral implants Grad Dip",
+        "Uni of Sydney"
+      ],
+      [
+        "4.9 / 122",
+        "Google reviews (directory)"
+      ],
+      [
+        "Milsons Point",
+        "Single Lower North Shore site"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        86
+      ],
+      [
+        "Proof",
+        90
+      ],
+      [
+        "Offer clarity",
+        52
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        65
+      ]
+    ],
+    "score_method": "Website 86: principal named with credentials, address, phone and email public. Proof 90: 4.9 from 122 Google reviews. Offer clarity 52: implants specialty exists but general care still shares the hero. Tracking 30: no public book/recall rate. Overall is a straight mean. Single-owner Milsons Point practice treated as inside the ICP band.",
+    "search_lead": "Locals search dentist Milsons Point and dental implants Lower North Shore. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Milsons Point",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "dental implants Lower North Shore",
+        "Specialty wedge",
+        "Not measured"
+      ],
+      [
+        "family dentist Kirribilli North Sydney",
+        "Family door",
+        "Not measured"
+      ],
+      [
+        "dentist near Luna Park Milsons Point",
+        "Local door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Chatswood Family / Hygge / peer boutiques",
+        "does": "Owner-principal brands.",
+        "take": "Win on reply SLA and recall after treatment."
+      },
+      {
+        "name": "Corporate dental chains",
+        "does": "Junior hand-off.",
+        "take": "Keep Preeti-direct as the measured promise."
+      },
+      {
+        "name": "Implant-only specialists",
+        "does": "Niche only.",
+        "take": "Time implants as secondary without losing family care."
+      },
+      {
+        "name": "World-class small dental shop",
+        "does": "One pathway, recall list, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Enquiry-to-book and recall rates unknown.",
+    "creative": "Honest angle is Preeti + owner since 2013 + 4.9/122. Do not lead with a generic service catalogue.",
+    "money": "No fees on pages fetched. Planning question: new patients last month who completed a plan. Unknown.",
+    "money_assumptions": "Single-owner Milsons Point practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "General and implants share hero space.",
+        "desired": "Planning: implants or family checkup as only hero for 30 days.",
+        "demand": "Other pathways one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Treat",
+        "now": "Owner-principal claim.",
+        "desired": "Planning: plans completed vs DNAs this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Recall",
+        "now": "Established patients implied. System not coded.",
+        "desired": "Planning: patients due for checkup without a booked slot.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "122 reviews. Ask not coded.",
+        "desired": "Planning: ask after settled plan.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Preeti-named tenure is real. Equal positioning hides which pathway fills the week.",
+    "start": [
+      "Pick implants or family checkup as the only hero for 30 days.",
+      "Log next 10 enquiries: booked, stalled, or lost.",
+      "Same-day reply rule on info@.",
+      "One review ask after each settled plan."
+    ],
+    "one": "Name one pathway, count enquiry-to-book, and ask for the review.",
+    "decisions": [
+      "Published starting fee if added later.",
+      "Associate dentist mix."
+    ]
+  },
+  {
+    "slug": "wired-world-electrical",
+    "name": "Wired World Electrical",
+    "vertical": "Trades",
+    "place": "Eastern Suburbs, NSW",
+    "fit": "91",
+    "site": "https://www.wwelectrical.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Andrew. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Andrew-named Eastern Suburbs owner-on-tools is the wedge. Repairs, lighting and renovations still compete as equals.",
+    "lead": "Wired World Electrical is Andrew's owner-operated Eastern Suburbs electrical business (NSW Lic. 502615C). Founder and Director with 20 years on the tools; CCEW on regulated jobs; site claims 5.0 from 38 Google reviews. hello@wwelectrical.com.au / 0408 797 889. Surname not published on pages fetched. Based in the Eastern Suburbs with metro coverage. The constraint is two counted hero offers that fill the diary — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Andrew",
+        "Founder & Director (surname not on site)"
+      ],
+      [
+        "5.0 / 38",
+        "Google reviews claimed"
+      ],
+      [
+        "Lic. 502615C",
+        "NSW contractor"
+      ],
+      [
+        "20 years on tools",
+        "Owner-operated"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        85
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        35
+      ],
+      [
+        "Overall",
+        64
+      ]
+    ],
+    "score_method": "Website 88: owner first name, licence, phone and email public. Proof 85: 5.0 from 38 Google reviews claimed. Offer clarity 48: repairs/lighting/renovations/emergency equal. Tracking 35: free quote claim without a public win rate. Overall is a straight mean. Owner-on-tools Eastern Suburbs sparky treated as inside the ICP band.",
+    "search_lead": "Homeowners search electrician Eastern Suburbs Sydney and electrician Bondi Coogee. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Eastern Suburbs Sydney",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "electrician Bondi Coogee Randwick",
+        "Local door",
+        "Not measured"
+      ],
+      [
+        "lighting electrician Eastern Suburbs",
+        "Named job",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Eastern Suburbs",
+        "Safety job",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "La Porta / Will Power peers",
+        "does": "Owner-on-tools brands.",
+        "take": "Win on reply SLA and quote close rate."
+      },
+      {
+        "name": "Franchise call-centre sparkies",
+        "does": "Dispatch model.",
+        "take": "Keep Andrew-answers as the measured promise."
+      },
+      {
+        "name": "Lighting specialists",
+        "does": "Niche installs.",
+        "take": "Time lighting as secondary hero."
+      },
+      {
+        "name": "World-class small trade shop",
+        "does": "Two offers, quote log, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Surname not published. Quote-to-book rate unknown.",
+    "creative": "Honest angle is Andrew + owner-operated + 38 five-star reviews. Do not lead with a four-tile catalogue.",
+    "money": "No fees on pages fetched. Planning question: quotes last fortnight that became booked jobs. Unknown.",
+    "money_assumptions": "Owner-on-tools Eastern Suburbs electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Repairs, lighting, renovations and emergencies equal.",
+        "desired": "Planning: repairs + lighting/switchboard only for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag job type."
+      },
+      {
+        "title": "2 · Quote",
+        "now": "Free quotes.",
+        "desired": "Planning: same-day quote reply; win/loss log.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Deliver",
+        "now": "Andrew on the tools claim.",
+        "desired": "Planning: jobs completed vs rescheduled this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Next job",
+        "now": "Repeat implied. System not coded.",
+        "desired": "Planning: one next-job ask on invoice.",
+        "demand": "Power point / smoke alarm offer.",
+        "ops": "Invoice checklist."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "38 reviews. Ask not coded.",
+        "desired": "Planning: ask after settled invoice.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Andrew-named trust is real. Equal tiles hide which two offers pay the week.",
+    "start": [
+      "Pick repairs + lighting/switchboard as the only heroes for 30 days.",
+      "Log next 10 quotes: won, lost, or stalled.",
+      "Same-day reply rule on 0408.",
+      "One review ask after each settled invoice."
+    ],
+    "one": "Name two offers, count quote win rate, and ask for the review.",
+    "decisions": [
+      "Published call-out fee if added later.",
+      "Surname confirmation."
+    ]
   }
 ]
