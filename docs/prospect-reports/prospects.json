@@ -35231,5 +35231,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether Workplace Solutions stays off the physio hero page."
     ]
+  },
+  {
+    "slug": "summer-hill-tax",
+    "name": "Summer Hill Tax & Accounting",
+    "vertical": "Accounting",
+    "place": "Summer Hill, NSW",
+    "fit": "90",
+    "site": "https://summerhilltax.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Krystle Jones. Public site + LinkedIn, 18 Dec 2026. Not sent. Check-band: one testimonial says 'Krystle and the team'.",
+    "headline": "Krystle-named Summer Hill registered tax agent is the wedge. Small business, property and individual returns still compete as equals.",
+    "lead": "Summer Hill Tax & Accounting is Krystle Jones' practice at 212 Old Canterbury Road, Summer Hill NSW 2130. info@summerhilltax.com.au; (02) 8068 8508. Managing director and registered tax agent; LinkedIn lists 1 employee. Services: small business, property investment, individual returns, BAS, ATO representation and bookkeeping. One testimonial says 'Krystle and the team' — check-band. The constraint is one counted pathway strangers can choose — and a discovery-to-engagement log.",
+    "kpis": [
+      [
+        "Krystle Jones",
+        "MD / tax agent"
+      ],
+      [
+        "1 employee · check-band",
+        "Capacity"
+      ],
+      [
+        "Summer Hill",
+        "Local base"
+      ],
+      [
+        "Small biz + property",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        78
+      ],
+      [
+        "Proof",
+        60
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 78: phone, email, address and service list public. Proof 60: named client quotes; thin review count on pages fetched. Offer clarity 55: six service tiles still equal. Tracking 25: no public discovery-to-engagement. Overall is a straight mean. Check-band on team wording.",
+    "search_lead": "Locals search accountant Summer Hill and tax agent Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Summer Hill",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "tax agent Inner West Sydney",
+        "Tax door",
+        "Not measured"
+      ],
+      [
+        "small business accountant Ashfield",
+        "SME door",
+        "Not measured"
+      ],
+      [
+        "property investor tax return Sydney",
+        "Property door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West tax agents",
+        "does": "Same compliance race.",
+        "take": "Win on Krystle reply SLA and one named hero."
+      },
+      {
+        "name": "Mid-tier CBD firms",
+        "does": "Brand race.",
+        "take": "Keep local registered agent as measured promise."
+      },
+      {
+        "name": "Online tax return ads",
+        "does": "Price race.",
+        "take": "Name small business or property as counted hero if chosen."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, discovery log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Team size unresolved. Discovery-to-engagement unknown. Fee schedule not on pages fetched.",
+    "creative": "Honest angle is Krystle as the Summer Hill tax agent who explains the story behind the numbers. Do not invent equal engine tiles.",
+    "money": "No confirmed fee schedule on pages fetched. Planning question: discoveries last month that engaged. Unknown.",
+    "money_assumptions": "Sole MD practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on team.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Small business, property and individual equal.",
+        "desired": "Planning: small business or property investment as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count discoveries that never engaged.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Service list claimed.",
+        "desired": "Planning: named package after first meeting.",
+        "demand": "One checklist.",
+        "ops": "Engagement letter."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing support claimed; system not coded.",
+        "desired": "Planning: clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed tax or BAS cycle.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Krystle-named local tax-agent trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick small business or property investment as the only hero for 30 days.",
+      "Log discovery-to-engagement for two weeks.",
+      "Same-day reply rule on info@ / 8068.",
+      "One referral ask after each completed tax or BAS cycle."
+    ],
+    "one": "Name one pathway, count discovery-to-engagement, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether team size changes sole-MD fit."
+    ]
+  },
+  {
+    "slug": "penny-lane-bookkeeping",
+    "name": "Penny Lane Bookkeeping",
+    "vertical": "Accounting",
+    "place": "Ashfield, NSW",
+    "fit": "90",
+    "site": "https://pennylanebookkeeping.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Allison Vella. Public site + LinkedIn, 18 Dec 2026. Not sent. Check-band: site 'team' language vs LinkedIn Myself Only.",
+    "headline": "Allison-named Ashfield BAS agent is the wedge. Basics, payroll and reporting still compete as equals.",
+    "lead": "Penny Lane Bookkeeping is Allison Vella's Ashfield-based practice. info@pennylanebookkeeping.com.au; 0449 050 460. Owner and BAS registered agent; LinkedIn lists Myself Only / 1 employee. Site uses 'team of professionals' and a Steve Jobs team quote — check-band. Offers basics, payroll, reporting, analysis and support nationally from Sydney. The constraint is one counted pathway strangers can choose — and a discovery-to-engagement log.",
+    "kpis": [
+      [
+        "Allison Vella",
+        "Owner / BAS agent"
+      ],
+      [
+        "1 employee · check-band",
+        "Capacity"
+      ],
+      [
+        "Ashfield / Sydney",
+        "Local base"
+      ],
+      [
+        "Bookkeeping + payroll",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        75
+      ],
+      [
+        "Proof",
+        50
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        51
+      ]
+    ],
+    "score_method": "Website 75: phone, email and service depth public; thin location proof. Proof 50: owner bio; thin public reviews on pages fetched. Offer clarity 55: five service blocks still equal. Tracking 25: no public discovery-to-engagement. Overall is a straight mean. Check-band on team language.",
+    "search_lead": "Locals search bookkeeper Ashfield and BAS agent Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "bookkeeper Ashfield",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "BAS agent Inner West Sydney",
+        "BAS door",
+        "Not measured"
+      ],
+      [
+        "payroll bookkeeping Sydney",
+        "Payroll door",
+        "Not measured"
+      ],
+      [
+        "Xero bookkeeper Ashfield",
+        "Software door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Ashfield bookkeepers",
+        "does": "Same compliance race.",
+        "take": "Win on Allison reply SLA and one named hero."
+      },
+      {
+        "name": "Franchise bookkeeping brands",
+        "does": "Brand race.",
+        "take": "Keep owner BAS agent as measured promise."
+      },
+      {
+        "name": "Online bookkeeping ads",
+        "does": "Price race.",
+        "take": "Name monthly books or payroll as counted hero if chosen."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, discovery log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Team language vs sole LinkedIn unresolved. Discovery-to-engagement unknown. Fee schedule not on pages fetched.",
+    "creative": "Honest angle is Allison as the BAS agent who translates numbers into plain English. Do not invent equal engine tiles.",
+    "money": "Hourly or fixed monthly claimed; no public rates. Planning question: discoveries last month that engaged. Unknown.",
+    "money_assumptions": "Sole owner practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on team wording.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Basics, payroll and reporting equal.",
+        "desired": "Planning: monthly books or payroll as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count discoveries that never engaged.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Hourly or fixed monthly claimed.",
+        "desired": "Planning: named package after first consult.",
+        "demand": "One checklist.",
+        "ops": "Engagement letter."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing support claimed; system not coded.",
+        "desired": "Planning: clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed onboarding or EOFY cycle.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Allison-named BAS-agent trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick monthly books or payroll as the only hero for 30 days.",
+      "Log discovery-to-engagement for two weeks.",
+      "Same-day reply rule on info@ / 0449.",
+      "One referral ask after each completed onboarding or EOFY cycle."
+    ],
+    "one": "Name one pathway, count discovery-to-engagement, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether team language changes sole-owner fit."
+    ]
   }
 ]
