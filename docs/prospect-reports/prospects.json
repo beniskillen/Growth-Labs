@@ -11675,5 +11675,307 @@
       "Published starting package if added later.",
       "Google review count baseline."
     ]
+  },
+  {
+    "slug": "pilatesfocus",
+    "name": "PilatesFocus Physiotherapy",
+    "vertical": "Physio",
+    "place": "Sutherland, NSW",
+    "fit": "91",
+    "site": "https://pilatesfocus.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Carolyn Cole. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Carolyn-named complex low-back and clinical Pilates is the wedge. Hip, shoulder and posture still compete as equals.",
+    "lead": "PilatesFocus Physiotherapy is Carolyn Cole's (nee Livanes) Sutherland studio at 59/61-65 Glencoe Street, established 2002. Principal physiotherapist and Polestar mentor with a particular interest in complex low back pain, SIJ dysfunction, scoliosis, spondylolisthesis/pars defect, labral hip tears and clinical Pilates. Team includes Lauren Hudson, Sunni Thitthong and Karen Gock — still owner-led single location. reception@pilatesfocus.com.au / 02 8539 7111. Directory snapshot 5.0 from 7 reviews. The constraint is one counted pathway strangers can book — and a recall list after discharge.",
+    "kpis": [
+      [
+        "Carolyn Cole",
+        "Principal & owner since 2002"
+      ],
+      [
+        "Complex low back + Pilates",
+        "Named specialty wedge"
+      ],
+      [
+        "5.0 / 7",
+        "Directory snapshot (Exa)"
+      ],
+      [
+        "Single Sutherland studio",
+        "Owner-led team"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        90
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        58
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        63
+      ]
+    ],
+    "score_method": "Website 90: Carolyn named with credentials, address, phone and email public; team pages clear. Proof 72: 5.0 from 7 directory reviews; named LinkedIn recommendations. Offer clarity 58: complex back emphasis exists but hip/shoulder/posture still share doors. Tracking 30: no public finish/rebook rate. Overall is a straight mean. Owner-led Sutherland physio + Pilates studio treated as inside the ICP band.",
+    "search_lead": "Locals search physio Sutherland Sydney and clinical Pilates Sutherland. Volumes not measured.",
+    "keywords": [
+      [
+        "physiotherapist Sutherland Sydney",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "clinical Pilates Sutherland",
+        "Specialty wedge",
+        "Not measured"
+      ],
+      [
+        "low back pain physio Sutherland Shire",
+        "Complex back door",
+        "Not measured"
+      ],
+      [
+        "scoliosis physio Sutherland",
+        "Named niche",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "DiY / Performance / peer boutiques",
+        "does": "Owner-named 1:1.",
+        "take": "Win on reply SLA and recall after discharge."
+      },
+      {
+        "name": "Multi-physio clinics",
+        "does": "Junior hand-off.",
+        "take": "Keep Carolyn-led complex back as the measured promise."
+      },
+      {
+        "name": "Pilates-only studios",
+        "does": "Exercise without physio.",
+        "take": "Time clinical Pilates as secondary without losing complex back."
+      },
+      {
+        "name": "World-class small physio shop",
+        "does": "One pathway, recall list, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Enquiry-to-book and finish/rebook rates unknown.",
+    "creative": "Honest angle is Carolyn + complex low back + clinical Pilates since 2002. Do not lead with a four-tile catalogue.",
+    "money": "No fees on pages fetched. Planning question: new patients last month who completed a block. Unknown.",
+    "money_assumptions": "Owner-led Sutherland physio + Pilates studio treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Complex back, hip, shoulder and posture equal.",
+        "desired": "Planning: complex low back as only hero for 30 days.",
+        "demand": "Other pathways one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / online booking.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Treat",
+        "now": "Hands-on + Pilates claim.",
+        "desired": "Planning: blocks completed vs DNAs this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Recall",
+        "now": "Long-term movement claim. System not coded.",
+        "desired": "Planning: patients discharged without a recall slot.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "7 reviews. Ask not coded.",
+        "desired": "Planning: ask after settled block.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Carolyn-led complex-back trust is real. Equal tiles hide which pathway fills the week.",
+    "start": [
+      "Pick complex low back as the only hero for 30 days.",
+      "Log next 10 enquiries: booked, stalled, or lost.",
+      "Same-day reply rule on reception@.",
+      "One review ask after each settled block."
+    ],
+    "one": "Name one pathway, count enquiry-to-book, and ask for the review.",
+    "decisions": [
+      "Published starting fee if added later.",
+      "Workers Comp / private mix."
+    ]
+  },
+  {
+    "slug": "moving-on-physio",
+    "name": "Moving On Physiotherapy",
+    "vertical": "Physio",
+    "place": "Terrey Hills, NSW",
+    "fit": "89",
+    "site": "https://www.movingonphysio.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Megan Campbell. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Megan-founded Terrey Hills care is the wedge. Pelvic health, sports and pre/post-op still compete as equals.",
+    "lead": "Moving On Physiotherapy is Megan Campbell's owner-founded private practice at Shop 5/2 Booralie Road, Terrey Hills (started May 2017 from a shared GP space). Services span musculoskeletal physio, women's pelvic health, sports injuries, pre/post-op rehab, fracture management, arthritis and falls prevention. info@movingonphysio.com.au / (02) 8528 2965 / 0493 678 641. Google rating/count not verified on fetch. The constraint is one counted pathway strangers can book — and a recall list after discharge.",
+    "kpis": [
+      [
+        "Megan Campbell",
+        "Founder & principal"
+      ],
+      [
+        "Opened 2017",
+        "From shared GP space"
+      ],
+      [
+        "Terrey Hills",
+        "Northern Beaches single site"
+      ],
+      [
+        "Pelvic health + MSK",
+        "Equal service doors"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        84
+      ],
+      [
+        "Proof",
+        48
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        51
+      ]
+    ],
+    "score_method": "Website 84: Megan named as founder, address, phones and email public; about story clear. Proof 48: owner bio strong; Google rating/count not verified — do not invent. Offer clarity 42: many equal service tiles. Tracking 28: no public finish/rebook rate. Overall is a straight mean. Boutique Terrey Hills clinic treated as inside the ICP band (check-band).",
+    "search_lead": "Locals search physio Terrey Hills and women's pelvic physio Northern Beaches. Volumes not measured.",
+    "keywords": [
+      [
+        "physiotherapist Terrey Hills",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "women's pelvic physio Northern Beaches",
+        "Specialty wedge",
+        "Not measured"
+      ],
+      [
+        "sports physio Terrey Hills",
+        "Sports door",
+        "Not measured"
+      ],
+      [
+        "post-op rehab physio Northern Beaches",
+        "Ortho door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "PilatesFocus / DiY / peer boutiques",
+        "does": "Owner-named clinics.",
+        "take": "Win on reply SLA and recall after discharge."
+      },
+      {
+        "name": "Multi-physio Northern Beaches clinics",
+        "does": "Junior hand-off.",
+        "take": "Keep Megan-founded as the measured promise."
+      },
+      {
+        "name": "Pelvic-only specialists",
+        "does": "Niche only.",
+        "take": "Time pelvic as secondary without losing MSK."
+      },
+      {
+        "name": "World-class small physio shop",
+        "does": "One pathway, recall list, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Google rating/count not verified. Fees not published. Enquiry-to-book rate unknown.",
+    "creative": "Honest angle is Megan + Terrey Hills owner-founded + pelvic health option. Do not lead with an eight-tile catalogue.",
+    "money": "No fees on pages fetched. Planning question: new patients last month who completed a block. Unknown.",
+    "money_assumptions": "Boutique Terrey Hills owner-founded clinic treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "MSK, pelvic, sports and pre/post-op equal.",
+        "desired": "Planning: pelvic health or MSK back/neck as only hero for 30 days.",
+        "demand": "Other pathways one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Treat",
+        "now": "Clinical excellence claim.",
+        "desired": "Planning: blocks completed vs DNAs this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Recall",
+        "now": "Active lifestyle claim. System not coded.",
+        "desired": "Planning: patients discharged without a recall slot.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after settled block.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Megan-founded trust is real. Equal tiles hide which pathway fills the week.",
+    "start": [
+      "Pick pelvic health or MSK back/neck as the only hero for 30 days.",
+      "Log next 10 enquiries: booked, stalled, or lost.",
+      "Same-day reply rule on info@.",
+      "One review ask after each settled block."
+    ],
+    "one": "Name one pathway, count enquiry-to-book, and ask for the review.",
+    "decisions": [
+      "Google review baseline once verified.",
+      "Published starting fee if added later."
+    ]
   }
 ]
