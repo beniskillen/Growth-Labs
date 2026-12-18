@@ -1626,5 +1626,301 @@
       "Which job type already fills the diary.",
       "Real source mix: TikTok versus Google versus referral."
     ]
+  },
+  {
+    "slug": "stanley-green",
+    "name": "Stanley Green",
+    "vertical": "Hospitality",
+    "place": "Darlinghurst, NSW",
+    "fit": "88",
+    "site": "https://stanleygreen.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Bobby Kamal. Public site, café/bar/plant-shop pages and review snippets cited on their reviews page, 18 Dec 2026. Not sent.",
+    "headline": "Three businesses in one sandstone cottage. One path still missing.",
+    "lead": "Stanley Green is a plant shop, café and wine bar on the corner of Stanley and Crown in Darlinghurst, open daily 7am to 10.30pm since 2024. Owner Bobby Kamal is named in City of Sydney and Neon Marketplace coverage. The site publishes Golden Hour drinks prices and a plant-care offer. Guests can buy a plant, drink coffee, or stay for cocktails. The constraint is which of those three engines actually pays the rent, and whether weekday return visits are a system or a vibe.",
+    "kpis": [
+      [
+        "Since 2024",
+        "Darlinghurst corner venue"
+      ],
+      [
+        "7am–10.30pm",
+        "Daily hours on the site"
+      ],
+      [
+        "4.8 · 240+",
+        "Google rating cited on their reviews page"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        70
+      ],
+      [
+        "Reviews",
+        80
+      ],
+      [
+        "Offer clarity",
+        44
+      ],
+      [
+        "Tracking",
+        22
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 70: hours, address, phone, email and three offers are public; fees for food beyond Golden Hour were not fully captured. Reviews 80: 4.8 from more than 240 is their published claim on the reviews page, not a live Maps screenshot. Offer clarity 44: plant shop, café and bar share equal weight. Tracking 22: no public weekday cover or repeat-visit rate. Overall is a straight mean. Single-site hospitality can sit in the ICP band; confirm turnover before a long pursuit.",
+    "search_lead": "People search coffee, plants or a bar on Stanley Street. Volumes not measured.",
+    "keywords": [
+      [
+        "cafe Darlinghurst Stanley Street",
+        "Corner location is the asset",
+        "Not measured"
+      ],
+      [
+        "plant shop Darlinghurst",
+        "Named third engine",
+        "Not measured"
+      ],
+      [
+        "cocktail bar Crown Street",
+        "Golden Hour is the evening offer",
+        "Not measured"
+      ],
+      [
+        "coffee and plants Sydney",
+        "The combined job people already describe in reviews",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Specialty coffee bars nearby",
+        "does": "One job: coffee and a short food list.",
+        "take": "Do not out-menu them. Own the plant-plus-coffee reason to return."
+      },
+      {
+        "name": "Plant nurseries and online plant shops",
+        "does": "Range and delivery.",
+        "take": "Stanley Green wins on the room. Capture the email at the pot."
+      },
+      {
+        "name": "Darlinghurst wine bars",
+        "does": "Evening cover without retail.",
+        "take": "Golden Hour is the product. Measure covers, not vibes."
+      },
+      {
+        "name": "World-class small venue",
+        "does": "One primary engine, a weekday repeat offer, a captured guest list.",
+        "take": "Pick the primary. Write the Monday count."
+      }
+    ],
+    "capture_gap": "Full all-day menu prices not captured beyond Golden Hour. No Maps screenshot. Co-owner or headcount unknown. Review figure taken from their reviews page claim.",
+    "creative": "Reviews already say coffee plus a plant, terrace, Persian song, dogs welcome. The angle is the corner room, not another brunch list. Use Golden Hour prices as the honest evening proof.",
+    "money": "Published drink prices: house wine $8, espresso martini $15 in Golden Hour, Sunday spritz $10. Planning question: of weekday Golden Hour covers, how many return within 14 days, and what share of plant sales leave an email. We do not know either.",
+    "money_assumptions": "ICP band is an estimate for a single Darlinghurst site. Plant retail margin and bar margin are unknown. Do not invent weekly turnover.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Corner foot traffic, Instagram and a three-offer homepage.",
+        "desired": "Planning: one primary engine on the hero (coffee+plants or Golden Hour).",
+        "demand": "Homepage leads with that job.",
+        "ops": "Tag visits: coffee, plant, bar."
+      },
+      {
+        "title": "2 · First visit to spend",
+        "now": "Open daily. Conversion not public.",
+        "desired": "Planning: average spend by daypart, written down.",
+        "demand": "None until the count exists.",
+        "ops": "POS tags the three engines."
+      },
+      {
+        "title": "3 · Capture",
+        "now": "Phone and email on the site. List ownership unknown.",
+        "desired": "Planning: email or SMS for plant care and Golden Hour.",
+        "demand": "One capture at the till for plant buyers.",
+        "ops": "Someone owns the list. Not only Instagram."
+      },
+      {
+        "title": "4 · Return",
+        "now": "Golden Hour and Sunday Spritz are named. Repeat rate unknown.",
+        "desired": "Planning: a weekday return offer for people who bought a plant or a martini.",
+        "demand": "One message. One reason.",
+        "ops": "Run it for two weeks. Count replies and covers."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "240-plus reviews claimed. No ask on the homepage.",
+        "desired": "Planning: ask after a second Golden Hour visit or a plant pickup.",
+        "demand": "Review link.",
+        "ops": "On the closing checklist."
+      }
+    ],
+    "constraint": "Three offers without a primary engine is a task list. Pick coffee+plants or Golden Hour, capture the guest, count weekday returns.",
+    "start": [
+      "Name the primary engine for 30 days. Put the other two one click down.",
+      "Tag every sale as coffee, plant or bar for two weeks.",
+      "Capture emails on plant sales. Send one care note, not a newsletter blast.",
+      "Count Golden Hour covers Mon–Thu before any paid ads."
+    ],
+    "one": "Pick one primary engine and count weekday returns for two weeks.",
+    "decisions": [
+      "Which engine pays the rent today.",
+      "Whether Bobby still runs the floor, or a manager owns the list.",
+      "Real weekly turnover band. Required before pursuit if it may exceed A$1.5M."
+    ]
+  },
+  {
+    "slug": "hygge-dental",
+    "name": "Hygge Dental",
+    "vertical": "Dental",
+    "place": "Spring Hill, QLD",
+    "fit": "89",
+    "site": "https://hyggedental.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Tara Møller. Public site and Google review snippets on the homepage, 18 Dec 2026. Pricing PDF not fetched (pricing URL 404). Not sent.",
+    "headline": "The calm is real. The first screen still sells every smile product.",
+    "lead": "Hygge Dental is a Spring Hill clinic co-founded by principal dentist Dr Tara Møller. The site publishes a 5.0 from 24 Google reviews, a $295 new-patient exam and clean, six-day hours, and a Danish hygge promise. The same journey offers general care, Invisalign, veneers, bonding, whitening, implants and smile makeovers. The constraint is who is due back for the family check-up, not another cosmetic tile.",
+    "kpis": [
+      [
+        "5.0 · 24",
+        "Google reviews on the homepage"
+      ],
+      [
+        "$295",
+        "New-patient 90-minute exam & clean"
+      ],
+      [
+        "Co-founded",
+        "Dr Tara Møller, principal"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        84
+      ],
+      [
+        "Reviews",
+        72
+      ],
+      [
+        "Offer clarity",
+        46
+      ],
+      [
+        "Tracking",
+        26
+      ],
+      [
+        "Overall",
+        57
+      ]
+    ],
+    "score_method": "Website 84: fees entry point, hours, address, principal bio and booking are public. Offer clarity 46: hygge story is clear, then cosmetic catalogue competes. Reviews 72: 24 at 5.0 is early but consistent; not a live Maps screenshot. Tracking 26: no public recall rate. Overall is a straight mean. Single Spring Hill studio makes the ICP band plausible.",
+    "search_lead": "People search dentist Spring Hill or a smile consult. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Spring Hill Brisbane",
+        "Homepage suburb job",
+        "Not measured"
+      ],
+      [
+        "Invisalign Brisbane CBD",
+        "Named cosmetic pathway",
+        "Not measured"
+      ],
+      [
+        "family dentist Fortitude Valley",
+        "Areas-we-serve list",
+        "Not measured"
+      ],
+      [
+        "gentle dentist Brisbane",
+        "Review language is calm and thorough",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "CBD multi-chair clinics",
+        "does": "Volume and a fee menu.",
+        "take": "Hygge already owns calm. Do not add more treatments to the first screen."
+      },
+      {
+        "name": "Cosmetic-only studios",
+        "does": "Smile consult as the only door.",
+        "take": "Keep smile consults, but recall pays the diary."
+      },
+      {
+        "name": "Preferred-provider networks",
+        "does": "Fund-driven check-ups.",
+        "take": "The $295 visit brings them in. The due list brings them back."
+      },
+      {
+        "name": "World-class single practice",
+        "does": "Named recall interval and a list of smile consults that never booked treatment.",
+        "take": "Those two lists are the Monday work."
+      }
+    ],
+    "capture_gap": "Pricing deep-link 404'd; $295 is from the homepage. Email care@hyggedental.com.au from directory listings, confirm on next pass. Co-founder other than Tara not named on the homepage fetch. AHPRA number not captured.",
+    "creative": "Reviews already say calming space, tea, comfort menu, Tara by name. Use that. Lead with the $295 thorough visit, not veneers.",
+    "money": "Published entry fee: $295 for a 90-minute exam and clean. Complimentary smile consults are separate and do not include a full exam. Planning question: patients 7 to 14 months since a clean, and smile consults that never started treatment. Unknown.",
+    "money_assumptions": "Revenue band estimated from one studio and public fees. Cosmetic case mix unknown. Do not invent production per chair.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Hygge story plus a full cosmetic menu.",
+        "desired": "Planning: check-up and smile consult as two doors only.",
+        "demand": "Other cosmetics one click deeper.",
+        "ops": "Front desk tags the door."
+      },
+      {
+        "title": "2 · Call to chair",
+        "now": "Book online or call. Conversion not public.",
+        "desired": "Planning: log enquiries that do not book.",
+        "demand": "Same-day text with the booking link.",
+        "ops": "One owner of the unbooked list."
+      },
+      {
+        "title": "3 · Plan accepted",
+        "now": "Digital scans and options on screen. Acceptance unknown.",
+        "desired": "Planning: next visit date in the written plan.",
+        "demand": "None. This is the chair.",
+        "ops": "Shared quote template."
+      },
+      {
+        "title": "4 · Recall",
+        "now": "$295 entry is published. Due list is not.",
+        "desired": "Planning: 7 to 14 month clean list, one recall.",
+        "demand": "One message with the fee line.",
+        "ops": "Weekly. Count replies."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "24 reviews. No ask on the first screen.",
+        "desired": "Planning: ask after a completed plan, not after anxiety visit one.",
+        "demand": "Review link.",
+        "ops": "On the recall checklist."
+      }
+    ],
+    "constraint": "The experience is already differentiated. The missing system is recall and the smile consults that never converted.",
+    "start": [
+      "Pull patients 7 to 14 months since a clean. One recall with the $295 or routine line.",
+      "List smile consults from the last 60 days that did not start treatment. One follow-up each.",
+      "Keep veneers and implants off the first screen.",
+      "Count booked recalls before new ads."
+    ],
+    "one": "Recall the people already due, and follow up smile consults that never started.",
+    "decisions": [
+      "Who owns recall when Tara is in the chair.",
+      "Identity and role of the co-founder.",
+      "Real new-patient source mix."
+    ]
   }
 ]
