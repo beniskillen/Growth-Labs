@@ -41271,5 +41271,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether thin web presence blocks outreach."
     ]
+  },
+  {
+    "slug": "renacomp",
+    "name": "Renacomp Management",
+    "vertical": "Accounting",
+    "place": "Haberfield, NSW",
+    "fit": "89",
+    "site": "http://renacomp.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for John Gullotta. Public site/directories, 18 Dec 2026. Not sent. Thin web — contact page primary.",
+    "headline": "John-named Haberfield principal is the wedge. Accounting and tax still compete without one counted hero.",
+    "lead": "Renacomp Management is John Gullotta's FIPA FFA practice listed at Level 1, 15 Parramatta Road, Haberfield NSW 2045 (PO Box 49 Croydon Park). john.gullotta@renacomp.com.au / john@renacomp.com.au; 0414 229 994. Site is a thin contact page. The constraint is one counted pathway strangers can choose — and an enquiry-to-retainer log.",
+    "kpis": [
+      [
+        "John Gullotta",
+        "Principal"
+      ],
+      [
+        "FIPA FFA",
+        "Credentials"
+      ],
+      [
+        "Haberfield Parramatta Rd",
+        "Local base"
+      ],
+      [
+        "Thin web",
+        "Capture"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        30
+      ],
+      [
+        "Proof",
+        40
+      ],
+      [
+        "Offer clarity",
+        35
+      ],
+      [
+        "Tracking",
+        20
+      ],
+      [
+        "Overall",
+        31
+      ]
+    ],
+    "score_method": "Website 30: phone and emails public; thin site. Proof 40: IPA FIPA FFA listing. Offer clarity 35: services not detailed. Tracking 20: no public enquiry-to-retainer. Overall is a straight mean.",
+    "search_lead": "Locals search accountant Haberfield and tax agent Parramatta Road. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Haberfield",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "tax agent Haberfield",
+        "Tax door",
+        "Not measured"
+      ],
+      [
+        "accountant Croydon Park",
+        "Local door",
+        "Not measured"
+      ],
+      [
+        "SME accountant Inner West",
+        "SME door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Haberfield accountants",
+        "does": "Same compliance race.",
+        "take": "Win on John reply SLA and one named hero."
+      },
+      {
+        "name": "Larger Ashfield firms",
+        "does": "Team race.",
+        "take": "Keep sole principal continuity as measured promise."
+      },
+      {
+        "name": "DIY tax apps",
+        "does": "Self-serve race.",
+        "take": "Name individual returns as counted hero if chosen."
+      },
+      {
+        "name": "World-class small accounting",
+        "does": "One pathway, retainer log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Thin web. Enquiry-to-retainer unknown. Fee schedule not public.",
+    "creative": "Honest angle is John as the Haberfield accountant reachable on 0414. Do not invent a website story.",
+    "money": "No confirmed fee schedule. Planning question: enquiries last month that became retainers. Unknown.",
+    "money_assumptions": "Haberfield sole listing treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Accounting and tax equal; thin public story.",
+        "desired": "Planning: individual returns or SME as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Mobile / email.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first meeting.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Services assumed.",
+        "desired": "Planning: named package after first consult.",
+        "demand": "One checklist.",
+        "ops": "Engagement sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients assumed; system not coded.",
+        "desired": "Planning: clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Review list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed year-end.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "John-named trust is thin online. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick individual returns or SME as the only hero for 30 days.",
+      "Log enquiry-to-retainer for two weeks.",
+      "Same-day reply rule on john@ / 0414.",
+      "One referral ask after each completed year-end."
+    ],
+    "one": "Name one pathway, count enquiry-to-retainer, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether thin web presence blocks outreach."
+    ]
+  },
+  {
+    "slug": "proacc-australia",
+    "name": "ProAcc Australia",
+    "vertical": "Accounting",
+    "place": "Five Dock, NSW",
+    "fit": "88",
+    "site": "https://proaccaustralia.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Azim Ali. Public site, 18 Dec 2026. Not sent. Check-band: partnership with Robina Begum + audit/advisory suite; LinkedIn ~2 staff.",
+    "headline": "Azim-named Five Dock partner is the wedge. Tax, audit and advisory still compete as equals.",
+    "lead": "ProAcc Australia is Azim Ali's partner-led firm at Suite 403, Level 4, 49 Queens Road, Five Dock NSW 2046. azim@proaccaustralia.com.au / info@proaccaustralia.com.au; (02) 8957 8811 / 0433 583 781. CPA, registered tax agent, SMSF auditor; Partner since ~2011. Site also names partner Robina Begum; LinkedIn cites ~2 employees. Check-band on partnership and multi-service audit/advisory offer. The constraint is one counted pathway strangers can choose — and an enquiry-to-retainer log.",
+    "kpis": [
+      [
+        "Azim Ali",
+        "Partner"
+      ],
+      [
+        "Robina Begum · check-band",
+        "Second partner"
+      ],
+      [
+        "Five Dock Queens Rd",
+        "Local base"
+      ],
+      [
+        "Tax + SMSF audit",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        75
+      ],
+      [
+        "Proof",
+        50
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        49
+      ]
+    ],
+    "score_method": "Website 75: phones, emails, address and partner bios public. Proof 50: credentials and longevity claimed; review volume not counted. Offer clarity 45: tax/audit/advisory equal. Tracking 25: no public enquiry-to-retainer. Overall is a straight mean. Check-band partnership.",
+    "search_lead": "Locals search accountant Five Dock and SMSF auditor Queens Road. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Five Dock",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "tax agent Five Dock",
+        "Tax door",
+        "Not measured"
+      ],
+      [
+        "SMSF auditor Inner West",
+        "SMSF door",
+        "Not measured"
+      ],
+      [
+        "business advisory Five Dock",
+        "Advisory door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Five Dock accountants",
+        "does": "Same compliance race.",
+        "take": "Win on Azim reply SLA and one named hero."
+      },
+      {
+        "name": "Larger Queens Rd firms",
+        "does": "Team race.",
+        "take": "Keep named partner as measured promise."
+      },
+      {
+        "name": "DIY tax apps",
+        "does": "Self-serve race.",
+        "take": "Name SME tax or SMSF audit as counted hero if chosen."
+      },
+      {
+        "name": "World-class small accounting",
+        "does": "One pathway, retainer log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Partnership capacity unresolved. Enquiry-to-retainer unknown. Fee schedule not public.",
+    "creative": "Honest angle is Azim as the Five Dock CPA partner on Queens Road. Do not invent equal audit tiles until capacity is clear.",
+    "money": "No confirmed fee schedule. Planning question: enquiries last month that became retainers. Unknown.",
+    "money_assumptions": "Two-partner Five Dock firm treated as inside A$200k–A$1.5M with check-band on partnership unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Tax, audit and advisory equal.",
+        "desired": "Planning: SME tax retainers or SMSF audit as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / mobile.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first meeting.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Full-service claimed.",
+        "desired": "Planning: named package after first consult.",
+        "demand": "One checklist.",
+        "ops": "Engagement sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Client loyalty claimed; system not coded.",
+        "desired": "Planning: clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Review list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed year-end.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Azim-named partner trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick SME tax retainers or SMSF audit as the only hero for 30 days.",
+      "Log enquiry-to-retainer for two weeks.",
+      "Same-day reply rule on azim@ / 8957.",
+      "One referral ask after each completed year-end."
+    ],
+    "one": "Name one pathway, count enquiry-to-retainer, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether two-partner structure puts the firm outside ICP."
+    ]
   }
 ]
