@@ -17413,5 +17413,307 @@
       "Ideal pathway for the 30-day hero.",
       "Physio consult vs class-first entry."
     ]
+  },
+  {
+    "slug": "sparky-steve",
+    "name": "Sparky Steve Electrics",
+    "vertical": "Trades",
+    "place": "Maroubra, NSW",
+    "fit": "91",
+    "site": "https://sparkysteve.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Steve Hodgson. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Steve-named Eastern Suburbs sole electrician is the wedge. Many service tiles still compete as equals.",
+    "lead": "Sparky Steve Electrics is Steve Hodgson's independent sole-trader electrical business at 86 Boyce Rd, Maroubra NSW 2035. steve@sparkysteve.com.au; 0424 342 424. NSW licence 235655C; ACRS A034077; launched 2011 after dual-trade industrial years. Claims no subcontractors — clients deal only with Steve. Serves Eastern Suburbs residential and commercial: fault finding, lighting/LED, rewiring, switchboards, ceiling fans, smoke alarms, garden lighting, data cabling, inspections. Google ~4.8 from ~57–58 reviews. Fees not published on page fetched. The constraint is one counted job type strangers can book — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Steve Hodgson",
+        "Sole-trader electrician"
+      ],
+      [
+        "Since 2011",
+        "Eastern Suburbs local"
+      ],
+      [
+        "~4.8 / ~57 reviews",
+        "Google proof"
+      ],
+      [
+        "No subcontractors",
+        "Principal-only claim"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        82
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        60
+      ]
+    ],
+    "score_method": "Website 88: founder, email, phone, address, licence and service menu public. Proof 82: Google ~4.8 from ~57 reviews. Offer clarity 40: many service tiles equal. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Sole trader treated as inside ICP.",
+    "search_lead": "Locals search electrician Maroubra and electrician Eastern Suburbs Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Maroubra",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "electrician Eastern Suburbs Sydney",
+        "Catchment",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Maroubra",
+        "Upgrade door",
+        "Not measured"
+      ],
+      [
+        "emergency electrician Eastern Suburbs",
+        "Fault door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Franchise / call-centre sparkies",
+        "does": "Dispatch race.",
+        "take": "Win on Steve-direct and reply SLA."
+      },
+      {
+        "name": "Peer sole traders East",
+        "does": "Similar menus.",
+        "take": "Win on quote-to-book and 4.8 proof."
+      },
+      {
+        "name": "Builder-tied electricians",
+        "does": "Reno pipeline.",
+        "take": "Keep residential fault / switchboard as measured promise."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One job type, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Quote-to-book rate unknown. Commercial vs residential mix not measured.",
+    "creative": "Honest angle is Steve sole electrician + Eastern Suburbs. Do not lead with a nine-tile service grid.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Sole-trader Eastern Suburbs electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Faults, switchboards, lighting, data and commercial equal.",
+        "desired": "Planning: switchboard upgrade or residential fault find as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "No-subcontractor claim.",
+        "desired": "Planning: named scope after first call.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied.",
+        "desired": "Planning: past clients due without a booked safety check.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "~57 reviews. Ask not coded.",
+        "desired": "Planning: ask after job complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Steve-named Eastern Suburbs trust is real. Equal service tiles hide which job type fills the week.",
+    "start": [
+      "Pick switchboard upgrade or residential fault find as the only hero for 30 days.",
+      "Log next 10 quotes: booked, stalled, or lost.",
+      "Same-day reply rule on steve@.",
+      "One review ask after each completed job."
+    ],
+    "one": "Name one job type, count quote-to-book, and ask for the review.",
+    "decisions": [
+      "Ideal job type for the 30-day hero.",
+      "Residential vs commercial emphasis."
+    ]
+  },
+  {
+    "slug": "js-plumbing-solutions",
+    "name": "JS Plumbing Solutions",
+    "vertical": "Trades",
+    "place": "Kensington, NSW",
+    "fit": "90",
+    "site": "https://jsplumbingsolutions.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for James Sioris. Public site, 18 Dec 2026. Not sent.",
+    "headline": "James-named Kensington owner-plumber is the wedge. Renovations, drains, hot water and leaks still compete as equals.",
+    "lead": "JS Plumbing Solutions is James Sioris's owner-operated plumbing business based in Kensington NSW 2033. james@jsplumbingsolutions.com.au; 0433 533 389; ABN 53 550 074 319. Serves homeowners, landlords, property managers and strata across Kensington and the Eastern Suburbs (Kingsford, Randwick, Coogee, Clovelly, Maroubra). Offers kitchen/bathroom renovation plumbing, pipe repairs, maintenance, hot water, blocked drains and leak detection. Site shows five-star testimonials; Google rating/count not confirmed on this pass. Fees not published. The constraint is one counted job type strangers can book — and a quote-to-book log. Check-band on Google proof volume.",
+    "kpis": [
+      [
+        "James Sioris",
+        "Owner-operator"
+      ],
+      [
+        "Kensington base",
+        "Eastern Suburbs catchment"
+      ],
+      [
+        "Homes + strata",
+        "Mixed doors"
+      ],
+      [
+        "Thin Google proof",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        45
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        50
+      ]
+    ],
+    "score_method": "Website 85: owner, email, phone, ABN and service menu public. Proof 45: site testimonials only; Google count not confirmed. Offer clarity 42: many job types equal. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Owner plumber treated as inside ICP with check-band on proof.",
+    "search_lead": "Locals search plumber Kensington and plumber Eastern Suburbs Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Kensington",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "plumber Eastern Suburbs Sydney",
+        "Catchment",
+        "Not measured"
+      ],
+      [
+        "blocked drain Kensington",
+        "Drain door",
+        "Not measured"
+      ],
+      [
+        "bathroom renovation plumber Randwick",
+        "Reno door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Call-centre plumbing brands",
+        "does": "Pressure sales.",
+        "take": "Win on James-direct and reply SLA."
+      },
+      {
+        "name": "Peer owner plumbers East",
+        "does": "Similar menus.",
+        "take": "Win on quote-to-book and strata proof."
+      },
+      {
+        "name": "Strata preferred contractors",
+        "does": "Panel race.",
+        "take": "Keep reno or drain as measured promise."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One job type, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google rating/count not confirmed. Quote-to-book unknown. Team size implied in one strata testimonial — check-band.",
+    "creative": "Honest angle is James owner-plumber + Kensington. Do not lead with a six-tile service grid.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Owner-operated Kensington plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Reno, drains, hot water and leaks equal.",
+        "desired": "Planning: blocked drain/emergency or kitchen-bathroom reno plumbing as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Owner-operated claim.",
+        "desired": "Planning: named scope after first call.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat / strata implied.",
+        "desired": "Planning: past clients due without a booked maintenance visit.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Site testimonials. Ask not coded.",
+        "desired": "Planning: ask after job complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "James-named Kensington trust is claimed. Equal service tiles hide which job type fills the week. Public Google proof is thin.",
+    "start": [
+      "Pick blocked drain/emergency or kitchen-bathroom reno plumbing as the only hero for 30 days.",
+      "Log next 10 quotes: booked, stalled, or lost.",
+      "Same-day reply rule on james@.",
+      "One review ask after each completed job."
+    ],
+    "one": "Name one job type, count quote-to-book, and ask for the review.",
+    "decisions": [
+      "Ideal job type for the 30-day hero.",
+      "Whether to push Google proof before outreach."
+    ]
   }
 ]
