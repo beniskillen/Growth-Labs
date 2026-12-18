@@ -85129,5 +85129,857 @@
         "Franchise OK; stay draft-only."
       ]
     ]
+  },
+  {
+    "slug": "capalaba-outpost",
+    "name": "Capalaba Outpost",
+    "vertical": "Hospitality",
+    "place": "Capalaba, QLD",
+    "fit": "83",
+    "site": "https://www.capalabaoutpost.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Mark Brennan. Firm site, 18 Dec 2026. Not sent. Soft multi-owner check.",
+    "headline": "Mark-named Capalaba gourmet grocer-cafe co-owner is the wedge. Soft multi-owner bench still needs one counted path.",
+    "lead": "Capalaba Outpost is Mark Brennan's Capalaba gourmet grocer and cafe (310 Mount Cotton Rd; soft multi-owner with Natalie McLaughlin and Ioannou/Brennan family). hello@capalabaoutpost.com.au; 0474 310 310. Soft check-band: multi-owner. Named co-owner. The constraint is one counted pathway strangers can choose — and an enquiry-to-repeat visit log.",
+    "kpis": [
+      [
+        "Mark Brennan",
+        "Named co-owner"
+      ],
+      [
+        "Capalaba",
+        "Base"
+      ],
+      [
+        "0474 310 310",
+        "Direct line"
+      ],
+      [
+        "Gourmet grocer + cafe",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        74
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 68: clear Outpost pages. Proof 74: named Mark as co-owner. Offer clarity 48: grocery vs cafe doors. Tracking 28: no public visit rate. Overall mean.",
+    "search_lead": "Locals search cafe Capalaba and gourmet grocer Capalaba. Volumes not measured.",
+    "keywords": [
+      [
+        "cafe Capalaba",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "gourmet grocer Capalaba",
+        "Offer door",
+        "Not measured"
+      ],
+      [
+        "coffee Capalaba",
+        "Offer door",
+        "Not measured"
+      ],
+      [
+        "deli Capalaba",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Capalaba cafes",
+        "does": "Same suburb race.",
+        "take": "Win on Mark reply SLA and one named pathway."
+      },
+      {
+        "name": "Supermarket cafes",
+        "does": "Scale race.",
+        "take": "Keep named co-owner continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique cafe sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof, not adjective stacks."
+      }
+    ],
+    "capture_gap": "Soft multi-owner. Enquiry-to-repeat visit unknown.",
+    "creative": "Honest angle is Mark as the Capalaba Outpost co-owner you deal with. Do not invent equal grocery tiles as the cafe hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that converted. Unknown.",
+    "money_assumptions": "Named Capalaba hospitality co-owner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-owner check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Cafe + grocer dual listing.",
+        "desired": "Planning: one hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Conversion",
+        "now": "Phone and email present; convert rate unknown.",
+        "desired": "Same-day reply on hero pathway.",
+        "demand": "Missed calls logged.",
+        "ops": "Count enquiries that never converted."
+      },
+      {
+        "title": "3 · Delivery",
+        "now": "Co-owner-led Capalaba venue.",
+        "desired": "Protect named continuity on booked visits.",
+        "demand": "Visit type tagged.",
+        "ops": "Weekly review of hero mix."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-repeat visit log Mark owns.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never converted.",
+    "one": "Mark replies same day on the hero pathway — counted.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Mark which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "Multi-owner OK; stay draft-only."
+      ]
+    ]
+  },
+  {
+    "slug": "mortgage-choice-cleveland-karen",
+    "name": "Mortgage Choice Cleveland — Karen Le Comte",
+    "vertical": "Professional services",
+    "place": "Cleveland, QLD",
+    "fit": "84",
+    "site": "https://www.mortgagechoice.com.au/karen.lecomte/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Karen Le Comte. Firm listing, 18 Dec 2026. Not sent. Soft franchise / multi-staff check.",
+    "headline": "Karen-named Cleveland franchise owner mortgage broker is the wedge. Soft Mortgage Choice brand still needs one counted path.",
+    "lead": "Mortgage Choice Cleveland is Karen Le Comte's franchise-owned brokerage (1/20 Masthead Dr; soft franchise; soft multi-staff). karen.lecomte@mortgagechoice.com.au; (07) 3821 2539. Soft check-band: franchise / multi-staff. Named franchise owner. The constraint is one counted pathway strangers can choose — and an enquiry-to-engaged client log.",
+    "kpis": [
+      [
+        "Karen Le Comte",
+        "Named franchise owner"
+      ],
+      [
+        "Cleveland",
+        "Base"
+      ],
+      [
+        "(07) 3821 2539",
+        "Direct line"
+      ],
+      [
+        "20+ years claimed",
+        "Tenure"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        72
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        57
+      ]
+    ],
+    "score_method": "Website 72: strong Karen profile. Proof 80: named Karen as owner. Offer clarity 48: many loan tiles. Tracking 28: no public engage rate. Overall mean.",
+    "search_lead": "Locals search mortgage broker Cleveland. Volumes not measured.",
+    "keywords": [
+      [
+        "mortgage broker Cleveland",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "home loan Redlands",
+        "Offer door",
+        "Not measured"
+      ],
+      [
+        "refinance Cleveland",
+        "Offer door",
+        "Not measured"
+      ],
+      [
+        "construction loan Cleveland",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Cleveland mortgage brokers",
+        "does": "Same suburb race.",
+        "take": "Win on Karen reply SLA and one named pathway."
+      },
+      {
+        "name": "Bank branches",
+        "does": "Scale race.",
+        "take": "Keep named owner continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique broker sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof, not adjective stacks."
+      }
+    ],
+    "capture_gap": "Soft franchise / multi-staff. Enquiry-to-engaged client unknown.",
+    "creative": "Honest angle is Karen as the Cleveland broker you deal with. Do not invent equal product tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that engaged. Unknown.",
+    "money_assumptions": "Named Cleveland franchise owner broker treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft franchise / multi-staff check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Franchise broker profile.",
+        "desired": "Planning: one hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Conversion",
+        "now": "Phone and email present; engage rate unknown.",
+        "desired": "Same-day reply on hero pathway.",
+        "demand": "Missed calls logged.",
+        "ops": "Count enquiries that never engaged."
+      },
+      {
+        "title": "3 · Delivery",
+        "now": "Franchise-owner-led Cleveland practice.",
+        "desired": "Protect named continuity on engaged clients.",
+        "demand": "Matter type tagged.",
+        "ops": "Weekly review of hero mix."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-engaged client log Karen owns.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never engaged.",
+    "one": "Karen replies same day on the hero pathway — counted.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Karen which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "Franchise / multi-staff OK; stay draft-only."
+      ]
+    ]
+  },
+  {
+    "slug": "prp-health-adam-russell",
+    "name": "PRP Health — Adam Russell",
+    "vertical": "Allied health",
+    "place": "Victoria Point, QLD",
+    "fit": "86",
+    "site": "https://www.prphealth.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Adam Russell. Firm site, 18 Dec 2026. Not sent. Soft multi-practitioner / hosted-suite check.",
+    "headline": "Adam-named Victoria Point physio director is the wedge. Soft YMCA hosted suite still needs one counted path.",
+    "lead": "PRP Health is Adam Russell's Victoria Point physiotherapy practice (YMCA Victoria Point, 128 Link Rd; soft multi-practitioner; soft hosted-suite). adam@prphealth.com.au; 1300 584 294. Soft check-band: multi-practitioner / hosted-suite. Named owner-director. The constraint is one counted pathway strangers can choose — and an enquiry-to-booked consult log.",
+    "kpis": [
+      [
+        "Adam Russell",
+        "Named owner-director"
+      ],
+      [
+        "Victoria Point",
+        "Base"
+      ],
+      [
+        "1300 584 294",
+        "Direct line"
+      ],
+      [
+        "APA Titled Sports & Exercise",
+        "Credential"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        74
+      ],
+      [
+        "Proof",
+        82
+      ],
+      [
+        "Offer clarity",
+        52
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        60
+      ]
+    ],
+    "score_method": "Website 74: clear PRP + Adam pages. Proof 82: named Adam as director. Offer clarity 52: many modality tiles. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Locals search physio Victoria Point. Volumes not measured.",
+    "keywords": [
+      [
+        "physio Victoria Point",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "sports physiotherapist Redlands",
+        "Offer door",
+        "Not measured"
+      ],
+      [
+        "rehabilitation Victoria Point",
+        "Offer door",
+        "Not measured"
+      ],
+      [
+        "APA sports physio Capalaba",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Victoria Point physio clinics",
+        "does": "Same suburb race.",
+        "take": "Win on Adam reply SLA and one named pathway."
+      },
+      {
+        "name": "Hospital outpatients",
+        "does": "Scale race.",
+        "take": "Keep named director continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique physio sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof, not adjective stacks."
+      }
+    ],
+    "capture_gap": "Soft multi-practitioner / hosted-suite. Enquiry-to-booked consult unknown.",
+    "creative": "Honest angle is Adam as the Victoria Point physio director you deal with. Do not invent equal modality tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Victoria Point physio director treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-practitioner / hosted-suite check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Physio + sports dual listing.",
+        "desired": "Planning: one hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Conversion",
+        "now": "Phone and email present; book rate unknown.",
+        "desired": "Same-day reply on hero pathway.",
+        "demand": "Missed calls logged.",
+        "ops": "Count enquiries that never booked."
+      },
+      {
+        "title": "3 · Delivery",
+        "now": "Director-led Victoria Point clinic.",
+        "desired": "Protect named continuity on booked consults.",
+        "demand": "Visit type tagged.",
+        "ops": "Weekly review of hero mix."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-booked consult log Adam owns.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked.",
+    "one": "Adam replies same day on the hero pathway — counted.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Adam which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "Multi-practitioner / hosted-suite OK; stay draft-only."
+      ]
+    ]
+  },
+  {
+    "slug": "visage-dental-dermal-rod",
+    "name": "Visage Dental & Dermal — Rod O'Sullivan",
+    "vertical": "Dental",
+    "place": "Redland Bay, QLD",
+    "fit": "84",
+    "site": "https://www.visagedentaldermal.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Rod O'Sullivan. Firm site, 18 Dec 2026. Not sent. Soft multi-practitioner / dual-listing check.",
+    "headline": "Rod-named Redland Bay dental co-owner is the wedge. Soft dual-listing Capalaba still needs one counted path.",
+    "lead": "Visage Dental & Dermal Studio is Rod O'Sullivan's Redland Bay practice (7/100 Donald Rd; soft multi-practitioner with Sharon Pimley; soft Capalaba dual-listing). info@visagedentaldermal.com.au; (07) 3123 4848. Soft check-band: multi-practitioner / dual-listing. Named co-owner dentist. The constraint is one counted pathway strangers can choose — and an enquiry-to-booked consult log.",
+    "kpis": [
+      [
+        "Rod O'Sullivan",
+        "Named co-owner"
+      ],
+      [
+        "Redland Bay",
+        "Base"
+      ],
+      [
+        "(07) 3123 4848",
+        "Direct line"
+      ],
+      [
+        "Dental + dermal",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        70
+      ],
+      [
+        "Proof",
+        78
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        56
+      ]
+    ],
+    "score_method": "Website 70: clear Visage pages. Proof 78: named Rod as co-owner. Offer clarity 48: dental vs dermal doors. Tracking 28: no public book rate. Overall mean.",
+    "search_lead": "Locals search dentist Redland Bay. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Redland Bay",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "cosmetic dentist Capalaba",
+        "Offer door",
+        "Not measured"
+      ],
+      [
+        "dermal clinic Redlands",
+        "Offer door",
+        "Not measured"
+      ],
+      [
+        "dental implants Redland Bay",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Redland Bay dental clinics",
+        "does": "Same suburb race.",
+        "take": "Win on Rod reply SLA and one named pathway."
+      },
+      {
+        "name": "Corporate dental groups",
+        "does": "Scale race.",
+        "take": "Keep named co-owner continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique dental sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof, not adjective stacks."
+      }
+    ],
+    "capture_gap": "Soft multi-practitioner / dual-listing. Enquiry-to-booked consult unknown.",
+    "creative": "Honest angle is Rod as the Redland Bay dentist you deal with. Do not invent equal dermal tiles as the dental hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Redland Bay dental co-owner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-practitioner / dual-listing check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Dental + dermal dual listing.",
+        "desired": "Planning: one hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Conversion",
+        "now": "Phone and email present; book rate unknown.",
+        "desired": "Same-day reply on hero pathway.",
+        "demand": "Missed calls logged.",
+        "ops": "Count enquiries that never booked."
+      },
+      {
+        "title": "3 · Delivery",
+        "now": "Co-owner-led Redland Bay studio.",
+        "desired": "Protect named continuity on booked consults.",
+        "demand": "Visit type tagged.",
+        "ops": "Weekly review of hero mix."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-booked consult log Rod owns.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked.",
+    "one": "Rod replies same day on the hero pathway — counted.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Rod which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "Multi-practitioner / dual-listing OK; stay draft-only."
+      ]
+    ]
+  },
+  {
+    "slug": "mccormick-family-law",
+    "name": "McCormick Family Law",
+    "vertical": "Legal",
+    "place": "Capalaba, QLD",
+    "fit": "86",
+    "site": "https://www.mccormicklaw.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Lee-Anne McCormick. Firm site, 18 Dec 2026. Not sent. Soft multi-practice-area / dual-role check.",
+    "headline": "Lee-Anne-named Capalaba family law principal is the wedge. Soft wills-estates dual listing still needs one counted path.",
+    "lead": "McCormick Family Law is Lee-Anne McCormick's Capalaba practice (The Hub, Suite 15, Level 2, 2 Loraine St; soft multi-practice-area family + wills/estates; soft Legal Aid dual-role). admin@mccormicklaw.com.au; (07) 3999 8920. Soft check-band: multi-practice-area / dual-role. Named principal solicitor. The constraint is one counted pathway strangers can choose — and an enquiry-to-engaged matter log.",
+    "kpis": [
+      [
+        "Lee-Anne McCormick",
+        "Named principal"
+      ],
+      [
+        "Capalaba",
+        "Base"
+      ],
+      [
+        "(07) 3999 8920",
+        "Direct line"
+      ],
+      [
+        "Family law",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        72
+      ],
+      [
+        "Proof",
+        84
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        59
+      ]
+    ],
+    "score_method": "Website 72: clear McCormick pages. Proof 84: named Lee-Anne as principal. Offer clarity 50: family vs estates doors. Tracking 30: no public engage rate. Overall mean.",
+    "search_lead": "Locals search family lawyer Capalaba. Volumes not measured.",
+    "keywords": [
+      [
+        "family lawyer Capalaba",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "divorce lawyer Redlands",
+        "Offer door",
+        "Not measured"
+      ],
+      [
+        "wills Capalaba",
+        "Offer door",
+        "Not measured"
+      ],
+      [
+        "family law Cleveland",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Capalaba family lawyers",
+        "does": "Same suburb race.",
+        "take": "Win on Lee-Anne reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-partner firms",
+        "does": "Scale race.",
+        "take": "Keep named principal continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique law sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof, not adjective stacks."
+      }
+    ],
+    "capture_gap": "Soft multi-practice-area / dual-role. Enquiry-to-engaged matter unknown.",
+    "creative": "Honest angle is Lee-Anne as the Capalaba family lawyer you deal with. Do not invent equal estates tiles as the family hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that engaged. Unknown.",
+    "money_assumptions": "Named Capalaba family law principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-practice-area / dual-role check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Family + estates dual listing.",
+        "desired": "Planning: one hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Conversion",
+        "now": "Phone and email present; engage rate unknown.",
+        "desired": "Same-day reply on hero pathway.",
+        "demand": "Missed calls logged.",
+        "ops": "Count enquiries that never engaged."
+      },
+      {
+        "title": "3 · Delivery",
+        "now": "Principal-led Capalaba practice.",
+        "desired": "Protect named continuity on engaged matters.",
+        "demand": "Matter type tagged.",
+        "ops": "Weekly review of hero mix."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-engaged matter log Lee-Anne owns.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never engaged.",
+    "one": "Lee-Anne replies same day on the hero pathway — counted.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Lee-Anne which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "Multi-practice-area / dual-role OK; stay draft-only."
+      ]
+    ]
+  },
+  {
+    "slug": "future-solutions-electrical",
+    "name": "Future Solutions Electrical",
+    "vertical": "Trades",
+    "place": "Cleveland, QLD",
+    "fit": "84",
+    "site": "https://futuresolutionselectrical.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Kurt Widderick. Firm site, 18 Dec 2026. Not sent. Soft small-team / dual-region check. Phone-primary.",
+    "headline": "Kurt-named Cleveland electrician is the wedge. Soft dual-region coverage still needs one counted path.",
+    "lead": "Future Solutions Electrical is Kurt Widderick's Cleveland electrical business (5 Jane Ct; soft small-team; soft dual-region Redlands–southside). Phone-primary 0439 662 041; no public email found. Soft check-band: small-team / dual-region / phone-primary. Named principal. The constraint is one counted pathway strangers can choose — and an enquiry-to-booked job log.",
+    "kpis": [
+      [
+        "Kurt Widderick",
+        "Named principal"
+      ],
+      [
+        "Cleveland",
+        "Base"
+      ],
+      [
+        "0439 662 041",
+        "Direct line"
+      ],
+      [
+        "Phone-primary",
+        "Contact mode"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        66
+      ],
+      [
+        "Proof",
+        76
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        26
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 66: clear Future Solutions pages. Proof 76: named Kurt. Offer clarity 50: many electrical tiles. Tracking 26: no public book rate. Overall mean.",
+    "search_lead": "Locals search electrician Cleveland. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Cleveland",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "electrician Redland Bay",
+        "Offer door",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Capalaba",
+        "Offer door",
+        "Not measured"
+      ],
+      [
+        "emergency electrician Redlands",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Cleveland electricians",
+        "does": "Same suburb race.",
+        "take": "Win on Kurt reply SLA and one named pathway."
+      },
+      {
+        "name": "Franchise electrical brands",
+        "does": "Scale race.",
+        "take": "Keep named principal continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique trade sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof, not adjective stacks."
+      }
+    ],
+    "capture_gap": "Soft small-team / dual-region / phone-primary. Enquiry-to-booked job unknown.",
+    "creative": "Honest angle is Kurt as the Cleveland electrician you deal with. Do not invent equal suburb tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Cleveland electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft small-team / dual-region / phone-primary check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Suburb + service dual listing.",
+        "desired": "Planning: one hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Conversion",
+        "now": "Phone present; book rate unknown.",
+        "desired": "Same-day reply on hero pathway.",
+        "demand": "Missed calls logged.",
+        "ops": "Count enquiries that never booked."
+      },
+      {
+        "title": "3 · Delivery",
+        "now": "Principal-led Cleveland electrical.",
+        "desired": "Protect named continuity on booked jobs.",
+        "demand": "Job type tagged.",
+        "ops": "Weekly review of hero mix."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Kurt owns.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked.",
+    "one": "Kurt replies same day on the hero pathway — counted.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Kurt which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "Small-team / dual-region / phone-primary OK; stay draft-only."
+      ]
+    ]
   }
 ]
