@@ -41573,5 +41573,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether two-partner structure puts the firm outside ICP."
     ]
+  },
+  {
+    "slug": "sophie-hannan-osteopathy",
+    "name": "Sophie Hannan Osteopathy",
+    "vertical": "Osteo",
+    "place": "Leichhardt, NSW",
+    "fit": "91",
+    "site": "https://www.osteosophie.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Sophie Hannan. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Sophie-named Leichhardt sole osteo is the wedge. Back, neck, TMJ and pregnancy still compete as equals.",
+    "lead": "Sophie Hannan Osteopathy is Sophie Hannan's sole osteopathy practice at Suite 2, 7/469-475 Parramatta Road, Leichhardt NSW 2040. hello@osteosophie.com.au. BClinSci, MOsteoMed (Southern Cross 2019); dental-industry background informing TMJ interest; 200-hour Ashtanga-Vinyasa yoga teacher training (India 2023). Public fees: initial and return $135 / up to 40 mins. Serves Leichhardt and nearby Inner West suburbs. The constraint is one counted pathway strangers can choose — and an enquiry-to-first-visit log.",
+    "kpis": [
+      [
+        "Sophie Hannan",
+        "Principal on tools"
+      ],
+      [
+        "Sole practice",
+        "Capacity"
+      ],
+      [
+        "Leichhardt Parramatta Rd",
+        "Local base"
+      ],
+      [
+        "TMJ · pregnancy · MSK",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 80: email, address, clinical story and fees public. Proof 55: credentials and training claimed; review volume not counted on pages fetched. Offer clarity 50: back/neck/TMJ/pregnancy equal. Tracking 25: no public enquiry-to-first-visit. Overall is a straight mean. Sole practice treated as inside ICP.",
+    "search_lead": "Locals search osteopath Leichhardt and TMJ osteopath Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "osteopath Leichhardt",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "TMJ osteopath Inner West",
+        "TMJ door",
+        "Not measured"
+      ],
+      [
+        "pregnancy osteopath Sydney",
+        "Pregnancy door",
+        "Not measured"
+      ],
+      [
+        "back pain osteopath Annandale",
+        "Back door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Leichhardt osteos",
+        "does": "Same clinic race.",
+        "take": "Win on Sophie reply SLA and one named hero."
+      },
+      {
+        "name": "Multi-practitioner clinics",
+        "does": "Roster race.",
+        "take": "Keep sole principal continuity as measured promise."
+      },
+      {
+        "name": "Online osteo ads",
+        "does": "Lead race.",
+        "take": "Name TMJ or pregnancy as counted hero if chosen."
+      },
+      {
+        "name": "World-class small osteo",
+        "does": "One pathway, visit log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Enquiry-to-first-visit unknown. Review volume not counted on pages fetched. Phone not public on pages fetched.",
+    "creative": "Honest angle is Sophie as the Leichhardt osteo who treats the whole person, including TMJ. Do not invent equal condition tiles.",
+    "money": "Public fees $135 initial and return. Planning question: enquiries last month that booked a first visit. Unknown.",
+    "money_assumptions": "Sole principal Leichhardt osteo treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Back, neck, TMJ and pregnancy equal.",
+        "desired": "Planning: TMJ or pregnancy as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Email / site.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first visit.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Fees public; packages not coded.",
+        "desired": "Planning: named care path after first visit.",
+        "demand": "One checklist.",
+        "ops": "Visit sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Return consults assumed; system not coded.",
+        "desired": "Planning: patients due without a booked return.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed care block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Sophie-named trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick TMJ or pregnancy as the only hero for 30 days.",
+      "Log enquiry-to-first-visit for two weeks.",
+      "Same-day reply rule on hello@.",
+      "One referral ask after each completed care block."
+    ],
+    "one": "Name one pathway, count enquiry-to-first-visit, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether missing public phone blocks outreach."
+    ]
+  },
+  {
+    "slug": "penny-fours",
+    "name": "Penny Fours",
+    "vertical": "Hospitality",
+    "place": "Balmain, NSW",
+    "fit": "90",
+    "site": "https://www.facebook.com/PennyFours/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Penelope Ransley. Public directories + Broadsheet, 18 Dec 2026. Not sent. Thin web: Facebook primary.",
+    "headline": "Penelope-named Balmain owner-baker is the wedge. Pastry retail and wholesale still compete as equals.",
+    "lead": "Penny Fours is Penelope Ransley's owner-operator bakery at 485A Darling Street, Balmain NSW 2041. pennyfours@gmail.com; (02) 9572 8550. Ex-Tetsuya's / Sepia / Iggy's pastry chef; opened Leichhardt 2013; relocated to Balmain after kitchen fire (~2023). Thin web — Facebook and directory listings, no dedicated marketing site fetched. Single-site Balmain focus. The constraint is one counted pathway strangers can choose — and an enquiry-to-order log.",
+    "kpis": [
+      [
+        "Penelope Ransley",
+        "Owner on tools"
+      ],
+      [
+        "Single-site Balmain",
+        "Capacity"
+      ],
+      [
+        "Darling St 485A",
+        "Local base"
+      ],
+      [
+        "Thin web · Facebook",
+        "Channel"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        35
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        20
+      ],
+      [
+        "Overall",
+        42
+      ]
+    ],
+    "score_method": "Website 35: phone and email via directories; Facebook primary; no dedicated site fetched. Proof 70: Broadsheet and Good Food coverage of owner and relocation. Offer clarity 45: retail pastry and catering/wholesale not separated as counted heroes. Tracking 20: no public enquiry-to-order. Overall is a straight mean. Thin-web sole bakery treated as inside ICP.",
+    "search_lead": "Locals search bakery Balmain and croissant Darling Street. Volumes not measured.",
+    "keywords": [
+      [
+        "bakery Balmain",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "croissant Darling Street",
+        "Pastry door",
+        "Not measured"
+      ],
+      [
+        "Penny Fours Balmain",
+        "Brand door",
+        "Not measured"
+      ],
+      [
+        "catering bakery Inner West",
+        "Catering door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Balmain bakeries",
+        "does": "Same retail race.",
+        "take": "Win on Penelope reply SLA and one named hero."
+      },
+      {
+        "name": "Multi-site bakery brands",
+        "does": "Scale race.",
+        "take": "Keep single-site owner-baker as measured promise."
+      },
+      {
+        "name": "Cafe pastry cabinets",
+        "does": "Wholesale race.",
+        "take": "Name retail or catering as counted hero if chosen."
+      },
+      {
+        "name": "World-class small bakery",
+        "does": "One pathway, order log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Thin web. Enquiry-to-order unknown. Fee/catering schedule not public on pages fetched.",
+    "creative": "Honest angle is Penelope as the Balmain baker with fine-dining pastry roots. Do not invent a polished website story.",
+    "money": "No confirmed fee schedule. Planning question: enquiries last month that became paid orders. Unknown.",
+    "money_assumptions": "Single-site Balmain owner-bakery treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Retail pastry and catering equal; thin public story.",
+        "desired": "Planning: retail hero croissants or catering as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / Gmail / Facebook.",
+        "desired": "Planning: same-day reply; count enquiries that never became an order.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Menu assumed from coverage.",
+        "desired": "Planning: named package after first catering enquiry.",
+        "demand": "One checklist.",
+        "ops": "Order sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat locals assumed; system not coded.",
+        "desired": "Planning: catering clients due without a booked reorder.",
+        "demand": "One reminder.",
+        "ops": "Reorder list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed catering order.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Penelope-named trust is covered in press. Equal engines and thin web hide which pathway fills the week.",
+    "start": [
+      "Pick retail hero croissants or catering as the only hero for 30 days.",
+      "Log enquiry-to-order for two weeks.",
+      "Same-day reply rule on pennyfours@ / 9572.",
+      "One referral ask after each completed catering order."
+    ],
+    "one": "Name one pathway, count enquiry-to-order, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether thin web presence blocks outreach."
+    ]
   }
 ]
