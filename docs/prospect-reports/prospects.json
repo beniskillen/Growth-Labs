@@ -11373,5 +11373,307 @@
       "Published starting fee.",
       "Google review baseline."
     ]
+  },
+  {
+    "slug": "steady-hands-first-aid",
+    "name": "Steady Hands First Aid",
+    "vertical": "Education",
+    "place": "Beaconsfield, VIC",
+    "fit": "90",
+    "site": "https://www.steadyhandsfirstaid.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Chantelle Wineberg. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Paramedic-led first aid with published prices is the wedge. Workplaces, schools and clubs still compete as equals.",
+    "lead": "Steady Hands First Aid is a Beaconsfield VIC boutique trainer co-founded by Chantelle Wineberg (head trainer; 18 years paramedicine/nursing including 13 as a paramedic), Kelly Dodd and Aliesha Fisher. Courses delivered/assessed on behalf of Allens Training Pty Ltd RTO 90909. Published prices: Provide First Aid $149 inc GST, CPR $65. info@steadyhandsfirstaid.com.au / 0415 456 604. Google rating/count not verified on fetch. Workplaces, schools, sporting clubs and community organisations share equal doors. The constraint is one counted audience strangers can book — and an enquiry-to-book log.",
+    "kpis": [
+      [
+        "Chantelle Wineberg",
+        "Co-founder & head trainer"
+      ],
+      [
+        "Allens RTO 90909",
+        "Nationally recognised partner"
+      ],
+      [
+        "$149 / $65",
+        "First Aid / CPR published"
+      ],
+      [
+        "3 co-founders",
+        "Chantelle, Kelly, Aliesha"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        86
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        72
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        61
+      ]
+    ],
+    "score_method": "Website 86: founders named, Beaconsfield base, phone, email, RTO partner and published prices. Proof 55: paramedic bio strong; Google rating/count not verified — do not invent. Offer clarity 72: First Aid and CPR priced; audiences still equal. Tracking 30: no public enquiry-to-book rate. Overall is a straight mean. Boutique SE Melbourne first-aid trainer treated as inside the ICP band (check-band vs national RTO capacity).",
+    "search_lead": "Locals search first aid course Beaconsfield Melbourne and CPR training south east Melbourne. Volumes not measured.",
+    "keywords": [
+      [
+        "first aid course Beaconsfield Melbourne",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "CPR training south east Melbourne",
+        "Priced door",
+        "Not measured"
+      ],
+      [
+        "workplace first aid training Casey Cardinia",
+        "Employer door",
+        "Not measured"
+      ],
+      [
+        "first aid course sporting club Melbourne",
+        "Club door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Miller / Resus Ready peers",
+        "does": "Boutique trainer brands.",
+        "take": "Win on reply SLA and published price clarity."
+      },
+      {
+        "name": "National RTO classroom brands",
+        "does": "Volume schedule.",
+        "take": "Keep paramedic-led + local SE Melbourne as the measured promise."
+      },
+      {
+        "name": "In-house workplace trainers",
+        "does": "Internal compliance.",
+        "take": "Time workplace as secondary without losing clubs/schools."
+      },
+      {
+        "name": "World-class small education shop",
+        "does": "One audience, book log, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Google rating/count not verified. Enquiry-to-book rate unknown. Capacity vs national RTO bench is a planning check.",
+    "creative": "Honest angle is Chantelle + practising paramedic + published $149/$65. Do not lead with a four-audience catalogue.",
+    "money": "Published course prices on site. Planning question: workplace vs club bookings last month. Unknown.",
+    "money_assumptions": "Boutique SE Melbourne first-aid trainer treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band vs national RTO capacity.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Workplaces, schools, clubs and community equal.",
+        "desired": "Planning: workplaces or clubs as only hero for 30 days.",
+        "demand": "Other audiences one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Enquiry + TrainingDesk calendar.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Deliver",
+        "now": "Hands-on paramedic-led claim.",
+        "desired": "Planning: courses completed vs cancelled this month.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Rebook",
+        "now": "CPR/First Aid renewals implied.",
+        "desired": "Planning: certificates due in 90 days without a booked slot.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Community passion claim. Ask not coded.",
+        "desired": "Planning: ask after settled course.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Paramedic-led trust is real. Equal audiences hide which door fills the week.",
+    "start": [
+      "Pick workplaces or clubs as the only hero for 30 days.",
+      "Log next 10 enquiries: booked, stalled, or lost.",
+      "Same-day reply rule on info@.",
+      "One review ask after each settled course."
+    ],
+    "one": "Name one audience, count enquiry-to-book, and ask for the review.",
+    "decisions": [
+      "Google review baseline once verified.",
+      "On-site vs public calendar mix."
+    ]
+  },
+  {
+    "slug": "frankly-organised",
+    "name": "Frankly Organised",
+    "vertical": "Agency",
+    "place": "Camden, NSW",
+    "fit": "88",
+    "site": "https://www.franklyorganised.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Mel Frank. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Mel-named Camden senior marketing is the wedge. Websites, SEO, ads, social and PR still compete as equals.",
+    "lead": "Frankly Organised is Mel Frank's Camden / Macarthur boutique marketing consultancy (Director & Founder) with Nick Frank (Head of Sales & Operations). Services span websites, local SEO/GBP, Meta and Google ads, social, graphics and PR. Claims 5-star Google and Camden Local Business Awards finalist 2024 and 2025 — star count not published on pages fetched. Client quotes name Mel; site claims 20+ years and 50+ clients each year. mel@franklyorganised.com.au / solutions@franklyorganised.com.au / 0483 912 123. The constraint is two counted offers strangers can buy — and an enquiry-to-scope log.",
+    "kpis": [
+      [
+        "Mel Frank",
+        "Director & Founder"
+      ],
+      [
+        "Camden / Macarthur",
+        "Local senior team claim"
+      ],
+      [
+        "Awards finalist 2024/25",
+        "Camden Local Business Awards"
+      ],
+      [
+        "5-star Google claim",
+        "Count not published on fetch"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        32
+      ],
+      [
+        "Overall",
+        59
+      ]
+    ],
+    "score_method": "Website 88: Mel and Nick named, Camden base, phone, emails and service pages public. Proof 70: named client quotes + awards finalist claim; Google star count not published. Offer clarity 45: websites/SEO/ads/social/PR equal. Tracking 32: no public enquiry-to-scope rate. Overall is a straight mean. Boutique Macarthur agency treated as inside the ICP band (check-band; LinkedIn revenue scrape unreliable).",
+    "search_lead": "Locals search marketing agency Camden NSW and SEO agency Macarthur. Volumes not measured.",
+    "keywords": [
+      [
+        "marketing agency Camden NSW",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "SEO agency Macarthur Campbelltown",
+        "Local search door",
+        "Not measured"
+      ],
+      [
+        "website design Camden Narellan",
+        "Build door",
+        "Not measured"
+      ],
+      [
+        "Meta ads management Macarthur",
+        "Ads door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Think Local / JK / peer boutiques",
+        "does": "Owner-named local agencies.",
+        "take": "Win on reply SLA and scope close rate."
+      },
+      {
+        "name": "Sydney CBD agency brands",
+        "does": "Junior hand-off.",
+        "take": "Keep Mel-direct + Camden meet as the measured promise."
+      },
+      {
+        "name": "Freelance specialists",
+        "does": "Single-channel only.",
+        "take": "Time websites + local SEO as the two heroes."
+      },
+      {
+        "name": "World-class small agency shop",
+        "does": "Two offers, scope log, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Google star count not published. Enquiry-to-scope rate unknown. Revenue band is a planning check.",
+    "creative": "Honest angle is Mel + Camden-local + senior not junior. Do not lead with a five-tile service catalogue.",
+    "money": "No retainers/fees on pages fetched. Planning question: enquiries last month that scoped. Unknown.",
+    "money_assumptions": "Boutique Macarthur agency (Mel + Nick, 1–10 signals) treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Websites, SEO, ads, social and PR equal.",
+        "desired": "Planning: websites + local SEO only for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Scope",
+        "now": "Phone / email / form.",
+        "desired": "Planning: same-day reply; count chats that never scoped.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Deliver",
+        "now": "Senior marketers claim.",
+        "desired": "Planning: projects completed vs stalled this month.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Long-term partnership claim.",
+        "desired": "Planning: clients due for care/retainer renew without a booked slot.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Named client quotes. Ask not coded.",
+        "desired": "Planning: ask after settled project.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Mel-direct Camden trust is real. Equal tiles hide which two offers pay the week.",
+    "start": [
+      "Pick websites + local SEO as the only heroes for 30 days.",
+      "Log next 10 enquiries: scoped, stalled, or lost.",
+      "Same-day reply rule on mel@.",
+      "One review ask after each settled project."
+    ],
+    "one": "Name two offers, count enquiry-to-scope, and ask for the review.",
+    "decisions": [
+      "Published starting package if added later.",
+      "Google review count baseline."
+    ]
   }
 ]
