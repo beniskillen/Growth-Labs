@@ -71669,5 +71669,299 @@
       "Same-day reply SLA?",
       "Instruction log owner?"
     ]
+  },
+  {
+    "slug": "southern-swell-electrics",
+    "name": "Southern Swell Electrics",
+    "vertical": "Trades",
+    "place": "Tewantin / Noosa, QLD",
+    "fit": "88",
+    "site": "https://www.southernswellelectrics.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Robert Saliba. Firm about page, 18 Dec 2026. Not sent. Soft residential+commercial check.",
+    "headline": "Rob-named Tewantin sole trader electrician is the wedge. Soft equal residential and commercial pathways still compete.",
+    "lead": "Southern Swell Electrics is Robert (Rob) Saliba's sole trader electrical practice based in Tewantin, servicing Noosa and the Sunshine Coast. robert@southernswellelectrics.com.au; 0411 257 257. Soft check-band: residential and commercial dual door. Lic 1512209; 20+ years experience claimed; deal directly with Rob from enquiry to completion claimed. Solo named principal. Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-quoted job log.",
+    "kpis": [
+      [
+        "Robert Saliba",
+        "Named principal"
+      ],
+      [
+        "Tewantin / Noosa",
+        "Base"
+      ],
+      [
+        "Lic 1512209",
+        "Licence"
+      ],
+      [
+        "Soft res+com",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        64
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        50
+      ]
+    ],
+    "score_method": "Website 64: clear sole trader site. Proof 72: named Rob + sole trader claim. Offer clarity 40: equal res/com. Tracking 24: no public quote rate. Overall mean.",
+    "search_lead": "Locals search electrician Tewantin and electrician Noosa. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Tewantin",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "electrician Noosa",
+        "Local door",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Sunshine Coast",
+        "Upgrade door",
+        "Not measured"
+      ],
+      [
+        "EV charger electrician Noosa",
+        "EV door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Noosa electricians",
+        "does": "Same suburb race.",
+        "take": "Win on Rob reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-crew Sunshine Coast firms",
+        "does": "Scale race.",
+        "take": "Keep named continuity as measured."
+      },
+      {
+        "name": "National electrical brands",
+        "does": "Brand race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class sole tradie",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft residential+commercial. Enquiry-to-quote unknown.",
+    "creative": "Honest angle is Rob as the Tewantin electrician you deal with. Do not invent equal service tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that quoted. Unknown.",
+    "money_assumptions": "Named Tewantin sole trader electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft residential+commercial check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Residential and commercial listed as equals.",
+        "desired": "Planning: one hero pathway for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never quoted.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Job by quote; pack not coded publicly.",
+        "desired": "Planning: named scope pack after site visit.",
+        "demand": "One checklist.",
+        "ops": "Site note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-quoted job log Rob owns.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never quoted.",
+    "one": "Rob replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero pathway for 30 days?",
+      "Same-day reply SLA?",
+      "Quote log owner?"
+    ]
+  },
+  {
+    "slug": "page-tradie",
+    "name": "PAGE Tradie",
+    "vertical": "Trades",
+    "place": "Nirimba / Caloundra, QLD",
+    "fit": "88",
+    "site": "https://pagetradie.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Damian Page. Firm contact page, 18 Dec 2026. Not sent. Soft multi-service · soft dual-region geography checks.",
+    "headline": "Damian-named Sunshine Coast owner-operator plumber is the wedge. Soft equal plumbing, gas and restricted-electrical pathways still compete.",
+    "lead": "PAGE Tradie is Damian Page's owner-operator plumbing and gas fitting practice based in Nirimba/Caloundra, Sunshine Coast (also Moreton Bay). web@pagetradie.com.au; 0447 655 396. Soft check-band: multi-service (plumbing, gas fitting, restricted electrical) and soft geography (Sunshine Coast and Moreton Bay). QBCC 15559043; 25+ years claimed; deal with Damian directly claimed; 10-year warranty claim on site. Solo named principal. Google review count not published on pages fetched (5-star claim on site — not verified here). The constraint is one counted pathway strangers can choose — and an enquiry-to-quoted job log.",
+    "kpis": [
+      [
+        "Damian Page",
+        "Named principal"
+      ],
+      [
+        "Nirimba / Caloundra",
+        "Base"
+      ],
+      [
+        "QBCC 15559043",
+        "Licence"
+      ],
+      [
+        "Soft multi-service",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        66
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        36
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        50
+      ]
+    ],
+    "score_method": "Website 66: clear owner-operator site. Proof 72: named Damian + QBCC. Offer clarity 36: equal pathways. Tracking 24: no public quote rate. Overall mean.",
+    "search_lead": "Locals search plumber Caloundra and gas fitter Sunshine Coast. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Caloundra",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "gas fitter Sunshine Coast",
+        "Gas door",
+        "Not measured"
+      ],
+      [
+        "emergency plumber Caloundra",
+        "Urgent door",
+        "Not measured"
+      ],
+      [
+        "plumber Moreton Bay",
+        "Region door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Sunshine Coast plumbers",
+        "does": "Same suburb race.",
+        "take": "Win on Damian reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-crew plumbing firms",
+        "does": "Scale race.",
+        "take": "Keep named continuity as measured."
+      },
+      {
+        "name": "Franchise plumbers",
+        "does": "Brand race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class sole tradie",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft multi-service. Soft dual-region geography. Enquiry-to-quote unknown.",
+    "creative": "Honest angle is Damian as the Caloundra plumber you deal with. Do not invent equal service tiles as the hero.",
+    "money": "Upfront pricing claimed; fees otherwise not published. Planning question: enquiries last month that quoted. Unknown.",
+    "money_assumptions": "Named Sunshine Coast owner-operator plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-service and soft dual-region geography checks.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Plumbing, gas and restricted electrical listed as equals.",
+        "desired": "Planning: one hero pathway for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / form book path.",
+        "desired": "Planning: same-day reply; count enquiries that never quoted.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Job by quote; pack not coded publicly.",
+        "desired": "Planning: named scope pack after site visit.",
+        "demand": "One checklist.",
+        "ops": "Site note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-quoted job log Damian owns.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never quoted.",
+    "one": "Damian replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero pathway for 30 days?",
+      "Same-day reply SLA?",
+      "Quote log owner?"
+    ]
   }
 ]
