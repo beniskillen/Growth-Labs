@@ -33419,5 +33419,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether delivery stays secondary."
     ]
+  },
+  {
+    "slug": "mark-the-plumber",
+    "name": "Mark The Plumber",
+    "vertical": "Plumbing",
+    "place": "Sydney, NSW",
+    "fit": "91",
+    "site": "https://marktheplumber.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Mark Shiner. Public site, 18 Dec 2026. Not sent. Check-band: Sydney-wide sole-trader claim.",
+    "headline": "Mark-named sole-trader plumber is the wedge. Residential, commercial and reno engines still compete as equals.",
+    "lead": "Mark Shiner runs Mark The Plumber as a sole trader with NSW licence 125326C. marktheplumber.shiner@gmail.com; 0412 900 368. Over 18 years across residential and commercial work including bathroom renovations, drainage, gas fitting, fire services, backflow and TMV testing. 12-month workmanship guarantee claimed. Check-band: Sydney-wide service claim. The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Mark Shiner",
+        "Owner on tools"
+      ],
+      [
+        "Licence 125326C",
+        "Credential"
+      ],
+      [
+        "18+ years",
+        "Tenure"
+      ],
+      [
+        "Sole trader",
+        "Capacity"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Proof",
+        58
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        53
+      ]
+    ],
+    "score_method": "Website 80: email, phone and licence public. Proof 58: tenure and guarantee claims. Offer clarity 42: residential/commercial/reno equal. Tracking 30: SMS reply claimed; no public quote-to-book. Overall is a straight mean. Sole plumber treated as inside ICP with check-band on Sydney-wide claim.",
+    "search_lead": "Locals search plumber Sydney and bathroom renovation plumber. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Sydney",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "bathroom renovation plumber",
+        "Reno door",
+        "Not measured"
+      ],
+      [
+        "blocked drain plumber",
+        "Drain door",
+        "Not measured"
+      ],
+      [
+        "gas fitter Sydney",
+        "Gas door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer sole plumbers",
+        "does": "Same job race.",
+        "take": "Win on Mark reply SLA and one named hero."
+      },
+      {
+        "name": "Sydney-wide emergency ads",
+        "does": "Lead-gen race.",
+        "take": "Keep sole-trader direct as measured promise."
+      },
+      {
+        "name": "Reno builder crews",
+        "does": "Package race.",
+        "take": "Name bathroom rough-in as counted hero if chosen."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Suburb base not confirmed on pages fetched. Quote-to-book unknown. Review volume not counted.",
+    "creative": "Honest angle is Mark as the sole trader you deal with directly. Do not invent equal engine tiles.",
+    "money": "Free quotes claimed. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Sole plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on Sydney-wide claim.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Residential, commercial and reno equal.",
+        "desired": "Planning: bathroom reno plumbing or blocked drains as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag job type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "SMS / phone; same-day reply claimed.",
+        "desired": "Planning: count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Free quotes claimed.",
+        "desired": "Planning: named package after first visit.",
+        "demand": "One checklist.",
+        "ops": "Job sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "12-month guarantee; repeat not coded.",
+        "desired": "Planning: past customers due without a booked return.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed reno or drain job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Sole-trader trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick bathroom reno plumbing or blocked drains as the only hero for 30 days.",
+      "Log quote-to-book for two weeks.",
+      "Same-day reply rule on 0412 / email.",
+      "One referral ask after each completed reno or drain job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether commercial work stays secondary."
+    ]
+  },
+  {
+    "slug": "antony-syndicate",
+    "name": "Antony Syndicate",
+    "vertical": "Accounting",
+    "place": "Newington, NSW",
+    "fit": "89",
+    "site": "https://www.antonysyndicate.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Mark Guest. Public site, 18 Dec 2026. Not sent. Check-band: several qualified employees named in engagement letter.",
+    "headline": "Mark-named Newington CA principal is the wedge. Tax, bookkeeping and consulting engines still compete as equals.",
+    "lead": "Antony Syndicate is owned by Mark Antony Guest, Chartered Accountant and registered tax agent at Unit 17, Newington Technology Park, 8 Avenue of the Americas, Newington NSW 2127. admin@antonysyndicate.com / mark@antonysyndicate.com; 02 9648 6880. Services include bookkeeping, tax, business advice and SMSF for Olympic Park / Rhodes / Liberty Grove catchments. Check-band: engagement letter states Mark is one of several qualified employees. The constraint is one counted pathway strangers can choose — and a discovery-to-engagement log.",
+    "kpis": [
+      [
+        "Mark Guest",
+        "Principal CA"
+      ],
+      [
+        "Tax agent 78992001",
+        "Credential"
+      ],
+      [
+        "Newington Technology Park",
+        "Local base"
+      ],
+      [
+        "CA + ASIC agent",
+        "Credentials"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        84
+      ],
+      [
+        "Proof",
+        60
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 84: emails, phone and credentials public. Proof 60: CA/tax/ASIC registrations. Offer clarity 42: tax/bookkeeping/consulting equal. Tracking 28: no public discovery-to-engagement. Overall is a straight mean. Principal accountant treated as inside ICP with check-band on team.",
+    "search_lead": "Locals search accountant Newington and tax agent Rhodes. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Newington",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "tax agent Rhodes",
+        "Tax door",
+        "Not measured"
+      ],
+      [
+        "SMSF accountant Olympic Park",
+        "SMSF door",
+        "Not measured"
+      ],
+      [
+        "bookkeeper Silverwater",
+        "Bookkeeping door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Newington sole accountants",
+        "does": "Same compliance race.",
+        "take": "Win on Mark reply SLA and one named hero."
+      },
+      {
+        "name": "Mid-tier CBD firms",
+        "does": "Brand race.",
+        "take": "Keep principal-led Newington advice as measured promise."
+      },
+      {
+        "name": "Online bookkeeping ads",
+        "does": "Price race.",
+        "take": "Name tax planning or SMSF as counted hero if chosen."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, discovery log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Team size unresolved. Discovery-to-engagement unknown. Fee schedule not on pages fetched.",
+    "creative": "Honest angle is Mark as the Newington CA who must approve advice in writing. Do not invent equal engine tiles.",
+    "money": "No confirmed fee schedule on pages fetched. Planning question: discoveries last month that engaged. Unknown.",
+    "money_assumptions": "Principal accountant treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on team.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Tax, bookkeeping and consulting equal.",
+        "desired": "Planning: tax planning or SMSF as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Email / phone.",
+        "desired": "Planning: same-day reply; count discoveries that never engaged.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Engagement letter process claimed.",
+        "desired": "Planning: named package after first meeting.",
+        "demand": "One checklist.",
+        "ops": "Engagement letter."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing claimed; system not coded.",
+        "desired": "Planning: clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed tax or SMSF engagement.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Mark-named CA authority is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick tax planning or SMSF as the only hero for 30 days.",
+      "Log discovery-to-engagement for two weeks.",
+      "Same-day reply rule on admin@ / mark@ / 02 9648.",
+      "One referral ask after each completed tax or SMSF engagement."
+    ],
+    "one": "Name one pathway, count discovery-to-engagement, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether team size changes sole-principal fit."
+    ]
   }
 ]
