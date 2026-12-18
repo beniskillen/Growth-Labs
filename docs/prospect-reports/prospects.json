@@ -26473,5 +26473,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether security stays secondary."
     ]
+  },
+  {
+    "slug": "hatch-studio",
+    "name": "Hatch Studio",
+    "vertical": "Agency",
+    "place": "Marrickville, NSW",
+    "fit": "90",
+    "site": "https://hatchstudio.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Michelle Hatch (with James). Public site, 18 Dec 2026. Not sent. Check-band: founded Nov 2025 two-person capacity.",
+    "headline": "Michelle-and-James Inner West web/SEO studio is the wedge. Website, SEO and care plans still compete as equals.",
+    "lead": "Hatch Studio is Michelle Hatch and James's two-person website and local SEO studio founded in Marrickville / Inner West in November 2025. hello@hatchstudio.com.au; Michelle 0418 801 791; James 0408 076 901. Site promises senior attention at boutique prices: WordPress website design, local SEO, website care, and Google Ads as a next tier. BNI Inner West Ember membership claimed. Nest / Fledge / Soar plan language appears on the site; exact plan fees not fully confirmed on pages fetched. The constraint is one counted offer strangers can choose — and an enquiry-to-proposal log. Check-band on young two-person capacity.",
+    "kpis": [
+      [
+        "Michelle Hatch + James",
+        "Two-person studio"
+      ],
+      [
+        "Founded Nov 2025",
+        "Young practice"
+      ],
+      [
+        "Local SEO + WordPress",
+        "Core offer"
+      ],
+      [
+        "BNI Inner West Ember",
+        "Local network"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        90
+      ],
+      [
+        "Proof",
+        48
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 90: emails, both mobiles, process and suburb list public. Proof 48: credentials named; case outcomes sparse; Google count not confirmed. Offer clarity 48: website/SEO/care equal. Tracking 30: no public enquiry-to-proposal rate. Overall is a straight mean. Two-person studio treated as inside ICP with check-band on capacity.",
+    "search_lead": "Owners search web designer Marrickville and local SEO Inner West Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "web designer Marrickville",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "local SEO Inner West Sydney",
+        "SEO door",
+        "Not measured"
+      ],
+      [
+        "WordPress website designer Newtown",
+        "Web door",
+        "Not measured"
+      ],
+      [
+        "Google Business Profile optimisation Sydney",
+        "Maps door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer solo studios",
+        "does": "Same boutique race.",
+        "take": "Win on Michelle/James reply SLA and one named offer."
+      },
+      {
+        "name": "Larger agencies",
+        "does": "Volume race.",
+        "take": "Keep two-person senior attention as measured promise."
+      },
+      {
+        "name": "DIY / template builders",
+        "does": "Price race.",
+        "take": "Name local SEO as counted hero."
+      },
+      {
+        "name": "World-class small agency",
+        "does": "One offer, proposal log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Plan fees not fully confirmed. Enquiry-to-proposal unknown. Capacity vs pipeline for a Nov 2025 start unknown.",
+    "creative": "Honest angle is Michelle and James answering the phone for Inner West local SEO. Do not lead with equal website/SEO/care tiles.",
+    "money": "Plan fees not fully confirmed on pages fetched. Planning question: enquiries last month that became written proposals. Unknown.",
+    "money_assumptions": "Two-person Inner West web/SEO studio treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on young capacity.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Website, SEO and care equal.",
+        "desired": "Planning: local SEO retainers or website rebuilds as only hero for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Strategy call / health check CTA.",
+        "desired": "Planning: same-day reply; count enquiries that never proposed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Research-first process claimed.",
+        "desired": "Planning: named scope after first call.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Care / Fledge plans named.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after launch or first SEO quarter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Michelle/James senior trust is claimed. Equal offer tiles hide which pathway fills the month.",
+    "start": [
+      "Pick local SEO retainers or website rebuilds as the only hero for 30 days.",
+      "Log next 10 enquiries: proposed, stalled, or lost.",
+      "Same-day reply rule on hello@.",
+      "One referral ask after each launch."
+    ],
+    "one": "Name one offer, count enquiry-to-proposal, and ask for the referral.",
+    "decisions": [
+      "Ideal offer for the 30-day hero.",
+      "Whether care plans stay a named secondary door."
+    ]
+  },
+  {
+    "slug": "domain-property-agents",
+    "name": "Domain Property Agents",
+    "vertical": "Real estate",
+    "place": "Marrickville, NSW",
+    "fit": "90",
+    "site": "https://www.domainproperty.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Ross Mournehis. Public site, 18 Dec 2026. Not sent. Check-band: rent-roll unknown + small team.",
+    "headline": "Ross-named Marrickville boutique principal is the wedge. Sales and property management still compete as equals.",
+    "lead": "Domain Property Agents is Ross Mournehis's boutique Marrickville agency at Shop 5, 345 Illawarra Road, Marrickville NSW 2204. ross@domainproperty.com.au; mobile 0419 171 469; office (02) 9558 0388. Site names Ross as Principal leading a dynamic team focused on sales; LinkedIn describes a small dedicated team and property management alongside sales. Rent-roll size not published. Fees not published. The constraint is one counted pathway strangers can choose — and an appraisal-to-listing (or landlord-to-management) log. Check-band on rent-roll and team size.",
+    "kpis": [
+      [
+        "Ross Mournehis",
+        "Principal"
+      ],
+      [
+        "Illawarra Rd Marrickville",
+        "Shopfront"
+      ],
+      [
+        "Sales + PM",
+        "Two doors"
+      ],
+      [
+        "Small team claimed",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        82
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 82: principal email, mobile, office phone and address public. Proof 55: principal profile and shopfront; rent-roll and review count not confirmed. Offer clarity 42: sales/PM equal. Tracking 28: no public appraisal-to-listing rate. Overall is a straight mean. Boutique principal agency treated as inside ICP with check-band on rent-roll and team.",
+    "search_lead": "Locals search real estate agent Marrickville and property management Marrickville. Volumes not measured.",
+    "keywords": [
+      [
+        "real estate agent Marrickville",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "sell house Marrickville",
+        "Sales door",
+        "Not measured"
+      ],
+      [
+        "property management Marrickville",
+        "PM door",
+        "Not measured"
+      ],
+      [
+        "property valuation Illawarra Road",
+        "Appraisal door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Marrickville boutiques",
+        "does": "Same principal race.",
+        "take": "Win on Ross reply SLA and one named pathway."
+      },
+      {
+        "name": "Franchise networks",
+        "does": "Volume race.",
+        "take": "Keep boutique principal as measured promise."
+      },
+      {
+        "name": "PM-only specialists",
+        "does": "Category race.",
+        "take": "Name vendor appraisals as counted hero."
+      },
+      {
+        "name": "World-class small agency",
+        "does": "One pathway, conversion log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Rent-roll not published. Fees not published. Appraisal-to-listing unknown.",
+    "creative": "Honest angle is Ross principal on Illawarra Road. Do not lead with equal sales and PM tiles.",
+    "money": "No fees or rent-roll on pages fetched. Planning question: appraisals last month that listed (or landlord enquiries that signed). Unknown.",
+    "money_assumptions": "Boutique Marrickville principal agency treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on rent-roll and team size.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Sales and PM equal.",
+        "desired": "Planning: vendor appraisals or landlord management as only hero for 30 days.",
+        "demand": "Other door one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / appraisal CTA.",
+        "desired": "Planning: same-day reply; count appraisals that never listed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Valuation / listing process implied.",
+        "desired": "Planning: named pathway after first appraisal.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "PM named.",
+        "desired": "Planning: past vendors/landlords due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after settlement or tenancy start.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Ross-named principal trust is claimed. Equal sales/PM doors hide which pathway fills the month.",
+    "start": [
+      "Pick vendor appraisals or landlord management as the only hero for 30 days.",
+      "Log next 10 appraisals (or landlord enquiries): won, stalled, or lost.",
+      "Same-day reply rule on ross@ / mobile.",
+      "One referral ask after each settlement."
+    ],
+    "one": "Name one pathway, count appraisal-to-listing, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether PM stays a named secondary door."
+    ]
   }
 ]
