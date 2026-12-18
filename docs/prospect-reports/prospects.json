@@ -74021,5 +74021,593 @@
       "Same-day reply SLA?",
       "Instruction log owner?"
     ]
+  },
+  {
+    "slug": "q-osteo-clinic",
+    "name": "Q Osteo Clinic",
+    "vertical": "Osteopathy",
+    "place": "Cairns / Manunda, QLD",
+    "fit": "86",
+    "site": "https://www.qosteoclinic.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Marie Lombard. Firm site, 18 Dec 2026. Not sent. Soft hosted-suite check.",
+    "headline": "Marie-named Cairns founder osteopath is the wedge. Soft hosted-suite location still needs one counted pathway.",
+    "lead": "Q Osteo Clinic is Dr Marie Lombard's founder osteopathy practice at Shop 15/146 Anderson Street, Manunda QLD 4870 (inside David Peirce Naturopath). info@qosteoclinic.com.au; 0481 281 635. Soft check-band: hosted-suite co-location. AHPRA registration OST0002206157 and Medicare provider 5551023K claimed. Solo named founder on pages fetched. Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-booked consult log.",
+    "kpis": [
+      [
+        "Marie Lombard",
+        "Named founder"
+      ],
+      [
+        "Manunda Cairns",
+        "Base"
+      ],
+      [
+        "AHPRA claimed",
+        "Registration"
+      ],
+      [
+        "Soft hosted-suite",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        56
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        46
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        48
+      ]
+    ],
+    "score_method": "Website 56: clear founder site. Proof 68: named Marie. Offer clarity 46: single modality. Tracking 24: no public book rate. Overall mean.",
+    "search_lead": "Locals search osteopath Cairns and osteopath Manunda. Volumes not measured.",
+    "keywords": [
+      [
+        "osteopath Cairns",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "osteopath Manunda",
+        "Suburb door",
+        "Not measured"
+      ],
+      [
+        "classical osteopath Cairns",
+        "Modality door",
+        "Not measured"
+      ],
+      [
+        "back pain osteopath Cairns",
+        "Symptom door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Cairns osteopaths",
+        "does": "Same suburb race.",
+        "take": "Win on Marie reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-practitioner clinics",
+        "does": "Menu race.",
+        "take": "Keep named founder continuity as measured."
+      },
+      {
+        "name": "Physio chains",
+        "does": "Scale race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo clinic",
+        "does": "One pathway, book log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft hosted-suite. Enquiry-to-booked-consult unknown.",
+    "creative": "Honest angle is Marie as the Cairns osteopath you deal with. Do not invent equal modality tiles as the hero.",
+    "money": "Opening promo fees noted historically; current fees not published on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Cairns founder osteopath treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft hosted-suite check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Classical osteopathy as primary offer.",
+        "desired": "Planning: one hero presentation for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / website book path.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Consult by assessment; pack not coded publicly.",
+        "desired": "Planning: named first-consult scope.",
+        "demand": "One checklist.",
+        "ops": "Consult note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed course.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-booked consult log Marie owns.",
+    "start": "Pick one hero presentation for 30 days. Count enquiries that never booked.",
+    "one": "Marie replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero presentation for 30 days?",
+      "Same-day reply SLA?",
+      "Book log owner?"
+    ]
+  },
+  {
+    "slug": "gold-law-hervey-bay",
+    "name": "Gold Law Hervey Bay",
+    "vertical": "Legal",
+    "place": "Hervey Bay / Pialba, QLD",
+    "fit": "85",
+    "site": "https://www.goldlawhb.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Kade Eames. Firm site, 18 Dec 2026. Not sent. Soft multi-practice-area check.",
+    "headline": "Kade-named Hervey Bay principal is the wedge. Soft equal family, criminal and succession pathways still compete.",
+    "lead": "Gold Law Hervey Bay is Kade Eames's principal practice at Unit 4/19-21 Torquay Road, Pialba QLD 4655. reception@goldlawhb.com; 07 4124 2586. Soft check-band: multi-practice-area (family law, criminal and traffic, personal injuries, succession, debt recovery). Solo named principal on people page fetched. Google review count not published on pages fetched. The constraint is one counted matter type strangers can choose — and an enquiry-to-instruction log.",
+    "kpis": [
+      [
+        "Kade Eames",
+        "Named principal"
+      ],
+      [
+        "Pialba Hervey Bay",
+        "Base"
+      ],
+      [
+        "Soft multi-area",
+        "Practice areas"
+      ],
+      [
+        "Phone + email",
+        "Book path"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        54
+      ],
+      [
+        "Proof",
+        66
+      ],
+      [
+        "Offer clarity",
+        34
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        44
+      ]
+    ],
+    "score_method": "Website 54: clear principal site. Proof 66: named Kade. Offer clarity 34: equal practice areas. Tracking 24: no public instruction rate. Overall mean.",
+    "search_lead": "Locals search family lawyer Hervey Bay and criminal lawyer Hervey Bay. Volumes not measured.",
+    "keywords": [
+      [
+        "family lawyer Hervey Bay",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "criminal lawyer Hervey Bay",
+        "Criminal door",
+        "Not measured"
+      ],
+      [
+        "wills lawyer Hervey Bay",
+        "Succession door",
+        "Not measured"
+      ],
+      [
+        "solicitor Hervey Bay",
+        "Brand door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Hervey Bay solos",
+        "does": "Same suburb race.",
+        "take": "Win on Kade reply SLA and one named matter type."
+      },
+      {
+        "name": "Multi-partner regional firms",
+        "does": "Menu race.",
+        "take": "Keep named principal continuity as measured."
+      },
+      {
+        "name": "Online legal marketplaces",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, instruction log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft multi-practice-area. Enquiry-to-instruction unknown.",
+    "creative": "Honest angle is Kade as the Hervey Bay solicitor you deal with. Do not invent equal practice-area tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that instructed. Unknown.",
+    "money_assumptions": "Named Hervey Bay principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-practice-area check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Family, criminal, PI and succession listed as equals.",
+        "desired": "Planning: one hero matter type for 30 days.",
+        "demand": "Other areas one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never instructed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Matter by consult; pack not coded publicly.",
+        "desired": "Planning: named first-matter scope after consult.",
+        "demand": "One checklist.",
+        "ops": "Consult note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed matter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted matter type — and an enquiry-to-instruction log Kade owns.",
+    "start": "Pick one hero matter type for 30 days. Count enquiries that never instructed.",
+    "one": "Kade replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero matter type for 30 days?",
+      "Same-day reply SLA?",
+      "Instruction log owner?"
+    ]
+  },
+  {
+    "slug": "jade-fluerty-electrical",
+    "name": "Jade Fluerty Electrical",
+    "vertical": "Trades",
+    "place": "Maryborough / Tinana, QLD",
+    "fit": "86",
+    "site": "https://www.jadefluertyelectrical.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Jade Fluerty. Firm site, 18 Dec 2026. Not sent. Soft multi-service check.",
+    "headline": "Jade-named Maryborough owner electrician is the wedge. Soft equal electrical and AC pathways still compete.",
+    "lead": "Jade Fluerty Electrical is Jade Fluerty's owner-operator practice based in Tinana QLD 4650, servicing Maryborough and surrounds since 2011. jfelectrical@hotmail.com; 0417 223 684. Soft check-band: multi-service (electrical, air conditioning, hot water). Lic 73056 claimed. Solo named owner-operator. Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-quoted job log.",
+    "kpis": [
+      [
+        "Jade Fluerty",
+        "Named owner"
+      ],
+      [
+        "Tinana Maryborough",
+        "Base"
+      ],
+      [
+        "Est. 2011",
+        "Tenure"
+      ],
+      [
+        "Soft multi-service",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        56
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        38
+      ],
+      [
+        "Tracking",
+        22
+      ],
+      [
+        "Overall",
+        46
+      ]
+    ],
+    "score_method": "Website 56: clear owner site. Proof 68: named Jade. Offer clarity 38: equal pathways. Tracking 22: no public quote rate. Overall mean.",
+    "search_lead": "Locals search electrician Maryborough and electrician Tinana. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Maryborough",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "electrician Tinana",
+        "Suburb door",
+        "Not measured"
+      ],
+      [
+        "air conditioning Maryborough",
+        "AC door",
+        "Not measured"
+      ],
+      [
+        "hot water electrician Maryborough",
+        "Hot water door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Maryborough electricians",
+        "does": "Same suburb race.",
+        "take": "Win on Jade reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-crew electrical firms",
+        "does": "Scale race.",
+        "take": "Keep named owner continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft multi-service. Enquiry-to-quoted-job unknown.",
+    "creative": "Honest angle is Jade as the Maryborough electrician you deal with. Do not invent equal service tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that quoted. Unknown.",
+    "money_assumptions": "Named Maryborough owner electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-service check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Electrical and AC listed as equals.",
+        "desired": "Planning: one hero job type for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never quoted.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Job by call; pack not coded publicly.",
+        "desired": "Planning: named first-job scope after call.",
+        "demand": "One checklist.",
+        "ops": "Call note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-quoted job log Jade owns.",
+    "start": "Pick one hero job type for 30 days. Count enquiries that never quoted.",
+    "one": "Jade replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero job type for 30 days?",
+      "Same-day reply SLA?",
+      "Quote log owner?"
+    ]
+  },
+  {
+    "slug": "hollis-plumbing",
+    "name": "Hollis Plumbing",
+    "vertical": "Trades",
+    "place": "Gympie, QLD",
+    "fit": "86",
+    "site": "https://www.hollisplumbing.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Darcy Hollis. Firm site, 18 Dec 2026. Not sent. Soft dual-region check.",
+    "headline": "Darcy-named Gympie owner plumber is the wedge. Soft equal new-build, reno and maintenance pathways still compete.",
+    "lead": "Hollis Plumbing is Darcy Hollis's owner practice based in Gympie, soft dual-region servicing Gympie to the Sunshine Coast hinterland. admin@hollisplumbing.com.au; 0438 111 668. Soft check-band: dual-region geography. QBCC 15188272 claimed. Solo named owner. Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-quoted job log.",
+    "kpis": [
+      [
+        "Darcy Hollis",
+        "Named owner"
+      ],
+      [
+        "Gympie",
+        "Base"
+      ],
+      [
+        "QBCC 15188272",
+        "Licence"
+      ],
+      [
+        "Soft dual-region",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        58
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        22
+      ],
+      [
+        "Overall",
+        47
+      ]
+    ],
+    "score_method": "Website 58: clear owner site. Proof 68: named Darcy. Offer clarity 40: multi-job menu. Tracking 22: no public quote rate. Overall mean.",
+    "search_lead": "Locals search plumber Gympie and plumber Sunshine Coast hinterland. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Gympie",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "plumber Sunshine Coast hinterland",
+        "Region door",
+        "Not measured"
+      ],
+      [
+        "new home plumber Gympie",
+        "New-build door",
+        "Not measured"
+      ],
+      [
+        "renovation plumber Gympie",
+        "Reno door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Gympie plumbers",
+        "does": "Same suburb race.",
+        "take": "Win on Darcy reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-crew plumbing firms",
+        "does": "Scale race.",
+        "take": "Keep named owner continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft dual-region. Enquiry-to-quoted-job unknown.",
+    "creative": "Honest angle is Darcy as the Gympie plumber you deal with. Do not invent equal service tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that quoted. Unknown.",
+    "money_assumptions": "Named Gympie owner plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft dual-region check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "New builds, renovations and maintenance listed as equals.",
+        "desired": "Planning: one hero job type for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / form book path.",
+        "desired": "Planning: same-day reply; count enquiries that never quoted.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Job by call; pack not coded publicly.",
+        "desired": "Planning: named first-job scope after call.",
+        "demand": "One checklist.",
+        "ops": "Call note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-quoted job log Darcy owns.",
+    "start": "Pick one hero job type for 30 days. Count enquiries that never quoted.",
+    "one": "Darcy replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero job type for 30 days?",
+      "Same-day reply SLA?",
+      "Quote log owner?"
+    ]
   }
 ]
