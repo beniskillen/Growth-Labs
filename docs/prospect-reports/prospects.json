@@ -12279,5 +12279,307 @@
       "Published call-out fee if added later.",
       "Surname confirmation."
     ]
+  },
+  {
+    "slug": "mr-jones-cafe",
+    "name": "Mr Jones Cafe",
+    "vertical": "Hospitality",
+    "place": "Ultimo, NSW",
+    "fit": "88",
+    "site": "https://mrjonescafe.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for JP & Rachel. Public site, 18 Dec 2026. Not sent.",
+    "headline": "JP-and-Rachel weekday Ultimo gem is the wedge. Coffee, food and juices still compete as equals.",
+    "lead": "Mr Jones Cafe is JP and Rachel's husband-and-wife cafe in the foyer of 45 Jones Street, Ultimo, opened 2015. Weekday-only Mon–Fri 7am–3pm. Serves Double Roasters Flight Path blend from Marrickville; food, coffee and juices/smoothies share the homepage. info@mrjonescafe.com.au. Surnames and Google rating/count not published on pages fetched. The constraint is one counted weekday pathway strangers can choose — and a return-visit ask.",
+    "kpis": [
+      [
+        "JP & Rachel",
+        "Husband-and-wife owners"
+      ],
+      [
+        "Opened 2015",
+        "Ultimo foyer venue"
+      ],
+      [
+        "Mon–Fri only",
+        "Weekday worker base"
+      ],
+      [
+        "Double Roasters",
+        "Flight Path blend"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Proof",
+        45
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        51
+      ]
+    ],
+    "score_method": "Website 80: owners named (first names), address, hours and email public. Proof 45: story strong; Google rating/count not verified — do not invent. Offer clarity 50: coffee/food/juices equal. Tracking 28: no public return-visit rate. Overall is a straight mean. Single-venue Ultimo cafe treated as inside the ICP band (check-band).",
+    "search_lead": "Locals search cafe Ultimo Sydney and coffee Jones Street Ultimo. Volumes not measured.",
+    "keywords": [
+      [
+        "cafe Ultimo Sydney",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "coffee Jones Street Ultimo",
+        "Worker door",
+        "Not measured"
+      ],
+      [
+        "breakfast Ultimo CBD fringe",
+        "Food door",
+        "Not measured"
+      ],
+      [
+        "Double Roasters cafe Ultimo",
+        "Coffee niche",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Grumpy / Flour Drum / peer boutiques",
+        "does": "Owner-named cafes.",
+        "take": "Win on reply SLA and return-visit ask."
+      },
+      {
+        "name": "Chain coffee brands",
+        "does": "Volume model.",
+        "take": "Keep JP-and-Rachel as the measured promise."
+      },
+      {
+        "name": "Juice-only bars",
+        "does": "Niche drink.",
+        "take": "Time juices as secondary without losing coffee/food."
+      },
+      {
+        "name": "World-class small cafe shop",
+        "does": "One pathway, return ask, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Google rating/count not verified. Surnames not published. Return-visit rate unknown.",
+    "creative": "Honest angle is JP & Rachel + Ultimo weekday gem + Double Roasters. Do not lead with a three-tile catalogue.",
+    "money": "No prices on pages fetched. Planning question: weekday covers last fortnight that returned. Unknown.",
+    "money_assumptions": "Single-venue Ultimo weekday cafe treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Coffee, food and juices equal.",
+        "desired": "Planning: weekday coffee + lunch as only hero for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag visit type."
+      },
+      {
+        "title": "2 · Visit",
+        "now": "Walk-in / Instagram.",
+        "desired": "Planning: count first-timers who never returned.",
+        "demand": "None.",
+        "ops": "Own the floor."
+      },
+      {
+        "title": "3 · Serve",
+        "now": "Generous portions claim.",
+        "desired": "Planning: covers vs wasted prep this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Return",
+        "now": "Regulars claim. System not coded.",
+        "desired": "Planning: one return ask after first visit.",
+        "demand": "Loyalty or specials note.",
+        "ops": "Close-out checklist."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after settled visit.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Owner couple trust is real. Equal tiles hide which pathway fills the weekday.",
+    "start": [
+      "Pick weekday coffee + lunch as the only hero for 30 days.",
+      "Log next 10 first-timers: returned, stalled, or lost.",
+      "Same-day reply rule on info@.",
+      "One review ask after a settled visit."
+    ],
+    "one": "Name one pathway, count return visits, and ask for the review.",
+    "decisions": [
+      "Google review baseline once verified.",
+      "Surnames confirmation."
+    ]
+  },
+  {
+    "slug": "brew-cafe",
+    "name": "Brew Cafe",
+    "vertical": "Hospitality",
+    "place": "The Rocks, NSW",
+    "fit": "90",
+    "site": "https://www.brewcafe.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dennis Soulios. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Dennis-named Rocks cafe tenure is the wedge. Covers, coffee and catering still compete as equals.",
+    "lead": "Brew Cafe is Dennis Soulios's founder-owned cafe at 121-127 Harrington Street, The Rocks (heritage Bushells Tea building), serving locals 20+ years. Dennis brings 50+ years hospitality experience. Coffee, seasonally inspired food and corporate/private catering share equal doors. info@brewcafe.com.au / (02) 9251 1577. Directory snapshot 4.6 from ~401 Google reviews. The constraint is two counted offers strangers can buy — and a return-visit / catering enquiry log.",
+    "kpis": [
+      [
+        "Dennis Soulios",
+        "Founder & owner"
+      ],
+      [
+        "20+ years The Rocks",
+        "Local tenure"
+      ],
+      [
+        "4.6 / ~401",
+        "Google reviews (directory)"
+      ],
+      [
+        "Catering menu",
+        "Corporate / private door"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        88
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        32
+      ],
+      [
+        "Overall",
+        64
+      ]
+    ],
+    "score_method": "Website 88: Dennis named, address, phone, email and catering door public. Proof 88: 4.6 from ~401 Google reviews via directory. Offer clarity 48: covers/coffee/catering equal. Tracking 32: no public return or catering close rate. Overall is a straight mean. Single-venue Rocks cafe treated as inside the ICP band (check-band).",
+    "search_lead": "Locals search cafe The Rocks Sydney and breakfast Harrington Street. Volumes not measured.",
+    "keywords": [
+      [
+        "cafe The Rocks Sydney",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "breakfast Harrington Street The Rocks",
+        "Cover door",
+        "Not measured"
+      ],
+      [
+        "corporate catering The Rocks Sydney",
+        "Catering door",
+        "Not measured"
+      ],
+      [
+        "coffee The Rocks near Circular Quay",
+        "Tourist/local door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Mr Jones / Grumpy / peer boutiques",
+        "does": "Owner-named cafes.",
+        "take": "Win on reply SLA and catering close rate."
+      },
+      {
+        "name": "Tourist strip chains",
+        "does": "Volume model.",
+        "take": "Keep Dennis-named as the measured promise."
+      },
+      {
+        "name": "Pure catering kitchens",
+        "does": "Off-site only.",
+        "take": "Time catering as secondary without losing covers."
+      },
+      {
+        "name": "World-class small cafe shop",
+        "does": "Two offers, return ask, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Catering win rate unknown. Return-visit rate unknown.",
+    "creative": "Honest angle is Dennis + 20 years The Rocks + 4.6/401. Do not lead with a three-tile catalogue.",
+    "money": "No menu prices on pages fetched. Planning question: catering enquiries last month that booked. Unknown.",
+    "money_assumptions": "Single-venue Rocks cafe treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Covers, coffee and catering equal.",
+        "desired": "Planning: weekday covers + catering only for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Walk-in / phone / email.",
+        "desired": "Planning: same-day catering reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Serve",
+        "now": "Passion for excellence claim.",
+        "desired": "Planning: covers completed vs wasted prep this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Return",
+        "now": "Regulars/family claim. System not coded.",
+        "desired": "Planning: one return ask after first visit.",
+        "demand": "Loyalty note.",
+        "ops": "Close-out checklist."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "401 reviews. Ask not coded.",
+        "desired": "Planning: ask after settled visit or catering job.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Dennis-named tenure is real. Equal tiles hide which two offers pay the week.",
+    "start": [
+      "Pick weekday covers + catering as the only heroes for 30 days.",
+      "Log next 10 catering enquiries: booked, stalled, or lost.",
+      "Same-day reply rule on info@.",
+      "One review ask after each settled visit or catering job."
+    ],
+    "one": "Name two offers, count catering close rate, and ask for the review.",
+    "decisions": [
+      "Published catering starting package if added later.",
+      "Tourist vs local mix."
+    ]
   }
 ]
