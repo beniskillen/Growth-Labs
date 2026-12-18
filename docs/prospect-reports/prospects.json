@@ -48217,5 +48217,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether Physio Lab host days stay a named secondary door."
     ]
+  },
+  {
+    "slug": "keep-fit-with-anna",
+    "name": "Keep Fit With Anna",
+    "vertical": "Fitness",
+    "place": "Inner West, NSW",
+    "fit": "89",
+    "site": "https://www.keepfitwithanna.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Anna Lentini. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Anna-named Inner West PT and Pilates coach is the wedge. Pilates, strength and outdoor training still compete as equals.",
+    "lead": "Keep Fit With Anna is Anna Lentini's personal training and Pilates coaching business serving Inner West Sydney. info@keepfitwithanna.com.au; 0412 729 626. Site names Anna as the certified trainer with UNSW applied science background plus Cert III/IV Fitness, Reformer Pilates, pre/post pregnancy Pilates, boxing and yoga. Outdoor Inner West training and community classes claimed. Soft check-band: fixed venue capacity not fully clear from pages fetched. Fees not published. The constraint is one counted pathway strangers can choose — and an enquiry-to-pack log.",
+    "kpis": [
+      [
+        "Anna Lentini",
+        "Named coach"
+      ],
+      [
+        "Inner West outdoors",
+        "Geography"
+      ],
+      [
+        "Pilates core claim",
+        "Niche"
+      ],
+      [
+        "Pre/post pregnancy Pilates",
+        "Door"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        86
+      ],
+      [
+        "Proof",
+        52
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 86: coach named, phone and email public. Proof 52: credentials listed; reviews/venue not verified. Offer clarity 40: Pilates/strength/outdoor equal. Tracking 28: no public enquiry-to-pack rate. Overall is a straight mean. Solo fitness coach treated as inside ICP with soft venue check-band.",
+    "search_lead": "Locals search personal trainer Inner West and Pilates Marrickville. Volumes not measured.",
+    "keywords": [
+      [
+        "personal trainer Inner West",
+        "Home corridor",
+        "Not measured"
+      ],
+      [
+        "Pilates Inner West Sydney",
+        "Pilates door",
+        "Not measured"
+      ],
+      [
+        "pregnancy Pilates Inner West",
+        "Pregnancy door",
+        "Not measured"
+      ],
+      [
+        "outdoor personal trainer Newtown",
+        "Outdoor door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West PTs",
+        "does": "Same tools race.",
+        "take": "Win on Anna reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-instructor studios",
+        "does": "Roster race.",
+        "take": "Keep Anna-named continuity as measured."
+      },
+      {
+        "name": "Reformer-only studios",
+        "does": "Niche race.",
+        "take": "Name Pilates or pregnancy as counted hero."
+      },
+      {
+        "name": "World-class solo coach",
+        "does": "One pathway, pack log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Venue capacity unclear. Enquiry-to-pack unknown.",
+    "creative": "Honest angle is Anna as the Inner West mother-of-three coach behind Keep Fit With Anna. Do not invent equal class tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: trial sessions last month that converted to packs. Unknown.",
+    "money_assumptions": "Solo PT/Pilates coach treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft check-band on venue/capacity.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Pilates, strength and outdoor equal.",
+        "desired": "Planning: Reformer / pregnancy Pilates as only hero for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count trials that never packed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Programs claimed; pack not coded.",
+        "desired": "Planning: named pack after first session.",
+        "demand": "One checklist.",
+        "ops": "Session note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Community claim; system not coded.",
+        "desired": "Planning: past clients due without a booked rebook cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed pack.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Anna-named coach trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick Reformer or pregnancy Pilates as the only hero for 30 days.",
+      "Log enquiry-to-pack for two weeks.",
+      "Same-day reply rule on info@ / 0412.",
+      "One referral ask after each completed pack."
+    ],
+    "one": "Name one pathway, count enquiry-to-pack, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether outdoor training stays a named secondary door."
+    ]
+  },
+  {
+    "slug": "urban-grace-yoga",
+    "name": "Urban Grace Yoga",
+    "vertical": "Fitness",
+    "place": "Marrickville, NSW",
+    "fit": "90",
+    "site": "https://www.urbangrace.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Jane Robinson. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Jane-named Marrickville founder yoga teacher is the wedge. Studio, online and private tuition still compete as equals.",
+    "lead": "Urban Grace Yoga is Jane Robinson's founder-led hatha yoga studio at 72-74 Shepherd Street, Marrickville (upstairs above CrossFit). jane@urbangrace.com.au; 0405 343 045. Jane is founder and principal teacher with Iyengar and Anusara qualifications; she co-founded Reiby Hall Yoga Studio in Newtown in 1994. Soft check-band: other teachers appear on the Punchpass roster (e.g. Celia Brown). Classes in studio, online or at home/workplace. Fees not mapped here. The constraint is one counted pathway strangers can choose — and a trial-to-pass log.",
+    "kpis": [
+      [
+        "Jane Robinson",
+        "Founder / principal"
+      ],
+      [
+        "Shepherd St Marrickville",
+        "Single studio"
+      ],
+      [
+        "Iyengar / Anusara",
+        "Lineage"
+      ],
+      [
+        "Since 1994 yoga teaching",
+        "Tenure"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        62
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        56
+      ]
+    ],
+    "score_method": "Website 88: founder named, phone, email and address public. Proof 62: long teaching tenure; review volume not verified. Offer clarity 45: studio/online/private equal. Tracking 28: no public trial-to-pass rate. Overall is a straight mean. Founder yoga studio treated as inside ICP with soft multi-teacher check-band.",
+    "search_lead": "Locals search yoga Marrickville and hatha yoga Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "yoga Marrickville",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "hatha yoga Inner West",
+        "Style door",
+        "Not measured"
+      ],
+      [
+        "yoga for back care Marrickville",
+        "Back-care door",
+        "Not measured"
+      ],
+      [
+        "private yoga teacher Inner West",
+        "Private door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Marrickville yoga studios",
+        "does": "Same tools race.",
+        "take": "Win on Jane reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-teacher boutique studios",
+        "does": "Roster race.",
+        "take": "Keep founder-principal promise as measured."
+      },
+      {
+        "name": "Online-only yoga",
+        "does": "Convenience race.",
+        "take": "Name studio or back-care as counted hero."
+      },
+      {
+        "name": "World-class small studio",
+        "does": "One pathway, pass log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not fully mapped. Trial-to-pass unknown. Guest-teacher mix unclear.",
+    "creative": "Honest angle is Jane as the Marrickville founder behind Urban Grace. Do not invent equal class tiles as the hero.",
+    "money": "Fees not mapped on pages fetched. Planning question: trials last month that bought a pass. Unknown.",
+    "money_assumptions": "Founder-led single studio treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft check-band on other teachers.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Studio, online and private equal.",
+        "desired": "Planning: studio back-care / Level 2 as only hero for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Punchpass + email/SMS Jane.",
+        "desired": "Planning: same-day reply; count trials that never bought a pass.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Class types listed; pass path not coded.",
+        "desired": "Planning: named pass after first class.",
+        "demand": "One checklist.",
+        "ops": "Attendance note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Regulars assumed; system not coded.",
+        "desired": "Planning: past students due without a booked rebook cue.",
+        "demand": "One reminder.",
+        "ops": "Student list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed pass.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Jane-named founder trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick studio back-care or Level 2 as the only hero for 30 days.",
+      "Log trial-to-pass for two weeks.",
+      "Same-day reply rule on jane@ / 0405.",
+      "One referral ask after each completed pass."
+    ],
+    "one": "Name one pathway, count trial-to-pass, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether guest teachers stay a named secondary door."
+    ]
   }
 ]
