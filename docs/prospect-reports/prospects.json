@@ -1330,5 +1330,301 @@
       "Published or quoted session fees. Not on the site.",
       "Real new-patient source mix across English and Mandarin channels."
     ]
+  },
+  {
+    "slug": "warren-smith-tax",
+    "name": "Warren Smith Tax & Advisory",
+    "vertical": "Accounting",
+    "place": "Collingwood, VIC",
+    "fit": "90",
+    "site": "https://wsta.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Warren Smith CA. Public site, fees and Google review snippets, 18 Dec 2026. Not sent.",
+    "headline": "Fees are on the page. Four audiences still share one front door.",
+    "lead": "Warren Smith CA runs a Collingwood tax and advisory practice with direct access to the principal. The site publishes fixed starting fees (companies and trusts from $1,800, BAS from $250), a free 15-minute chat, and 5.0 from 17 Google reviews. The same homepage offers business owners, families and wealth, property, and international clients as equals. The constraint is an uncoded ideal client and a diagnostic with a name, not another service tile.",
+    "kpis": [
+      [
+        "5.0 · 17",
+        "Google reviews on the homepage"
+      ],
+      [
+        "from $1,800 / $250",
+        "Companies & trusts / BAS starting fees"
+      ],
+      [
+        "warren@wsta.com.au",
+        "Direct principal email"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        78
+      ],
+      [
+        "Proof",
+        58
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 78: principal, fees, office, phone and email are public. Proof 58: 17 reviews at 5.0 is thin volume versus a category leader; words are strong. Offer clarity 48: four equal audiences. Tracking 30: no public path from free chat to scoped engagement. Overall is a straight mean. Solo-principal boutique with published fees makes the ICP band plausible.",
+    "search_lead": "Buyers search a problem. Clusters below match the four tiles. Volumes not measured. This is a referral and LinkedIn business as much as Google.",
+    "keywords": [
+      [
+        "tax accountant Collingwood",
+        "Office suburb",
+        "Not measured"
+      ],
+      [
+        "small business accountant Melbourne",
+        "Business owners tile",
+        "Not measured"
+      ],
+      [
+        "property tax accountant Melbourne",
+        "Property and investment tile",
+        "Not measured"
+      ],
+      [
+        "expat tax accountant Melbourne",
+        "International tile",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "CBD compliance firms",
+        "does": "A portal and a junior on the file.",
+        "take": "Warren already sells direct access. Keep that sentence; pick one audience."
+      },
+      {
+        "name": "Virtual CFO boutiques",
+        "does": "A monthly advisory fee and a dashboard.",
+        "take": "That is the packaged version of 'proactive advice through the year'."
+      },
+      {
+        "name": "Big-four private client",
+        "does": "Cross-border with a brand.",
+        "take": "Do not fight the brand. Fight response time and principal access."
+      },
+      {
+        "name": "World-class boutique",
+        "does": "One ideal client, one diagnostic, one advisory tier. Referral ask written.",
+        "take": "Pick owner-managed Melbourne businesses. Park the other three on the homepage."
+      }
+    ],
+    "capture_gap": "No LinkedIn post capture. No competitor proposal comparison. Review count is the homepage figure. Team names Emily, Dian and Jenny are public; utilisation unknown.",
+    "creative": "The true line is already there: clear tax advice, direct from Warren, fees you can read before you call. The missing creative is one client story with a before and after Warren will allow. Until then, the angle is the diagnostic, not a tax-saving claim.",
+    "money": "Published starting fees are the only money facts. Planning shape: free chat, then a scoped engagement with a fixed proposal. Question: of free chats last quarter, how many became a paid engagement. We do not know that rate.",
+    "money_assumptions": "ICP band is an estimate. Principal-led caps volume. Do not invent utilisation or average engagement value.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Four-audience homepage and a free chat. Source mix not measured.",
+        "desired": "Planning: one audience on the homepage. Others become pages.",
+        "demand": "Homepage rewrite plus Warren on LinkedIn.",
+        "ops": "A one-page 'who we are for'."
+      },
+      {
+        "title": "2 · Diagnostic booked",
+        "now": "Free 15-minute chat. Show rate unknown.",
+        "desired": "Planning: a named diagnostic with a prep list after the free chat.",
+        "demand": "One email that books the paid diagnostic.",
+        "ops": "Prep questions sent before the call."
+      },
+      {
+        "title": "3 · Engagement started",
+        "now": "Fixed fee proposals where practical. Conversion not public.",
+        "desired": "Planning: three written tiers. Compliance, diagnostic, ongoing advisory.",
+        "demand": "One proposal template.",
+        "ops": "Scope a second person could run."
+      },
+      {
+        "title": "4 · Stay",
+        "now": "Proactive through the year is the claim. Renewal trigger not public.",
+        "desired": "Planning: a quarterly decision note.",
+        "demand": "Calendar hold.",
+        "ops": "Same note structure every quarter."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "17 reviews. No ask on the homepage.",
+        "desired": "Planning: ask after the first quarterly note.",
+        "demand": "One sentence Warren will actually say.",
+        "ops": "On the quarterly checklist."
+      }
+    ],
+    "constraint": "Four audiences is four businesses. Codifying delivery starts by choosing the owner-managed business and writing the diagnostic as the product.",
+    "start": [
+      "Rewrite the hero for one client: owner-managed Melbourne businesses that have outgrown once-a-year compliance.",
+      "Write the diagnostic: what Warren reads before the call, what the client leaves with.",
+      "Count free chats last quarter that did not become a scoped engagement.",
+      "Turn one real engagement into numbers Warren is allowed to publish, or say he cannot."
+    ],
+    "one": "One ideal client on the homepage, and a diagnostic with a name.",
+    "decisions": [
+      "Which of the four audiences produced last year's revenue.",
+      "How much of the file Emily and Dian can own without Warren.",
+      "What Warren will and will not put in a public case."
+    ]
+  },
+  {
+    "slug": "amped-up-electrical",
+    "name": "Amped Up Electrical Adelaide",
+    "vertical": "Trades",
+    "place": "Walkerville / Adelaide, SA",
+    "fit": "90",
+    "site": "https://ampedupelectricaladelaide.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Marcus Derbali. Public site, about page, licence PGE 305056 and Google review snippets, 18 Dec 2026. Not sent.",
+    "headline": "Marcus is already the product. The menu is still ten jobs.",
+    "lead": "Amped Up is owner-operated electrical in Adelaide. Marcus Derbali, licence PGE 305056, says he is on every job and never hands it off. The site publishes 100-plus five-star Google reviews, 24/7 emergency, written quotes before work, and a TikTok audience filming real jobs. The homepage then lists switchboards, rewires, EV chargers, fans, smoke alarms, lighting, outdoor heaters, inspections and general electrical as equals. The constraint is which two offers keep the diary full without breaking the one-hour human.",
+    "kpis": [
+      [
+        "PGE 305056",
+        "SA electrical licence"
+      ],
+      [
+        "5.0 · 100+",
+        "Google reviews on the site"
+      ],
+      [
+        "24/7",
+        "Emergency call-outs claimed"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Reviews",
+        88
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        32
+      ],
+      [
+        "Overall",
+        60
+      ]
+    ],
+    "score_method": "Website 80: licence, owner name, quote process, phone and email are public. Offer clarity 40: ten equal services for a one-person crew. Reviews 88: 100-plus at 5.0 is their published figure. Tracking 32: no public quote-to-book or emergency-to-paid rate. Overall is a straight mean. Sole trader with strong reviews makes the ICP band plausible; TikTok reach may push demand ahead of capacity — confirm before a long pursuit.",
+    "search_lead": "Trade demand is job-shaped. Pick one job that already has reviews and video proof before buying the others.",
+    "keywords": [
+      [
+        "electrician Adelaide Walkerville",
+        "Base suburb on the about page",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Adelaide",
+        "Named service with video proof",
+        "Not measured"
+      ],
+      [
+        "emergency electrician Adelaide",
+        "24/7 claim on the homepage",
+        "Not measured"
+      ],
+      [
+        "EV charger installation Adelaide",
+        "Named specialty with job photos",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Same-day Adelaide sparkies",
+        "does": "One phone number and a short service list.",
+        "take": "Marcus already wins on being the person. A long menu makes that harder."
+      },
+      {
+        "name": "EV and switchboard specialists",
+        "does": "One product, a brand list, a price band.",
+        "take": "Lead with the job that already has TikTok and reviews."
+      },
+      {
+        "name": "Larger multi-crew firms",
+        "does": "Dispatch and a call centre.",
+        "take": "Do not match headcount. Match a kept reply-time."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "Two offers only: a booked maintenance product and a quoted project. Missed calls get a text in minutes.",
+        "take": "Write those two. Park the rest."
+      }
+    ],
+    "capture_gap": "No Google Business profile screenshot. No published price list beyond 'written quote'. TikTok follower count is their claim (about 23.8K watching). Capacity when Marcus is on a job is unknown.",
+    "creative": "Review language is prompt, tidy, Marcus by name, quote then same-day work. Use that. The angle is not full-service electrical. It is you deal with Marcus, the price is clear, the house is clean, and the job was filmed for proof.",
+    "money": "No prices published. Planning question: how many quote requests last month became a booked job, and how many emergency calls became paid work the same day. That ratio is the business. Ads or more TikTok before that number are a guess.",
+    "money_assumptions": "ICP band is an estimate for a sole trader. 100-plus reviews and TikTok reach can sit inside or stretch capacity. Do not claim same-day capacity for every job type.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "TikTok and a broad SEO site. Source of leads not measured.",
+        "desired": "Planning: one suburb page for one job (switchboard or EV).",
+        "demand": "Cut the homepage to that job plus emergency plus a phone.",
+        "ops": "Tag every lead with the job type."
+      },
+      {
+        "title": "2 · Quote",
+        "now": "Written quote before work; photos accepted. Kept rate unknown.",
+        "desired": "Planning: missed call texts a booking link in five minutes.",
+        "demand": "One auto text. Marcus still sends the price.",
+        "ops": "Quote template with inclusions and a yes link."
+      },
+      {
+        "title": "3 · Booked job",
+        "now": "Marcus schedules. Utilisation not measured.",
+        "desired": "Planning: a weekly capacity number. Say no when the week is full.",
+        "demand": "None.",
+        "ops": "One calendar. Not ten."
+      },
+      {
+        "title": "4 · Second job",
+        "now": "Reviews say people call again. No system.",
+        "desired": "Planning: smoke-alarm service date or switchboard follow-up booked at the end of an install.",
+        "demand": "One line on the invoice.",
+        "ops": "Date in the job system."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "100-plus reviews and TikTok. Ask not coded on the homepage.",
+        "desired": "Planning: ask the day the job is done, while the house is clean.",
+        "demand": "SMS with the Google review link.",
+        "ops": "Sent by Marcus, or it will not sound like him."
+      }
+    ],
+    "constraint": "Ten services is a task list. Two offers plus a kept reply-time is a system. That is the delivery equation for a founder still on the tools.",
+    "start": [
+      "For the next 10 enquiries, log time-to-first-reply and won or lost.",
+      "Choose switchboards or EV chargers as the only promoted job for 30 days. Keep emergency as the second door.",
+      "One quote template. One missed-call text. Marcus still approves the price.",
+      "Put the review ask on the last invoice line."
+    ],
+    "one": "Measure whether quotes convert on one job type, and keep emergency as the only other front door.",
+    "decisions": [
+      "Whether Marcus will hire or stay sole tools for the next 90 days.",
+      "Which job type already fills the diary.",
+      "Real source mix: TikTok versus Google versus referral."
+    ]
   }
 ]
