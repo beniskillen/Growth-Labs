@@ -32211,5 +32211,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether team size changes sole-operator fit."
     ]
+  },
+  {
+    "slug": "terrys-plumbing",
+    "name": "Terry's Plumbing",
+    "vertical": "Plumbing",
+    "place": "Berala, NSW",
+    "fit": "91",
+    "site": "https://terrysplumbing.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Terry Donnellan. Public site, 18 Dec 2026. Not sent. Phone-only.",
+    "headline": "Terry as Berala's one-man plumber since 1986 is the wedge. Maintenance engines still compete as equals.",
+    "lead": "Terry Donnellan runs Terry's Plumbing as a sole operator from 76 Second Avenue, Berala NSW 2141. On the tools since the early 1980s; own business since 1986. NSW licence L10959 (plumbing, drainage, gas fitting, backflow). Phone-only: 0415 274 542 / 02 9649 7232 — no public email. No team, no fleet, no call centre. Maintenance plumbing: blocked drains, hot water, gas fitting, burst pipes, taps/toilets; plumbing side of bathroom renos. Serves ~15-minute drive of Berala including Concord and Inner West. The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Terry Donnellan",
+        "Owner on tools"
+      ],
+      [
+        "Since 1986",
+        "Tenure"
+      ],
+      [
+        "Licence L10959",
+        "Credential"
+      ],
+      [
+        "One-man",
+        "Capacity"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        78
+      ],
+      [
+        "Proof",
+        62
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 78: phones, licence and services public; no email. Proof 62: 40-year local tenure claim. Offer clarity 48: maintenance engines equal. Tracking 28: no public quote-to-book. Overall is a straight mean. Sole plumber treated as inside ICP.",
+    "search_lead": "Locals search plumber Berala and hot water plumber Lidcombe. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Berala",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "hot water plumber Lidcombe",
+        "Hot water door",
+        "Not measured"
+      ],
+      [
+        "blocked drain Auburn",
+        "Drain door",
+        "Not measured"
+      ],
+      [
+        "gas fitter Berala",
+        "Gas door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Berala sole plumbers",
+        "does": "Same job race.",
+        "take": "Win on Terry reply SLA and one named hero."
+      },
+      {
+        "name": "Sydney-wide emergency ads",
+        "does": "Lead-gen race.",
+        "take": "Keep one-man Berala local as measured promise."
+      },
+      {
+        "name": "Franchise drain brands",
+        "does": "Volume race.",
+        "take": "Name blocked drains as counted hero if chosen."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "No public email. Quote-to-book unknown. Review volume not counted on pages fetched.",
+    "creative": "Honest angle is Terry answering his own phone in Berala since 1986. Do not invent team tiles.",
+    "money": "Fixed quote before work claimed. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Sole plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Maintenance engines equal.",
+        "desired": "Planning: blocked drains or hot water as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag job type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / text.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Fixed quote before start claimed.",
+        "desired": "Planning: named package after first visit.",
+        "demand": "One checklist.",
+        "ops": "Job sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat not coded.",
+        "desired": "Planning: past customers due without a booked return.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed drain or hot-water job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One-man tenure is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick blocked drains or hot water as the only hero for 30 days.",
+      "Log quote-to-book for two weeks.",
+      "Same-day reply rule on 0415.",
+      "One referral ask after each completed drain or hot-water job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether bathroom reno plumbing stays secondary."
+    ]
+  },
+  {
+    "slug": "olive-accountants",
+    "name": "Olive Accountants",
+    "vertical": "Accounting",
+    "place": "Rhodes, NSW",
+    "fit": "90",
+    "site": "https://www.oliveaccountants.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Joanne Kim. Public site, 18 Dec 2026. Not sent. Check-band: experienced team mentioned.",
+    "headline": "Joanne-named Rhodes CPA advice is the wedge. Tax, entity and wealth engines still compete as equals.",
+    "lead": "Olive Accountants is Joanne Kim's Rhodes CPA practice at 504/2 Rider Blvd, Rhodes NSW 2138. joanne@oliveaccountants.com.au; 0413 387 211. Joanne is a registered tax agent and CPA Australia graduate with 20+ years across large and small business. Services span individuals through SMSF, entity setup, tax planning and wealth/structure advice. Check-band: site mentions an experienced team. The constraint is one counted pathway strangers can choose — and a discovery-to-engagement log.",
+    "kpis": [
+      [
+        "Joanne Kim",
+        "Principal CPA"
+      ],
+      [
+        "20+ years",
+        "Tenure"
+      ],
+      [
+        "Rhodes Rider Blvd",
+        "Local base"
+      ],
+      [
+        "Tax + SMSF + structure",
+        "Breadth"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        82
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 82: email, phone and services public. Proof 55: CPA/tax agent credentials; thin public reviews on pages fetched. Offer clarity 42: tax/entity/wealth equal. Tracking 28: no public discovery-to-engagement. Overall is a straight mean. Principal accountant treated as inside ICP with check-band on team.",
+    "search_lead": "Locals search accountant Rhodes and tax agent Liberty Grove. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Rhodes",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "tax agent Rhodes",
+        "Tax door",
+        "Not measured"
+      ],
+      [
+        "SMSF accountant Olympic Park",
+        "SMSF door",
+        "Not measured"
+      ],
+      [
+        "BAS agent Rhodes",
+        "BAS door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Rhodes sole accountants",
+        "does": "Same compliance race.",
+        "take": "Win on Joanne reply SLA and one named hero."
+      },
+      {
+        "name": "Big-four / mid-tier brands",
+        "does": "Brand race.",
+        "take": "Keep one-on-one Rhodes advice as measured promise."
+      },
+      {
+        "name": "Online-only bookkeeping ads",
+        "does": "Price race.",
+        "take": "Name tax planning or SMSF as counted hero if chosen."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, discovery log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Team size unresolved. Discovery-to-engagement unknown. Review volume not counted on pages fetched.",
+    "creative": "Honest angle is Joanne as the Rhodes CPA who wants a one-on-one relationship. Do not lead with equal tax/entity/wealth tiles.",
+    "money": "No confirmed fee schedule on pages fetched. Planning question: discoveries last month that engaged. Unknown.",
+    "money_assumptions": "Principal accountant treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on team.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Tax, entity and wealth engines equal.",
+        "desired": "Planning: tax planning or SMSF as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Email / phone.",
+        "desired": "Planning: same-day reply; count discoveries that never engaged.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Tailor-made advice claimed.",
+        "desired": "Planning: named package after first meeting.",
+        "demand": "One checklist.",
+        "ops": "Engagement letter."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Lifetime relationship claimed; system not coded.",
+        "desired": "Planning: clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed tax or SMSF engagement.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Joanne-named CPA trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick tax planning or SMSF as the only hero for 30 days.",
+      "Log discovery-to-engagement for two weeks.",
+      "Same-day reply rule on joanne@ / 0413.",
+      "One referral ask after each completed tax or SMSF engagement."
+    ],
+    "one": "Name one pathway, count discovery-to-engagement, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether team size changes sole-principal fit."
+    ]
   }
 ]
