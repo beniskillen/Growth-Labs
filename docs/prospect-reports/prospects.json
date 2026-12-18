@@ -45197,5 +45197,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether locum usage changes fit."
     ]
+  },
+  {
+    "slug": "baked-by-keiran",
+    "name": "Baked by Keiran",
+    "vertical": "Hospitality",
+    "place": "Dulwich Hill, NSW",
+    "fit": "90",
+    "site": "https://www.bakedbykeiran.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Keiran McKay. Public site + press, 18 Dec 2026. Not sent. Check-band: Dulwich Hill | Bondi | Peakhurst | Sutherland listed.",
+    "headline": "Keiran-named Dulwich Hill owner-baker is the wedge. Sourdough, pastries and multi-suburb pickup still compete as equals.",
+    "lead": "Baked by Keiran is Keiran McKay's (also Mckay) owner/head-baker family bakery at 455 Marrickville Road, Dulwich Hill NSW 2203. orders@bakedbykeiran.com; (02) 8065 6222. Known for 72-hour sourdough; Broadsheet coverage of the tiny Dulwich Hill shop. Site also lists Bondi, Peakhurst and Sutherland pickup points while claiming a small family-run model — check-band multi-site. Fees not published. The constraint is one counted pathway strangers can choose — and a walk-in-to-repeat log.",
+    "kpis": [
+      [
+        "Keiran McKay",
+        "Owner on tools"
+      ],
+      [
+        "Marrickville Rd Dulwich Hill",
+        "Home base"
+      ],
+      [
+        "72-hour sourdough",
+        "Named hero"
+      ],
+      [
+        "Multi-suburb list",
+        "Capacity"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        84
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        46
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        58
+      ]
+    ],
+    "score_method": "Website 84: owner named, Dulwich Hill address, phone and email public; multi-suburb list muddy. Proof 72: Broadsheet and local coverage. Offer clarity 46: sourdough named but pastries/pies equal. Tracking 28: online orders present; no public walk-in-to-repeat rate. Overall is a straight mean. Family bakery treated as inside ICP with check-band on multi-site.",
+    "search_lead": "Locals search sourdough Dulwich Hill and bakery Marrickville Road. Volumes not measured.",
+    "keywords": [
+      [
+        "sourdough Dulwich Hill",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "bakery Marrickville Road",
+        "Street door",
+        "Not measured"
+      ],
+      [
+        "pastry Dulwich Hill",
+        "Pastry door",
+        "Not measured"
+      ],
+      [
+        "bakery Elizabeth Bay",
+        "Second-site door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West bakeries",
+        "does": "Same retail race.",
+        "take": "Win on Keiran reply SLA and one named hero loaf."
+      },
+      {
+        "name": "Multi-site chains",
+        "does": "Scale race.",
+        "take": "Keep family owner-baker as measured promise."
+      },
+      {
+        "name": "Cafe pastry cabinets",
+        "does": "Wholesale race.",
+        "take": "Name 72-hour sourdough as counted hero."
+      },
+      {
+        "name": "World-class small bakery",
+        "does": "One pathway, repeat log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Walk-in-to-repeat unknown. Multi-suburb footprint unresolved — check-band.",
+    "creative": "Honest angle is Keiran as the Dulwich Hill owner-baker of 72-hour sourdough. Do not invent equal suburb tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: loaves sold that returned as repeat buyers within two weeks. Unknown.",
+    "money_assumptions": "Family bakery with possible multi-pickup treated as inside A$200k–A$1.5M with check-band on site count unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Sourdough and pastry range equal across listed suburbs.",
+        "desired": "Planning: 72-hour sourdough Dulwich Hill as only hero for 30 days.",
+        "demand": "Other SKUs/suburbs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / online orders.",
+        "desired": "Planning: same-day reply; count orders that never became repeats.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Retail craft claimed.",
+        "desired": "Planning: named wholesale pack after first catering enquiry.",
+        "demand": "One checklist.",
+        "ops": "Order sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat locals assumed; system not coded.",
+        "desired": "Planning: regulars due without a next loaf cue.",
+        "demand": "One reminder.",
+        "ops": "Regulars list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed catering order.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Keiran-named owner-baker trust is covered in press. Equal engines and multi-suburb list hide which pathway fills the week.",
+    "start": [
+      "Pick 72-hour sourdough as the only hero for 30 days.",
+      "Log walk-in-to-repeat for two weeks.",
+      "Same-day reply rule on orders@ / 8065.",
+      "One referral ask after each completed catering order."
+    ],
+    "one": "Name one pathway, count walk-in-to-repeat, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether multi-suburb pickup changes fit."
+    ]
+  },
+  {
+    "slug": "well-rose-bay",
+    "name": "Well Rose Bay",
+    "vertical": "Chiro",
+    "place": "Rose Bay, NSW",
+    "fit": "90",
+    "site": "https://www.wellrosebay.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Ian Baker. Public site, 18 Dec 2026. Not sent. HARD check-band: also listed as chiro at Live Active Annandale; clinic offers reflexology + counselling.",
+    "headline": "Ian-named Rose Bay chiro is the wedge. Family chiro, reflexology and counselling still compete as equals.",
+    "lead": "Well Rose Bay is Dr Ian Baker's (BChiroSc, MChiro) family chiropractic clinic at 9A Newcastle Street, Rose Bay NSW 2029, open since March 2025. wellrosebay@gmail.com; (02) 8021 9101. AHPRA-registered; functional neurology diplomate claimed. Site also offers reflexology (Kerrie) and holistic counselling. Ian is also listed as a chiropractor at Live Active Annandale — HARD check-band dual-clinic. Fees not published. The constraint is one counted pathway strangers can choose — and an enquiry-to-first-visit log.",
+    "kpis": [
+      [
+        "Ian Baker",
+        "Named chiro"
+      ],
+      [
+        "Newcastle St Rose Bay",
+        "Clinic base"
+      ],
+      [
+        "Since Mar 2025",
+        "Trading age"
+      ],
+      [
+        "Dual listing Annandale",
+        "Capacity"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        86
+      ],
+      [
+        "Proof",
+        60
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 86: chiro named, address, phone and email public. Proof 60: credentials claimed; review volume not verified; dual clinic listing. Offer clarity 40: chiro/reflexology/counselling equal. Tracking 30: online booking present; no public enquiry-to-first-visit rate. Overall is a straight mean. Named chiro treated as inside ICP with HARD check-band on dual listing.",
+    "search_lead": "Locals search chiropractor Rose Bay and family chiropractor Eastern Suburbs. Volumes not measured.",
+    "keywords": [
+      [
+        "chiropractor Rose Bay",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "family chiropractor Vaucluse",
+        "Family door",
+        "Not measured"
+      ],
+      [
+        "chiropractor Double Bay",
+        "Double Bay door",
+        "Not measured"
+      ],
+      [
+        "pregnancy chiropractor Rose Bay",
+        "Pregnancy door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Eastern Suburbs sole chiros",
+        "does": "Same clinic race.",
+        "take": "Win on Ian reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-discipline wellness clinics",
+        "does": "Bundle race.",
+        "take": "Name chiro as counted hero."
+      },
+      {
+        "name": "Multi-site practices",
+        "does": "Capacity race.",
+        "take": "Clarify Rose Bay vs Annandale before scaling outreach."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, first-visit log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Enquiry-to-first-visit unknown. Dual Live Active listing + multi-offer clinic unresolved — HARD check-band.",
+    "creative": "Honest angle is Ian as the Rose Bay clinic chiro. Do not invent equal reflexology/counselling tiles as the hero until dual listing is cleared.",
+    "money": "No fees on pages fetched. Planning question: new patients last month who returned within two weeks. Unknown.",
+    "money_assumptions": "Single-site Rose Bay chiro with possible dual listing treated as inside A$200k–A$1.5M only if Annandale is casual — HARD check-band for Ben.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Chiro, reflexology and counselling equal.",
+        "desired": "Planning: family chiro as only hero for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / online booking.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first visit.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Gentle hands-on care claimed.",
+        "desired": "Planning: named care path after first visit.",
+        "demand": "One checklist.",
+        "ops": "Visit sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Recall assumed; system not coded.",
+        "desired": "Planning: patients due without a booked recall.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed care block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Ian-named chiro trust is claimed. Equal engines and dual-clinic listing hide which pathway fills the week.",
+    "start": [
+      "Pick family chiro as the only hero for 30 days.",
+      "Clarify Annandale listing vs Rose Bay capacity.",
+      "Log enquiry-to-first-visit for two weeks.",
+      "Same-day reply rule on wellrosebay@ / 8021."
+    ],
+    "one": "Name one pathway, clear dual listing, and count enquiry-to-first-visit.",
+    "decisions": [
+      "Whether Annandale listing changes fit.",
+      "Ideal pathway for the 30-day hero."
+    ]
   }
 ]
