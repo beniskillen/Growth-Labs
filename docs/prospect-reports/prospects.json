@@ -74609,5 +74609,593 @@
       "Same-day reply SLA?",
       "Quote log owner?"
     ]
+  },
+  {
+    "slug": "griffith-plumbing",
+    "name": "Griffith Plumbing",
+    "vertical": "Trades",
+    "place": "Gympie / Sunshine Coast, QLD",
+    "fit": "86",
+    "site": "https://www.griffithplumbing.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Martin Griffith. Firm site, 18 Dec 2026. Not sent. Soft dual-region · soft multi-service checks.",
+    "headline": "Marty-named Gympie rural owner plumber is the wedge. Soft equal septic, storage and reno pathways still compete.",
+    "lead": "Griffith Plumbing is Martin (Marty) Griffith's owner-operated practice servicing the Sunshine Coast and Gympie region since launching in 2007 (qualified 2006). marty@griffithplumbing.com.au; 0487 283 920. Soft check-band: dual-region geography; soft multi-service (plumbing + 1.8t excavator drainage). Rural/remote septic and water storage focus claimed. Solo named owner. Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-quoted job log.",
+    "kpis": [
+      [
+        "Martin Griffith",
+        "Named owner"
+      ],
+      [
+        "Gympie / Sunshine Coast",
+        "Base"
+      ],
+      [
+        "Est. 2007",
+        "Tenure"
+      ],
+      [
+        "Soft dual-region",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        58
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        38
+      ],
+      [
+        "Tracking",
+        22
+      ],
+      [
+        "Overall",
+        46
+      ]
+    ],
+    "score_method": "Website 58: clear owner site. Proof 68: named Marty. Offer clarity 38: equal pathways. Tracking 22: no public quote rate. Overall mean.",
+    "search_lead": "Locals search plumber Gympie and septic plumber Sunshine Coast. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Gympie",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "septic plumber Sunshine Coast",
+        "Septic door",
+        "Not measured"
+      ],
+      [
+        "rural plumber Gympie",
+        "Rural door",
+        "Not measured"
+      ],
+      [
+        "hot water plumber Gympie",
+        "Hot water door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Gympie plumbers",
+        "does": "Same region race.",
+        "take": "Win on Marty reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-crew plumbing firms",
+        "does": "Scale race.",
+        "take": "Keep named owner continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft dual-region. Soft multi-service. Enquiry-to-quoted-job unknown.",
+    "creative": "Honest angle is Marty as the Gympie rural plumber you deal with. Do not invent equal service tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that quoted. Unknown.",
+    "money_assumptions": "Named Gympie owner plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft dual-region and soft multi-service checks.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Septic, storage and renovations listed as equals.",
+        "desired": "Planning: one hero job type for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never quoted.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Job by call; pack not coded publicly.",
+        "desired": "Planning: named first-job scope after call.",
+        "demand": "One checklist.",
+        "ops": "Call note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-quoted job log Marty owns.",
+    "start": "Pick one hero job type for 30 days. Count enquiries that never quoted.",
+    "one": "Marty replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero job type for 30 days?",
+      "Same-day reply SLA?",
+      "Quote log owner?"
+    ]
+  },
+  {
+    "slug": "fennway-electrical",
+    "name": "Fennway Electrical",
+    "vertical": "Trades",
+    "place": "Bundaberg / Wide Bay, QLD",
+    "fit": "85",
+    "site": "https://fennwayelectrical.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Doug Fennessy. Firm site, 18 Dec 2026. Not sent. Soft crew wording · soft dual-region checks.",
+    "headline": "Doug-named Bundaberg founder electrician is the wedge. Soft equal electrical and solar pathways still compete.",
+    "lead": "Fennway Electrical is Doug Fennessy's founder practice based in Bundaberg, soft dual-region across Wide Bay–Burnett (Bargara to Maryborough/Hervey Bay). enquiries@fennwayelectrical.com.au; 0400 409 352. Soft check-band: crew wording (\"His crew, never a subbie\"); soft dual-region geography. QLD electrical contractor licence 1506444; SAA-accredited solar claimed. Solo named founder. Google 5.0 rating claimed on site. The constraint is one counted pathway strangers can choose — and an enquiry-to-quoted job log.",
+    "kpis": [
+      [
+        "Doug Fennessy",
+        "Named founder"
+      ],
+      [
+        "Bundaberg Wide Bay",
+        "Base"
+      ],
+      [
+        "Lic 1506444",
+        "Licence"
+      ],
+      [
+        "Soft crew wording",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        62
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        26
+      ],
+      [
+        "Overall",
+        50
+      ]
+    ],
+    "score_method": "Website 62: clear founder site. Proof 72: named Doug + rating claim. Offer clarity 40: multi-service menu. Tracking 26: no public quote rate. Overall mean.",
+    "search_lead": "Locals search electrician Bundaberg and solar electrician Bundaberg. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Bundaberg",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "solar electrician Bundaberg",
+        "Solar door",
+        "Not measured"
+      ],
+      [
+        "electrician Hervey Bay",
+        "Region door",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Bundaberg",
+        "Upgrade door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Bundaberg electricians",
+        "does": "Same suburb race.",
+        "take": "Win on Doug reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-crew electrical firms",
+        "does": "Scale race.",
+        "take": "Keep named founder continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft crew wording. Soft dual-region. Enquiry-to-quoted-job unknown.",
+    "creative": "Honest angle is Doug as the Bundaberg electrician you deal with. Do not invent equal service tiles as the hero.",
+    "money": "Fixed-price quote positioning claimed; amounts not published. Planning question: enquiries last month that quoted. Unknown.",
+    "money_assumptions": "Named Bundaberg founder electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft crew and soft dual-region checks.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Electrical and solar listed as equals.",
+        "desired": "Planning: one hero job type for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / quote form book path.",
+        "desired": "Planning: same-day reply; count enquiries that never quoted.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Fixed quote before work claimed.",
+        "desired": "Planning: named first-job scope after call.",
+        "demand": "One checklist.",
+        "ops": "Call note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-quoted job log Doug owns.",
+    "start": "Pick one hero job type for 30 days. Count enquiries that never quoted.",
+    "one": "Doug replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero job type for 30 days?",
+      "Same-day reply SLA?",
+      "Quote log owner?"
+    ]
+  },
+  {
+    "slug": "nq-osteopathic-clinic",
+    "name": "North Queensland Osteopathic Clinic",
+    "vertical": "Osteopathy",
+    "place": "Townsville / Gulliver, QLD",
+    "fit": "85",
+    "site": "https://nqosteopathic.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Peter Lamb. Firm site, 18 Dec 2026. Not sent.",
+    "headline": "Peter-named Townsville practice principal osteopath is the wedge. One counted pathway still needs to win the homepage.",
+    "lead": "North Queensland Osteopathic Clinic is Peter Lamb's practice principal clinic at 182 Fulham Road, Gulliver QLD 4814, founded at current location in 1994. admin@nqosteo.com.au; 07 4775 5755. Osteopath since 1983; Townsville since late 1986. Solo named practice principal on pages fetched. Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-booked consult log.",
+    "kpis": [
+      [
+        "Peter Lamb",
+        "Named principal"
+      ],
+      [
+        "Gulliver Townsville",
+        "Base"
+      ],
+      [
+        "Est. 1994 site",
+        "Tenure"
+      ],
+      [
+        "Osteopath since 1983",
+        "Experience"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        52
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        44
+      ],
+      [
+        "Tracking",
+        22
+      ],
+      [
+        "Overall",
+        47
+      ]
+    ],
+    "score_method": "Website 52: thin but named. Proof 70: named Peter + tenure. Offer clarity 44: single modality. Tracking 22: no public book rate. Overall mean.",
+    "search_lead": "Locals search osteopath Townsville and osteopath Gulliver. Volumes not measured.",
+    "keywords": [
+      [
+        "osteopath Townsville",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "osteopath Gulliver",
+        "Suburb door",
+        "Not measured"
+      ],
+      [
+        "sports osteopath Townsville",
+        "Sports door",
+        "Not measured"
+      ],
+      [
+        "back pain osteopath Townsville",
+        "Symptom door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Townsville osteopaths",
+        "does": "Same suburb race.",
+        "take": "Win on Peter reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-practitioner clinics",
+        "does": "Menu race.",
+        "take": "Keep named principal continuity as measured."
+      },
+      {
+        "name": "Physio chains",
+        "does": "Scale race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo clinic",
+        "does": "One pathway, book log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Enquiry-to-booked-consult unknown.",
+    "creative": "Honest angle is Peter as the Townsville osteopath you deal with. Do not invent equal modality tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Townsville practice principal osteopath treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Structural osteopathy as primary offer.",
+        "desired": "Planning: one hero presentation for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Consult by assessment; pack not coded publicly.",
+        "desired": "Planning: named first-consult scope.",
+        "demand": "One checklist.",
+        "ops": "Consult note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed course.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-booked consult log Peter owns.",
+    "start": "Pick one hero presentation for 30 days. Count enquiries that never booked.",
+    "one": "Peter replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero presentation for 30 days?",
+      "Same-day reply SLA?",
+      "Book log owner?"
+    ]
+  },
+  {
+    "slug": "ramos-and-co",
+    "name": "Ramos & Co",
+    "vertical": "Legal",
+    "place": "Gladstone, QLD",
+    "fit": "84",
+    "site": "https://www.ramoslawyers.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Rio Ramos. Firm site, 18 Dec 2026. Not sent. Soft small-team · soft multi-practice-area · soft dual-modality migration checks.",
+    "headline": "Rio-named Gladstone director is the wedge. Soft equal family, crime and migration pathways still compete.",
+    "lead": "Ramos & Co is Rio Ramos's legal practitioner director firm at 144 Auckland Street, Gladstone Central QLD 4680. info@ramoslawyers.com.au; 07 4972 7707. Soft check-band: small-team wording; soft multi-practice-area (family, crime, migration, property, wills, DV); soft dual-modality (also migration agent director of Australian Recruitment & Immigration Assistance Pty Ltd since 2012). Admitted QLD 2009 / High Court 2010. Named founder director. Google review count not published on pages fetched. The constraint is one counted matter type strangers can choose — and an enquiry-to-instruction log.",
+    "kpis": [
+      [
+        "Rio Ramos",
+        "Named director"
+      ],
+      [
+        "Gladstone Auckland St",
+        "Base"
+      ],
+      [
+        "Admitted 2009",
+        "Tenure"
+      ],
+      [
+        "Soft small-team",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        54
+      ],
+      [
+        "Proof",
+        66
+      ],
+      [
+        "Offer clarity",
+        30
+      ],
+      [
+        "Tracking",
+        22
+      ],
+      [
+        "Overall",
+        43
+      ]
+    ],
+    "score_method": "Website 54: clear director site. Proof 66: named Rio. Offer clarity 30: equal practice areas. Tracking 22: no public instruction rate. Overall mean.",
+    "search_lead": "Locals search family lawyer Gladstone and criminal lawyer Gladstone. Volumes not measured.",
+    "keywords": [
+      [
+        "family lawyer Gladstone",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "criminal lawyer Gladstone",
+        "Crime door",
+        "Not measured"
+      ],
+      [
+        "migration lawyer Gladstone",
+        "Migration door",
+        "Not measured"
+      ],
+      [
+        "solicitor Gladstone",
+        "Brand door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Gladstone solos",
+        "does": "Same suburb race.",
+        "take": "Win on Rio reply SLA and one named matter type."
+      },
+      {
+        "name": "Multi-partner regional firms",
+        "does": "Menu race.",
+        "take": "Keep named director continuity as measured."
+      },
+      {
+        "name": "Online legal marketplaces",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, instruction log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft small-team. Soft multi-practice-area. Soft dual-modality migration. Enquiry-to-instruction unknown.",
+    "creative": "Honest angle is Rio as the Gladstone solicitor you deal with. Do not invent equal practice-area tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that instructed. Unknown.",
+    "money_assumptions": "Named Gladstone director treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft small-team, soft multi-practice-area and soft dual-modality checks.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Family, crime and migration listed as equals.",
+        "desired": "Planning: one hero matter type for 30 days.",
+        "demand": "Other areas one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never instructed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Matter by consult; pack not coded publicly.",
+        "desired": "Planning: named first-matter scope after consult.",
+        "demand": "One checklist.",
+        "ops": "Consult note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed matter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted matter type — and an enquiry-to-instruction log Rio owns.",
+    "start": "Pick one hero matter type for 30 days. Count enquiries that never instructed.",
+    "one": "Rio replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero matter type for 30 days?",
+      "Same-day reply SLA?",
+      "Instruction log owner?"
+    ]
   }
 ]
