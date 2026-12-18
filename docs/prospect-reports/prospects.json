@@ -11079,5 +11079,299 @@
       "Published call-out fee if added later.",
       "Commercial vs residential mix."
     ]
+  },
+  {
+    "slug": "diy-physio",
+    "name": "DiY Physiotherapy",
+    "vertical": "Physio",
+    "place": "Kensington, NSW",
+    "fit": "92",
+    "site": "https://diyphysio.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Brendan Browner. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Brendan-named one-to-one complex back and neck care is the wedge. Sports and joint replacement still compete as equals.",
+    "lead": "DiY Physiotherapy is Brendan Browner's sole-practitioner Kensington clinic at 77 Todman Ave, offering minimum one-hour 1:1 sessions for chronic/complex back and neck pain, sports injuries and orthopaedic rehab. Credentialled McKenzie practitioner; 30+ years clinical experience (opened first one-man clinic South Coogee 1990). info@diyphysio.com.au / 0416 001 749. Trustindex summarises 5.0 from 94 reviews. Chronic back/neck, sports and hip/knee replacement share equal doors. The constraint is one counted pathway strangers can book — and a recall list after discharge.",
+    "kpis": [
+      [
+        "Brendan Browner",
+        "Sole practitioner"
+      ],
+      [
+        "1-hour sessions",
+        "1:1 claim"
+      ],
+      [
+        "5.0 / 94",
+        "Reviews via Trustindex"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        86
+      ],
+      [
+        "Proof",
+        88
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        64
+      ]
+    ],
+    "score_method": "Website 86: practitioner named in reviews, address via directories, phone and email public; homepage light on formal bio name. Proof 88: 5.0 from 94 reviews. Offer clarity 55: three equal service doors. Tracking 28: no public finish/rebook rate. Overall is a straight mean. Sole Kensington physio treated as inside the ICP band.",
+    "search_lead": "Locals search physio Kensington Sydney and McKenzie physio Eastern Suburbs. Volumes not measured.",
+    "keywords": [
+      [
+        "physiotherapist Kensington Sydney",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "chronic back pain physio Eastern Suburbs",
+        "Specialty wedge",
+        "Not measured"
+      ],
+      [
+        "knee replacement rehab physio Kensington",
+        "Ortho door",
+        "Not measured"
+      ],
+      [
+        "sports physio Randwick Kensington",
+        "Sports door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Performance / Metro / peer boutiques",
+        "does": "Owner-named 1:1.",
+        "take": "Win on reply SLA and recall after discharge."
+      },
+      {
+        "name": "Multi-physio clinics",
+        "does": "Junior hand-off.",
+        "take": "Keep Brendan-only as the measured promise."
+      },
+      {
+        "name": "Sports-only clinics",
+        "does": "Athlete niche.",
+        "take": "Time sports as secondary without losing complex back/neck."
+      },
+      {
+        "name": "World-class small physio shop",
+        "does": "One pathway, recall list, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Formal surname confirmed via directory (Browner). Finish/rebook rate unknown.",
+    "creative": "Honest angle is Brendan + hour-long 1:1 + McKenzie for complex backs. Do not lead with a three-tile catalogue.",
+    "money": "No fees on pages fetched. Planning question: new patients last month who completed a block. Unknown.",
+    "money_assumptions": "Sole-practitioner Kensington clinic treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Three equal service doors.",
+        "desired": "Planning: complex back/neck as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Treat",
+        "now": "Hour-long 1:1 claim.",
+        "desired": "Planning: blocks completed vs DNAs this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Recall",
+        "now": "Self-manage education claim. System not coded.",
+        "desired": "Planning: patients due without a booked slot.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "94 reviews. Ask not coded.",
+        "desired": "Planning: ask after settled block.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Brendan-named 1:1 trust is real. Equal tiles hide which pathway fills the diary.",
+    "start": [
+      "Pick complex back/neck as the only hero for 30 days.",
+      "List last 20 new-patient enquiries: booked, stalled, or lost.",
+      "Same-day reply rule on calls.",
+      "One recall list for patients due without a slot."
+    ],
+    "one": "Name one pathway, count enquiry-to-book, and run recall.",
+    "decisions": [
+      "Published new-patient fee if added later.",
+      "Confirm Browner spelling for outreach."
+    ]
+  },
+  {
+    "slug": "jhm-co",
+    "name": "JHM & Co",
+    "vertical": "Accounting",
+    "place": "Hornsby, NSW",
+    "fit": "89",
+    "site": "https://www.jhmco.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Jessica Mao. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Jessica-direct CPA advice is the wedge. Tax, accounting, business services and SMSF still compete as equals.",
+    "lead": "JHM & Co is Jessica Mao's boutique North Shore accounting practice (PO Box 1968 Hornsby Westfield). Principal CPA, Registered Tax Agent, JP, CPA Public Practising Licence; 15+ years public practice before founding. Mobile and flexitime services. jessica@jhmco.com.au / 0417 260 451. Free initial consultation offered. Tax, accounting, business growth services and SMSF share equal doors for individuals, sole traders, partnerships, companies, trusts and SMSFs. The constraint is one counted ideal client — and a chat-to-scope log.",
+    "kpis": [
+      [
+        "Jessica Mao",
+        "Principal / CPA"
+      ],
+      [
+        "Registered Tax Agent",
+        "Public practising"
+      ],
+      [
+        "North Shore",
+        "Mobile / flexitime"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        78
+      ],
+      [
+        "Proof",
+        48
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        32
+      ],
+      [
+        "Overall",
+        51
+      ]
+    ],
+    "score_method": "Website 78: principal credentials, phone, email and service positioning are public; site is thin on proof assets. Proof 48: experience claim; Google rating/count not on fetch. Offer clarity 45: general tax/accounting/business/SMSF equal. Tracking 32: free consult CTA without a public scoped-win rate. Overall is a straight mean. Boutique North Shore practice treated as inside the ICP band.",
+    "search_lead": "Locals search accountant Hornsby North Shore and CPA tax agent Hornsby. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Hornsby North Shore",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "CPA tax agent Sydney North Shore",
+        "Credentials door",
+        "Not measured"
+      ],
+      [
+        "SMSF accountant Hornsby",
+        "SMSF door",
+        "Not measured"
+      ],
+      [
+        "mobile accountant North Shore Sydney",
+        "Flexitime door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Bayview / Vantage / peer boutiques",
+        "does": "Principal-led menus.",
+        "take": "Win on reply SLA and chat-to-scope."
+      },
+      {
+        "name": "Multi-partner firms",
+        "does": "Junior hand-off.",
+        "take": "Keep Jessica-direct as the measured promise."
+      },
+      {
+        "name": "Online lodgement brands",
+        "does": "Price race.",
+        "take": "Win on CPA depth + mobile convenience."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One audience, diagnostic, reply SLA.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google rating/count not on fetch. Chat-to-scope rate unknown.",
+    "creative": "Honest angle is Jessica-direct CPA + North Shore mobile. Do not lead with a four-tile service catalogue.",
+    "money": "No fees on pages fetched. Planning question: free consults last month that scoped. Unknown.",
+    "money_assumptions": "Boutique North Shore CPA practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Tax, accounting, business and SMSF equal.",
+        "desired": "Planning: small-business owners or SMSF as only hero for 30 days.",
+        "demand": "Other audiences one click down.",
+        "ops": "Tag audience."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Free initial consultation.",
+        "desired": "Planning: same-day reply; count chats that never scoped.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Caring listen claim.",
+        "desired": "Planning: named diagnostic after first chat.",
+        "demand": "One checklist.",
+        "ops": "Jessica owns the form."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing support implied.",
+        "desired": "Planning: clients due for BAS/year-end without a booked slot.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Personal service claim. Ask not coded.",
+        "desired": "Planning: ask after settled lodgement.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Jessica-direct is real. Equal tiles hide which client type fills the week.",
+    "start": [
+      "Pick small-business or SMSF as the only hero for 30 days.",
+      "List last 20 free consults: scoped, stalled, or lost.",
+      "Same-day reply rule on jessica@.",
+      "One review ask after each settled lodgement."
+    ],
+    "one": "Name one ideal client, count chat-to-scope, and ask for the review.",
+    "decisions": [
+      "Published starting fee.",
+      "Google review baseline."
+    ]
   }
 ]
