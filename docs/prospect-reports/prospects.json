@@ -2218,5 +2218,301 @@
       "Published package price band Jeremy will allow.",
       "Ideal industry vertical, if any."
     ]
+  },
+  {
+    "slug": "hands-on-physio",
+    "name": "Hands-On Physiotherapy",
+    "vertical": "Physio",
+    "place": "Templestowe, VIC",
+    "fit": "90",
+    "site": "https://hands-onphysio.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Carmel Phillips. Public site, about page and Google review widgets on the homepage, 18 Dec 2026. Not sent.",
+    "headline": "Thirty years of named care. The homepage still lists every body part.",
+    "lead": "Hands-On Physiotherapy is a boutique Templestowe clinic owned by Carmel Phillips since 2013, with over 30 years of practice behind her. The site publishes half-hour one-on-one appointments, a hands-on emphasis, 5.0 from 29 Google reviews, and fund partnerships. The same page still speaks to teenage athletes, injured workers, weekend warriors and seniors as equals. The constraint is one pathway a stranger can repeat, and a recall list for people who already finished.",
+    "kpis": [
+      [
+        "5.0 · 29",
+        "Google reviews on the homepage"
+      ],
+      [
+        "Since 2013",
+        "Clinic founded by Carmel in Templestowe"
+      ],
+      [
+        "30+ years",
+        "Practice experience on the about page"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Reviews",
+        84
+      ],
+      [
+        "Offer clarity",
+        44
+      ],
+      [
+        "Tracking",
+        22
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 68: owner, phone, address and one-to-one promise are public; fees are not. Offer clarity 44: four audience types and a condition list. Reviews 84: 29 at 5.0 with long-tenure language is strong for a single clinician. Tracking 22: no public recall or show-rate. Overall is a straight mean. Solo boutique fits the ICP band.",
+    "search_lead": "Local intent is the demand. Volumes not measured.",
+    "keywords": [
+      [
+        "physio Templestowe",
+        "Suburb job",
+        "Not measured"
+      ],
+      [
+        "sports physio Doncaster",
+        "Surrounding suburbs named in footer",
+        "Not measured"
+      ],
+      [
+        "back pain physio Templestowe",
+        "Reviews name back and shoulder work",
+        "Not measured"
+      ],
+      [
+        "womens health physio Manningham",
+        "One review names women's health advocacy",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Multi-physio Eastern suburbs clinics",
+        "does": "A team and a gym.",
+        "take": "Do not out-menu them. Own Carmel's named continuity."
+      },
+      {
+        "name": "Hospital outpatient",
+        "does": "Cover and post-op volume.",
+        "take": "Own one post-op or chronic pathway."
+      },
+      {
+        "name": "Sports physio brands",
+        "does": "Return-to-sport funnels.",
+        "take": "Pick one athlete pathway if that is the diary."
+      },
+      {
+        "name": "World-class single clinic",
+        "does": "One program and a recall rule.",
+        "take": "Write that."
+      }
+    ],
+    "capture_gap": "No fees on pages fetched. Email from healthdirect (hands-onphysio@hotmail.com). No Maps screenshot.",
+    "creative": "Reviews say Carmel by name, decades of trust, clear explanation. Use that. The angle is not every condition. It is the person who already fixed it once.",
+    "money": "No prices published. Planning question: discharged patients last quarter who have no next booking, and new enquiries that did not book. Unknown.",
+    "money_assumptions": "ICP band estimated for a single-clinician boutique. Capacity is Carmel's diary.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Suburb SEO and word of mouth.",
+        "desired": "Planning: one pathway page.",
+        "demand": "Homepage leads with that pathway.",
+        "ops": "Tag bookings by pathway."
+      },
+      {
+        "title": "2 · Enquiry to booked",
+        "now": "Phone and text. Conversion unknown.",
+        "desired": "Planning: log calls that do not book.",
+        "demand": "Missed-call text with booking link.",
+        "ops": "Own the unbooked list."
+      },
+      {
+        "title": "3 · Plan accepted",
+        "now": "Hands-on plan in the room.",
+        "desired": "Planning: next visit date before they leave.",
+        "demand": "None.",
+        "ops": "Same plan note every time."
+      },
+      {
+        "title": "4 · Stay",
+        "now": "Maintenance mentioned in reviews. System not public.",
+        "desired": "Planning: recall after discharge.",
+        "demand": "One message.",
+        "ops": "Due list weekly."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "29 reviews. Ask not on homepage.",
+        "desired": "Planning: ask after outcome review.",
+        "demand": "Review link.",
+        "ops": "On discharge checklist."
+      }
+    ],
+    "constraint": "The reputation is a person. The missing system is one pathway and a recall list.",
+    "start": [
+      "Pick one pathway reviews already prove (back, shoulder, or return to sport).",
+      "Pull last quarter's discharged patients. One reactivation note.",
+      "Log the next 10 enquiries that do not book.",
+      "Count replies before any ads."
+    ],
+    "one": "Name one pathway and recall the people who already finished it.",
+    "decisions": [
+      "Whether Carmel will stay sole clinician for 90 days.",
+      "Published fees. Not on the site.",
+      "Real new-patient source mix."
+    ]
+  },
+  {
+    "slug": "full-circle-accounting",
+    "name": "Full Circle Accounting and Taxation",
+    "vertical": "Accounting",
+    "place": "Carlton, VIC",
+    "fit": "90",
+    "site": "https://www.fcat.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Tejal Dave (TJ). Public site, fixed-fee claims and Google rating on the homepage, 18 Dec 2026. Not sent.",
+    "headline": "Fees are fixed and public. Six service tiles still share the front door.",
+    "lead": "Full Circle is a Melbourne practice founded by Tejal Dave in 2019: CPA member, registered tax agent, Xero Gold Partner. The site publishes fixed fees agreed in writing, bookkeeping packages from $450 a month + GST, a free 20-minute bookkeeping health check, and a 5.0 Google rating. The homepage then offers bookkeeping, tax, advisory, software, virtual CFO and catch-up as equals. The constraint is one ideal client and a diagnostic with a name.",
+    "kpis": [
+      [
+        "From $450/mo + GST",
+        "Bookkeeping packages starting fee"
+      ],
+      [
+        "Since 2019",
+        "Founded by Tejal Dave"
+      ],
+      [
+        "5.0",
+        "Google rating on the homepage; count not stated"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        82
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 82: principal, fees, TPB registration number, address and phone are public. Proof 55: 5.0 rating stated without a count on the hero; Bark/Google snippets exist. Offer clarity 48: six equal services. Tracking 30: no public free-chat-to-engagement rate. Overall is a straight mean. Founder-led Melbourne firm with published fees fits the band.",
+    "search_lead": "Owners search bookkeeping or tax help. Volumes not measured.",
+    "keywords": [
+      [
+        "bookkeeper Carlton Melbourne",
+        "Office suburb",
+        "Not measured"
+      ],
+      [
+        "fixed fee accountant Melbourne",
+        "Their published wedge",
+        "Not measured"
+      ],
+      [
+        "Xero bookkeeper Melbourne",
+        "Xero Gold Partner claim",
+        "Not measured"
+      ],
+      [
+        "catch up bookkeeping Melbourne",
+        "Named rescue offer",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Offshore bookkeeping shops",
+        "does": "Price.",
+        "take": "Full Circle already says Australian-owned. Keep that; pick one industry."
+      },
+      {
+        "name": "Big firm compliance",
+        "does": "A portal and juniors.",
+        "take": "Sell Tejal access and fixed fees."
+      },
+      {
+        "name": "Virtual CFO boutiques",
+        "does": "Monthly advisory.",
+        "take": "That is the ascension product after books are current."
+      },
+      {
+        "name": "World-class boutique",
+        "does": "One ideal client, one diagnostic, one monthly package.",
+        "take": "Write those three."
+      }
+    ],
+    "capture_gap": "Google review count not on hero. Industry package pages exist (IT, property) but were not deep-fetched. Cira chatbot noted; not evaluated.",
+    "creative": "The honest line is already there: numbers explained, fixed fees, no bill for phone calls. Lead with the health check and one industry, not six tiles.",
+    "money": "Published: bookkeeping from $450/mo + GST; every engagement fixed fee first. Planning question: free health checks last quarter that became paying clients. Unknown.",
+    "money_assumptions": "ICP band estimated. Package mix across bookkeeping vs advisory unknown.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Six-service homepage and free health check.",
+        "desired": "Planning: one industry + bookkeeping as the front door.",
+        "demand": "Homepage rewrite.",
+        "ops": "Tag leads by package."
+      },
+      {
+        "title": "2 · Health check booked",
+        "now": "Free 20-minute review. Show rate unknown.",
+        "desired": "Planning: count checks that do not quote.",
+        "demand": "One follow-up next day.",
+        "ops": "Owner of the open list."
+      },
+      {
+        "title": "3 · Package started",
+        "now": "Fixed-fee quote before work.",
+        "desired": "Planning: three written tiers.",
+        "demand": "One proposal template.",
+        "ops": "Scope a second person could run."
+      },
+      {
+        "title": "4 · Stay",
+        "now": "Ongoing support claimed. Renewal trigger not public.",
+        "desired": "Planning: quarterly decision note.",
+        "demand": "Calendar hold.",
+        "ops": "Same note structure."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "5.0 rating. Ask not on homepage.",
+        "desired": "Planning: ask after first clean BAS cycle.",
+        "demand": "One sentence Tejal will say.",
+        "ops": "On the checklist."
+      }
+    ],
+    "constraint": "Six tiles is a task list. One industry package plus a named health-check diagnostic is a system.",
+    "start": [
+      "Put one industry (IT or property) and bookkeeping on the hero.",
+      "Write the health-check diagnostic: what Tejal reviews, what the owner leaves with.",
+      "Count free checks last quarter that did not become a package.",
+      "Add the referral ask after the first clean BAS."
+    ],
+    "one": "One industry on the homepage, and a count of health checks that never scoped.",
+    "decisions": [
+      "Which industry produced last year's revenue.",
+      "How much of the file runs without Tejal.",
+      "Published full package price sheet Tejal will allow."
+    ]
   }
 ]
