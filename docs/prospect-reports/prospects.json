@@ -3994,5 +3994,301 @@
       "Whether implants are material revenue or a brochure line.",
       "Who owns recall when both dentists are in chair."
     ]
+  },
+  {
+    "slug": "doctor-plunger",
+    "name": "Doctor Plunger",
+    "vertical": "Trades",
+    "place": "Inner north / east Melbourne, VIC",
+    "fit": "91",
+    "site": "https://doctorplunger.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Luke. Public site, 18 Dec 2026. Published drain clear range $350–$600. Not sent.",
+    "headline": "Owner-attended blocked drains are the wedge. General plumbing still sits beside them.",
+    "lead": "Doctor Plunger is an owner-operated Melbourne plumbing business led by Luke, focused on blocked drains, CCTV inspections, high-pressure jetting and emergency work across the inner north and east. The site publishes same-day service, upfront pricing, a $350–$600 typical clear range, no call centre and no subcontractors. luke@doctorplunger.com.au and 0422 378 353 are public. Blocked drains, camera, jetting, emergency, general maintenance and stormwater compete as equal tiles. The constraint is one counted path from call to booked clear in the core suburbs.",
+    "kpis": [
+      [
+        "$350–$600",
+        "Typical clear range published"
+      ],
+      [
+        "Owner-attended",
+        "Luke answers and attends"
+      ],
+      [
+        "Inner N/E",
+        "Named suburb list"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        82
+      ],
+      [
+        "Proof",
+        58
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        32
+      ],
+      [
+        "Overall",
+        57
+      ]
+    ],
+    "score_method": "Website 82: owner voice, prices, suburbs, phone and email are public. Proof 58: named suburb testimonials without a Google review count on fetch. Offer clarity 55: drainage is the hero, general plumbing still competes. Tracking 32: no public call-to-book rate. Overall is a straight mean. Solo owner-operator sits inside the ICP band.",
+    "search_lead": "Homeowners search blocked drain Melbourne and plumber Northcote. Volumes not measured.",
+    "keywords": [
+      [
+        "blocked drain Northcote",
+        "Core suburb named",
+        "Not measured"
+      ],
+      [
+        "CCTV drain camera Melbourne",
+        "Camera on every diagnostic claim",
+        "Not measured"
+      ],
+      [
+        "emergency plumber Kew",
+        "After-hours story in testimonials",
+        "Not measured"
+      ],
+      [
+        "high pressure jetting Melbourne plumber",
+        "Jetting vs eel FAQ",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Call-centre plumbing brands",
+        "does": "Dispatch subcontractors.",
+        "take": "Keep owner-attended as the only hero."
+      },
+      {
+        "name": "General handyman plumbers",
+        "does": "Any job, any suburb.",
+        "take": "Win on drainage specialty and camera proof."
+      },
+      {
+        "name": "Norton / Amped peers",
+        "does": "Named owner, multi-service.",
+        "take": "Count booked clears in core suburbs only."
+      },
+      {
+        "name": "World-class solo plumber",
+        "does": "One hero job, same-day SLA, review ask after clear.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Google review count not on fetch. Surname not on homepage. Weekly job volume unknown.",
+    "creative": "Honest angle is camera footage, upfront price, owner on the phone. Do not dilute with a full general-plumbing brochure if drains pay the month.",
+    "money": "Published: most clears $350–$600. Planning question: calls last week that booked vs lost, by suburb. Unknown.",
+    "money_assumptions": "Solo owner-operator with published clear fees treated as inside A$200k–A$1.5M.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Drainage hero plus general tiles.",
+        "desired": "Planning: blocked drains as only front door for 30 days.",
+        "demand": "General plumbing one click down.",
+        "ops": "Tag suburb and job type."
+      },
+      {
+        "title": "2 · Call to book",
+        "now": "Luke answers. Book-online exists.",
+        "desired": "Planning: same-day book rate written.",
+        "demand": "None.",
+        "ops": "Log every missed call."
+      },
+      {
+        "title": "3 · Clear",
+        "now": "Camera + jetting story. Finish rate unknown.",
+        "desired": "Planning: first-visit permanent clear vs return.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Follow-up",
+        "now": "Testimonials exist. Ask not coded.",
+        "desired": "Planning: review ask after settled clear.",
+        "demand": "One SMS.",
+        "ops": "Job checklist."
+      },
+      {
+        "title": "5 · Repeat / strata",
+        "now": "Body corporate sewer stack mentioned in gallery.",
+        "desired": "Planning: one strata relationship counted.",
+        "demand": "None until capacity.",
+        "ops": "Separate tag."
+      }
+    ],
+    "constraint": "Owner access is real. Six service tiles hide the blocked-drain engine.",
+    "start": [
+      "Blocked drains as the only hero for 30 days.",
+      "Log every call: booked, quote-only, or missed.",
+      "Review ask after each settled clear.",
+      "Count jobs by named suburb this week."
+    ],
+    "one": "Count calls that never booked a clear, and keep Luke on the first answer.",
+    "decisions": [
+      "Google review baseline. Not on homepage fetch.",
+      "Luke's surname for CRM naming.",
+      "Whether general plumbing is material or a distraction."
+    ]
+  },
+  {
+    "slug": "metro-physiotherapy",
+    "name": "Metro Physiotherapy",
+    "vertical": "Physio",
+    "place": "Sydney CBD, NSW",
+    "fit": "90",
+    "site": "https://metrophysiotherapy.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Tad Okutani. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Always-see-Tad TMJ and headache care is the wedge. Four specialty tiles still compete.",
+    "lead": "Metro Physiotherapy and Injury Clinic is a boutique Sydney CBD practice at 250 Pitt Street since 2009, owned by Tad Okutani APAM (Master of Manual Therapy, UWA). The site publishes TMJ/jaw, headaches and migraines, hands-on musculoskeletal and vestibular care, with the promise that patients always see Tad. info@metrophysiotherapy.com.au and +61 414 272 440 are public. The origin story is treating his wife Saya's bruxism. The constraint is one pathway CBD workers repeat, plus a due list for people who already finished a block.",
+    "kpis": [
+      [
+        "Since 2009",
+        "CBD boutique claim"
+      ],
+      [
+        "Always Tad",
+        "No rotating therapists"
+      ],
+      [
+        "TMJ + headache",
+        "Named specialty wedge"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        76
+      ],
+      [
+        "Proof",
+        48
+      ],
+      [
+        "Offer clarity",
+        52
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        51
+      ]
+    ],
+    "score_method": "Website 76: owner, specialties, address, phone and email are public; fees and Google review count not on fetch. Offer clarity 52: TMJ/headache are strong, four tiles still equal. Proof 48: origin story without a review metric on fetch. Tracking 30: no public finish or recall rate. Overall is a straight mean.",
+    "search_lead": "CBD workers search jaw physio Sydney and headache physiotherapist Town Hall. Volumes not measured.",
+    "keywords": [
+      [
+        "TMJ physiotherapist Sydney CBD",
+        "Specialty named",
+        "Not measured"
+      ],
+      [
+        "migraine physiotherapist Town Hall",
+        "Headache tile",
+        "Not measured"
+      ],
+      [
+        "vestibular physio Sydney",
+        "BPPV named",
+        "Not measured"
+      ],
+      [
+        "physio Pitt Street Sydney",
+        "Address wedge",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Multi-therapist CBD clinics",
+        "does": "Rotating diaries.",
+        "take": "Keep always-Tad as the measured promise."
+      },
+      {
+        "name": "Capaldi / MoveFree peers",
+        "does": "Named pathway.",
+        "take": "Win on TMJ/headache finish rate."
+      },
+      {
+        "name": "Dental-led TMJ paths",
+        "does": "Splints first.",
+        "take": "Partner, do not compete on splints."
+      },
+      {
+        "name": "World-class boutique physio",
+        "does": "One pathway, discharge plan, recall list.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google review count not on fetch. Session capacity unknown.",
+    "creative": "Honest angle is always Tad, jaw/headache specialty, wife origin story without oversharing. Do not lead with generic musculoskeletal if TMJ pays.",
+    "money": "No fees on the pages fetched. Planning question: new TMJ/headache starts this month that finished the plan, and who is due back. Unknown.",
+    "money_assumptions": "Single-therapist CBD boutique since 2009 treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Four specialty tiles.",
+        "desired": "Planning: TMJ or headache as only front door for 30 days.",
+        "demand": "Other tiles one click down.",
+        "ops": "Tag condition."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone and email.",
+        "desired": "Planning: same-day reply on new TMJ enquiries.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Finish",
+        "now": "Journey with Tad claimed. Finish rate unknown.",
+        "desired": "Planning: plan completion this month.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Recall",
+        "now": "Long-term results claim. Due list not public.",
+        "desired": "Planning: patients due 3–6 months post-discharge.",
+        "demand": "One SMS/email.",
+        "ops": "Someone owns the list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "GP/specialist liaison claimed. Patient review ask not coded.",
+        "desired": "Planning: ask after a settled block.",
+        "demand": "Review link.",
+        "ops": "Discharge checklist."
+      }
+    ],
+    "constraint": "Always-Tad is the product. Four equal tiles hide which specialty actually fills the diary.",
+    "start": [
+      "TMJ or headache as the only hero for 30 days.",
+      "List active plans: finished, stalled, or lost.",
+      "Export patients due 3–6 months post-discharge.",
+      "One review ask after a settled block."
+    ],
+    "one": "Name one specialty path, count who finishes it, and recall the people who already did.",
+    "decisions": [
+      "Google review baseline. Not on homepage fetch.",
+      "Published fee for an initial TMJ consult.",
+      "Capacity when vestibular and TMJ demand overlap."
+    ]
   }
 ]
