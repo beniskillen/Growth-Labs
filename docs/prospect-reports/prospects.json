@@ -75197,5 +75197,887 @@
       "Same-day reply SLA?",
       "Instruction log owner?"
     ]
+  },
+  {
+    "slug": "lukes-plumbing-and-gas",
+    "name": "Luke's Plumbing & Gas",
+    "vertical": "Trades",
+    "place": "Toowoomba, QLD",
+    "fit": "87",
+    "site": "https://lukesplumbingandgas.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Luke Facer. Firm site, 18 Dec 2026. Not sent. Soft multi-service check.",
+    "headline": "Luke-named Toowoomba owner plumber is the wedge. Soft equal plumbing, gas and excavation pathways still compete.",
+    "lead": "Luke's Plumbing & Gas is Luke Facer's owner practice in Toowoomba (business since 1993; Luke owner since 2008). lukesplumbing3@gmail.com; 0417 792 006. Soft check-band: multi-service (plumbing, gas fitting, septic, excavator/tipper). Licence 15262942; ABN 14 133 520 153. Solo named owner — personally handles every enquiry and job claimed. Google/Facebook 4.9 rating claimed. The constraint is one counted pathway strangers can choose — and an enquiry-to-quoted job log.",
+    "kpis": [
+      [
+        "Luke Facer",
+        "Named owner"
+      ],
+      [
+        "Toowoomba Darling Downs",
+        "Base"
+      ],
+      [
+        "Owner since 2008",
+        "Tenure"
+      ],
+      [
+        "Soft multi-service",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        64
+      ],
+      [
+        "Proof",
+        76
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        26
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 64: clear owner site. Proof 76: named Luke + rating claim. Offer clarity 40: multi-service menu. Tracking 26: no public quote rate. Overall mean.",
+    "search_lead": "Locals search plumber Toowoomba and gas fitter Toowoomba. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Toowoomba",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "gas fitter Toowoomba",
+        "Gas door",
+        "Not measured"
+      ],
+      [
+        "blocked drain Toowoomba",
+        "Drain door",
+        "Not measured"
+      ],
+      [
+        "septic plumber Toowoomba",
+        "Septic door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Toowoomba plumbers",
+        "does": "Same suburb race.",
+        "take": "Win on Luke reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-crew plumbing firms",
+        "does": "Scale race.",
+        "take": "Keep named owner continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft multi-service. Enquiry-to-quoted-job unknown.",
+    "creative": "Honest angle is Luke as the Toowoomba plumber you deal with. Do not invent equal service tiles as the hero.",
+    "money": "Clear price before work claimed; amounts not published. Planning question: enquiries last month that quoted. Unknown.",
+    "money_assumptions": "Named Toowoomba owner plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-service check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Plumbing, gas and excavation listed as equals.",
+        "desired": "Planning: one hero job type for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / form book path.",
+        "desired": "Planning: same-day reply; count enquiries that never quoted.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Clear price before start claimed.",
+        "desired": "Planning: named first-job scope after call.",
+        "demand": "One checklist.",
+        "ops": "Call note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-quoted job log Luke owns.",
+    "start": "Pick one hero job type for 30 days. Count enquiries that never quoted.",
+    "one": "Luke replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero job type for 30 days?",
+      "Same-day reply SLA?",
+      "Quote log owner?"
+    ]
+  },
+  {
+    "slug": "mw-harradine",
+    "name": "MW Harradine",
+    "vertical": "Legal",
+    "place": "Toowoomba, QLD",
+    "fit": "85",
+    "site": "https://mwhlegal.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Matthew Harradine. Firm site, 18 Dec 2026. Not sent. Soft dual-region · soft multi-practice-area checks.",
+    "headline": "Matthew-named Toowoomba independent lawyer is the wedge. Soft equal dispute, succession and commercial pathways still compete.",
+    "lead": "MW Harradine is Matthew Harradine's independent law practice based in Toowoomba (PO Box 78, Harlaxton QLD 4350), soft dual-region travel across Brisbane, Ipswich, Toowoomba, Dalby, Chinchilla and Roma. matthew.harradine@mwhlegal.com.au; 0422 652 009. Soft check-band: dual-region geography; soft multi-practice-area (disputes, succession/wills, general law). Solo independent lawyer. Initial consult $150 + GST published. Google review count not published on pages fetched. The constraint is one counted matter type strangers can choose — and an enquiry-to-instruction log.",
+    "kpis": [
+      [
+        "Matthew Harradine",
+        "Named principal"
+      ],
+      [
+        "Toowoomba",
+        "Base"
+      ],
+      [
+        "$150+GST consult",
+        "Published fee"
+      ],
+      [
+        "Soft dual-region",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        56
+      ],
+      [
+        "Proof",
+        66
+      ],
+      [
+        "Offer clarity",
+        38
+      ],
+      [
+        "Tracking",
+        26
+      ],
+      [
+        "Overall",
+        46
+      ]
+    ],
+    "score_method": "Website 56: clear solo site. Proof 66: named Matthew. Offer clarity 38: equal practice areas. Tracking 26: no public instruction rate. Overall mean.",
+    "search_lead": "Locals search lawyer Toowoomba and wills solicitor Toowoomba. Volumes not measured.",
+    "keywords": [
+      [
+        "lawyer Toowoomba",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "wills solicitor Toowoomba",
+        "Wills door",
+        "Not measured"
+      ],
+      [
+        "dispute lawyer Toowoomba",
+        "Dispute door",
+        "Not measured"
+      ],
+      [
+        "solicitor Ipswich",
+        "Region door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Toowoomba solos",
+        "does": "Same suburb race.",
+        "take": "Win on Matthew reply SLA and one named matter type."
+      },
+      {
+        "name": "Multi-partner regional firms",
+        "does": "Menu race.",
+        "take": "Keep named principal continuity as measured."
+      },
+      {
+        "name": "Online legal marketplaces",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, instruction log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft dual-region. Soft multi-practice-area. Enquiry-to-instruction unknown.",
+    "creative": "Honest angle is Matthew as the Toowoomba lawyer you deal with. Do not invent equal practice-area tiles as the hero.",
+    "money": "Initial consultation $150 + GST published. Planning question: enquiries last month that instructed. Unknown.",
+    "money_assumptions": "Named Toowoomba independent lawyer treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft dual-region and soft multi-practice-area checks.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Disputes, succession and general law listed as equals.",
+        "desired": "Planning: one hero matter type for 30 days.",
+        "demand": "Other areas one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path; 2-business-day return claimed.",
+        "desired": "Planning: same-day reply; count enquiries that never instructed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Limited-scope or full retainers offered.",
+        "desired": "Planning: named first-matter scope after consult.",
+        "demand": "One checklist.",
+        "ops": "Consult note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed matter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted matter type — and an enquiry-to-instruction log Matthew owns.",
+    "start": "Pick one hero matter type for 30 days. Count enquiries that never instructed.",
+    "one": "Matthew replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero matter type for 30 days?",
+      "Same-day reply SLA?",
+      "Instruction log owner?"
+    ]
+  },
+  {
+    "slug": "phillip-e-crook-lawyers",
+    "name": "Phillip E. Crook Lawyers",
+    "vertical": "Legal",
+    "place": "Warwick, QLD",
+    "fit": "84",
+    "site": "https://www.philcrook.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Phillip Crook. Firm site, 18 Dec 2026. Not sent. Soft multi-court geography · soft multi-practice-area checks.",
+    "headline": "Phillip-named Warwick sole solicitor is the wedge. Soft equal criminal and civil pathways still compete.",
+    "lead": "Phillip E. Crook Lawyers is Phillip Crook's sole practice servicing Warwick and SE QLD courts (Warwick, Stanthorpe, Toowoomba, Ipswich, Brisbane and others). info@philcrook.com.au; 0428 984 471 / 07 4661 4523. Soft check-band: multi-court geography; soft multi-practice-area (criminal and civil; conveyancing/estates flagged as future). 40+ years experience claimed. Solo named solicitor. Google review count not published on pages fetched. The constraint is one counted matter type strangers can choose — and an enquiry-to-instruction log.",
+    "kpis": [
+      [
+        "Phillip Crook",
+        "Named principal"
+      ],
+      [
+        "Warwick",
+        "Base"
+      ],
+      [
+        "40+ years claimed",
+        "Tenure"
+      ],
+      [
+        "Soft multi-court",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        48
+      ],
+      [
+        "Proof",
+        64
+      ],
+      [
+        "Offer clarity",
+        36
+      ],
+      [
+        "Tracking",
+        22
+      ],
+      [
+        "Overall",
+        42
+      ]
+    ],
+    "score_method": "Website 48: thin but named. Proof 64: named Phillip. Offer clarity 36: equal practice areas. Tracking 22: no public instruction rate. Overall mean.",
+    "search_lead": "Locals search solicitor Warwick and criminal lawyer Warwick. Volumes not measured.",
+    "keywords": [
+      [
+        "solicitor Warwick",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "criminal lawyer Warwick",
+        "Crime door",
+        "Not measured"
+      ],
+      [
+        "lawyer Toowoomba",
+        "Region door",
+        "Not measured"
+      ],
+      [
+        "civil lawyer Warwick",
+        "Civil door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Warwick solos",
+        "does": "Same suburb race.",
+        "take": "Win on Phillip reply SLA and one named matter type."
+      },
+      {
+        "name": "Multi-partner regional firms",
+        "does": "Menu race.",
+        "take": "Keep named principal continuity as measured."
+      },
+      {
+        "name": "Online legal marketplaces",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, instruction log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft multi-court geography. Soft multi-practice-area. Enquiry-to-instruction unknown.",
+    "creative": "Honest angle is Phillip as the Warwick solicitor you deal with. Do not invent equal practice-area tiles as the hero.",
+    "money": "Costs agreement referenced; fees not published. Planning question: enquiries last month that instructed. Unknown.",
+    "money_assumptions": "Named Warwick sole solicitor treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-court and soft multi-practice-area checks.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Criminal and civil listed as equals.",
+        "desired": "Planning: one hero matter type for 30 days.",
+        "demand": "Other areas one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never instructed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Matter by consult; pack not coded publicly.",
+        "desired": "Planning: named first-matter scope after consult.",
+        "demand": "One checklist.",
+        "ops": "Consult note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed matter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted matter type — and an enquiry-to-instruction log Phillip owns.",
+    "start": "Pick one hero matter type for 30 days. Count enquiries that never instructed.",
+    "one": "Phillip replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero matter type for 30 days?",
+      "Same-day reply SLA?",
+      "Instruction log owner?"
+    ]
+  },
+  {
+    "slug": "southern-downs-plumbing-and-gas",
+    "name": "Southern Downs Plumbing and Gas",
+    "vertical": "Trades",
+    "place": "Warwick, QLD",
+    "fit": "85",
+    "site": "https://sdpandg.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Bruce Rennick. Firm site, 18 Dec 2026. Not sent. Soft dual-region · soft small-team wording checks.",
+    "headline": "Bruce-named Warwick owner plumber is the wedge. Soft equal plumbing and gas pathways still compete.",
+    "lead": "Southern Downs Plumbing and Gas is Bruce Rennick's owner practice based in Warwick QLD, soft dual-region servicing Toowoomba, Stanthorpe to Tenterfield, Aratula and Inglewood. sdpandg@gmail.com; 0487 274 663. Soft check-band: dual-region geography; soft small-team wording (\"Bruce and the team\"). 20+ years experience claimed including major defence/hospital projects. Solo named owner. Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-quoted job log.",
+    "kpis": [
+      [
+        "Bruce Rennick",
+        "Named owner"
+      ],
+      [
+        "Warwick Southern Downs",
+        "Base"
+      ],
+      [
+        "20+ years claimed",
+        "Tenure"
+      ],
+      [
+        "Soft dual-region",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        54
+      ],
+      [
+        "Proof",
+        66
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        22
+      ],
+      [
+        "Overall",
+        46
+      ]
+    ],
+    "score_method": "Website 54: clear owner site. Proof 66: named Bruce. Offer clarity 40: plumbing/gas dual. Tracking 22: no public quote rate. Overall mean.",
+    "search_lead": "Locals search plumber Warwick and gas fitter Warwick. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Warwick",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "gas fitter Warwick",
+        "Gas door",
+        "Not measured"
+      ],
+      [
+        "plumber Stanthorpe",
+        "Region door",
+        "Not measured"
+      ],
+      [
+        "plumber Toowoomba",
+        "Region door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Warwick plumbers",
+        "does": "Same suburb race.",
+        "take": "Win on Bruce reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-crew plumbing firms",
+        "does": "Scale race.",
+        "take": "Keep named owner continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft dual-region. Soft small-team wording. Enquiry-to-quoted-job unknown.",
+    "creative": "Honest angle is Bruce as the Warwick plumber you deal with. Do not invent equal service tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that quoted. Unknown.",
+    "money_assumptions": "Named Warwick owner plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft dual-region and soft small-team checks.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Plumbing and gas listed as equals.",
+        "desired": "Planning: one hero job type for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never quoted.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Job by call; pack not coded publicly.",
+        "desired": "Planning: named first-job scope after call.",
+        "demand": "One checklist.",
+        "ops": "Call note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-quoted job log Bruce owns.",
+    "start": "Pick one hero job type for 30 days. Count enquiries that never quoted.",
+    "one": "Bruce replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero job type for 30 days?",
+      "Same-day reply SLA?",
+      "Quote log owner?"
+    ]
+  },
+  {
+    "slug": "mcpaul-electrical",
+    "name": "McPaul Electrical",
+    "vertical": "Trades",
+    "place": "Cairns / Edmonton, QLD",
+    "fit": "85",
+    "site": "https://mcpaulelectricalnq.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Stephen McPaul. Firm site, 18 Dec 2026. Not sent. Soft dual-modality check.",
+    "headline": "Stephen-named Cairns owner electrician is the wedge. Soft equal electrical and pool-equipment pathways still compete.",
+    "lead": "McPaul Electrical is Stephen McPaul's owner practice at 34 Graham St, Edmonton QLD, established 1997. mcpaulelectrical@westnet.com.au; 0412 692 516. Soft check-band: dual modality (general electrical + pool equipment repairs). Soft dual-region (Cairns, Northern Beaches, Tablelands). Solo named owner. Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-quoted job log.",
+    "kpis": [
+      [
+        "Stephen McPaul",
+        "Named owner"
+      ],
+      [
+        "Edmonton Cairns",
+        "Base"
+      ],
+      [
+        "Est. 1997",
+        "Tenure"
+      ],
+      [
+        "Soft dual-modality",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        54
+      ],
+      [
+        "Proof",
+        66
+      ],
+      [
+        "Offer clarity",
+        36
+      ],
+      [
+        "Tracking",
+        22
+      ],
+      [
+        "Overall",
+        44
+      ]
+    ],
+    "score_method": "Website 54: clear owner site. Proof 66: named Stephen. Offer clarity 36: equal pathways. Tracking 22: no public quote rate. Overall mean.",
+    "search_lead": "Locals search electrician Cairns and pool electrician Cairns. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Cairns",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "pool electrician Cairns",
+        "Pool door",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Cairns",
+        "Upgrade door",
+        "Not measured"
+      ],
+      [
+        "electrician Edmonton",
+        "Suburb door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Cairns electricians",
+        "does": "Same suburb race.",
+        "take": "Win on Stephen reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-crew electrical firms",
+        "does": "Scale race.",
+        "take": "Keep named owner continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft dual-modality. Soft dual-region. Enquiry-to-quoted-job unknown.",
+    "creative": "Honest angle is Stephen as the Cairns electrician you deal with. Do not invent equal service tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that quoted. Unknown.",
+    "money_assumptions": "Named Cairns owner electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft dual-modality check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Electrical and pool equipment listed as equals.",
+        "desired": "Planning: one hero job type for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never quoted.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Job by call; pack not coded publicly.",
+        "desired": "Planning: named first-job scope after call.",
+        "demand": "One checklist.",
+        "ops": "Call note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-quoted job log Stephen owns.",
+    "start": "Pick one hero job type for 30 days. Count enquiries that never quoted.",
+    "one": "Stephen replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero job type for 30 days?",
+      "Same-day reply SLA?",
+      "Quote log owner?"
+    ]
+  },
+  {
+    "slug": "handy-hands-electrical",
+    "name": "Handy Hands Electrical",
+    "vertical": "Trades",
+    "place": "Dinmore / Ipswich, QLD",
+    "fit": "85",
+    "site": "https://handyhandselectrical.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Boden Snell. Firm site, 18 Dec 2026. Not sent. Soft dual-region · soft multi-service checks.",
+    "headline": "Boden-named Ipswich owner electrician is the wedge. Soft equal off-grid solar and farm electrical pathways still compete.",
+    "lead": "Handy Hands Electrical is Boden Snell's owner-operated practice based in Dinmore QLD 4303, soft dual-region travel across Toowoomba and the Darling Downs. handyhandselectrical@gmail.com; 0431 814 506. Soft check-band: dual-region geography; soft multi-service (off-grid solar, farm electrical, SWER). QLD electrical contractor licence 1503588; ABN 84 684 420 184. Solo named owner. Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-quoted job log.",
+    "kpis": [
+      [
+        "Boden Snell",
+        "Named owner"
+      ],
+      [
+        "Dinmore Ipswich",
+        "Base"
+      ],
+      [
+        "Lic 1503588",
+        "Licence"
+      ],
+      [
+        "Soft dual-region",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        58
+      ],
+      [
+        "Proof",
+        66
+      ],
+      [
+        "Offer clarity",
+        38
+      ],
+      [
+        "Tracking",
+        22
+      ],
+      [
+        "Overall",
+        46
+      ]
+    ],
+    "score_method": "Website 58: clear owner site. Proof 66: named Boden. Offer clarity 38: equal pathways. Tracking 22: no public quote rate. Overall mean.",
+    "search_lead": "Locals search electrician Ipswich and off-grid solar Toowoomba. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Ipswich",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "off-grid solar Toowoomba",
+        "Solar door",
+        "Not measured"
+      ],
+      [
+        "farm electrician Darling Downs",
+        "Farm door",
+        "Not measured"
+      ],
+      [
+        "electrician Dinmore",
+        "Suburb door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Ipswich electricians",
+        "does": "Same suburb race.",
+        "take": "Win on Boden reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-crew electrical firms",
+        "does": "Scale race.",
+        "take": "Keep named owner continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft dual-region. Soft multi-service. Enquiry-to-quoted-job unknown.",
+    "creative": "Honest angle is Boden as the Ipswich electrician you deal with. Do not invent equal service tiles as the hero.",
+    "money": "Travel included in written quotes claimed; amounts not published. Planning question: enquiries last month that quoted. Unknown.",
+    "money_assumptions": "Named Ipswich owner electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft dual-region and soft multi-service checks.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Off-grid solar and farm electrical listed as equals.",
+        "desired": "Planning: one hero job type for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never quoted.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Written quote with travel claimed.",
+        "desired": "Planning: named first-job scope after call.",
+        "demand": "One checklist.",
+        "ops": "Call note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-quoted job log Boden owns.",
+    "start": "Pick one hero job type for 30 days. Count enquiries that never quoted.",
+    "one": "Boden replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero job type for 30 days?",
+      "Same-day reply SLA?",
+      "Quote log owner?"
+    ]
   }
 ]
