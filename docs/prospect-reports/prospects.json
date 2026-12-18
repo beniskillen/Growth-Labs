@@ -111603,5 +111603,5485 @@
     "money_assumptions": "Named Loganholme optometry owner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft franchise / shopping-centre suite.",
     "one": "Edward replies same day on the hero pathway — counted.",
     "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "nicholas-vasiliou-optometrist",
+    "name": "Nicholas Vasiliou Optometrist",
+    "vertical": "Allied health",
+    "place": "Marsden, QLD",
+    "fit": "83",
+    "site": "https://nvoptometrist.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Nicholas Vasiliou. Firm listing, 18 Dec 2026. Not sent. Soft dual-location Marsden/Mt Gravatt / multi-optom check.",
+    "headline": "Nicholas-named Marsden optometry is the wedge. Soft still needs one counted path.",
+    "lead": "Nicholas Vasiliou — Nicholas Vasiliou Optometrist (Marsden). Soft dual-location Marsden/Mt Gravatt / multi-optom. marsden@nvoptometrist.com.au; 07 3200 9844. Named owner. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Nicholas Vasiliou",
+        "Named owner"
+      ],
+      [
+        "Marsden",
+        "Base"
+      ],
+      [
+        "07 3200 9844",
+        "Direct line"
+      ],
+      [
+        "Optometry",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Nicholas as owner. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Marsden optometry meet Nicholas-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "optometry Marsden",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "nicholas Marsden",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "optometry booking Marsden",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Marsden operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft dual-location Marsden/Mt Gravatt / multi-optom. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Nicholas owns.",
+    "creative": "Honest angle is Nicholas as the Marsden optometry contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Nicholas which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Marsden optometry owner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft dual-location Marsden/Mt Gravatt / multi-optom.",
+    "one": "Nicholas replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "stuart-macfarlane-optometrist",
+    "name": "Stuart Macfarlane Optometrist",
+    "vertical": "Allied health",
+    "place": "Logan Central, QLD",
+    "fit": "83",
+    "site": "https://www.macfarlaneoptometrist.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Stuart Macfarlane. Firm listing, 18 Dec 2026. Not sent. Soft multi-optom / dual-listing Camp Hill Eyewear Shop check.",
+    "headline": "Stuart-named Logan Central optometry is the wedge. Soft still needs one counted path.",
+    "lead": "Stuart Macfarlane — Stuart Macfarlane Optometrist (Logan Central). Soft multi-optom / dual-listing Camp Hill Eyewear Shop. 07 3299 3699. Named owner. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Stuart Macfarlane",
+        "Named owner"
+      ],
+      [
+        "Logan Central",
+        "Base"
+      ],
+      [
+        "07 3299 3699",
+        "Direct line"
+      ],
+      [
+        "Optometry",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Stuart as owner. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Logan Central optometry meet Stuart-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "optometry Logan Central",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "stuart Logan Central",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "optometry booking Logan Central",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Logan Central operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft multi-optom / dual-listing Camp Hill Eyewear Shop. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Stuart owns.",
+    "creative": "Honest angle is Stuart as the Logan Central optometry contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Stuart which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Logan Central optometry owner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-optom / dual-listing Camp Hill Eyewear Shop.",
+    "one": "Stuart replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "aperture-dental-practice",
+    "name": "Aperture Dental Practice",
+    "vertical": "Allied health",
+    "place": "Sunnybank Hills, QLD",
+    "fit": "84",
+    "site": "https://www.aperturedental.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Erik Fung. Firm listing, 18 Dec 2026. Not sent. Soft multi-practitioner Allen Miao check.",
+    "headline": "Erik-named Sunnybank Hills dental is the wedge. Soft still needs one counted path.",
+    "lead": "Erik Fung — Aperture Dental Practice (Sunnybank Hills). Soft multi-practitioner Allen Miao. 07 3188 9477. Named owner. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Erik Fung",
+        "Named owner"
+      ],
+      [
+        "Sunnybank Hills",
+        "Base"
+      ],
+      [
+        "07 3188 9477",
+        "Direct line"
+      ],
+      [
+        "Dental",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Erik as owner. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Sunnybank Hills dental meet Erik-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "dental Sunnybank Hills",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "erik Sunnybank Hills",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "dental booking Sunnybank Hills",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Sunnybank Hills operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft multi-practitioner Allen Miao. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Erik owns.",
+    "creative": "Honest angle is Erik as the Sunnybank Hills dental contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Erik which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Sunnybank Hills dental owner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-practitioner Allen Miao.",
+    "one": "Erik replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "corrective-chiropractic",
+    "name": "Corrective Chiropractic",
+    "vertical": "Allied health",
+    "place": "Calamvale, QLD",
+    "fit": "85",
+    "site": "https://www.correctivechiropractic.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Mark Whitfield. Firm listing, 18 Dec 2026. Not sent. Soft dual-modality chiro+massage/acupuncture check.",
+    "headline": "Mark-named Calamvale chiropractic is the wedge. Soft still needs one counted path.",
+    "lead": "Mark Whitfield — Corrective Chiropractic (Calamvale). Soft dual-modality chiro+massage/acupuncture. admin@correctivechiropractic.com.au; 07 3272 4622. Named owner. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Mark Whitfield",
+        "Named owner"
+      ],
+      [
+        "Calamvale",
+        "Base"
+      ],
+      [
+        "07 3272 4622",
+        "Direct line"
+      ],
+      [
+        "Chiropractic",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Mark as owner. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Calamvale chiropractic meet Mark-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "chiropractic Calamvale",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "mark Calamvale",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "chiropractic booking Calamvale",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Calamvale operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft dual-modality chiro+massage/acupuncture. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Mark owns.",
+    "creative": "Honest angle is Mark as the Calamvale chiropractic contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Mark which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Calamvale chiropractic owner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft dual-modality chiro+massage/acupuncture.",
+    "one": "Mark replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "algester-electrical",
+    "name": "Algester Electrical",
+    "vertical": "Trades",
+    "place": "Acacia Ridge, QLD",
+    "fit": "83",
+    "site": "https://www.algesterelectrical.net.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for John Sansom. Firm listing, 18 Dec 2026. Not sent. Soft multi-staff 1-10 / long-established / dual-modality check.",
+    "headline": "John-named Acacia Ridge electrical is the wedge. Soft still needs one counted path.",
+    "lead": "John Sansom — Algester Electrical (Acacia Ridge). Soft multi-staff 1-10 / long-established / dual-modality. john@algesterelectrical.net.au; 07 3273 1858. Named owner. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "John Sansom",
+        "Named owner"
+      ],
+      [
+        "Acacia Ridge",
+        "Base"
+      ],
+      [
+        "07 3273 1858",
+        "Direct line"
+      ],
+      [
+        "Electrical",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named John as owner. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Acacia Ridge electrical meet John-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "electrical Acacia Ridge",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "john Acacia Ridge",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "electrical booking Acacia Ridge",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Acacia Ridge operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft multi-staff 1-10 / long-established / dual-modality. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log John owns.",
+    "creative": "Honest angle is John as the Acacia Ridge electrical contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with John which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Acacia Ridge electrical owner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-staff 1-10 / long-established / dual-modality.",
+    "one": "John replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "smilebright-dental",
+    "name": "SmileBright Dental",
+    "vertical": "Allied health",
+    "place": "Sunnybank Hills, QLD",
+    "fit": "84",
+    "site": "https://smilebrightdental.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dennis Chang. Firm listing, 18 Dec 2026. Not sent. Soft long-established principal / shopping-centre suite check.",
+    "headline": "Dennis-named Sunnybank Hills dental is the wedge. Soft still needs one counted path.",
+    "lead": "Dennis Chang — SmileBright Dental (Sunnybank Hills). Soft long-established principal / shopping-centre suite. info@smilebrightdental.com.au; 07 3272 8833. Named owner. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Dennis Chang",
+        "Named owner"
+      ],
+      [
+        "Sunnybank Hills",
+        "Base"
+      ],
+      [
+        "07 3272 8833",
+        "Direct line"
+      ],
+      [
+        "Dental",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Dennis as owner. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Sunnybank Hills dental meet Dennis-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "dental Sunnybank Hills",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "dennis Sunnybank Hills",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "dental booking Sunnybank Hills",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Sunnybank Hills operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft long-established principal / shopping-centre suite. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Dennis owns.",
+    "creative": "Honest angle is Dennis as the Sunnybank Hills dental contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Dennis which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Sunnybank Hills dental owner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft long-established principal / shopping-centre suite.",
+    "one": "Dennis replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "oz-mate-hair-beauty",
+    "name": "Oz Mate Hair & Beauty",
+    "vertical": "Beauty",
+    "place": "Parkinson, QLD",
+    "fit": "84",
+    "site": "",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Fergie Jehu. Firm listing, 18 Dec 2026. Not sent. Soft couple-owned Peter Jehu / shopping-centre suite check.",
+    "headline": "Fergie-named Parkinson hair salon is the wedge. Soft still needs one counted path.",
+    "lead": "Fergie Jehu — Oz Mate Hair & Beauty (Parkinson). Soft couple-owned Peter Jehu / shopping-centre suite. 07 3736 1795. Named owner. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Fergie Jehu",
+        "Named owner"
+      ],
+      [
+        "Parkinson",
+        "Base"
+      ],
+      [
+        "07 3736 1795",
+        "Direct line"
+      ],
+      [
+        "Hair salon",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Fergie as owner. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Parkinson hair salon meet Fergie-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "hair salon Parkinson",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "fergie Parkinson",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "hair salon booking Parkinson",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Parkinson operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft couple-owned Peter Jehu / shopping-centre suite. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Fergie owns.",
+    "creative": "Honest angle is Fergie as the Parkinson hair salon contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Fergie which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Parkinson hair salon owner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft couple-owned Peter Jehu / shopping-centre suite.",
+    "one": "Fergie replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "iconic-electrical-data",
+    "name": "Iconic Electrical & Data",
+    "vertical": "Trades",
+    "place": "Calamvale, QLD",
+    "fit": "84",
+    "site": "https://iconicelectricaldata.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for David Sansom. Firm listing, 18 Dec 2026. Not sent. Soft family/small-crew / dual-modality electrical+data check.",
+    "headline": "David-named Calamvale electrical is the wedge. Soft still needs one counted path.",
+    "lead": "David Sansom — Iconic Electrical & Data (Calamvale). Soft family/small-crew / dual-modality electrical+data. office@iconicelectricaldata.com.au; 07 3060 5556. Named owner. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "David Sansom",
+        "Named owner"
+      ],
+      [
+        "Calamvale",
+        "Base"
+      ],
+      [
+        "07 3060 5556",
+        "Direct line"
+      ],
+      [
+        "Electrical",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named David as owner. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Calamvale electrical meet David-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "electrical Calamvale",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "david Calamvale",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "electrical booking Calamvale",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Calamvale operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft family/small-crew / dual-modality electrical+data. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log David owns.",
+    "creative": "Honest angle is David as the Calamvale electrical contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with David which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Calamvale electrical owner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft family/small-crew / dual-modality electrical+data.",
+    "one": "David replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "finlaysons-painting",
+    "name": "Finlaysons Painting & Decorating",
+    "vertical": "Trades",
+    "place": "Wishart, QLD",
+    "fit": "84",
+    "site": "https://www.finlaysonspaintinganddecorating.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Jarrad Finlayson. Firm listing, 18 Dec 2026. Not sent. Soft solo / dual-role massage check.",
+    "headline": "Jarrad-named Wishart painting is the wedge. Soft still needs one counted path.",
+    "lead": "Jarrad Finlayson — Finlaysons Painting & Decorating (Wishart). Soft solo / dual-role massage. info@finlaysonspaintinganddecorating.com.au; 0455 518 314. Named owner. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Jarrad Finlayson",
+        "Named owner"
+      ],
+      [
+        "Wishart",
+        "Base"
+      ],
+      [
+        "0455 518 314",
+        "Direct line"
+      ],
+      [
+        "Painting",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Jarrad as owner. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Wishart painting meet Jarrad-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "painting Wishart",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "jarrad Wishart",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "painting booking Wishart",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Wishart operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft solo / dual-role massage. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Jarrad owns.",
+    "creative": "Honest angle is Jarrad as the Wishart painting contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Jarrad which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Wishart painting owner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft solo / dual-role massage.",
+    "one": "Jarrad replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "nero-plumbing",
+    "name": "Nero Plumbing Services",
+    "vertical": "Trades",
+    "place": "Runcorn, QLD",
+    "fit": "85",
+    "site": "",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Matt Kingston. Firm listing, 18 Dec 2026. Not sent. Soft phone-primary / solo/small-crew / dual-modality gas check.",
+    "headline": "Matt-named Runcorn plumbing is the wedge. Soft still needs one counted path.",
+    "lead": "Matt Kingston — Nero Plumbing Services (Runcorn). Soft phone-primary / solo/small-crew / dual-modality gas. info@neroplumbing.com.au; 0422 837 866. Named owner. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Matt Kingston",
+        "Named owner"
+      ],
+      [
+        "Runcorn",
+        "Base"
+      ],
+      [
+        "0422 837 866",
+        "Direct line"
+      ],
+      [
+        "Plumbing",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Matt as owner. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Runcorn plumbing meet Matt-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "plumbing Runcorn",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "matt Runcorn",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "plumbing booking Runcorn",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Runcorn operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft phone-primary / solo/small-crew / dual-modality gas. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Matt owns.",
+    "creative": "Honest angle is Matt as the Runcorn plumbing contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Matt which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Runcorn plumbing owner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft phone-primary / solo/small-crew / dual-modality gas.",
+    "one": "Matt replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "tony-au-dental",
+    "name": "Tony Au Dental",
+    "vertical": "Allied health",
+    "place": "Runcorn, QLD",
+    "fit": "85",
+    "site": "https://tonyaudental.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Tony Au. Firm listing, 18 Dec 2026. Not sent. Soft long-established solo-principal check.",
+    "headline": "Tony-named Runcorn dental is the wedge. Soft still needs one counted path.",
+    "lead": "Tony Au — Tony Au Dental (Runcorn). Soft long-established solo-principal. 07 3841 8998. Named owner. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Tony Au",
+        "Named owner"
+      ],
+      [
+        "Runcorn",
+        "Base"
+      ],
+      [
+        "07 3841 8998",
+        "Direct line"
+      ],
+      [
+        "Dental",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Tony as owner. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Runcorn dental meet Tony-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "dental Runcorn",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "tony Runcorn",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "dental booking Runcorn",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Runcorn operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft long-established solo-principal. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Tony owns.",
+    "creative": "Honest angle is Tony as the Runcorn dental contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Tony which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Runcorn dental owner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft long-established solo-principal.",
+    "one": "Tony replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "runcorn-dental",
+    "name": "Runcorn Dental",
+    "vertical": "Allied health",
+    "place": "Runcorn, QLD",
+    "fit": "84",
+    "site": "https://www.runcorndental.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Joseph Tran. Firm listing, 18 Dec 2026. Not sent. Soft multi-practitioner Sharon/Barbara check.",
+    "headline": "Joseph-named Runcorn dental is the wedge. Soft still needs one counted path.",
+    "lead": "Joseph Tran — Runcorn Dental (Runcorn). Soft multi-practitioner Sharon/Barbara. runcorndental@gmail.com; 07 3841 0667. Named owner. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Joseph Tran",
+        "Named owner"
+      ],
+      [
+        "Runcorn",
+        "Base"
+      ],
+      [
+        "07 3841 0667",
+        "Direct line"
+      ],
+      [
+        "Dental",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Joseph as owner. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Runcorn dental meet Joseph-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "dental Runcorn",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "joseph Runcorn",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "dental booking Runcorn",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Runcorn operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft multi-practitioner Sharon/Barbara. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Joseph owns.",
+    "creative": "Honest angle is Joseph as the Runcorn dental contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Joseph which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Runcorn dental owner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-practitioner Sharon/Barbara.",
+    "one": "Joseph replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "a-j-struby-plumbing-gas",
+    "name": "A & J Struby Plumbing & Gas",
+    "vertical": "Trades",
+    "place": "Mansfield, QLD",
+    "fit": "84",
+    "site": "https://www.yellowpages.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Alan Struby. Firm listing, 18 Dec 2026. Not sent. Soft multi-gen family (James) / dual-modality gas.",
+    "headline": "Alan-named a path is the wedge. Soft still needs one counted path.",
+    "lead": "Alan Struby — A & J Struby Plumbing & Gas (Mansfield). Soft multi-gen family (James) / dual-modality gas.; 0408 871 100. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Alan Struby",
+        "Named principal"
+      ],
+      [
+        "Mansfield",
+        "Base"
+      ],
+      [
+        "0408 871 100",
+        "Direct line"
+      ],
+      [
+        "Trades",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Alan as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Mansfield trades meet Alan-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "trades Mansfield",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "alan Mansfield",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "trades booking Mansfield",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Mansfield operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft multi-gen family (James) / dual-modality gas. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Alan owns.",
+    "creative": "Honest angle is Alan as the Mansfield contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Alan which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Mansfield principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-gen family (James) / dual-modality gas.",
+    "one": "Alan replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "em-babia-painters",
+    "name": "E.M. Babia Painters and Decorators",
+    "vertical": "Trades",
+    "place": "Mount Gravatt East, QLD",
+    "fit": "84",
+    "site": "https://www.yellowpages.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Eric Babia. Firm listing, 18 Dec 2026. Not sent. Soft couple-owned Margie/Eric.",
+    "headline": "Eric-named e.m. path is the wedge. Soft still needs one counted path.",
+    "lead": "Eric Babia — E.M. Babia Painters and Decorators (Mount Gravatt East). Soft couple-owned Margie/Eric. margieeric@bigpond.com; 0448 189 234. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Eric Babia",
+        "Named principal"
+      ],
+      [
+        "Mount Gravatt East",
+        "Base"
+      ],
+      [
+        "0448 189 234",
+        "Direct line"
+      ],
+      [
+        "Trades",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Eric as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Mount Gravatt East trades meet Eric-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "trades Mount Gravatt East",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "eric Mount Gravatt East",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "trades booking Mount Gravatt East",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Mount Gravatt East operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft couple-owned Margie/Eric. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Eric owns.",
+    "creative": "Honest angle is Eric as the Mount Gravatt East contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Eric which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Mount Gravatt East principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft couple-owned Margie/Eric.",
+    "one": "Eric replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "hd-dental-studio",
+    "name": "HD Dental Studio",
+    "vertical": "Allied health",
+    "place": "Mount Gravatt, QLD",
+    "fit": "84",
+    "site": "https://hddental.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Daniel Hu. Firm listing, 18 Dec 2026. Not sent. Soft multi-practitioner with Paul Trembath.",
+    "headline": "Daniel-named hd path is the wedge. Soft still needs one counted path.",
+    "lead": "Daniel Hu — HD Dental Studio (Mount Gravatt). Soft multi-practitioner with Paul Trembath. info@hddental.com.au; 07 3849 2711. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Daniel Hu",
+        "Named principal"
+      ],
+      [
+        "Mount Gravatt",
+        "Base"
+      ],
+      [
+        "07 3849 2711",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Daniel as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Mount Gravatt allied health meet Daniel-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied Mount Gravatt",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "daniel Mount Gravatt",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "allied booking Mount Gravatt",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Mount Gravatt operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft multi-practitioner with Paul Trembath. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Daniel owns.",
+    "creative": "Honest angle is Daniel as the Mount Gravatt contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Daniel which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Mount Gravatt principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-practitioner with Paul Trembath.",
+    "one": "Daniel replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "akins-plumbing",
+    "name": "Akins Plumbing",
+    "vertical": "Trades",
+    "place": "Annerley, QLD",
+    "fit": "84",
+    "site": "https://akinsplumbing.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Gavin Akins. Firm listing, 18 Dec 2026. Not sent. Soft couple Kathy / multi-gen / dual-base Annerley+Rochedale South.",
+    "headline": "Gavin-named akins path is the wedge. Soft still needs one counted path.",
+    "lead": "Gavin Akins — Akins Plumbing (Annerley). Soft couple Kathy / multi-gen / dual-base Annerley+Rochedale South. admin@akinsplumbing.com.au; 07 3891 7480. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Gavin Akins",
+        "Named principal"
+      ],
+      [
+        "Annerley",
+        "Base"
+      ],
+      [
+        "07 3891 7480",
+        "Direct line"
+      ],
+      [
+        "Trades",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Gavin as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Annerley trades meet Gavin-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "trades Annerley",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "gavin Annerley",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "trades booking Annerley",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Annerley operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft couple Kathy / multi-gen / dual-base Annerley+Rochedale South. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Gavin owns.",
+    "creative": "Honest angle is Gavin as the Annerley contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Gavin which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Annerley principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft couple Kathy / multi-gen / dual-base Annerley+Rochedale South.",
+    "one": "Gavin replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "weiss-electrical",
+    "name": "Weiss Electrical",
+    "vertical": "Trades",
+    "place": "Annerley, QLD",
+    "fit": "85",
+    "site": "https://www.weisselectrical.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Ralph Weiss. Firm listing, 18 Dec 2026. Not sent. Soft long-established since 1992 / small-crew.",
+    "headline": "Ralph-named weiss path is the wedge. Soft still needs one counted path.",
+    "lead": "Ralph Weiss — Weiss Electrical (Annerley). Soft long-established since 1992 / small-crew.; 0414 788 243. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Ralph Weiss",
+        "Named principal"
+      ],
+      [
+        "Annerley",
+        "Base"
+      ],
+      [
+        "0414 788 243",
+        "Direct line"
+      ],
+      [
+        "Trades",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Ralph as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Annerley trades meet Ralph-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "trades Annerley",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "ralph Annerley",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "trades booking Annerley",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Annerley operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft long-established since 1992 / small-crew. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Ralph owns.",
+    "creative": "Honest angle is Ralph as the Annerley contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Ralph which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Annerley principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft long-established since 1992 / small-crew.",
+    "one": "Ralph replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "daz-the-sparky",
+    "name": "Daz the Sparky",
+    "vertical": "Trades",
+    "place": "Greenslopes, QLD",
+    "fit": "85",
+    "site": "https://dazthesparky.com",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Darren Sydenham. Firm listing, 18 Dec 2026. Not sent. Soft small-crew (2 trades + apprentice) / dual-modality AC.",
+    "headline": "Darren-named daz path is the wedge. Soft still needs one counted path.",
+    "lead": "Darren Sydenham — Daz the Sparky (Greenslopes). Soft small-crew (2 trades + apprentice) / dual-modality AC.; 0431 384 121. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Darren Sydenham",
+        "Named principal"
+      ],
+      [
+        "Greenslopes",
+        "Base"
+      ],
+      [
+        "0431 384 121",
+        "Direct line"
+      ],
+      [
+        "Trades",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Darren as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Greenslopes trades meet Darren-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "trades Greenslopes",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "darren Greenslopes",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "trades booking Greenslopes",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Greenslopes operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft small-crew (2 trades + apprentice) / dual-modality AC. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Darren owns.",
+    "creative": "Honest angle is Darren as the Greenslopes contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Darren which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Greenslopes principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft small-crew (2 trades + apprentice) / dual-modality AC.",
+    "one": "Darren replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "radiance-dental-yeronga",
+    "name": "Radiance Dental",
+    "vertical": "Allied health",
+    "place": "Yeronga, QLD",
+    "fit": "84",
+    "site": "https://www.radiancedental.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Bradley Chou. Firm listing, 18 Dec 2026. Not sent. Soft multi-practitioner with Ron Koh.",
+    "headline": "Bradley-named radiance path is the wedge. Soft still needs one counted path.",
+    "lead": "Bradley Chou — Radiance Dental (Yeronga). Soft multi-practitioner with Ron Koh.; 07 3892 6677. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Bradley Chou",
+        "Named principal"
+      ],
+      [
+        "Yeronga",
+        "Base"
+      ],
+      [
+        "07 3892 6677",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Bradley as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Yeronga allied health meet Bradley-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied Yeronga",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "bradley Yeronga",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "allied booking Yeronga",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Yeronga operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft multi-practitioner with Ron Koh. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Bradley owns.",
+    "creative": "Honest angle is Bradley as the Yeronga contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Bradley which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Yeronga principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-practitioner with Ron Koh.",
+    "one": "Bradley replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "ninetyone-electrical",
+    "name": "NinetyOne Electrical",
+    "vertical": "Trades",
+    "place": "Tarragindi, QLD",
+    "fit": "85",
+    "site": "https://www.ninetyone.group/electricians",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Carl Schoemaker. Firm listing, 18 Dec 2026. Not sent. Soft owner-operator EV/smart home.",
+    "headline": "Carl-named ninetyone path is the wedge. Soft still needs one counted path.",
+    "lead": "Carl Schoemaker — NinetyOne Electrical (Tarragindi). Soft owner-operator EV/smart home. admin@ninetyone.group; 0449 014 950. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Carl Schoemaker",
+        "Named principal"
+      ],
+      [
+        "Tarragindi",
+        "Base"
+      ],
+      [
+        "0449 014 950",
+        "Direct line"
+      ],
+      [
+        "Trades",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Carl as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Tarragindi trades meet Carl-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "trades Tarragindi",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "carl Tarragindi",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "trades booking Tarragindi",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Tarragindi operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft owner-operator EV/smart home. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Carl owns.",
+    "creative": "Honest angle is Carl as the Tarragindi contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Carl which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Tarragindi principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft owner-operator EV/smart home.",
+    "one": "Carl replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "moorooka-dental-care",
+    "name": "Moorooka Dental Care",
+    "vertical": "Allied health",
+    "place": "Moorooka, QLD",
+    "fit": "84",
+    "site": "https://www.moorookadentalcare.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Zaheer Kadwa. Firm listing, 18 Dec 2026. Not sent. Soft small-practice principal.",
+    "headline": "Zaheer-named moorooka path is the wedge. Soft still needs one counted path.",
+    "lead": "Zaheer Kadwa — Moorooka Dental Care (Moorooka). Soft small-practice principal.; 07 3848 3193. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Zaheer Kadwa",
+        "Named principal"
+      ],
+      [
+        "Moorooka",
+        "Base"
+      ],
+      [
+        "07 3848 3193",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Zaheer as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Moorooka allied health meet Zaheer-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied Moorooka",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "zaheer Moorooka",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "allied booking Moorooka",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Moorooka operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft small-practice principal. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Zaheer owns.",
+    "creative": "Honest angle is Zaheer as the Moorooka contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Zaheer which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Moorooka principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft small-practice principal.",
+    "one": "Zaheer replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "dolls-and-sailors",
+    "name": "Dolls & Sailors",
+    "vertical": "Personal services",
+    "place": "Annerley, QLD",
+    "fit": "84",
+    "site": "https://dollsandsailors.com",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Emily Fishburn. Firm listing, 18 Dec 2026. Not sent. Soft couple/partner Sarah / multi-stylist parlour.",
+    "headline": "Emily-named dolls path is the wedge. Soft still needs one counted path.",
+    "lead": "Emily Fishburn — Dolls & Sailors (Annerley). Soft couple/partner Sarah / multi-stylist parlour. dollsandsailors@outlook.com; 0447 372 443. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Emily Fishburn",
+        "Named principal"
+      ],
+      [
+        "Annerley",
+        "Base"
+      ],
+      [
+        "0447 372 443",
+        "Direct line"
+      ],
+      [
+        "Personal",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Emily as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Annerley personal services meet Emily-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "personal Annerley",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "emily Annerley",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "personal booking Annerley",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Annerley operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft couple/partner Sarah / multi-stylist parlour. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Emily owns.",
+    "creative": "Honest angle is Emily as the Annerley contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Emily which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Annerley principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft couple/partner Sarah / multi-stylist parlour.",
+    "one": "Emily replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "cracknell-chiropractic",
+    "name": "Cracknell Chiropractic",
+    "vertical": "Allied health",
+    "place": "Tarragindi, QLD",
+    "fit": "85",
+    "site": "https://cracknellchiropractic.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Felicity Gundelach. Firm listing, 18 Dec 2026. Not sent. Soft long-tenure principal.",
+    "headline": "Felicity-named cracknell path is the wedge. Soft still needs one counted path.",
+    "lead": "Felicity Gundelach — Cracknell Chiropractic (Tarragindi). Soft long-tenure principal.; 07 3172 7337. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Felicity Gundelach",
+        "Named principal"
+      ],
+      [
+        "Tarragindi",
+        "Base"
+      ],
+      [
+        "07 3172 7337",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Felicity as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Tarragindi allied health meet Felicity-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied Tarragindi",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "felicity Tarragindi",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "allied booking Tarragindi",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Tarragindi operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft long-tenure principal. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Felicity owns.",
+    "creative": "Honest angle is Felicity as the Tarragindi contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Felicity which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Tarragindi principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft long-tenure principal.",
+    "one": "Felicity replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "moorooka-dental-health-centre",
+    "name": "Moorooka Dental Health Centre",
+    "vertical": "Allied health",
+    "place": "Moorooka, QLD",
+    "fit": "84",
+    "site": "https://dentalhc.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Angela Chen. Firm listing, 18 Dec 2026. Not sent. Soft multi-practitioner (Lin/Gan/Kolatsis).",
+    "headline": "Angela-named moorooka path is the wedge. Soft still needs one counted path.",
+    "lead": "Angela Chen — Moorooka Dental Health Centre (Moorooka). Soft multi-practitioner (Lin/Gan/Kolatsis). contact@dentalhc.com.au; 07 3848 8002. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Angela Chen",
+        "Named principal"
+      ],
+      [
+        "Moorooka",
+        "Base"
+      ],
+      [
+        "07 3848 8002",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Angela as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Moorooka allied health meet Angela-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied Moorooka",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "angela Moorooka",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "allied booking Moorooka",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Moorooka operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft multi-practitioner (Lin/Gan/Kolatsis). Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Angela owns.",
+    "creative": "Honest angle is Angela as the Moorooka contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Angela which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Moorooka principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-practitioner (Lin/Gan/Kolatsis).",
+    "one": "Angela replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "road-dental-greenslopes",
+    "name": "Road Dental",
+    "vertical": "Allied health",
+    "place": "Greenslopes, QLD",
+    "fit": "84",
+    "site": "https://www.roaddental.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Robert Budiyono. Firm listing, 18 Dec 2026. Not sent. Soft brother co-owners with Adrian.",
+    "headline": "Robert-named road path is the wedge. Soft still needs one counted path.",
+    "lead": "Robert Budiyono — Road Dental (Greenslopes). Soft brother co-owners with Adrian.; 07 3397 3999. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Robert Budiyono",
+        "Named principal"
+      ],
+      [
+        "Greenslopes",
+        "Base"
+      ],
+      [
+        "07 3397 3999",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Robert as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Greenslopes allied health meet Robert-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied Greenslopes",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "robert Greenslopes",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "allied booking Greenslopes",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Greenslopes operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft brother co-owners with Adrian. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Robert owns.",
+    "creative": "Honest angle is Robert as the Greenslopes contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Robert which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Greenslopes principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft brother co-owners with Adrian.",
+    "one": "Robert replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "sure-smile-dental",
+    "name": "Sure Smile Dental",
+    "vertical": "Allied health",
+    "place": "Coopers Plains, QLD",
+    "fit": "84",
+    "site": "https://suresmiledental.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Boby Thomas. Firm listing, 18 Dec 2026. Not sent. Soft multi with Dr Annu.",
+    "headline": "Boby-named sure path is the wedge. Soft still needs one counted path.",
+    "lead": "Boby Thomas — Sure Smile Dental (Coopers Plains). Soft multi with Dr Annu. info@suresmiledental.com.au; 07 3185 2387. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Boby Thomas",
+        "Named principal"
+      ],
+      [
+        "Coopers Plains",
+        "Base"
+      ],
+      [
+        "07 3185 2387",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Boby as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Coopers Plains allied health meet Boby-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied Coopers Plains",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "boby Coopers Plains",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "allied booking Coopers Plains",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Coopers Plains operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft multi with Dr Annu. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Boby owns.",
+    "creative": "Honest angle is Boby as the Coopers Plains contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Boby which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Coopers Plains principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi with Dr Annu.",
+    "one": "Boby replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "stones-corner-dental",
+    "name": "Stones Corner Dental",
+    "vertical": "Allied health",
+    "place": "Stones Corner, QLD",
+    "fit": "84",
+    "site": "https://www.stonescornerdental.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Shilpa Raju. Firm listing, 18 Dec 2026. Not sent. Soft multi-practitioner with Divya Nair / Michel Zabik.",
+    "headline": "Shilpa-named stones path is the wedge. Soft still needs one counted path.",
+    "lead": "Shilpa Raju — Stones Corner Dental (Stones Corner). Soft multi-practitioner with Divya Nair / Michel Zabik. admin@stonescornerdental.com.au; 07 3397 6548. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Shilpa Raju",
+        "Named principal"
+      ],
+      [
+        "Stones Corner",
+        "Base"
+      ],
+      [
+        "07 3397 6548",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Shilpa as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Stones Corner allied health meet Shilpa-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied Stones Corner",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "shilpa Stones Corner",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "allied booking Stones Corner",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Stones Corner operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft multi-practitioner with Divya Nair / Michel Zabik. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Shilpa owns.",
+    "creative": "Honest angle is Shilpa as the Stones Corner contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Shilpa which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Stones Corner principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-practitioner with Divya Nair / Michel Zabik.",
+    "one": "Shilpa replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "spine-tuning-chiropractic",
+    "name": "Spine Tuning Chiropractic",
+    "vertical": "Allied health",
+    "place": "Coorparoo, QLD",
+    "fit": "84",
+    "site": "https://spinetuning.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Scott Vernon. Firm listing, 18 Dec 2026. Not sent. Soft multi-practitioner with Tania Ghea / MD Don Horsfall. *** MILESTONE 800 ***",
+    "headline": "Scott-named spine path is the wedge. Soft still needs one counted path.",
+    "lead": "Scott Vernon — Spine Tuning Chiropractic (Coorparoo). Soft multi-practitioner with Tania Ghea / MD Don Horsfall. *** MILESTONE 800 *** reception@spinetuning.com.au; 07 3394 4522. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Scott Vernon",
+        "Named principal"
+      ],
+      [
+        "Coorparoo",
+        "Base"
+      ],
+      [
+        "07 3394 4522",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Scott as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Coorparoo allied health meet Scott-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied Coorparoo",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "scott Coorparoo",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "allied booking Coorparoo",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Coorparoo operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft multi-practitioner with Tania Ghea / MD Don Horsfall. *** MILESTONE 800 *** Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Scott owns.",
+    "creative": "Honest angle is Scott as the Coorparoo contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Scott which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Coorparoo principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-practitioner with Tania Ghea / MD Don Horsfall. *** MILESTONE 800 ***",
+    "one": "Scott replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "vital-dental-care",
+    "name": "Vital Dental Care",
+    "vertical": "Allied health",
+    "place": "Camp Hill, QLD",
+    "fit": "84",
+    "site": "https://vitaldentalcare.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Philip Chou. Firm listing, 18 Dec 2026. Not sent. Soft multi with Tina Farhang.",
+    "headline": "Philip-named vital path is the wedge. Soft still needs one counted path.",
+    "lead": "Philip Chou — Vital Dental Care (Camp Hill). Soft multi with Tina Farhang. hello@vitaldentalcare.com.au; 07 3152 7622. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Philip Chou",
+        "Named principal"
+      ],
+      [
+        "Camp Hill",
+        "Base"
+      ],
+      [
+        "07 3152 7622",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Philip as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Camp Hill allied health meet Philip-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied Camp Hill",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "philip Camp Hill",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "allied booking Camp Hill",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Camp Hill operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft multi with Tina Farhang. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Philip owns.",
+    "creative": "Honest angle is Philip as the Camp Hill contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Philip which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Camp Hill principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi with Tina Farhang.",
+    "one": "Philip replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "richmond-road-dental",
+    "name": "Richmond Road Dental",
+    "vertical": "Allied health",
+    "place": "Morningside, QLD",
+    "fit": "84",
+    "site": "https://www.rrdental.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Elaine Lim. Firm listing, 18 Dec 2026. Not sent. Soft partner since 2001.",
+    "headline": "Elaine-named richmond path is the wedge. Soft still needs one counted path.",
+    "lead": "Elaine Lim — Richmond Road Dental (Morningside). Soft partner since 2001.; 07 3399 6988. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Elaine Lim",
+        "Named principal"
+      ],
+      [
+        "Morningside",
+        "Base"
+      ],
+      [
+        "07 3399 6988",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Elaine as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Morningside allied health meet Elaine-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied Morningside",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "elaine Morningside",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "allied booking Morningside",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Morningside operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft partner since 2001. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Elaine owns.",
+    "creative": "Honest angle is Elaine as the Morningside contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Elaine which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Morningside principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft partner since 2001.",
+    "one": "Elaine replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "brisbane-chiropractic-cannon-hill",
+    "name": "Brisbane Chiropractic",
+    "vertical": "Allied health",
+    "place": "Cannon Hill, QLD",
+    "fit": "84",
+    "site": "https://brisbanechiropractic.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Daniel Spears. Firm listing, 18 Dec 2026. Not sent. Soft multi-modality team (chiro/physio/osteo/massage).",
+    "headline": "Daniel-named path is the wedge. Soft still needs one counted path.",
+    "lead": "Daniel Spears — Brisbane Chiropractic (Cannon Hill). Soft multi-modality team (chiro/physio/osteo/massage). info@brisbanechiropractic.com.au; 07 3217 9039. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Daniel Spears",
+        "Named principal"
+      ],
+      [
+        "Cannon Hill",
+        "Base"
+      ],
+      [
+        "07 3217 9039",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Daniel as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Cannon Hill meet Daniel-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied Cannon Hill",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "daniel Cannon Hill",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "booking Cannon Hill",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Cannon Hill operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft multi-modality team (chiro/physio/osteo/massage). Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Daniel owns.",
+    "creative": "Honest angle is Daniel as the Cannon Hill contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Daniel which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Cannon Hill principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-modality team (chiro/physio/osteo/massage).",
+    "one": "Daniel replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "octoplus-plumbing-gas",
+    "name": "OctoPlus Plumbing and Gas",
+    "vertical": "Trades",
+    "place": "Morningside, QLD",
+    "fit": "84",
+    "site": "https://www.calloctoplus.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Billy Muir. Firm listing, 18 Dec 2026. Not sent. Soft multi-gen / dual-modality gas.",
+    "headline": "Billy-named path is the wedge. Soft still needs one counted path.",
+    "lead": "Billy Muir — OctoPlus Plumbing and Gas (Morningside). Soft multi-gen / dual-modality gas. help@calloctoplus.com.au; 07 3523 1888. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Billy Muir",
+        "Named principal"
+      ],
+      [
+        "Morningside",
+        "Base"
+      ],
+      [
+        "07 3523 1888",
+        "Direct line"
+      ],
+      [
+        "Trades",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Billy as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Morningside meet Billy-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "trades Morningside",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "billy Morningside",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "booking Morningside",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Morningside operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft multi-gen / dual-modality gas. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Billy owns.",
+    "creative": "Honest angle is Billy as the Morningside contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Billy which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Morningside principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-gen / dual-modality gas.",
+    "one": "Billy replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "whitesmile-dental-care",
+    "name": "Whitesmile Dental Care",
+    "vertical": "Allied health",
+    "place": "Bulimba, QLD",
+    "fit": "85",
+    "site": "https://whitesmiledentalcare.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Cameron Christophers. Firm listing, 18 Dec 2026. Not sent. Soft solo-principal.",
+    "headline": "Cameron-named path is the wedge. Soft still needs one counted path.",
+    "lead": "Cameron Christophers — Whitesmile Dental Care (Bulimba). Soft solo-principal. reception@whitesmiledentalcare.com.au; 07 3899 8871. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Cameron Christophers",
+        "Named principal"
+      ],
+      [
+        "Bulimba",
+        "Base"
+      ],
+      [
+        "07 3899 8871",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Cameron as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Bulimba meet Cameron-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied Bulimba",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "cameron Bulimba",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "booking Bulimba",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Bulimba operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft solo-principal. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Cameron owns.",
+    "creative": "Honest angle is Cameron as the Bulimba contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Cameron which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Bulimba principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft solo-principal.",
+    "one": "Cameron replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "balmoral-dental-centre",
+    "name": "Balmoral Dental Centre",
+    "vertical": "Allied health",
+    "place": "Bulimba, QLD",
+    "fit": "84",
+    "site": "https://www.balmoraldental.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dennis Han. Firm listing, 18 Dec 2026. Not sent. Soft family multi-practitioner.",
+    "headline": "Dennis-named path is the wedge. Soft still needs one counted path.",
+    "lead": "Dennis Han — Balmoral Dental Centre (Bulimba). Soft family multi-practitioner.; 07 3113 9789. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Dennis Han",
+        "Named principal"
+      ],
+      [
+        "Bulimba",
+        "Base"
+      ],
+      [
+        "07 3113 9789",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Dennis as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Bulimba meet Dennis-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied Bulimba",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "dennis Bulimba",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "booking Bulimba",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Bulimba operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft family multi-practitioner. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Dennis owns.",
+    "creative": "Honest angle is Dennis as the Bulimba contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Dennis which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Bulimba principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft family multi-practitioner.",
+    "one": "Dennis replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "ascent-dental-kangaroo-point",
+    "name": "Ascent Dental",
+    "vertical": "Allied health",
+    "place": "Kangaroo Point, QLD",
+    "fit": "85",
+    "site": "https://www.ascentdental.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Steven Chen. Firm listing, 18 Dec 2026. Not sent. Soft family-owned principal.",
+    "headline": "Steven-named path is the wedge. Soft still needs one counted path.",
+    "lead": "Steven Chen — Ascent Dental (Kangaroo Point). Soft family-owned principal. admin@ascentdental.com.au; 07 3392 2974. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Steven Chen",
+        "Named principal"
+      ],
+      [
+        "Kangaroo Point",
+        "Base"
+      ],
+      [
+        "07 3392 2974",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Steven as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Kangaroo Point meet Steven-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied Kangaroo Point",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "steven Kangaroo Point",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "booking Kangaroo Point",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Kangaroo Point operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft family-owned principal. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Steven owns.",
+    "creative": "Honest angle is Steven as the Kangaroo Point contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Steven which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Kangaroo Point principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft family-owned principal.",
+    "one": "Steven replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "kangaroo-point-dental",
+    "name": "Kangaroo Point Dental",
+    "vertical": "Allied health",
+    "place": "Kangaroo Point, QLD",
+    "fit": "84",
+    "site": "https://www.kangaroopointdental.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Nicole Yuen. Firm listing, 18 Dec 2026. Not sent. Soft multi-associate.",
+    "headline": "Nicole-named path is the wedge. Soft still needs one counted path.",
+    "lead": "Nicole Yuen — Kangaroo Point Dental (Kangaroo Point). Soft multi-associate. Reception@kangaroopointdental.com.au; 07 3393 1777. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Nicole Yuen",
+        "Named principal"
+      ],
+      [
+        "Kangaroo Point",
+        "Base"
+      ],
+      [
+        "07 3393 1777",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Nicole as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Kangaroo Point meet Nicole-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied Kangaroo Point",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "nicole Kangaroo Point",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "booking Kangaroo Point",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Kangaroo Point operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft multi-associate. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Nicole owns.",
+    "creative": "Honest angle is Nicole as the Kangaroo Point contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Nicole which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Kangaroo Point principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-associate.",
+    "one": "Nicole replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "adore-dental-kangaroo-point",
+    "name": "Adore Dental",
+    "vertical": "Allied health",
+    "place": "Kangaroo Point, QLD",
+    "fit": "85",
+    "site": "https://adoredental.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Ellie Kim. Firm listing, 18 Dec 2026. Not sent. Soft small-team founder.",
+    "headline": "Ellie-named path is the wedge. Soft still needs one counted path.",
+    "lead": "Ellie Kim — Adore Dental (Kangaroo Point). Soft small-team founder. smile@adoredental.au; 07 3532 8604. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Ellie Kim",
+        "Named principal"
+      ],
+      [
+        "Kangaroo Point",
+        "Base"
+      ],
+      [
+        "07 3532 8604",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Ellie as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Kangaroo Point meet Ellie-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied Kangaroo Point",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "ellie Kangaroo Point",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "booking Kangaroo Point",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Kangaroo Point operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft small-team founder. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Ellie owns.",
+    "creative": "Honest angle is Ellie as the Kangaroo Point contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Ellie which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Kangaroo Point principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft small-team founder.",
+    "one": "Ellie replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "new-farm-dental-studio",
+    "name": "New Farm Dental Studio",
+    "vertical": "Allied health",
+    "place": "New Farm, QLD",
+    "fit": "85",
+    "site": "https://newfarmdentalstudio.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Mark Calvert. Firm listing, 18 Dec 2026. Not sent. Soft principal small-team.",
+    "headline": "Mark-named path is the wedge. Soft still needs one counted path.",
+    "lead": "Mark Calvert — New Farm Dental Studio (New Farm). Soft principal small-team. hello@newfarmdentalstudio.com.au; 07 3254 3222. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Mark Calvert",
+        "Named principal"
+      ],
+      [
+        "New Farm",
+        "Base"
+      ],
+      [
+        "07 3254 3222",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Mark as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching New Farm meet Mark-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied New Farm",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "mark New Farm",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "booking New Farm",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer New Farm operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft principal small-team. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Mark owns.",
+    "creative": "Honest angle is Mark as the New Farm contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Mark which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named New Farm principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft principal small-team.",
+    "one": "Mark replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "back-to-front-chiropractic",
+    "name": "Back to Front Chiropractic",
+    "vertical": "Allied health",
+    "place": "East Brisbane, QLD",
+    "fit": "84",
+    "site": "https://backtofront.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Travis West. Firm listing, 18 Dec 2026. Not sent. Soft multi with Clay McCluskey.",
+    "headline": "Travis-named path is the wedge. Soft still needs one counted path.",
+    "lead": "Travis West — Back to Front Chiropractic (East Brisbane). Soft multi with Clay McCluskey.; 07 3393 2201. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Travis West",
+        "Named principal"
+      ],
+      [
+        "East Brisbane",
+        "Base"
+      ],
+      [
+        "07 3393 2201",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Travis as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching East Brisbane meet Travis-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied East Brisbane",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "travis East Brisbane",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "booking East Brisbane",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer East Brisbane operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft multi with Clay McCluskey. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Travis owns.",
+    "creative": "Honest angle is Travis as the East Brisbane contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Travis which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named East Brisbane principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi with Clay McCluskey.",
+    "one": "Travis replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
+  },
+  {
+    "slug": "innervate-chiropractic",
+    "name": "Innervate Chiropractic",
+    "vertical": "Allied health",
+    "place": "Woolloongabba, QLD",
+    "fit": "85",
+    "site": "https://innervatechiro.com.au",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Matt Moschione. Firm listing, 18 Dec 2026. Not sent. Soft owner-operator.",
+    "headline": "Matt-named path is the wedge. Soft still needs one counted path.",
+    "lead": "Matt Moschione — Innervate Chiropractic (Woolloongabba). Soft owner-operator.; 0481 882 278. Named principal. The constraint is one counted pathway.",
+    "kpis": [
+      [
+        "Matt Moschione",
+        "Named principal"
+      ],
+      [
+        "Woolloongabba",
+        "Base"
+      ],
+      [
+        "0481 882 278",
+        "Direct line"
+      ],
+      [
+        "Allied",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        54
+      ],
+      [
+        "Enquiry path",
+        56
+      ],
+      [
+        "Reply SLA",
+        50
+      ]
+    ],
+    "score_method": "Website 58: listing. Proof 84: named Matt as principal. Offer clarity 54: doors. Tracking 30: no public book rate. Overall mean.",
+    "search_lead": "Strangers searching Woolloongabba meet Matt-named paths — hero path not counted.",
+    "keywords": [
+      [
+        "allied Woolloongabba",
+        "Hero intent",
+        "Not measured"
+      ],
+      [
+        "matt Woolloongabba",
+        "Brand+place",
+        "Not measured"
+      ],
+      [
+        "booking Woolloongabba",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Woolloongabba operators",
+        "does": "Same suburb race.",
+        "take": "Win on named reply SLA."
+      },
+      {
+        "name": "Scale competitors",
+        "does": "Scale race.",
+        "take": "Keep named continuity."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class boutique sites",
+        "does": "Proof race.",
+        "take": "Publish counted reply proof."
+      }
+    ],
+    "capture_gap": "Soft owner-operator. Enquiry-to-booked job unknown.",
+    "constraint": "One counted pathway — and an enquiry-to-booked job log Matt owns.",
+    "creative": "Honest angle is Matt as the Woolloongabba contact you deal with.",
+    "decisions": [
+      [
+        "Hero pathway",
+        "Ben confirms with Matt which door earns the 30-day count."
+      ],
+      [
+        "Reply SLA",
+        "Same-day on hero enquiries — logged."
+      ],
+      [
+        "Soft check",
+        "OK; stay draft-only."
+      ]
+    ],
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multi-door listing.",
+        "desired": "One hero pathway for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Form/phone mix.",
+        "desired": "One counted hero door.",
+        "demand": "Same-day reply logged.",
+        "ops": "CRM status."
+      },
+      {
+        "title": "3 · Convert",
+        "now": "Unknown book rate.",
+        "desired": "Enquiry-to-booked log.",
+        "demand": "Owner owns the number.",
+        "ops": "Weekly review."
+      }
+    ],
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Woolloongabba principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft owner-operator.",
+    "one": "Matt replies same day on the hero pathway — counted.",
+    "start": "Pick one hero pathway for 30 days. Count enquiries that never booked."
   }
 ]
