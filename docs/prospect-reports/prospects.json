@@ -20433,5 +20433,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether multi-dentist roster changes ICP check-band."
     ]
+  },
+  {
+    "slug": "extension-physio",
+    "name": "Extension Physio",
+    "vertical": "Physio",
+    "place": "Bondi, NSW",
+    "fit": "91",
+    "site": "https://www.extensionphysio.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Campbell Hooker. Public site + ABN, 18 Dec 2026. Not sent.",
+    "headline": "Campbell-named Bondi founder physio is the wedge. Sports, spinal, neurological and concussion still compete as equals.",
+    "lead": "Extension Physio is Campbell Wiremu Hooker's sole-trader physiotherapy clinic inside Ocean Medical Practice at 194 Bondi Road, Bondi NSW 2026. info@extensionphysio.com.au; (02) 7204 8660. Founded 2021; ABN 89 052 553 985; business name Extension Physiotherapy. Sports medicine, spinal, neurological (MS/Parkinson's interest), concussion and community physio appear as equal pathways. Credentials include Cranbrook School and Easts Rugby / Shute Shield. Fees not published. The constraint is one counted pathway strangers can choose — and a book-to-show log.",
+    "kpis": [
+      [
+        "Campbell Hooker",
+        "Founder / sole trader"
+      ],
+      [
+        "Bondi 2021",
+        "Inside Ocean Medical"
+      ],
+      [
+        "Sports + spinal",
+        "Credential proof"
+      ],
+      [
+        "ABN 89 052 553 985",
+        "Owner entity"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        90
+      ],
+      [
+        "Proof",
+        78
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        60
+      ]
+    ],
+    "score_method": "Website 90: founder story, email, phone, address public. Proof 78: school/club credentials and sole-trader ABN. Offer clarity 40: sports/spinal/neuro equal. Tracking 30: no public book-to-show rate. Overall is a straight mean. Sole-trader clinic treated as inside ICP.",
+    "search_lead": "Locals search physio Bondi and sports physiotherapist Eastern Suburbs. Volumes not measured.",
+    "keywords": [
+      [
+        "physio Bondi",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "sports physiotherapist Eastern Suburbs",
+        "Sports door",
+        "Not measured"
+      ],
+      [
+        "back pain physio Bondi",
+        "Spinal door",
+        "Not measured"
+      ],
+      [
+        "concussion physio Sydney",
+        "Concussion door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Bondi physio desks",
+        "does": "Same chair race.",
+        "take": "Win on Campbell-founder reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-site physio brands",
+        "does": "Volume race.",
+        "take": "Keep founder-led Bondi care as measured promise."
+      },
+      {
+        "name": "Sports-only clinics",
+        "does": "Athlete race.",
+        "take": "Name community sports injury as counted hero."
+      },
+      {
+        "name": "World-class small physio",
+        "does": "One pathway, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Book-to-show unknown. Google count not confirmed on pages fetched.",
+    "creative": "Honest angle is Campbell founder + Bondi community physio. Do not lead with four equal clinical doors.",
+    "money": "No fees on pages fetched. Planning question: new bookings last month that showed. Unknown.",
+    "money_assumptions": "Sole-trader Bondi physio treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Sports, spinal, neuro, concussion equal.",
+        "desired": "Planning: sports injury or spinal as only hero for 30 days.",
+        "demand": "Other pathways one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / Ocean Medical booking.",
+        "desired": "Planning: same-day reply; count bookings that never showed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Broad clinical menu claimed.",
+        "desired": "Planning: named plan after first consult.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Return care implied.",
+        "desired": "Planning: past patients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after episode complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Campbell-named Bondi trust is real. Equal clinical doors hide which pathway fills the week.",
+    "start": [
+      "Pick sports injury or spinal as the only hero for 30 days.",
+      "Log next 10 new bookings: showed, cancelled, or no-show.",
+      "Same-day reply rule on info@.",
+      "One review ask after each completed episode of care."
+    ],
+    "one": "Name one pathway, count book-to-show, and ask for the review.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether Ocean Medical booking flow is the primary capture."
+    ]
+  },
+  {
+    "slug": "my-strength-physio",
+    "name": "My Strength Physio",
+    "vertical": "Physio",
+    "place": "Alexandria, NSW",
+    "fit": "90",
+    "site": "https://www.mystrengthphysio.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Claudia O'Shea. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Claudia-named Alexandria physio–strength founder is the wedge. Face-to-face physio, online physio and online coaching still compete as equals.",
+    "lead": "My Strength Physio is Claudia Louise O'Shea's owner-led physiotherapy and strength practice at Unit 2, 23-31 Bowden Street, Alexandria NSW 2015. claudes@mystrengthphysio.com; 0490 476 311. Site positions Claudia as physiotherapist, personal trainer and strength/powerlifting coach. Equal doors: face-to-face physio, online physio and online coaching. Fees not published. The constraint is one counted pathway strangers can choose — and a book-to-show (or book-to-start) log.",
+    "kpis": [
+      [
+        "Claudia O'Shea",
+        "Physio / PT / coach"
+      ],
+      [
+        "Alexandria single site",
+        "Inner West / South"
+      ],
+      [
+        "Face-to-face + online",
+        "Dual delivery"
+      ],
+      [
+        "Strength coaching",
+        "Adjacent offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        53
+      ]
+    ],
+    "score_method": "Website 88: founder contact, phone, email, address public. Proof 55: founder story; Google proof thin on pages fetched. Offer clarity 40: three equal delivery doors. Tracking 28: no public book-to-show rate. Overall is a straight mean. Solo owner-led treated as inside ICP.",
+    "search_lead": "Locals search physio Alexandria and strength physio Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "physio Alexandria Sydney",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "strength physio Inner West",
+        "Strength door",
+        "Not measured"
+      ],
+      [
+        "online physiotherapist Sydney",
+        "Online door",
+        "Not measured"
+      ],
+      [
+        "powerlifting physio Sydney",
+        "Coaching door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West physios",
+        "does": "Same chair race.",
+        "take": "Win on Claudia-founder reply SLA and one named pathway."
+      },
+      {
+        "name": "Online-only coaches",
+        "does": "Convenience race.",
+        "take": "Keep face-to-face physio as measured hero."
+      },
+      {
+        "name": "Gym PT desks",
+        "does": "Fitness race.",
+        "take": "Name physio-led strength as counted secondary after hero."
+      },
+      {
+        "name": "World-class small physio",
+        "does": "One pathway, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Book-to-show unknown. Google proof thin.",
+    "creative": "Honest angle is Claudia founder + Alexandria physio–strength. Do not lead with three equal delivery doors.",
+    "money": "No fees on pages fetched. Planning question: face-to-face bookings last month that showed. Unknown.",
+    "money_assumptions": "Solo owner physio treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Face-to-face, online physio, online coaching equal.",
+        "desired": "Planning: face-to-face physio as only hero for 30 days.",
+        "demand": "Online offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Email / phone / IG.",
+        "desired": "Planning: same-day reply; count bookings that never started.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Physio + strength claimed.",
+        "desired": "Planning: named plan after first consult.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Coaching continuity implied.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after episode complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Claudia-named Alexandria trust is claimed. Equal delivery doors hide which pathway fills the week.",
+    "start": [
+      "Pick face-to-face physio as the only hero for 30 days.",
+      "Log next 10 new bookings: started, stalled, or lost.",
+      "Same-day reply rule on claudes@.",
+      "One review ask after each completed episode of care."
+    ],
+    "one": "Name one pathway, count book-to-start, and ask for the review.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether online coaching stays secondary for the month."
+    ]
   }
 ]
