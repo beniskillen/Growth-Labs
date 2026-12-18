@@ -38855,5 +38855,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether thin web presence blocks outreach."
     ]
+  },
+  {
+    "slug": "enhance-accounting",
+    "name": "Enhance Accounting",
+    "vertical": "Accounting",
+    "place": "Concord, NSW",
+    "fit": "90",
+    "site": "http://www.enhanceaccounting.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Ken Wright. Public site, 18 Dec 2026. Not sent. Check-band: LinkedIn ~6 employees; ~10 Google reviews.",
+    "headline": "Ken-named Concord owner since 1997 is the wedge. Individual, business and SMSF still compete as equals.",
+    "lead": "Enhance Accounting & Taxation Services is Ken Wright's Concord firm at 6/103 Majors Bay Road, Concord NSW 2137. ken.wright@enhanceaccounting.com.au; (02) 9743 5963. Owner since January 1997. Site describes a small friendly team of accountants and tax professionals for individuals, investors, business and SMSF. LinkedIn company page cites ~6 employees; directories ~4.2–4.6 from about 10 reviews. Check-band on team size vs ICP. The constraint is one counted pathway strangers can choose — and an enquiry-to-retainer log.",
+    "kpis": [
+      [
+        "Ken Wright",
+        "Owner"
+      ],
+      [
+        "~6 staff · check-band",
+        "Capacity"
+      ],
+      [
+        "Concord Majors Bay",
+        "Local base"
+      ],
+      [
+        "Tax + SMSF",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        70
+      ],
+      [
+        "Proof",
+        50
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        49
+      ]
+    ],
+    "score_method": "Website 70: phone, Ken email, address and owner-named contact page public. Proof 50: longevity since 1997; ~10 Google reviews. Offer clarity 50: individual/business/SMSF equal. Tracking 25: no public enquiry-to-retainer. Overall is a straight mean. Check-band on ~6 staff.",
+    "search_lead": "Locals search accountant Concord and tax agent Majors Bay Road. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Concord",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "tax agent Concord West",
+        "Tax door",
+        "Not measured"
+      ],
+      [
+        "SMSF accountant Concord",
+        "SMSF door",
+        "Not measured"
+      ],
+      [
+        "business accountant Canada Bay",
+        "SME door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Concord accountants",
+        "does": "Same compliance race.",
+        "take": "Win on Ken reply SLA and one named hero."
+      },
+      {
+        "name": "Larger Concord firms",
+        "does": "Team race.",
+        "take": "Keep owner-on-the-file as measured promise."
+      },
+      {
+        "name": "DIY tax apps",
+        "does": "Self-serve race.",
+        "take": "Name personal returns or SMSF as counted hero if chosen."
+      },
+      {
+        "name": "World-class small accounting",
+        "does": "One pathway, retainer log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Team beyond Ken unresolved at ~6. Enquiry-to-retainer unknown. Fee schedule not public.",
+    "creative": "Honest angle is Ken as the Concord owner who's run Enhance since 1997. Do not invent equal service tiles.",
+    "money": "No confirmed fee schedule. Planning question: enquiries last month that became retainers. Unknown.",
+    "money_assumptions": "Owner-led Concord firm with small team treated as inside A$200k–A$1.5M with check-band on headcount unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Individual, business and SMSF equal.",
+        "desired": "Planning: personal returns or SME as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / ken.wright@ email.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first meeting.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Accounting and tax services claimed.",
+        "desired": "Planning: named package after first consult.",
+        "demand": "One checklist.",
+        "ops": "Engagement sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing clients assumed; system not coded.",
+        "desired": "Planning: clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Review list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed year-end.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Ken-named owner trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick personal returns or SME as the only hero for 30 days.",
+      "Log enquiry-to-retainer for two weeks.",
+      "Same-day reply rule on ken.wright@ / 9743.",
+      "One referral ask after each completed year-end."
+    ],
+    "one": "Name one pathway, count enquiry-to-retainer, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether ~6 staff puts the firm outside ICP."
+    ]
+  },
+  {
+    "slug": "john-smartt-osteopath",
+    "name": "John Smartt Osteopath",
+    "vertical": "Osteopathy",
+    "place": "Mortdale / Sydney City, NSW",
+    "fit": "89",
+    "site": "https://www.smarttosteopath.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for John Smartt. Public site, 18 Dec 2026. Not sent. Check-band geography: St George / City rooms outside core Inner West.",
+    "headline": "John-named sole osteopath is the wedge. City and Mortdale rooms still compete as equals.",
+    "lead": "John Smartt is a sole osteopath (BAppSc Osteopathy; Master of Osteopathy UWS) practising from Mortdale Allied Health, Shop 1, 118 Railway Parade, Mortdale NSW 2223 (Sat–Sun) and Health Hub Suite 520, Level 5, 375–377 George Street, Sydney NSW 2000 (Thu–Fri). info@smarttosteopath.com; 0409 777 604. Special interest in people with frustrating multi-system conditions. Check-band geography vs core Inner West ICP. The constraint is one counted pathway strangers can choose — and an enquiry-to-first-book log.",
+    "kpis": [
+      [
+        "John Smartt",
+        "Sole osteopath"
+      ],
+      [
+        "Mortdale + City rooms",
+        "Geography · check-band"
+      ],
+      [
+        "0409 mobile",
+        "Direct line"
+      ],
+      [
+        "Complex cases",
+        "Offer angle"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Proof",
+        45
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        51
+      ]
+    ],
+    "score_method": "Website 80: phone, email, two addresses and bio public. Proof 45: credentials clear; review volume not counted on pages fetched. Offer clarity 55: general osteopathy vs complex-case interest. Tracking 25: no public enquiry-to-first-book. Overall is a straight mean. Check-band geography.",
+    "search_lead": "Locals search osteopath Mortdale and osteopath Sydney CBD. Volumes not measured.",
+    "keywords": [
+      [
+        "osteopath Mortdale",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "osteopath Sydney CBD",
+        "City door",
+        "Not measured"
+      ],
+      [
+        "osteopath St George",
+        "Local door",
+        "Not measured"
+      ],
+      [
+        "chronic pain osteopath Sydney",
+        "Complex door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer St George osteopaths",
+        "does": "Same hands-on race.",
+        "take": "Win on John reply SLA and one named hero."
+      },
+      {
+        "name": "Multi-practitioner clinics",
+        "does": "Team race.",
+        "take": "Keep sole-practitioner continuity as measured promise."
+      },
+      {
+        "name": "Physio / chiro neighbours",
+        "does": "Adjacent race.",
+        "take": "Name complex multi-system cases as counted hero if chosen."
+      },
+      {
+        "name": "World-class sole osteopath",
+        "does": "One pathway, booking log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Geography outside core Inner West. Enquiry-to-first-book unknown. Fee schedule not public.",
+    "creative": "Honest angle is John as the sole osteopath reachable by mobile for complex cases. Do not invent a multi-site brand story.",
+    "money": "No confirmed fee schedule. Planning question: enquiries last month that became first books. Unknown.",
+    "money_assumptions": "Sole osteopath with two room days treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "General osteopathy and complex-case interest equal; City and Mortdale equal.",
+        "desired": "Planning: complex cases or Mortdale locals as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type and suburb."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / online bookings.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first book.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Osteopathy consult assumed.",
+        "desired": "Planning: named first-visit package.",
+        "demand": "One checklist.",
+        "ops": "Intake sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Return visits assumed; system not coded.",
+        "desired": "Planning: patients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Review list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed care plan.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "John-named sole-practitioner trust is claimed. Equal rooms and engines hide which pathway fills the week.",
+    "start": [
+      "Pick complex cases or Mortdale locals as the only hero for 30 days.",
+      "Log enquiry-to-first-book for two weeks.",
+      "Same-day reply rule on info@ / 0409.",
+      "One referral ask after each completed care plan."
+    ],
+    "one": "Name one pathway, count enquiry-to-first-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether St George / City geography blocks outreach."
+    ]
   }
 ]
