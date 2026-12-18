@@ -29191,5 +29191,307 @@
       "Whether implants stay off the hero.",
       "Whether Bupa Members First is the only fund door."
     ]
+  },
+  {
+    "slug": "99-physio",
+    "name": "99 Physio",
+    "vertical": "Physio",
+    "place": "Concord, NSW",
+    "fit": "91",
+    "site": "https://www.99physio.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Jonathan Lau. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Jonathan-named boutique one-on-one Concord physio is the wedge. Back, neck, sports and persistent pain still compete as equals.",
+    "lead": "99 Physio is Jonathan Lau's boutique one-on-one physiotherapy practice at 2B Rhonda Place, Concord NSW 2137. jonathan@99physio.com.au; 0431 896 526. Root-cause philosophy; private sessions with no double-booking claimed; residential setting opposite Jessie Stewart Reserve. Serves Concord and nearby Canada Bay suburbs. Fees not published on pages fetched. Google 5-star claim on suburb pages; count not confirmed. The constraint is one counted pathway strangers can choose — and a new-patient finish-rate log.",
+    "kpis": [
+      [
+        "Jonathan Lau",
+        "Founder"
+      ],
+      [
+        "One-on-one only",
+        "Delivery model"
+      ],
+      [
+        "2B Rhonda Place",
+        "Concord base"
+      ],
+      [
+        "No double-booking",
+        "Named promise"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        90
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        56
+      ]
+    ],
+    "score_method": "Website 90: email, phone, address and one-on-one promise public. Proof 55: boutique story; Google count not confirmed. Offer clarity 50: back/neck/sports/persistent equal. Tracking 30: no public finish rate. Overall is a straight mean. Sole boutique physio treated as inside ICP.",
+    "search_lead": "Locals search physiotherapist Concord and sports physio Canada Bay. Volumes not measured.",
+    "keywords": [
+      [
+        "physiotherapist Concord",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "sports physio Concord West",
+        "Sport door",
+        "Not measured"
+      ],
+      [
+        "back pain physio Canada Bay",
+        "Back door",
+        "Not measured"
+      ],
+      [
+        "boutique physiotherapy Concord",
+        "Model door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Concord clinics",
+        "does": "Same MSK race.",
+        "take": "Win on Jonathan reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-physio groups",
+        "does": "Volume race.",
+        "take": "Keep one-on-one no double-book as measured promise."
+      },
+      {
+        "name": "Gym physio brands",
+        "does": "Convenience race.",
+        "take": "Name return-to-sport as counted hero."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, finish log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google count not confirmed. Finish-to-strength unknown.",
+    "creative": "Honest angle is Jonathan alone in a Concord residential room. Do not lead with equal back/neck/sports tiles.",
+    "money": "No fees on pages fetched. Planning question: new patients last month that finished a block. Unknown.",
+    "money_assumptions": "Sole boutique physio treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Back, neck, sports and persistent pain equal.",
+        "desired": "Planning: return-to-sport or persistent back as only hero for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / book.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Root-cause plan claimed.",
+        "desired": "Planning: named care plan after first visit.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Long-term confidence claimed.",
+        "desired": "Planning: patients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after first completed block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Jonathan-named one-on-one trust is claimed. Equal condition tiles hide which pathway fills the diary.",
+    "start": [
+      "Pick return-to-sport or persistent back as the only hero for 30 days.",
+      "Log next 10 new patients: finished block, stalled, or lost.",
+      "Same-day reply rule on jonathan@ / 0431.",
+      "One referral ask after each first completed block."
+    ],
+    "one": "Name one pathway, count finish rate, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether neck stays secondary."
+    ]
+  },
+  {
+    "slug": "skico-plumbing",
+    "name": "SKICO Plumbing",
+    "vertical": "Trades",
+    "place": "Coogee, NSW",
+    "fit": "90",
+    "site": "https://skicoplumbing.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Kevin Ciotkowski. Public site, 18 Dec 2026. Not sent. Check-band: Sydney-wide / multi-region coverage.",
+    "headline": "Kevin-named heat-pump hot water specialist is the wedge. Heat pump, gas and electric still compete as equals.",
+    "lead": "SKICO Plumbing is Kevin Ciotkowski's owner-run plumbing and gasfitting business at 75 Arden St, Coogee NSW 2034 (Kevin Ski Pty Ltd; licence 453200C). hello@skicoplumbing.com; 0485 051 353. Positions as Sydney's premium hot water / heat-pump specialist with Kevin overseeing every install; also installs gas, electric and solar hot water. Google ~5.0 from ~42–51 reviews. Government rebates and 0% Brighte finance named. Serves Eastern Suburbs plus Lower North Shore, Inner West and greater Sydney. The constraint is one counted pathway strangers can choose — and a quote-to-book log. Check-band on Sydney-wide coverage.",
+    "kpis": [
+      [
+        "Kevin Ciotkowski",
+        "Owner on tools"
+      ],
+      [
+        "Licence 453200C",
+        "NSW plumber/gas"
+      ],
+      [
+        "Heat pump hero",
+        "Named specialism"
+      ],
+      [
+        "~5.0 · ~42–51 reviews",
+        "Proof"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        95
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        63
+      ]
+    ],
+    "score_method": "Website 95: email, phone, licence, rebates and Kevin-oversees claim public. Proof 70: ~42–51 Google reviews + named client quotes. Offer clarity 55: heat pump primary but gas/electric still present. Tracking 30: no public quote-to-book rate. Overall is a straight mean. Owner plumber treated as inside ICP with check-band on Sydney-wide coverage.",
+    "search_lead": "Owners search heat pump hot water Sydney and hot water plumber Coogee. Volumes not measured.",
+    "keywords": [
+      [
+        "heat pump hot water Sydney",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "hot water plumber Coogee",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "gas hot water replacement Eastern Suburbs",
+        "Gas door",
+        "Not measured"
+      ],
+      [
+        "hot water rebate NSW",
+        "Rebate door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer East sole plumbers",
+        "does": "Same install race.",
+        "take": "Win on Kevin reply SLA and heat-pump hero."
+      },
+      {
+        "name": "Franchise hot water brands",
+        "does": "Volume race.",
+        "take": "Keep Kevin-oversees-every-install as measured promise."
+      },
+      {
+        "name": "Solar/heat-pump lead-gen",
+        "does": "Marketing race.",
+        "take": "Name rebate-handled heat-pump swap as counted hero."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Exact install prices not published. Quote-to-book unknown. Capacity vs Sydney-wide unknown.",
+    "creative": "Honest angle is Kevin overseeing every heat-pump install from Coogee. Do not lead with equal gas/electric tiles.",
+    "money": "Rebates named (up to ~$1,650/$1,100 claims). Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Owner hot-water specialist treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on Sydney-wide coverage.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Heat pump, gas and electric present.",
+        "desired": "Planning: heat-pump swap as only hero for 30 days.",
+        "demand": "Other systems one click down.",
+        "ops": "Tag job type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / quote form.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Fixed quote + rebate paperwork claimed.",
+        "desired": "Planning: named scope after first call.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Lifetime workmanship named.",
+        "desired": "Planning: past installs due without a booked service check.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed install.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Kevin-named oversee trust is claimed. Equal system tiles hide which pathway fills the diary.",
+    "start": [
+      "Make heat-pump swap the only hero for 30 days.",
+      "Log next 10 quotes: booked, stalled, or lost.",
+      "Same-day reply rule on hello@ / 0485.",
+      "One referral ask after each completed install."
+    ],
+    "one": "Name heat pump as the engine, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Whether gas/electric stay secondary.",
+      "Whether strata stays on the hero."
+    ]
   }
 ]
