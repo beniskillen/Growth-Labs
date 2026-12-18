@@ -16205,5 +16205,307 @@
       "Ideal client for the 30-day hero.",
       "Primary inbox: sarah@ vs hello@."
     ]
+  },
+  {
+    "slug": "valhalla-grind",
+    "name": "Valhalla Grind",
+    "vertical": "Hospitality",
+    "place": "Glebe, NSW",
+    "fit": "88",
+    "site": "https://www.valhallagrind.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Cat Isola. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Cat-named family Glebe cinema cafe is the wedge. Breakfast, lunch, coffee and catering still compete as equals.",
+    "lead": "Valhalla Grind is an independent family-run cafe at Shop 2–3, 166 Glebe Point Road, Glebe NSW 2037, in the Art Deco Valhalla Cinema building. Co-owner Cat Isola (with Davide); historically also linked to The Wedge Espresso on Glebe Point Road — check-band on multi-venue capacity. Phone 0410 384 919; cafe@valhallagrind.com.au. All-day breakfast and lunch with specialty coffee; almost everything made in-house from scratch claimed (muffins, lemon yoghurt cakes, relish, hash browns). Bookings and catering offered. Google ~4.3 from 137 reviews. Menu prices not verified on this pass. The constraint is one counted reason locals return — and a quiet-weekday plan.",
+    "kpis": [
+      [
+        "Cat Isola",
+        "Co-owner (with Davide)"
+      ],
+      [
+        "Valhalla Cinema building",
+        "Glebe Point Rd"
+      ],
+      [
+        "~4.3 / 137 reviews",
+        "Google proof"
+      ],
+      [
+        "In-house baking claim",
+        "Specialty coffee"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        84
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        58
+      ]
+    ],
+    "score_method": "Website 84: address, email, phone and cafe story public. Proof 68: Google ~4.3 from 137 reviews. Offer clarity 48: breakfast/lunch/coffee/catering equal. Tracking 30: bookings exist; no public return rate. Overall is a straight mean. Family Glebe cafe treated as inside ICP with check-band on related venues.",
+    "search_lead": "Locals search cafe Glebe Point Road and brunch Glebe Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "cafe Glebe Point Road",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "brunch Glebe Sydney",
+        "Brunch door",
+        "Not measured"
+      ],
+      [
+        "specialty coffee Glebe",
+        "Coffee door",
+        "Not measured"
+      ],
+      [
+        "catering Glebe cafe",
+        "Catering door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Haven / Ashfield Apothecary / peers",
+        "does": "Neighbourhood menus.",
+        "take": "Win on cinema-building story and weekday plan."
+      },
+      {
+        "name": "Glebe brunch chains",
+        "does": "Volume race.",
+        "take": "Keep family in-house baking as the measured promise."
+      },
+      {
+        "name": "Takeaway coffee carts",
+        "does": "Speed race.",
+        "take": "Win on sit-down + house baking."
+      },
+      {
+        "name": "World-class small cafe",
+        "does": "One reason to return, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Menu prices not verified. Weekday vs weekend split unknown. Related Wedge Espresso capacity is a check-band.",
+    "creative": "Honest angle is Cat + cinema-building family cafe. Do not lead with a full brunch catalogue.",
+    "money": "No prices on pages fetched. Planning question: quiet weekdays last month vs weekend. Unknown.",
+    "money_assumptions": "Family Glebe cafe treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on multi-venue links.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Breakfast, lunch, coffee and catering equal.",
+        "desired": "Planning: daily-baked + coffee or weekday lunch as only hero for 30 days.",
+        "demand": "Catering one click down.",
+        "ops": "Tag visit reason."
+      },
+      {
+        "title": "2 · Visit",
+        "now": "Walk-in + phone bookings.",
+        "desired": "Planning: count first-timers who returned within 14 days.",
+        "demand": "None.",
+        "ops": "Simple return ask."
+      },
+      {
+        "title": "3 · Order",
+        "now": "All-day menu.",
+        "desired": "Planning: one default weekday path on the board.",
+        "demand": "One board.",
+        "ops": "Staff brief."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Neighbourhood family claim.",
+        "desired": "Planning: past guests due without a reason to return.",
+        "demand": "Weekly special note.",
+        "ops": "Email/IG list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "137 reviews. Ask not coded.",
+        "desired": "Planning: ask after standout visit.",
+        "demand": "Review link.",
+        "ops": "Close-out habit."
+      }
+    ],
+    "constraint": "Cat-named Glebe cinema cafe trust is real. Equal doors hide which pathway fills quiet weekdays. Related venues are a check-band.",
+    "start": [
+      "Pick daily-baked + coffee or weekday lunch as the only hero for 30 days.",
+      "Log next 10 first-timers: returned within 14 days or not.",
+      "Same-day reply rule on cafe@.",
+      "One review ask after standout visits."
+    ],
+    "one": "Name one reason to return, count first-timer returns, and ask for the review.",
+    "decisions": [
+      "Hero offer for the next 30 days.",
+      "Wedge Espresso relationship vs Valhalla-only focus."
+    ]
+  },
+  {
+    "slug": "frontline-medical-training",
+    "name": "Frontline Medical Training",
+    "vertical": "Education",
+    "place": "Burwood, NSW",
+    "fit": "89",
+    "site": "https://frontlinemedicaltraining.trainingdesk.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Andrew (paramedic owner). Public site, 18 Dec 2026. Not sent.",
+    "headline": "Andrew-led paramedic mobile first aid is the wedge. Five course codes still compete as equals across many industries.",
+    "lead": "Frontline Medical Training is an Australian-owned first aid and CPR training business led by Andrew, a qualified NSW paramedic, based in Burwood NSW 2134. Phone 0409 777 505; info@frontlinemedicaltraining.com.au. 5+ years claimed delivering hands-on training across Sydney, Wollongong, Newcastle, Orange and surrounds. Offers HLTAID009 CPR, HLTAID010 Basic Emergency Life Support, HLTAID011 Provide First Aid, HLTAID012 education/care setting, and PUAEME008 Provide pain management. Claims online theory + streamlined 1-hour practicals, certifications within 24 hours, minimum 5 participants for onsite face-to-face, corporate accounts and bulk discounts. Serves construction, education, aged care, fitness, hospitality and community. Surname not published. Fees not published on page fetched. Google rating/count not verified. The constraint is one counted ideal client strangers can book — and an enquiry-to-booked log. Check-band on training revenue.",
+    "kpis": [
+      [
+        "Andrew",
+        "Paramedic owner"
+      ],
+      [
+        "5+ years claimed",
+        "Burwood base"
+      ],
+      [
+        "24h cert claim",
+        "Online theory + 1hr practical"
+      ],
+      [
+        "Min 5 onsite",
+        "Mobile workplace delivery"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        45
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 85: owner first name, email, phone, courses and coverage public. Proof 45: experience claims; Google rating/count not verified. Offer clarity 48: five courses + many industries equal. Tracking 30: no public enquiry-to-booked rate. Overall is a straight mean. Solo paramedic trainer treated as inside ICP (check-band).",
+    "search_lead": "Organisations search first aid training Burwood Sydney and onsite CPR training Newcastle. Volumes not measured.",
+    "keywords": [
+      [
+        "first aid training Burwood Sydney",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "onsite first aid training Sydney workplace",
+        "Workplace door",
+        "Not measured"
+      ],
+      [
+        "HLTAID012 education care first aid",
+        "School door",
+        "Not measured"
+      ],
+      [
+        "CPR training Wollongong Newcastle",
+        "Regional door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Embrace / First Aid Everyday peers",
+        "does": "Course menus.",
+        "take": "Win on reply SLA and enquiry-to-booked."
+      },
+      {
+        "name": "National franchise trainers",
+        "does": "Scripted delivery.",
+        "take": "Keep paramedic-led as the measured promise."
+      },
+      {
+        "name": "Cheapest online refreshers",
+        "does": "Price race.",
+        "take": "Win on 24h cert + mobile practical."
+      },
+      {
+        "name": "World-class small trainer",
+        "does": "One ideal client, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google rating/count not verified. Surname not public. Enquiry-to-booked rate unknown.",
+    "creative": "Honest angle is Andrew paramedic + mobile fast cert. Do not lead with a five-tile + six-industry catalogue.",
+    "money": "No fees on pages fetched. Planning question: group enquiries last month that booked. Unknown.",
+    "money_assumptions": "Solo paramedic training business treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Five courses and many industries equal.",
+        "desired": "Planning: workplaces HLTAID011 or education/care HLTAID012 as only hero for 30 days.",
+        "demand": "Other courses one click down.",
+        "ops": "Tag audience."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Tailored/corporate claim.",
+        "desired": "Planning: named quote after first chat.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Reminder systems claimed.",
+        "desired": "Planning: past clients due for CPR refresh without a booked date.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after course complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Paramedic-led mobile trust is claimed. Equal course/industry tiles hide which pathway fills the week. Surname and fees are gaps.",
+    "start": [
+      "Pick workplaces HLTAID011 or education/care HLTAID012 as the only hero for 30 days.",
+      "Log next 10 enquiries: booked, quote-only, or lost.",
+      "Same-day reply rule on info@.",
+      "One review ask after each completed course."
+    ],
+    "one": "Name one ideal client, count enquiry-to-booked, and ask for the review.",
+    "decisions": [
+      "Ideal client for the 30-day hero.",
+      "Surname confirmation for personalised outreach."
+    ]
   }
 ]
