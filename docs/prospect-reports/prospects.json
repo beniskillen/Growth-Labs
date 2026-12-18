@@ -69611,5 +69611,299 @@
       "Same-day reply SLA?",
       "Instruction log owner?"
     ]
+  },
+  {
+    "slug": "wilkinson-lawyers",
+    "name": "Wilkinson Lawyers",
+    "vertical": "Legal",
+    "place": "Ballarat, VIC",
+    "fit": "89",
+    "site": "https://wilkinsonlawyers.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Jessica Wilkinson. Firm site, 18 Dec 2026. Not sent. Soft dual-geography check.",
+    "headline": "Jess-named Ballarat sole criminal solicitor is the wedge. Soft Ballarat and metro Melbourne court geography still competes.",
+    "lead": "Wilkinson Lawyers is Jessica Wilkinson's sole practitioner criminal and intervention-order practice (in-person consults by appointment at 4 Market Street, Ballarat Central VIC 3350; postal PO Box 323 Black Hill VIC 3350). jess@wilkinsonlawyers.com.au; 0468 364 121. Soft check-band: dual geography (Ballarat base plus metropolitan Melbourne and regional Victoria courts). Practises exclusively in criminal law and intervention orders; personally manages every matter. Complimentary initial telephone consultation claimed. Solo named principal. Google review count not published on pages fetched. The constraint is one counted matter type strangers can choose — and an enquiry-to-instruction log.",
+    "kpis": [
+      [
+        "Jessica Wilkinson",
+        "Named principal"
+      ],
+      [
+        "Ballarat Market St",
+        "Base"
+      ],
+      [
+        "Criminal + IVO only",
+        "Focus"
+      ],
+      [
+        "Soft dual-geography",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        62
+      ],
+      [
+        "Proof",
+        74
+      ],
+      [
+        "Offer clarity",
+        58
+      ],
+      [
+        "Tracking",
+        26
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 62: clear sole site. Proof 74: named Jess + exclusive focus. Offer clarity 58: tight practice. Tracking 26: no public instruction rate. Overall mean.",
+    "search_lead": "Locals search criminal lawyer Ballarat and traffic lawyer Ballarat. Volumes not measured.",
+    "keywords": [
+      [
+        "criminal lawyer Ballarat",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "drink driving lawyer Ballarat",
+        "Traffic door",
+        "Not measured"
+      ],
+      [
+        "intervention order lawyer Ballarat",
+        "IVO door",
+        "Not measured"
+      ],
+      [
+        "criminal lawyer Melbourne",
+        "Metro door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Ballarat criminal solos",
+        "does": "Same suburb race.",
+        "take": "Win on Jess reply SLA and one named matter type."
+      },
+      {
+        "name": "Multi-partner criminal firms",
+        "does": "Menu race.",
+        "take": "Keep named principal continuity as measured."
+      },
+      {
+        "name": "Melbourne metro criminal firms",
+        "does": "Geography race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, instruction log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft dual geography. Enquiry-to-instruction unknown.",
+    "creative": "Honest angle is Jess as the Ballarat criminal solicitor you deal with. Do not invent equal court-geography tiles as the hero.",
+    "money": "Complimentary initial phone consult claimed; fees otherwise not published. Planning question: enquiries last month that instructed. Unknown.",
+    "money_assumptions": "Named Ballarat sole criminal solicitor treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft dual-geography check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Crime, traffic and IVO listed; metro reach soft.",
+        "desired": "Planning: one hero matter type for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path; complimentary phone consult.",
+        "desired": "Planning: same-day reply; count enquiries that never instructed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Matter by consult; pack not coded publicly.",
+        "desired": "Planning: named first-matter scope after consult.",
+        "demand": "One checklist.",
+        "ops": "Consult note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Long matters implied; system not coded.",
+        "desired": "Planning: open matters due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Matter list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each resolved matter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted matter type — and an enquiry-to-instruction log Jess owns.",
+    "start": "Pick one hero matter type for 30 days. Count enquiries that never instructed.",
+    "one": "Jess replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero matter type for 30 days?",
+      "Same-day reply SLA?",
+      "Instruction log owner?"
+    ]
+  },
+  {
+    "slug": "mccormack-legal",
+    "name": "McCormack Legal",
+    "vertical": "Legal",
+    "place": "Darwin, NT",
+    "fit": "88",
+    "site": "https://www.mccormacklegal.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dominic McCormack. Firm site, 18 Dec 2026. Not sent. Soft practice-areas check.",
+    "headline": "Dominic-named Darwin principal is the wedge. Soft equal property/leasing and corporate/commercial pathways still compete.",
+    "lead": "McCormack Legal is Dominic McCormack's principal practice in the Northern Territory (postal GPO Box 2874, Darwin NT 0801). dominic@mccormacklegal.com.au; 08 7913 7114. Soft check-band: practice areas (property and leasing including Aboriginal land / section 19 and township leases, corporate and commercial including trusts, entities, governance, shareholder and JV agreements). Long-term Territorian principal claimed. Solo named principal. Google review count not published on pages fetched. The constraint is one counted matter type strangers can choose — and an enquiry-to-instruction log.",
+    "kpis": [
+      [
+        "Dominic McCormack",
+        "Named principal"
+      ],
+      [
+        "Darwin NT",
+        "Base"
+      ],
+      [
+        "Property + corporate",
+        "Focus"
+      ],
+      [
+        "Soft multi-area",
+        "Practice areas"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        56
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        47
+      ]
+    ],
+    "score_method": "Website 56: clear principal site. Proof 70: named Dominic. Offer clarity 40: equal pathways. Tracking 24: no public instruction rate. Overall mean.",
+    "search_lead": "Locals search commercial lawyer Darwin and property lawyer Darwin. Volumes not measured.",
+    "keywords": [
+      [
+        "commercial lawyer Darwin",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "property lawyer Darwin",
+        "Property door",
+        "Not measured"
+      ],
+      [
+        "leasing lawyer NT",
+        "Leasing door",
+        "Not measured"
+      ],
+      [
+        "Aboriginal land lawyer NT",
+        "Specialist door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Darwin solos",
+        "does": "Same market race.",
+        "take": "Win on Dominic reply SLA and one named matter type."
+      },
+      {
+        "name": "Multi-partner NT firms",
+        "does": "Menu race.",
+        "take": "Keep named principal continuity as measured."
+      },
+      {
+        "name": "Interstate commercial firms",
+        "does": "Brand race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, instruction log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft practice areas. Enquiry-to-instruction unknown.",
+    "creative": "Honest angle is Dominic as the Darwin solicitor you deal with. Do not invent equal practice-area tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that instructed. Unknown.",
+    "money_assumptions": "Named Darwin principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft practice-areas check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Property/leasing and corporate listed as equals.",
+        "desired": "Planning: one hero matter type for 30 days.",
+        "demand": "Other areas one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / form book path.",
+        "desired": "Planning: same-day reply; count enquiries that never instructed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Matter by consult; pack not coded publicly.",
+        "desired": "Planning: named first-matter scope after consult.",
+        "demand": "One checklist.",
+        "ops": "Consult note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Long matters implied; system not coded.",
+        "desired": "Planning: open matters due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Matter list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed matter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted matter type — and an enquiry-to-instruction log Dominic owns.",
+    "start": "Pick one hero matter type for 30 days. Count enquiries that never instructed.",
+    "one": "Dominic replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero matter type for 30 days?",
+      "Same-day reply SLA?",
+      "Instruction log owner?"
+    ]
   }
 ]
