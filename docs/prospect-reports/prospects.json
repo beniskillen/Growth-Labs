@@ -46405,5 +46405,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether metro-wide claims change fit."
     ]
+  },
+  {
+    "slug": "the-smile-spot",
+    "name": "The Smile Spot",
+    "vertical": "Dental",
+    "place": "Dulwich Hill, NSW",
+    "fit": "91",
+    "site": "https://thesmilespot.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dimitrios Thanos. Public site, 18 Dec 2026. Not sent. Check-band: hygienists/prosthetist/support team listed; sole dentist principal.",
+    "headline": "Dimitrios-named Dulwich Hill principal dentist is the wedge. Preventive, cosmetic, implant and laser still compete as equals.",
+    "lead": "The Smile Spot is Dr Dimitrios Thanos's sole-owner principal dental clinic at 504 Marrickville Road, Dulwich Hill NSW 2203, founded 1996 after University of Sydney BDS 1995. info@thesmilespot.com.au; (02) 9569 0199. Healthengine and practice pages name him sole owner/principal. Team page lists hygienists, a dental prosthetist and support staff — no second dentist. Interests claimed in implant, cosmetic and laser dentistry. Fees not published. The constraint is one counted pathway strangers can choose — and an enquiry-to-first-visit log.",
+    "kpis": [
+      [
+        "Dimitrios Thanos",
+        "Sole principal"
+      ],
+      [
+        "Since 1996",
+        "Tenure"
+      ],
+      [
+        "Marrickville Rd Dulwich Hill",
+        "Local base"
+      ],
+      [
+        "Implant / laser interest",
+        "Named doors"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        58
+      ]
+    ],
+    "score_method": "Website 88: principal named, address, phone, email and hours public. Proof 72: tenure since 1996 and sole-owner claim. Offer clarity 42: preventive/cosmetic/implant/laser equal. Tracking 30: booking present; no public enquiry-to-first-visit rate. Overall is a straight mean. Sole principal treated as inside ICP with check-band on support team size.",
+    "search_lead": "Locals search dentist Dulwich Hill and dentist Marrickville. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Dulwich Hill",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "dentist Marrickville",
+        "Marrickville door",
+        "Not measured"
+      ],
+      [
+        "implant dentist Inner West Sydney",
+        "Implant door",
+        "Not measured"
+      ],
+      [
+        "cosmetic dentist Summer Hill",
+        "Cosmetic door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West sole principals",
+        "does": "Same clinic race.",
+        "take": "Win on Dimitrios reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-dentist group practices",
+        "does": "Volume race.",
+        "take": "Keep sole principal as measured promise."
+      },
+      {
+        "name": "Implant-only centres",
+        "does": "Niche race.",
+        "take": "Name implants or preventive as counted hero."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, first-visit log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Enquiry-to-first-visit unknown. Support team capacity unresolved — check-band.",
+    "creative": "Honest angle is Dimitrios as the Dulwich Hill sole principal since 1996. Do not invent equal cosmetic/implant tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: new patients last month who returned within two weeks. Unknown.",
+    "money_assumptions": "Sole principal dental practice treated as inside A$200k–A$1.5M with check-band on support team unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Preventive, cosmetic, implant and laser equal.",
+        "desired": "Planning: preventive check-ups or implants as only hero for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / book.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first visit.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Full-service claimed.",
+        "desired": "Planning: named care path after first visit.",
+        "demand": "One checklist.",
+        "ops": "Visit sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Recall assumed; system not coded.",
+        "desired": "Planning: patients due without a booked recall.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed care block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Dimitrios-named principal trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick preventive check-ups or implants as the only hero for 30 days.",
+      "Log enquiry-to-first-visit for two weeks.",
+      "Same-day reply rule on info@ / 9569.",
+      "One referral ask after each completed care block."
+    ],
+    "one": "Name one pathway, count enquiry-to-first-visit, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether support team size changes fit."
+    ]
+  },
+  {
+    "slug": "decor8-painting",
+    "name": "Decor8 Painting & Decorating",
+    "vertical": "Trades",
+    "place": "St Marys / Western Sydney, NSW",
+    "fit": "90",
+    "site": "https://decor8.net.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for John Berben. Public site + ABN, 18 Dec 2026. Not sent. Check-band: core geography is Hills/Western Sydney/Blue Mountains vs Inner West ICP; takes select Inner West terrace jobs.",
+    "headline": "John-named Western Sydney owner painter is the wedge. Interior, exterior and character homes still compete as equals.",
+    "lead": "Decor8 Painting & Decorating is John Berben's sole-trader owner/operator painting business (ABN 20 710 237 339) based in St Marys NSW 2760. john@decor8.net.au; 0404 842 708. Third-generation tradesman trained by father Peter Berben; 30+ years claimed. Core patch Hills District, Western Sydney and Blue Mountains; Inner West terraces taken case-by-case. Fees not published. The constraint is one counted pathway strangers can choose — and a quote-to-book log. Check-band geography vs core Inner West ICP.",
+    "kpis": [
+      [
+        "John Berben",
+        "Owner on tools"
+      ],
+      [
+        "ABN 20 710 237 339",
+        "Sole trader"
+      ],
+      [
+        "30+ years claimed",
+        "Tenure"
+      ],
+      [
+        "Hills / West / Mountains",
+        "Core patch"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        86
+      ],
+      [
+        "Proof",
+        65
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 86: owner named, phone, email and ABN public. Proof 65: tenure and family trade story. Offer clarity 42: interior/exterior/character equal. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Sole painter treated as inside ICP with check-band on geography.",
+    "search_lead": "Locals search painter Hills District and painter Penrith. Volumes not measured.",
+    "keywords": [
+      [
+        "painter Hills District Sydney",
+        "Home patch",
+        "Not measured"
+      ],
+      [
+        "painter Penrith",
+        "Penrith door",
+        "Not measured"
+      ],
+      [
+        "painter Blue Mountains",
+        "Mountains door",
+        "Not measured"
+      ],
+      [
+        "terrace painter Inner West Sydney",
+        "Select Inner West",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Western Sydney sole painters",
+        "does": "Same tools race.",
+        "take": "Win on John reply SLA and one named pathway."
+      },
+      {
+        "name": "Franchise painters",
+        "does": "Volume race.",
+        "take": "Keep owner/operator as measured promise."
+      },
+      {
+        "name": "Heritage specialists",
+        "does": "Niche race.",
+        "take": "Name character/terrace prep as counted hero if chosen."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Quote-to-book unknown. Geography vs core Inner West ICP unresolved — check-band.",
+    "creative": "Honest angle is John as the owner/operator painter you deal with directly. Do not invent equal suburb tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Sole-trader painter treated as inside A$200k–A$1.5M with check-band on Western Sydney geography unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Interior, exterior and character homes equal.",
+        "desired": "Planning: residential refresh or character prep as only hero for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Owner quotes claimed.",
+        "desired": "Planning: named scope after first site visit.",
+        "demand": "One checklist.",
+        "ops": "Job sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients assumed; system not coded.",
+        "desired": "Planning: past clients due without a booked refresh cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "John-named owner trust is claimed. Equal engines and Western Sydney geography hide which pathway fills the week.",
+    "start": [
+      "Pick residential refresh or character prep as the only hero for 30 days.",
+      "Log quote-to-book for two weeks.",
+      "Same-day reply rule on john@ / 0404.",
+      "One referral ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether Western Sydney geography changes fit."
+    ]
   }
 ]
