@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="../favicon.svg">
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>Growth Labs scaling map</title>
+<meta name="claude:search" content="An interactive scaling roadmap for small service businesses: enter funnel numbers to find the binding constraint, the revenue level from one to ten, and how automated the business is. Two ladders side by side, revenue and automation, with a growth trajectory chart, red-herring checks, an agent architecture guide and saved client readings. Similar to a business maturity model or theory of constraints calculator.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0a0b;--panel:#111115;--panel2:#16161c;--ink:#f4f4f2;--soft:#b6bac1;--steel:#8a8f98;--line:rgba(244,244,242,.13);--line2:rgba(244,244,242,.25);--sig:#667cff;--sigsoft:rgba(102,124,255,.16);--bad:#ff6b5a;--badsoft:rgba(255,107,90,.14);--ok:#5fd38d;--oksoft:rgba(95,211,141,.13)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,-apple-system,Segoe UI,Arial,sans-serif;overflow-x:clip}
+a{color:var(--ink);text-decoration-color:var(--sig);text-underline-offset:3px}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:600;letter-spacing:-.01em}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(26px,3.4vw,38px)}
+h3{font-size:18px;line-height:1.25}
+p{margin:.4em 0 0}
+.band{padding-block:clamp(28px,4.5vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));border-top:1px solid var(--line)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--soft);max-width:68ch;font-size:17px}
+.muted{color:var(--steel)}
+.small{font-size:14px}
+.num{font-family:"Geist Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
+nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(10,10,11,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;overflow-x:auto;scrollbar-width:none}
+nav.top a{flex:none;text-decoration:none;color:var(--soft);font-size:14px;padding:8px 12px;border-radius:999px;border:1px solid transparent}
+nav.top a:hover,nav.top a:focus-visible{color:var(--ink);border-color:var(--line2)}
+nav.top a.brand{color:var(--ink);font-weight:600}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start;margin-top:22px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.ladders{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px}
+.ladder h3{font-size:14px;color:var(--steel);font-weight:500;margin-bottom:8px}
+.rungs{display:flex;flex-direction:column;gap:5px;border-left:2px solid var(--line2);border-right:2px solid var(--line2);padding:4px 6px}
+.rung{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:7px 10px;border-radius:8px;background:var(--panel2);font-size:14px;cursor:pointer;border:1px solid transparent;color:var(--soft);text-align:left;font:inherit;font-size:14px;width:100%}
+.rung b{color:var(--ink);font-weight:600}
+.rung .num{font-size:12px;color:var(--steel)}
+.rung.now{background:var(--sig);color:#fff;border-color:var(--sig)}
+.rung.now b,.rung.now .num{color:#fff}
+.rung.target{border-color:var(--sig);border-style:dashed}
+.alevel .rungs{height:calc(100% - 30px);justify-content:space-between}
+.alevel .rung{flex:1}
+.reading{display:grid;gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.kpi{background:var(--panel2);border-radius:12px;padding:12px}
+.kpi span{display:block;font-size:13px;color:var(--steel)}
+.kpi strong{font-size:22px;font-family:"Geist Mono",ui-monospace,monospace;font-weight:500}
+.flag{color:var(--bad)}.good{color:var(--ok)}
+.next{border-left:3px solid var(--sig);padding:12px 14px;background:var(--sigsoft);border-radius:0 12px 12px 0}
+.next strong{display:block;font-size:13px;color:var(--soft);font-weight:500}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(18px,3vw,36px);margin-top:22px}
+@media(max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+fieldset{border:1px solid var(--line);border-radius:14px;padding:12px 14px 14px;margin:0 0 12px}
+legend{padding:0 6px;font-size:14px;color:var(--soft)}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+label.f{display:grid;gap:4px;font-size:13px;color:var(--steel)}
+input,select,textarea{font:16px Geist,system-ui,sans-serif;color:var(--ink);background:var(--panel2);border:1px solid var(--line2);border-radius:10px;padding:9px 10px;width:100%;min-height:44px}
+input:focus-visible,select:focus-visible,button:focus-visible,textarea:focus-visible,.rung:focus-visible,.cell:focus-visible{outline:2px solid var(--sig);outline-offset:2px}
+input[type=range]{padding:0;min-height:32px;accent-color:var(--sig);background:none;border:0}
+button{font:15px Geist,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line2);background:var(--panel2);color:var(--ink);cursor:pointer}
+button.primary{background:var(--sig);border-color:var(--sig);color:#fff}
+button:disabled{opacity:.5;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.funnel{display:grid;gap:8px}
+.stage{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) minmax(0,6.5em);gap:10px;align-items:center;font-size:14px}
+.bar{height:26px;background:var(--panel2);border-radius:6px;position:relative;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--sig);border-radius:6px}
+.bar i.bad{background:var(--bad)}
+.bar em{position:absolute;left:8px;top:3px;font-style:normal;font-size:13px;color:#fff;font-family:"Geist Mono",ui-monospace,monospace;white-space:nowrap}
+.stage .rate{text-align:right;font-family:"Geist Mono",ui-monospace,monospace;font-size:13px}
+.levers{display:grid;gap:6px;margin-top:8px}
+.lever{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:10px 12px;background:var(--panel2);border-radius:10px;font-size:14px}
+.lever.top{outline:1px solid var(--bad);background:var(--badsoft)}
+.herrings{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:14px}
+.herring{border:1px solid var(--line);border-left:3px solid var(--bad);border-radius:0 12px 12px 0;padding:12px 14px;background:var(--panel)}
+.herring b{display:block;margin-bottom:2px}
+.herring.none{border-left-color:var(--ok)}
+.chartbox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:22px}
+svg#traj{width:100%;height:300px;display:block}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--soft)}
+.legend i{display:inline-block;width:18px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.tw{overflow-x:auto;margin-top:18px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:9px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{color:var(--steel);font-weight:500}
+.matrix th:first-child,.matrix td:first-child{min-width:10em}
+.cell{width:100%;min-height:44px;border-radius:10px;background:var(--panel2);border:1px solid var(--line);color:var(--steel);font-size:13px;padding:4px 6px}
+.cell.on{background:var(--sig);border-color:var(--sig);color:#fff}
+.cell.tgt{border-style:dashed;border-color:var(--sig)}
+.split{display:flex;height:34px;border-radius:10px;overflow:hidden;margin:8px 0}
+.split div{display:flex;align-items:center;padding:0 10px;font-size:13px;white-space:nowrap;overflow:hidden}
+.split .m{background:var(--sig);color:#fff}.split .p{background:var(--panel2);color:var(--soft)}
+.checks{display:grid;gap:8px;margin-top:12px}
+.checks label{display:flex;gap:10px;align-items:center;min-height:44px;font-size:15px}
+.checks input{width:22px;min-height:22px;height:22px;accent-color:var(--sig)}
+.levels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px;margin-top:22px}
+.lvl{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px}
+.lvl.now{border-color:var(--sig);box-shadow:0 0 0 1px var(--sig) inset}
+.lvl header{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.lvl .band-r{font-family:"Geist Mono",ui-monospace,monospace;color:var(--sig);font-size:14px;white-space:nowrap}
+.lvl dl{display:grid;grid-template-columns:minmax(0,7.5em) minmax(0,1fr);gap:6px 10px;margin:12px 0 0;font-size:14px}
+.lvl dt{color:var(--steel)}.lvl dd{margin:0}
+.archs{display:grid;gap:12px;margin-top:22px}
+.arch{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr) minmax(0,1fr);gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px}
+@media(max-width:760px){.arch{grid-template-columns:minmax(0,1fr)}}
+.arch .tag{font-family:"Geist Mono",ui-monospace,monospace;color:var(--sig)}
+.arch ul{margin:6px 0 0;padding-left:18px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin-top:18px}
+.rules div{border-top:2px solid var(--sig);padding-top:10px}
+.saved{display:grid;gap:8px;margin-top:12px}
+.savedrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--panel2);border-radius:12px;padding:10px 12px}
+.note{font-size:14px;color:var(--steel)}
+footer{padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}
+.pill{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;background:var(--sigsoft);color:var(--ink);margin-left:6px;vertical-align:middle}
+.cell .al{display:none}
+@media(max-width:600px){.ladders{padding:12px;gap:10px}.rung{flex-direction:column;align-items:flex-start;gap:0;padding:6px 8px;font-size:13px}.rung .num{font-size:11px}
+.matrix thead{display:none}.matrix tr{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:10px 0;border-bottom:1px solid var(--line)}.matrix td{border:0;padding:0}.matrix td:first-child{grid-column:1/-1;min-width:0}.cell .al{display:block;font-weight:600}.cell{font-size:11px;padding:2px}
+table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--steel)}.stack td:empty{display:none}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.stage{grid-template-columns:minmax(0,6.5em) minmax(0,1fr) minmax(0,5.5em)}}
+@media(prefers-reduced-motion:no-preference){.bar i{transition:width .35s ease}}
+</style>
+
+<script type="application/json" id="model">
+{
+  "version": "2026-12-18",
+  "source": "Growth Labs Category King System (growthlabsconsulting.xyz) conversion model",
+  "benchmarks": {"ctr": 2.5, "optin": 6, "book": 20, "show": 80, "close": 20, "referral": 20, "ltvcac": 3, "cashcac": 2},
+  "example": {"revenue": 42000, "spend": 3000, "cpm": 12, "organic": 0, "ctr": 1.2, "optin": 9, "book": 35, "show": 62, "close": 45, "cash30": 600, "ltv": 2400, "referral": 8, "lifespan": 12, "growth": 5},
+  "exampleMatrix": {"attention": 1, "capture": 2, "sales": 1, "delivery": 0, "retention": 0, "reporting": 1, "admin": 0},
+  "exampleHygiene": {"sot": true, "visible": false, "sops": false}
+}
+</script>
+
+<nav class="top" aria-label="Sections"><div class="scroll">
+  <a class="brand" href="#top">Growth Labs scaling map</a>
+  <a href="#diagnose">Diagnose</a>
+  <a href="#trajectory">Trajectory</a>
+  <a href="#automation">Automation</a>
+  <a href="#levels">10 levels</a>
+  <a href="#architecture">Agent architecture</a>
+  <a href="#infrastructure">Infrastructure</a>
+  <a href="#learning">Learning</a>
+  <a href="#sources">Sources</a>
+</div></nav>
+
+<header class="band" id="top" style="border-top:0">
+  <div class="wrap">
+    <h1>Two ladders, one constraint</h1>
+    <p class="lede">Every business sits on two ladders: how much revenue it makes, and how much of its work runs without a person touching it. They should climb together. Find the one number holding growth back, then build only the next rung.</p>
+    <div class="hero">
+      <div class="ladders" aria-label="Revenue and automation ladders">
+        <div class="ladder"><h3>Revenue ladder</h3><div class="rungs" id="revLadder"></div></div>
+        <div class="ladder alevel"><h3>Automation ladder</h3><div class="rungs" id="autoLadder"></div></div>
+      </div>
+      <div class="reading">
+        <div class="card">
+          <div class="row" style="justify-content:space-between"><h3 id="readTitle">Reading</h3><span class="small muted" id="readNote">Example numbers, not a real client</span></div>
+          <div class="kpis" style="margin-top:12px">
+            <div class="kpi"><span>Revenue level</span><strong id="kLevel">–</strong></div>
+            <div class="kpi"><span>Automation</span><strong id="kAuto">–</strong></div>
+            <div class="kpi"><span>LTV : CAC</span><strong id="kLtv">–</strong></div>
+            <div class="kpi"><span>30-day cash : CAC</span><strong id="kCash">–</strong></div>
+            <div class="kpi"><span>Referral rate</span><strong id="kRef">–</strong></div>
+            <div class="kpi"><span>Engine at steady state</span><strong id="kSteady">–</strong></div>
+          </div>
+        </div>
+        <div class="next"><strong>Binding constraint</strong><span id="constraintText">–</span></div>
+        <div class="next"><strong>Next rung</strong><span id="nextText">–</span></div>
+        <p class="small muted">Change any number below and both ladders move. Levels follow the <a href="#levels">10-level map</a>; automation follows the <a href="#automation">matrix</a>.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="diagnose">
+  <div class="wrap">
+    <h2>Find the constraint</h2>
+    <p class="lede">Five engines, from first impression to referral. Each rate is checked against the Growth Labs benchmark. The constraint is the rate that would add the most revenue if it reached benchmark, unless the unit economics say don't scale at all.</p>
+    <div class="grid2">
+      <form id="inputs" autocomplete="off">
+        <fieldset><legend>The business today</legend><div class="fields">
+          <label class="f">Monthly revenue ($)<input id="revenue" type="number" min="0" step="500" inputmode="decimal"></label>
+          <label class="f">Customer lifespan (months)<input id="lifespan" type="number" min="1" max="120" step="1" inputmode="numeric"></label>
+        </div></fieldset>
+        <fieldset><legend>Engine 1 · awareness to consideration</legend><div class="fields">
+          <label class="f">Ad spend per month ($)<input id="spend" type="number" min="0" step="100" inputmode="decimal"></label>
+          <label class="f">CPM ($ per 1,000)<input id="cpm" type="number" min="0.5" step="0.5" inputmode="decimal"></label>
+          <label class="f">Organic impressions / month<input id="organic" type="number" min="0" step="1000" inputmode="numeric"></label>
+          <label class="f">Click-through rate (%)<input id="ctr" type="number" min="0" max="100" step="0.1" inputmode="decimal"></label>
+        </div></fieldset>
+        <fieldset><legend>Engine 2 · consideration to evaluation</legend><div class="fields">
+          <label class="f">Opt-in rate (%)<input id="optin" type="number" min="0" max="100" step="0.5" inputmode="decimal"></label>
+        </div></fieldset>
+        <fieldset><legend>Engine 3 · evaluation to purchase</legend><div class="fields">
+          <label class="f">Book rate (%)<input id="book" type="number" min="0" max="100" step="1" inputmode="decimal"></label>
+          <label class="f">Show rate (%)<input id="show" type="number" min="0" max="100" step="1" inputmode="decimal"></label>
+          <label class="f">Close rate (%)<input id="close" type="number" min="0" max="100" step="1" inputmode="decimal"></label>
+        </div></fieldset>
+        <fieldset><legend>Engine 4 · purchase to ascension</legend><div class="fields">
+          <label class="f">Cash in first 30 days ($)<input id="cash30" type="number" min="0" step="50" inputmode="decimal"></label>
+          <label class="f">Lifetime value ($)<input id="ltv" type="number" min="0" step="100" inputmode="decimal"></label>
+        </div></fieldset>
+        <fieldset><legend>Engine 5 · ascension to advocacy</legend><div class="fields">
+          <label class="f">Referral rate (%)<input id="referral" type="number" min="0" max="200" step="1" inputmode="decimal"></label>
+        </div></fieldset>
+        <div class="row">
+          <button type="button" id="useBench">Load the $100k/month model</button>
+          <button type="button" id="useExample">Load the example</button>
+        </div>
+        <p class="note">The model is Growth Labs' own: 2.5% CTR, 6% opt-in, 20% booked, 80% shown, 20% closed, $2,000 in 30 days and 20%+ referrals. At those rates, 1M impressions a month comes to about 48 customers and $96k.</p>
+      </form>
+      <div>
+        <h3>The funnel this month</h3>
+        <div class="funnel" id="funnel" style="margin-top:12px"></div>
+        <h3 style="margin-top:22px">What each fix is worth</h3>
+        <p class="small muted">Extra new revenue per month if that one rate reached benchmark, everything else unchanged.</p>
+        <div class="levers" id="levers"></div>
+      </div>
+    </div>
+    <h3 style="margin-top:30px">Red herrings in these numbers</h3>
+    <div class="herrings" id="herrings"></div>
+  </div>
+</section>
+
+<section class="band" id="trajectory">
+  <div class="wrap">
+    <h2 id="trajTitle">Growth trajectory</h2>
+    <p class="lede">Twelve months forward. Existing revenue fades as customers reach the end of their lifespan; each month's new customers pay their 30-day cash, then the rest of their lifetime value spread across the remaining months.</p>
+    <div class="chartbox">
+      <div class="row" style="justify-content:space-between;gap:16px">
+        <div class="legend"><span><i style="background:var(--steel)"></i>As is</span><span><i style="background:var(--sig)"></i>Constraint fixed</span><span><i style="background:var(--ok)"></i>Every rate at benchmark</span></div>
+        <label class="f" style="min-width:220px">Ad spend growth per month: <span id="growthOut" class="num"></span><input id="growth" type="range" min="0" max="25" step="1"></label>
+      </div>
+      <svg id="traj" role="img" aria-label="Twelve-month revenue projection"></svg>
+      <p class="small muted" id="trajNote"></p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="automation">
+  <div class="wrap">
+    <h2>How automated is the business?</h2>
+    <p class="lede">Pick where each part of the business sits today. Dashed cells are the target band for this revenue level. Build toward the constraint first; anything above the band is cost before it's leverage.</p>
+    <div class="tw"><table class="matrix" id="matrix"></table></div>
+    <div class="grid2">
+      <div>
+        <h3>Data hygiene</h3>
+        <p class="small muted">Agents on messy data make mess faster. With fewer than two of these, the next rung for any function stops at written down and automated.</p>
+        <div class="checks" id="hygiene"></div>
+      </div>
+      <div>
+        <h3>People vs systems</h3>
+        <div class="split" id="split"></div>
+        <p class="small muted" id="splitNote"></p>
+        <div id="moves" class="levers"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="levels">
+  <div class="wrap">
+    <h2>The 10 levels to Category King</h2>
+    <p class="lede">Growth Labs' ladder for owner-led service businesses, from finding the problem to a $10M+ category. Stage names on the right of each card are the matching stages of Acquisition.com's $100M Scaling Roadmap; the revenue bands and everything else are Growth Labs' own. Impressions needed assume the benchmark funnel and 30-day cash only.</p>
+    <div class="levels" id="levelCards"></div>
+  </div>
+</section>
+
+<section class="band" id="architecture">
+  <div class="wrap">
+    <h2>Agent architecture, one rung at a time</h2>
+    <p class="lede">What each automation level asks for in data, design and checks. Most businesses under $100k a month need nothing past automated workflows and one or two single-job agents.</p>
+    <div class="archs" id="archs"></div>
+    <div class="rules">
+      <div><h3>Earn complexity</h3><p class="small muted">A working complex system grows from a working simple one (Gall's law). Add routing, parallel agents or a database only against a limit you've measured.</p></div>
+      <div><h3>Workflow before agent</h3><p class="small muted">If the steps are known, use a fixed workflow. Use an agent where the path changes case to case. Deterministic software is cheaper and never improvises.</p></div>
+      <div><h3>No agent without an eval</h3><p class="small muted">Write the quality bar first: five to ten checks a great output passes. Score every run against it. That's what lets you review less.</p></div>
+      <div><h3>Log every run</h3><p class="small muted">Client, workflow, worker, your review minutes, send-backs, value. Without the log you can't tell which workflows make money.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="infrastructure">
+  <div class="wrap">
+    <h2>When is the heavy stuff worth it?</h2>
+    <p class="lede">Company brains, team agents in Slack and local models all have a place. The question is the level and the constraint, not the tool.</p>
+    <div class="tw"><table class="stack" id="infra"><thead><tr><th>Option</th><th>What it is</th><th>Worth it when</th><th>Not yet when</th><th>From level</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<section class="band" id="learning">
+  <div class="wrap">
+    <h2>How the map learns</h2>
+    <p class="lede">Each client reading you save sharpens the benchmarks. When saved medians drift from the model for ten or more clients, update the model block at the top of this page's source; the GLCP weekly learn step can propose that change as a diff.</p>
+    <div class="grid2">
+      <div>
+        <h3>Save this reading</h3>
+        <div id="saveBox" class="card" style="margin-top:12px"></div>
+      </div>
+      <div>
+        <h3>Benchmarks: model vs your clients</h3>
+        <div class="tw"><table class="stack" id="learned"><thead><tr><th>Rate</th><th>Model</th><th>Your clients (median)</th><th>Readings</th></tr></thead><tbody></tbody></table></div>
+        <div class="saved" id="savedList"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="band" id="sources">
+  <div class="wrap">
+    <h2>Sources</h2>
+    <ul class="small" id="sourceList" style="padding-left:18px;margin-top:12px"></ul>
+    <div id="internal" hidden>
+      <h3 style="margin-top:22px">Growth Labs assets (internal)</h3>
+      <ul class="small" id="assetList" style="padding-left:18px"></ul>
+    </div>
+    <p class="note" style="margin-top:18px">Model rates are Growth Labs benchmarks for owner-led service businesses, not guarantees. Projections are illustrations, not forecasts.</p>
+  </div>
+</footer>
+
+<script>
+{
+const MODEL = JSON.parse(document.getElementById('model').textContent);
+const B = MODEL.benchmarks;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const aud = new Intl.NumberFormat('en-AU',{style:'currency',currency:'AUD',maximumFractionDigits:0});
+const money = v => aud.format(Math.round(v||0));
+const kmoney = v => v >= 1e6 ? '$' + (v/1e6).toFixed(v >= 1e7 ? 0 : 1) + 'M' : v >= 1e3 ? '$' + Math.round(v/1e3) + 'k' : money(v);
+const n0 = v => Math.round(v||0).toLocaleString('en-AU');
+const pct = v => (Math.round(v*10)/10) + '%';
+
+const LEVELS = [
+  {n:1,name:'Find the problem',min:0,max:1,hz:'0 · Improvise',focus:'Find a painful problem and the buyer who has it. Give it away to learn what they value.',constraint:'No proof anyone will pay',ingredient:'Product',engine:'None yet',metric:'Conversations held, problems logged',auto:[0,1],arch:'None. Notes and one contact list.',offer:'Category Kings free community'},
+  {n:2,name:'Proof of concept',min:1,max:10000,hz:'1 · Monetize',focus:'Sell a Version 1 at full price to strangers, more than once.',constraint:'The offer',ingredient:'Ideal customer and irresistible offer',engine:'3 and 4: sales and first cash',metric:'Close rate, cash per customer',auto:[1,1],arch:'One CRM as the source of truth, a booking link, a written follow-up script.',offer:'AI diagnostic, then the membership with reactivation and a low-ticket offer'},
+  {n:3,name:'Demand engine',min:10000,max:30000,hz:'2 · Advertise',focus:'Make attention predictable through one primary channel.',constraint:'Lead volume',ingredient:'Primary channel',engine:'1 and 2: impressions to leads',metric:'Impressions, CTR, opt-in, cost per lead',auto:[2,2],arch:'Speed-to-lead, missed-call text-back, nurture sequences, UTMs into the CRM.',offer:'Discoverability Scope, then paid ads'},
+  {n:4,name:'Delivery holds',min:30000,max:60000,hz:'3 · Stabilize',focus:'Volume starts to strain delivery. Standardise booking, onboarding and the core service.',constraint:'Show rate and delivery consistency',ingredient:'Funnel',engine:'3 to 5: shows, delivery, reviews',metric:'Show rate, NPS, refunds, review count',auto:[2,2],arch:'Confirmations and reminders, onboarding workflows, review requests, SOPs for the top three jobs.',offer:'Membership plus the GHL snapshot'},
+  {n:5,name:'One offer, one channel',min:60000,max:100000,hz:'4 · Prioritize',focus:'Cut what doesn\'t pay. Double down on the winning offer and channel until $100k a month.',constraint:'Focus',ingredient:'Irresistible offer',engine:'All five, read weekly',metric:'LTV : CAC, 30-day cash : CAC',auto:[2,3],arch:'First single-job agents with a human check: content drafts, report narratives, review replies. One engine dashboard.',offer:'Retainer with the $100k/month guarantee'},
+  {n:6,name:'Productized system',min:100000,max:200000,hz:'5 · Productize',focus:'Turn delivery into a repeatable product with an ascension path.',constraint:'Ascension and LTV',ingredient:'Product',engine:'4: purchase to ascension',metric:'LTV, ascension rate, churn',auto:[3,3],arch:'An agent per repeatable workflow, a written quality bar per workflow, a run log with review minutes.',offer:'Retainer; a managed company brain starts to pay at the top of this band'},
+  {n:7,name:'Optimized engines',min:200000,max:350000,hz:'6 · Optimize',focus:'Small rate gains are now large dollars. Test every engine.',constraint:'The weakest engine rate',ingredient:'Funnel',engine:'Each engine\'s rate and cost',metric:'Conversion and cost per stage',auto:[3,4],arch:'Routing between agents, an evaluator checking outputs, A/B tests. Each lead and job is a record in a real database.',offer:'Retainer plus custom engineering'},
+  {n:8,name:'Departments',min:350000,max:600000,hz:'7 · Categorize',focus:'Group work into units with owners and scorecards.',constraint:'Management bandwidth',ingredient:'Ideal customer by segment',engine:'Scorecard per department',metric:'Department scorecards',auto:[4,4],arch:'An orchestrator with workers per department, approval gates per owner, permissions and audit logs.',offer:'Custom engineering with the partner bench'},
+  {n:9,name:'Specialists',min:600000,max:850000,hz:'8 · Specialize',focus:'Replace generalists with specialists, people and agents alike.',constraint:'Depth of expertise',ingredient:'Product depth',engine:'Specialist teams per engine',metric:'Quality per specialist workflow',auto:[4,4],arch:'Specialist agents each with their own evals; one company brain across systems with retrieval and access control.',offer:'Custom engineering'},
+  {n:10,name:'Category King',min:850000,max:Infinity,hz:'9 · Capitalize',focus:'Own the category. Make one concentrated bet: a location, an acquisition, a product.',constraint:'Capital allocation',ingredient:'All five, compounding',engine:'Category share',metric:'Share of category, enterprise value',auto:[4,4],arch:'Agents run most repeatable work; people own judgement, relationships and bets. Governed data, private models where data must stay in-house.',offer:'Partnership'}
+];
+
+const AUTO = [
+  {a:0,name:'In heads',short:'Work lives in people\'s memory.'},
+  {a:1,name:'Written down',short:'SOPs and one clean CRM.'},
+  {a:2,name:'Automated',short:'Triggers and templates.'},
+  {a:3,name:'Agent-assisted',short:'Single agents, human checks.'},
+  {a:4,name:'Agent-orchestrated',short:'Agents hand off, with gates.'}
+];
+
+const ARCH = [
+  {a:0,what:'Nothing is written down. The owner is the system.',data:'Scattered: inboxes, notebooks, memory.',design:['Write the top three jobs as checklists','List every customer in one place'],checks:'None yet. Agents here make mess faster.'},
+  {a:1,what:'SOPs exist for the main jobs and one CRM holds every customer and stage.',data:'One source of truth. Clean contacts, consistent stages, a field for every funnel number.',design:['Chat assistants for drafting only','SOPs written so a new hire, or later an agent, could follow them'],checks:'A weekly look at the funnel numbers.'},
+  {a:2,what:'Rules run the routine: speed-to-lead, reminders, reviews, reactivation, report pulls.',data:'CRM plus connected tools (ad platforms, calendar, payments) with UTMs and tags.',design:['Fixed workflows in the CRM (GHL workflows, Zapier, Make)','Prefer deterministic steps wherever judgement isn\'t needed'],checks:'Each workflow has an owner and a monthly test send.'},
+  {a:3,what:'One agent, one job, a person checks every output: content calendars, ad variants, review replies, report narratives, lead research.',data:'Structured records the agent reads and writes. The SOP becomes the agent\'s brief.',design:['Prompt chaining: draft, check, format','Routing: a sorter sends each request to the right brief','A run log: client, workflow, worker, review minutes, send-backs'],checks:'A written quality bar of five to ten checks per workflow; first-pass rate tracked.'},
+  {a:4,what:'Agents hand work to each other with gates: an orchestrator splits the job, workers draft, an evaluator checks, a person approves anything external.',data:'A real database for run state, an event log, permissions, and retrieval over company knowledge.',design:['Orchestrator and workers','Evaluator and optimiser loops','Durable state, duplicate prevention, recovery','Human-only gates for sends, prices, contracts and CRM writes'],checks:'Evals per workflow, gate results per run, review minutes per verified outcome as the north star.'}
+];
+
+const FUNCS = [
+  {k:'attention',name:'Attention',sub:'Content, ads, GBP, SEO',moves:['Write the one-page message: buyer, problem, offer, proof.','Template the content calendar and schedule GBP posts.','An agent drafts the weekly calendar and ad variants; you approve.','Orchestrated content: research, drafts, an evaluator checks the hooks, results feed the next brief.']},
+  {k:'capture',name:'Lead capture and nurture',sub:'Forms, opt-ins, follow-up',moves:['Every form and call lands in one CRM with its source.','Speed-to-lead, missed-call text-back and a nurture sequence.','An agent drafts personalised follow-ups from the lead\'s answers.','Agents qualify, route and follow up by segment; you see only exceptions.']},
+  {k:'sales',name:'Booking and sales',sub:'Calls, consults, close',moves:['A written call script and booking link.','Confirmations, reminders and no-show rebooking run themselves.','An agent preps each call brief and drafts the proposal.','Pre-call research, proposal and follow-up run as one gated flow.']},
+  {k:'delivery',name:'Onboarding and delivery',sub:'The service itself',moves:['SOPs for the top three jobs.','Onboarding workflow: welcome, forms, kickoff booking, checklist.','Agents draft repeatable deliverables against a quality bar.','Delivery orchestrated across agents and staff, logged per run with review minutes.']},
+  {k:'retention',name:'Retention and referrals',sub:'Reviews, upsell, referrals',moves:['Ask every happy customer for a review and a referral, by script.','NPS survey with promoter, passive and detractor paths.','An agent spots ascension moments and drafts the offer.','Referral and ascension engine with its own scorecard.']},
+  {k:'reporting',name:'Reporting and finance',sub:'Numbers, invoices, cash',moves:['One sheet with the five engine numbers, updated weekly.','Dashboard pulls numbers from the CRM and ad accounts.','An agent writes the weekly narrative: what moved and why.','Agents reconcile, flag anomalies and prepare the CEO review.']},
+  {k:'admin',name:'Admin and ops',sub:'Inbox, scheduling, tasks',moves:['A task list and a shared calendar everyone uses.','Templates and rules for recurring admin.','An assistant agent triages the inbox and drafts replies.','An operator harness runs admin end to end behind approval gates.']}
+];
+
+const STAGES = [
+  {k:'ctr',name:'Click-through',fn:'attention',engine:1},
+  {k:'optin',name:'Opt-in',fn:'capture',engine:2},
+  {k:'book',name:'Booked',fn:'sales',engine:3},
+  {k:'show',name:'Showed',fn:'sales',engine:3},
+  {k:'close',name:'Closed',fn:'sales',engine:4},
+  {k:'referral',name:'Referred',fn:'retention',engine:5}
+];
+
+const INFRA = [
+  {name:'Workflows and templates',what:'A CRM snapshot with the quick-win automations: speed-to-lead, missed-call text-back, reviews, reactivation, reporting.',yes:'Always first. Cheap, deterministic, and it fixes most leaks under $60k a month.',no:'Never skip it for something smarter.',from:'L2'},
+  {name:'Operator harness (GLCP and Grok Bot)',what:'Growth Labs\' own control plane: objectives in, drafts out, every run gated and logged. Built to deliver repeatable work across many clients.',yes:'One workflow repeats weekly, someone owns review, and you want to measure review minutes and margin per workflow.',no:'There\'s no written quality bar yet, or the work happens less than weekly.',from:'L5'},
+  {name:'Managed company brain (e.g. HubMind)',what:'Connects CRM, email, jobs, quotes and documents into one shared context. Read-only to start; write actions and approvals agreed up front; ongoing care as a service.',yes:'10+ staff, information spread across many systems, and owner or manager hours lost to finding things.',no:'Data hygiene is weak, or revenue is under about $100k a month. Fix the CRM first.',from:'L6'},
+  {name:'Team agent in Slack (e.g. Hermes Agent)',what:'An open-source agent that lives in Slack, Telegram, WhatsApp or email, runs on a small server or a Mac, schedules its own tasks and builds skills from experience.',yes:'The team already works in Slack, someone technical will own it, and its access can be scoped tightly.',no:'Nobody can maintain it. It can run commands, so unowned it\'s a risk.',from:'L6'},
+  {name:'Local models on a Mac Mini',what:'Running open models on hardware in the office instead of a cloud provider.',yes:'Data legally can\'t leave the building (health records, privileged legal work), you need offline use, or very high volumes of simple tasks.',no:'You want the best judgement. Frontier cloud models still lead on judgement-heavy work; choose local for privacy or volume, not quality.',from:'L8'}
+];
+
+const SOURCES = [
+  ['Growth Labs: Category King System and conversion model','https://www.growthlabsconsulting.xyz'],
+  ['Growth Labs full course video (linked from the site; not read for this page)','https://www.youtube.com/watch?v=BtrYQ4xf9rA'],
+  ['Acquisition.com: $100M Scaling Roadmap, Stage 1 workbook (stage names)','https://www.acquisition.com/hubfs/0-100M%20Scaling%20Course%20PDFs%20%28v6%29/Your_ACQ_100MScalingRoadmap-Stage01_.pdf'],
+  ['Acquisition.com: constraint finder','https://www.acquisition.com/constraint-finder'],
+  ['Anthropic: Building effective agents','https://www.anthropic.com/research/building-effective-agents'],
+  ['HubMind','https://hubmind.com.au/'],
+  ['Nous Research: Hermes Agent','https://github.com/NousResearch/hermes-agent']
+];
+const ASSETS = [
+  ['GLCP Run Dashboard (Notion)','https://app.notion.com/p/43a94a6ff38f8105a9c1d5eb89cbd203'],
+  ['Run logging rules (Notion)','https://app.notion.com/p/43a94a6ff38f812d9fe3f3e9e2df5516'],
+  ['HubMind partnership trial (Notion)','https://app.notion.com/p/43194a6ff38f817b9325ce48882b3e35'],
+  ['Growth Labs Product page, incl. Discoverability Scope (Notion)','https://app.notion.com/p/3ab94a6ff38f8013bbb1ea1860e8afcd'],
+  ['Growth Labs AI Diagnostic Funnel','https://claude.ai/artifact/NaXUCHPmAghQbCvtFJE4F5'],
+  ['GHL Snapshot and Prospecting Engine Plan','https://claude.ai/artifact/FRKtNsEiZSxP6WQa9REwc7'],
+  ['Category Kings Sales Page','https://claude.ai/artifact/Rw4QGXYz2R7iRLnrkawoj4'],
+  ['Growth Labs site repo','https://github.com/beniskillen/Growth-Labs']
+];
+
+const KEYS = ['revenue','spend','cpm','organic','ctr','optin','book','show','close','cash30','ltv','referral','lifespan','growth'];
+let S = {inputs:{...MODEL.example}, matrix:{...MODEL.exampleMatrix}, hygiene:{...MODEL.exampleHygiene}, label:'example', selected:null};
+try { const saved = JSON.parse(localStorage.getItem('gl-scaling-map-v1')||'null'); if (saved && saved.inputs) S = {...S, ...saved, selected:null}; } catch(e) {}
+const persist = () => { try { localStorage.setItem('gl-scaling-map-v1', JSON.stringify({inputs:S.inputs,matrix:S.matrix,hygiene:S.hygiene,label:S.label})); } catch(e) {} };
+
+function compute(I, over) {
+  const r = {...I, ...(over||{})};
+  const imp = (r.cpm > 0 ? r.spend / r.cpm * 1000 : 0) + (+r.organic||0);
+  const clicks = imp * r.ctr/100, leads = clicks * r.optin/100, booked = leads * r.book/100, shows = booked * r.show/100;
+  const cust = shows * r.close/100, refs = cust * r.referral/100, total = cust + refs;
+  const newCash = total * r.cash30;
+  const cac = total > 0 && r.spend > 0 ? r.spend / total : 0;
+  return {imp, clicks, leads, booked, shows, cust, refs, total, newCash, cac,
+    ltvcac: cac ? r.ltv / cac : Infinity, cashcac: cac ? r.cash30 / cac : Infinity, steady: total * r.ltv};
+}
+const bandText = l => l.max === Infinity ? '$850k+' : l.n === 1 ? '$0' : l.n === 2 ? 'Up to $10k' : kmoney(l.min) + '–' + kmoney(l.max);
+const levelOf = rev => LEVELS.find(l => rev < l.max && rev >= l.min) || (rev <= 0 ? LEVELS[0] : LEVELS[9]);
+
+function analyse() {
+  const I = S.inputs, base = compute(I);
+  const levers = STAGES.map(s => {
+    if (I[s.k] >= B[s.k]) return {...s, gain:0, at:true};
+    const f = compute(I, {[s.k]:B[s.k]});
+    return {...s, gain:f.newCash - base.newCash, at:false};
+  }).sort((a,b) => b.gain - a.gain);
+  let constraint;
+  if (I.spend > 0 && base.cac > 0 && base.ltvcac < B.ltvcac) constraint = {kind:'economics', fn:'delivery', text:'Unit economics. LTV : CAC is ' + base.ltvcac.toFixed(1) + ' : 1, under 3 : 1. Raise lifetime value through ascension or cut acquisition cost before any spend goes up.'};
+  else if (levers[0].gain > 0) {
+    const l = levers[0];
+    constraint = {kind:'rate', key:l.k, fn:l.fn, text:'Engine ' + l.engine + ', ' + l.name.toLowerCase() + ' rate: ' + pct(I[l.k]) + ' against ' + pct(B[l.k]) + '. Fixing it adds about ' + money(l.gain) + ' a month in new cash.'};
+  } else constraint = {kind:'volume', fn:'attention', text:'Volume. Every rate is at or above benchmark, so the constraint is attention: more impressions through the channel that already works.'};
+  const lvl = levelOf(I.revenue);
+  const vals = FUNCS.map(f => S.matrix[f.k] ?? 0);
+  const avg = vals.reduce((a,b)=>a+b,0) / vals.length;
+  const index = Math.round(avg / 4 * 100);
+  const hy = Object.values(S.hygiene).filter(Boolean).length;
+  const cap = hy < 2 ? 2 : 4;
+  const autoNow = Math.round(avg);
+  const fnCur = S.matrix[constraint.fn] ?? 0;
+  const fnObj = FUNCS.find(f => f.k === constraint.fn);
+  let next;
+  if (fnCur >= 4) next = fnObj.name + ' is fully orchestrated. Move to the next lever in the list.';
+  else if (fnCur + 1 > cap) next = 'Fix data hygiene first: one source of truth, visible funnel numbers and written SOPs. Then ' + fnObj.name.toLowerCase() + ': ' + fnObj.moves[Math.min(fnCur, cap-1)].replace(/^./, c => c.toLowerCase());
+  else next = fnObj.name + ' to ' + AUTO[fnCur+1].name.toLowerCase() + ': ' + fnObj.moves[fnCur];
+  return {base, levers, constraint, lvl, index, autoNow, hy, cap, next};
+}
+
+function bindInputs() {
+  KEYS.forEach(k => { const el = $(k); if (el) el.value = S.inputs[k]; });
+  $('growthOut').textContent = S.inputs.growth + '%';
+}
+$('inputs').addEventListener('input', e => {
+  const k = e.target.id; if (!KEYS.includes(k)) return;
+  const v = parseFloat(e.target.value); S.inputs[k] = isFinite(v) ? Math.max(0, v) : 0;
+  if (k === 'lifespan' && S.inputs.lifespan < 1) S.inputs.lifespan = 1;
+  S.label = 'custom'; persist(); render();
+});
+$('inputs').addEventListener('submit', e => e.preventDefault());
+$('growth').addEventListener('input', e => { S.inputs.growth = +e.target.value; $('growthOut').textContent = S.inputs.growth + '%'; persist(); drawTraj(); });
+$('useBench').addEventListener('click', () => { S.inputs = {revenue:96000,spend:10000,cpm:10,organic:0,ctr:B.ctr,optin:B.optin,book:B.book,show:B.show,close:B.close,cash30:2000,ltv:7000,referral:B.referral,lifespan:12,growth:5}; S.label='model'; bindInputs(); persist(); render(); });
+$('useExample').addEventListener('click', () => { S.inputs = {...MODEL.example}; S.matrix = {...MODEL.exampleMatrix}; S.hygiene = {...MODEL.exampleHygiene}; S.label='example'; bindInputs(); persist(); render(); });
+
+function render() {
+  const A = analyse(), I = S.inputs, b = A.base;
+  window.__A = A;
+  // ladders
+  $('revLadder').innerHTML = LEVELS.slice().reverse().map(l => `<button type="button" class="rung${l.n===A.lvl.n?' now':''}" data-l="${l.n}"><b>L${l.n} ${esc(l.name)}</b><span class="num">${bandText(l)}</span></button>`).join('');
+  $('autoLadder').innerHTML = AUTO.slice().reverse().map(a => `<div class="rung${a.a===A.autoNow?' now':''}${a.a>=A.lvl.auto[0]&&a.a<=A.lvl.auto[1]?' target':''}"><b>A${a.a} ${esc(a.name)}</b></div>`).join('');
+  $('readNote').textContent = S.label==='example' ? 'Example numbers, not a real client' : S.label==='model' ? 'The Growth Labs $100k/month model' : S.label.startsWith('client:') ? 'Saved reading: ' + S.label.slice(7) : 'Your numbers';
+  $('kLevel').textContent = 'L' + A.lvl.n;
+  $('kAuto').textContent = 'A' + A.autoNow + ' · ' + A.index + '%';
+  const r1 = (v, t) => v === Infinity ? '–' : v.toFixed(1) + ' : 1';
+  $('kLtv').textContent = r1(b.ltvcac); $('kLtv').className = b.ltvcac < B.ltvcac ? 'flag' : '';
+  $('kCash').textContent = r1(b.cashcac); $('kCash').className = b.cashcac < 1 ? 'flag' : '';
+  $('kRef').textContent = pct(I.referral); $('kRef').className = I.referral < B.referral ? 'flag' : 'good';
+  $('kSteady').textContent = kmoney(b.steady) + '/mo';
+  $('constraintText').textContent = A.constraint.text;
+  $('nextText').textContent = A.next;
+  // funnel
+  const rows = [['Impressions',b.imp,null,null],['Clicks',b.clicks,'ctr',I.ctr],['Leads',b.leads,'optin',I.optin],['Booked',b.booked,'book',I.book],['Showed',b.shows,'show',I.show],['Customers',b.cust,'close',I.close],['+ referrals',b.refs,'referral',I.referral]];
+  const logMax = Math.log10(Math.max(b.imp,10));
+  $('funnel').innerHTML = rows.map(([nm,v,k,rate]) => {
+    const w = v > 0 ? Math.max(4, Math.log10(Math.max(v,1)) / logMax * 100) : 0;
+    const bad = k && rate < B[k];
+    return `<div class="stage"><span>${nm}</span><div class="bar"><i class="${bad?'bad':''}" style="width:${w}%"></i><em>${n0(v)}</em></div><span class="rate ${bad?'flag':''}">${k?pct(rate)+' / '+pct(B[k]):''}</span></div>`;
+  }).join('') + `<p class="small muted">New cash this month: <b class="num">${money(b.newCash)}</b> from ${n0(b.total)} customers. Blended CAC <b class="num">${b.cac?money(b.cac):'–'}</b>. Bars are on a log scale; red means below benchmark.</p>`;
+  $('levers').innerHTML = A.levers.map((l,i) => `<div class="lever${i===0&&l.gain>0&&A.constraint.kind==='rate'?' top':''}"><span>Engine ${l.engine} · ${esc(l.name)} ${l.at?'<span class="pill">at benchmark</span>':'<span class="muted">' + pct(I[l.k]) + ' → ' + pct(B[l.k]) + '</span>'}</span><b class="num">${l.gain>0?'+'+money(l.gain):'–'}</b></div>`).join('');
+  // herrings
+  const H = herrings(I, b);
+  $('herrings').innerHTML = H.length ? H.map(h => `<div class="herring"><b>${esc(h[0])}</b><span class="small">${esc(h[1])}</span></div>`).join('') : '<div class="herring none"><b>No obvious traps</b><span class="small">The numbers hang together. Trust the constraint above.</span></div>';
+  renderMatrix(A); renderLevels(A); drawTraj(); renderLearned();
+}
+
+function herrings(I, b) {
+  const H = [];
+  if (b.imp < 50000 && I.ctr < B.ctr) H.push(['CTR judged on too little data', n0(b.imp) + ' impressions is a small sample. Run more reach before blaming the creative.']);
+  if (I.ctr >= B.ctr*1.6 && I.optin < B.optin/2) H.push(['The ad isn\'t the problem', 'People click at ' + pct(I.ctr) + ' but only ' + pct(I.optin) + ' opt in. The page or offer is breaking the ad\'s promise. Leave the creative alone.']);
+  if (I.close >= 40 && I.book < B.book) H.push(['Great close rate, thin pipeline', 'A ' + pct(I.close) + ' close rate on a ' + pct(I.book) + ' book rate usually means only the warmest leads book. The constraint is booking, not sales skill.']);
+  if (I.close >= 40 && b.shows < 20) H.push(['Close rate on a handful of calls', n0(b.shows) + ' calls a month is too few to trust a ' + pct(I.close) + ' close rate.']);
+  if (I.show < 70) H.push(['A show problem, not a lead problem', pct(I.show) + ' of booked calls show up. Confirmations, reminders and rebooking come before buying more leads.']);
+  if (I.referral < B.referral) H.push(['Low referrals are a delivery signal', 'Under 20% referrals usually means results aren\'t consistent enough to talk about. Install fulfilment workflows before more traffic.']);
+  if (b.ltvcac >= 10 && b.ltvcac !== Infinity && I.spend < 5000) H.push(['A ratio that may not survive scale', 'LTV : CAC of ' + b.ltvcac.toFixed(0) + ' : 1 at ' + money(I.spend) + ' a month often falls as spend climbs. Test the next spend band before celebrating.']);
+  if (b.cashcac < 1 && b.cashcac !== Infinity) H.push(['Growth you can\'t fund from cash', 'The first 30 days bring in less than it cost to get the customer. Aim for 30-day cash at least twice CAC (Hormozi) with a front-end offer or upfront payment.']);
+  if (I.ltv > 0 && I.ltv <= I.cash30 * 1.1) H.push(['No ascension', 'Lifetime value barely exceeds the first purchase. Engine 4 needs an upsell, continuity or a next offer.']);
+  if (I.spend === 0 && I.organic === 0) H.push(['No attention entered', 'Add ad spend or organic impressions to read the funnel.']);
+  return H;
+}
+
+function renderMatrix(A) {
+  const t = A.lvl.auto;
+  $('matrix').innerHTML = `<thead><tr><th>Function</th>${AUTO.map(a=>`<th>A${a.a} ${esc(a.name)}</th>`).join('')}</tr></thead><tbody>` +
+    FUNCS.map(f => `<tr><td><b>${esc(f.name)}</b>${f.k===A.constraint.fn?'<span class="pill">constraint</span>':''}<br><span class="small muted">${esc(f.sub)}</span></td>${AUTO.map(a => `<td><button type="button" class="cell${(S.matrix[f.k]??0)===a.a?' on':''}${a.a>=t[0]&&a.a<=t[1]?' tgt':''}" data-f="${f.k}" data-a="${a.a}" aria-pressed="${(S.matrix[f.k]??0)===a.a}" aria-label="${esc(f.name)}: ${esc(a.name)}"><span class="al">A${a.a}</span>${(S.matrix[f.k]??0)===a.a?'Now':a.a>=t[0]&&a.a<=t[1]?'Target':''}</button></td>`).join('')}</tr>`).join('') + '</tbody>';
+  $('hygiene').innerHTML = [['sot','One source of truth for customer data'],['visible','Funnel numbers visible without a spreadsheet hunt'],['sops','The top three jobs have written SOPs']].map(([k,l]) => `<label><input type="checkbox" data-h="${k}" ${S.hygiene[k]?'checked':''}> ${l}</label>`).join('');
+  $('split').innerHTML = `<div class="m" style="width:${Math.max(A.index,8)}%">Systems ${A.index}%</div><div class="p" style="width:${Math.max(100-A.index,8)}%">People ${100-A.index}%</div>`;
+  $('splitNote').textContent = 'Share of the automation ladder climbed across seven functions. Target for L' + A.lvl.n + ': A' + t[0] + (t[1]!==t[0]?'–A'+t[1]:'') + '.' + (A.hy < 2 ? ' Data hygiene caps the next rung at A2.' : '');
+  const moves = FUNCS.map(f => {
+    const cur = S.matrix[f.k] ?? 0;
+    if (cur > t[1]) return {f, kind:'hold', text:'Above the band for this level. Hold, and keep it measured.'};
+    if (cur < t[0]) return {f, kind:'build', text: f.moves[Math.min(cur, A.cap-1)]};
+    return null;
+  }).filter(Boolean).sort((a,b) => (b.f.k===A.constraint.fn) - (a.f.k===A.constraint.fn) || (a.kind==='build'?0:1) - (b.kind==='build'?0:1) || ((S.matrix[a.f.k]??0) - (S.matrix[b.f.k]??0)));
+  $('moves').innerHTML = moves.length ? moves.map(m => `<div class="lever${m.f.k===A.constraint.fn?' top':''}"><span><b>${esc(m.f.name)}</b> · ${esc(m.text)}</span><span class="small ${m.kind==='hold'?'muted':''}">${m.kind==='hold'?'hold':'build'}</span></div>`).join('') : '<div class="lever"><span>Every function sits inside the target band for this level.</span><span></span></div>';
+}
+$('matrix').addEventListener('click', e => { const c = e.target.closest('.cell'); if (!c) return; S.matrix[c.dataset.f] = +c.dataset.a; persist(); render(); });
+$('hygiene').addEventListener('change', e => { const k = e.target.dataset.h; if (!k) return; S.hygiene[k] = e.target.checked; persist(); render(); });
+$('revLadder').addEventListener('click', e => { const r = e.target.closest('.rung'); if (!r) return; const c = document.querySelector('.lvl[data-l="'+r.dataset.l+'"]'); if (c) c.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'center'}); });
+
+function renderLevels(A) {
+  const perImp = compute({spend:0,cpm:10,organic:1e6,ctr:B.ctr,optin:B.optin,book:B.book,show:B.show,close:B.close,cash30:2000,referral:0}).newCash / 1e6;
+  $('levelCards').innerHTML = LEVELS.map(l => {
+    const need = l.n <= 1 ? '–' : n0((l.n===10?l.min:l.min) / perImp);
+    return `<article class="lvl${l.n===A.lvl.n?' now':''}" data-l="${l.n}"><header><h3>L${l.n} ${esc(l.name)}</h3><span class="band-r">${bandText(l)}${l.n>1?' /mo':''}</span></header>
+    <p class="small">${esc(l.focus)}</p>
+    <dl><dt>Constraint</dt><dd>${esc(l.constraint)}</dd><dt>Ingredient</dt><dd>${esc(l.ingredient)}</dd><dt>Engines</dt><dd>${esc(l.engine)}</dd><dt>Watch</dt><dd>${esc(l.metric)}</dd><dt>Automation</dt><dd>A${l.auto[0]}${l.auto[1]!==l.auto[0]?'–A'+l.auto[1]:''} · ${esc(l.arch)}</dd><dt>Growth Labs</dt><dd>${esc(l.offer)}</dd><dt>Impressions</dt><dd class="num">${l.n<=2?'–':need+' /mo to enter'}</dd><dt>Hormozi stage</dt><dd>${esc(l.hz)}</dd></dl></article>`;
+  }).join('');
+}
+
+function renderArch() {
+  $('archs').innerHTML = ARCH.map(a => `<div class="arch"><div><span class="tag">A${a.a}</span><h3>${esc(AUTO[a.a].name)}</h3><p class="small muted">${esc(a.what)}</p></div><div><b class="small">Data it needs</b><p class="small">${esc(a.data)}</p><b class="small" style="display:block;margin-top:8px">Checks</b><p class="small">${esc(a.checks)}</p></div><div><b class="small">Design</b><ul class="small">${a.design.map(d=>`<li>${esc(d)}</li>`).join('')}</ul></div></div>`).join('');
+  $('infra').querySelector('tbody').innerHTML = INFRA.map(r => `<tr><td><b>${esc(r.name)}</b></td><td>${esc(r.what)}</td><td>${esc(r.yes)}</td><td>${esc(r.no)}</td><td class="num">${esc(r.from)}</td></tr>`).join('');
+  $('sourceList').innerHTML = SOURCES.map(([t,u]) => `<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('');
+  $('assetList').innerHTML = ASSETS.map(([t,u]) => `<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('');
+  if (/[?&]internal=1/.test(location.search) || location.hash === '#internal') $('internal').hidden = false;
+}
+
+function project(over) {
+  const I = {...S.inputs, ...(over||{})}, L = Math.max(1, Math.round(I.lifespan)), g = I.growth/100;
+  const tail = L > 1 ? Math.max(0, I.ltv - I.cash30) / (L - 1) : 0;
+  const cohorts = [], out = [];
+  for (let t = 0; t <= 12; t++) {
+    const base = I.revenue * Math.pow(1 - 1/L, t);
+    let eng = 0;
+    if (t > 0) {
+      const c = compute({...I, spend: I.spend * Math.pow(1+g, t-1)}).total;
+      cohorts.push({start:t, n:c});
+      for (const co of cohorts) { const age = t - co.start; eng += age === 0 ? co.n * I.cash30 : age < L ? co.n * tail : 0; }
+    }
+    out.push(t === 0 ? I.revenue : base + eng);
+  }
+  return out;
+}
+
+function drawTraj() {
+  const svg = $('traj'), W = svg.clientWidth || 600, H = 300, A = window.__A;
+  if (!A) return;
+  const asIs = project();
+  const fixed = A.constraint.kind === 'rate' ? project({[A.constraint.key]: B[A.constraint.key]}) : A.constraint.kind === 'volume' ? project({growth: S.inputs.growth + 10}) : asIs;
+  const all = project({ctr:Math.max(S.inputs.ctr,B.ctr),optin:Math.max(S.inputs.optin,B.optin),book:Math.max(S.inputs.book,B.book),show:Math.max(S.inputs.show,B.show),close:Math.max(S.inputs.close,B.close),referral:Math.max(S.inputs.referral,B.referral)});
+  const maxV = Math.max(...asIs, ...fixed, ...all, 1) * 1.08;
+  const pl = 58, pr = 16, pt = 14, pb = 30, iw = W - pl - pr, ih = H - pt - pb;
+  const x = i => pl + i / 12 * iw, y = v => pt + ih - v / maxV * ih;
+  const line = (arr, col, w) => `<polyline fill="none" stroke="${col}" stroke-width="${w}" stroke-linejoin="round" points="${arr.map((v,i)=>x(i).toFixed(1)+','+y(v).toFixed(1)).join(' ')}"/>`;
+  let g = '', lastY = Infinity;
+  LEVELS.filter(l => l.n > 2 && l.min < maxV).forEach(l => {
+    const yy = y(l.min);
+    g += `<line x1="${pl}" x2="${W-pr}" y1="${yy}" y2="${yy}" stroke="var(--line2)" stroke-dasharray="2 6"/>`;
+    if (lastY - yy >= 15) { g += `<text x="${pl+6}" y="${yy-4}" fill="var(--steel)" font-size="11">L${l.n} from ${kmoney(l.min)}</text>`; lastY = yy; }
+  });
+  for (let i = 0; i <= 12; i += 3) g += `<text x="${x(i)}" y="${H-8}" text-anchor="middle" fill="var(--steel)" font-size="12">${i===0?'Now':'M'+i}</text>`;
+  const raw = maxV / 3, mag = Math.pow(10, Math.floor(Math.log10(raw))), step = [1,2,5,10].map(m => m*mag).find(s => s >= raw);
+  for (let v = 0; v <= maxV; v += step) g += `<text x="${pl-8}" y="${y(v)+4}" text-anchor="end" fill="var(--steel)" font-size="12">${kmoney(v)}</text>`;
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.innerHTML = g + line(all, 'var(--ok)', 2) + line(asIs, 'var(--steel)', 2.5) + line(fixed, 'var(--sig)', 3);
+  const end = fixed[12], lv = levelOf(end);
+  $('trajTitle').textContent = A.constraint.kind === 'rate' ? 'Fixing the constraint takes month 12 to ' + kmoney(end) + ' (L' + lv.n + ')' : 'Month 12 at ' + kmoney(asIs[12]) + ' (L' + levelOf(asIs[12]).n + ')';
+  $('trajNote').textContent = 'As is: ' + kmoney(asIs[12]) + ' in month 12. Constraint fixed: ' + kmoney(fixed[12]) + '. Every rate at benchmark: ' + kmoney(all[12]) + '. Spend grows ' + S.inputs.growth + '% a month in every line' + (A.constraint.kind==='volume' ? '; the blue line adds 10 points of spend growth because volume is the constraint.' : '.');
+}
+const trajObs = new ResizeObserver(() => drawTraj()); trajObs.observe($('traj'));
+
+// ---------- learning: saved readings ----------
+let READINGS = [], DB = null, CAN_SAVE = false, pendingDelete = null;
+const median = a => { if (!a.length) return null; const s = [...a].sort((x,y)=>x-y), m = Math.floor(s.length/2); return s.length % 2 ? s[m] : (s[m-1]+s[m])/2; };
+function renderLearned() {
+  const rows = ['ctr','optin','book','show','close','referral'].map(k => {
+    const vals = READINGS.map(r => r.inputs && +r.inputs[k]).filter(v => isFinite(v) && v > 0);
+    const m = median(vals);
+    return `<tr><td>${esc(STAGES.find(s=>s.k===k).name)}</td><td class="num">${pct(B[k])}</td><td class="num">${m==null?'–':pct(m)}</td><td class="num">${vals.length}</td></tr>`;
+  });
+  $('learned').querySelector('tbody').innerHTML = rows.join('');
+  $('savedList').innerHTML = READINGS.length ? READINGS.map(r => `<div class="savedrow"><span><b>${esc(r.client)}</b> <span class="small muted">${esc(r.date)} · L${esc(r.level)} · A${esc(r.auto)} · ${esc(r.constraintShort||'')}</span></span><span class="row"><button type="button" data-load="${esc(r.id)}">Load</button>${CAN_SAVE?`<button type="button" data-del="${esc(r.id)}">${pendingDelete===r.id?'Confirm delete':'Delete'}</button>`:''}</span></div>`).join('') : '<p class="note">No client readings saved yet. Each one you save shows up here and moves the medians above.</p>';
+}
+$('savedList').addEventListener('click', async e => {
+  const ld = e.target.closest('[data-load]'), dl = e.target.closest('[data-del]');
+  if (ld) { const r = READINGS.find(x => x.id === ld.dataset.load); if (!r) return; S.inputs = {...MODEL.example, ...r.inputs}; S.matrix = {...MODEL.exampleMatrix, ...(r.matrix||{})}; S.hygiene = {...MODEL.exampleHygiene, ...(r.hygiene||{})}; S.label = 'client:' + r.client; bindInputs(); persist(); render(); $('top').scrollIntoView(); }
+  if (dl && DB) {
+    if (pendingDelete !== dl.dataset.del) { pendingDelete = dl.dataset.del; renderLearned(); return; }
+    try { await DB.collection('readings').doc(dl.dataset.del).delete(); } catch(err) { $('saveMsg') && ($('saveMsg').textContent = 'Couldn\'t delete: ' + (err.message||err.code||'error')); }
+    pendingDelete = null;
+  }
+});
+function saveBox(state) {
+  const box = $('saveBox');
+  if (state === 'db') {
+    box.innerHTML = `<form id="saveForm" class="fields" style="grid-template-columns:minmax(0,1fr)"><label class="f">Client or business name<input id="clientName" required maxlength="80" placeholder="e.g. Coastal Physio"></label><label class="f">Note (optional)<input id="clientNote" maxlength="200" placeholder="Where the numbers came from"></label><div class="row"><button class="primary" type="submit">Save reading</button><span class="small muted" id="saveMsg" role="status"></span></div></form>`;
+    $('saveForm').addEventListener('submit', async e => {
+      e.preventDefault(); const name = $('clientName').value.trim(); if (!name) return;
+      const A = analyse(); const d = new Date();
+      const date = d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+      try {
+        await DB.collection('readings').add({client:name, note:$('clientNote').value.trim(), date, savedAt:Date.now(), inputs:{...S.inputs}, matrix:{...S.matrix}, hygiene:{...S.hygiene}, level:A.lvl.n, auto:A.autoNow, autoIndex:A.index, constraintShort:A.constraint.kind==='rate'?STAGES.find(s=>s.k===A.constraint.key).name+' rate':A.constraint.kind, modelVersion:MODEL.version});
+        $('saveMsg').textContent = 'Saved.'; $('clientName').value=''; $('clientNote').value=''; S.label = 'client:' + name; render();
+      } catch(err) { $('saveMsg').textContent = err.code === 'quota_exceeded' ? 'The store is full. Delete old readings first.' : 'Couldn\'t save: ' + (err.message||err.code||'error'); }
+    });
+  } else if (state === 'readonly') {
+    box.innerHTML = '<p class="note">Saved client readings are visible to Growth Labs editors only. You can still use every calculator on this page.</p>';
+  } else {
+    box.innerHTML = '<p class="note">Saving readings works in the Growth Labs workspace copy of this map. In the site copy, saved readings load from <code>data/readings.json</code> next to this page.</p>';
+  }
+}
+async function startLearning() {
+  saveBox('loading');
+  try { const res = await fetch('data/readings.json', {cache:'no-store'}); if (res.ok) { const j = await res.json(); if (Array.isArray(j)) { READINGS = j.map((r,i) => ({id:'file-'+i, ...r})); renderLearned(); } } } catch(e) {}
+  const db = await (window.claude?.use?.('db') ?? Promise.resolve(null)).catch(() => null);
+  const user = await (window.claude?.use?.('user') ?? Promise.resolve(null)).catch(() => null);
+  if (!db) { saveBox('none'); return; }
+  DB = db; CAN_SAVE = (await user?.canEdit?.().catch(()=>false)) ?? false;
+  if (!CAN_SAVE) { saveBox('readonly'); return; }
+  saveBox('db');
+  const timer = setTimeout(() => { const m = $('saveMsg'); if (m) m.textContent = 'Saved readings can\'t be reached yet.'; }, 10000);
+  db.collection('readings').orderBy('savedAt','desc').limit(500).onSnapshot(snap => {
+    if (!snap.metadata.fromCache) clearTimeout(timer);
+    READINGS = snap.docs.map(d => ({id:d.id, ...d.data()}));
+    renderLearned();
+  }, err => { clearTimeout(timer); const m = $('saveMsg'); if (m) m.textContent = 'Saved readings unavailable: ' + (err.message||err.code); });
+}
+
+bindInputs(); renderArch(); render(); startLearning();
+}
+</script>
+
+</body>
+</html>
