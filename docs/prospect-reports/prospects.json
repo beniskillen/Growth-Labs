@@ -30701,5 +30701,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether AC stays secondary."
     ]
+  },
+  {
+    "slug": "aqua-eze-plumbing",
+    "name": "Aqua-Eze Plumbing",
+    "vertical": "Plumbing",
+    "place": "Rozelle, NSW",
+    "fit": "91",
+    "site": "https://www.aqua-eze.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Marc Di Donato. Public site, 18 Dec 2026. Not sent. Phone-only public contact.",
+    "headline": "Marc-named Rozelle Inner West plumber is the wedge. Drains, hot water and gas still compete as equals.",
+    "lead": "Aqua-Eze Plumbing is Marc Di Donato's owner-run plumbing business (family partnership M Di Donato & M Didonato; ABN 23 279 985 678) based in Rozelle NSW 2039. Phone-only public contact: 0418 294 242. Licence listed as 349620C / 71206C across directories. Residential and commercial plumbing across the Inner West for ~20+ years. Google ~5.0 from ~12 reviews (thin public proof). The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Marc Di Donato",
+        "Owner on tools"
+      ],
+      [
+        "~20+ years",
+        "Tenure"
+      ],
+      [
+        "Rozelle base",
+        "Local"
+      ],
+      [
+        "~5.0 · ~12 reviews",
+        "Thin proof"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        70
+      ],
+      [
+        "Proof",
+        50
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        48
+      ]
+    ],
+    "score_method": "Website 70: phone and services public; no public email. Proof 50: long tenure; thin reviews. Offer clarity 45: drains/hot water/gas/general equal. Tracking 28: no public quote-to-book. Overall is a straight mean. Owner plumber treated as inside ICP.",
+    "search_lead": "Locals search plumber Rozelle and blocked drain Balmain. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Rozelle",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "blocked drain Balmain",
+        "Drain door",
+        "Not measured"
+      ],
+      [
+        "hot water plumber Lilyfield",
+        "Hot water door",
+        "Not measured"
+      ],
+      [
+        "gas fitter Inner West",
+        "Gas door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Balmain/Rozelle plumbers",
+        "does": "Same job race.",
+        "take": "Win on Marc reply SLA and one named hero."
+      },
+      {
+        "name": "Sydney-wide emergency ads",
+        "does": "Lead-gen race.",
+        "take": "Keep Rozelle local as measured promise."
+      },
+      {
+        "name": "Franchise drain brands",
+        "does": "Volume race.",
+        "take": "Name blocked drains as counted hero if chosen."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "No public email. Exact licence string inconsistent across directories. Quote-to-book unknown.",
+    "creative": "Honest angle is Marc as long-tenure Rozelle plumber on the phone. Do not lead with equal emergency/gas tiles.",
+    "money": "No confirmed schedule of rates on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Owner plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Drains, hot water, gas and general equal.",
+        "desired": "Planning: blocked drains or hot water as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag job type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / contact form.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "General plumbing claimed.",
+        "desired": "Planning: named package after first visit.",
+        "demand": "One checklist.",
+        "ops": "Job sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat not coded.",
+        "desired": "Planning: past customers due without a booked return.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed drain or hot-water job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Marc-named local trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick blocked drains or hot water as the only hero for 30 days.",
+      "Log quote-to-book for two weeks.",
+      "Same-day reply rule on 0418 294 242.",
+      "One referral ask after each completed drain or hot-water job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether gas stays secondary."
+    ]
+  },
+  {
+    "slug": "the-local-press",
+    "name": "The Local Press",
+    "vertical": "Hospitality",
+    "place": "Lilyfield, NSW",
+    "fit": "89",
+    "site": "https://www.thelocalpresscafe.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Alex Ververis. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Alex-named Lilyfield neighbourhood cafe is the wedge. Breakfast, lunch and coffee still compete as equals.",
+    "lead": "The Local Press is Alex Ververis's owner-operated cafe at Unit 19/331 Balmain Road, Lilyfield NSW 2040 (opened ~2012 per Broadsheet). info@thelocalpresscafe.com.au; 02 9818 1255. Neighbourhood cafe near Orange Grove markets; historically roasted its own blend. Breakfast, lunch and coffee engines. The constraint is one counted engine strangers can choose — and a weekday cover log.",
+    "kpis": [
+      [
+        "Alex Ververis",
+        "Owner"
+      ],
+      [
+        "Since ~2012",
+        "Tenure"
+      ],
+      [
+        "Lilyfield Balmain Rd",
+        "Local base"
+      ],
+      [
+        "Neighbourhood cafe",
+        "Position"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Proof",
+        60
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 80: email, phone, address and hours public. Proof 60: Broadsheet naming + long tenure. Offer clarity 48: breakfast/lunch/coffee equal. Tracking 28: no public weekday return rate. Overall is a straight mean. Owner cafe treated as inside ICP.",
+    "search_lead": "Locals search cafe Lilyfield and breakfast Balmain Road. Volumes not measured.",
+    "keywords": [
+      [
+        "cafe Lilyfield",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "breakfast Balmain Road Lilyfield",
+        "Breakfast door",
+        "Not measured"
+      ],
+      [
+        "coffee Orange Grove markets",
+        "Market door",
+        "Not measured"
+      ],
+      [
+        "lunch Lilyfield",
+        "Lunch door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Lilyfield/Leichhardt cafes",
+        "does": "Same brunch race.",
+        "take": "Win on Alex reply SLA and one named engine."
+      },
+      {
+        "name": "Market-day pop-ups",
+        "does": "Saturday spike.",
+        "take": "Keep weekday neighbourhood as measured promise."
+      },
+      {
+        "name": "Specialty coffee bars",
+        "does": "Coffee race.",
+        "take": "Name coffee takeaway as counted hero if chosen."
+      },
+      {
+        "name": "World-class small hospitality",
+        "does": "One engine, cover log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Menu prices not confirmed on fetch. Weekday return unknown. Current roast claim not re-verified.",
+    "creative": "Honest angle is Alex's Lilyfield neighbourhood cafe since 2012. Do not lead with equal breakfast/lunch tiles.",
+    "money": "No confirmed menu prices on pages fetched. Planning question: Mon–Thu covers vs weekend. Unknown.",
+    "money_assumptions": "Owner single-site cafe treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Breakfast, lunch and coffee equal.",
+        "desired": "Planning: weekday breakfast or coffee takeaway as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag order type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Walk-in / phone.",
+        "desired": "Planning: same-day reply on catering/group enquiries.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Daily menu claimed.",
+        "desired": "Planning: named weekly special after Monday prep.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat not coded.",
+        "desired": "Planning: past customers due without a booked return.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after second visit.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Alex-named Lilyfield trust is claimed. Equal engines hide which pathway fills quieter weekdays.",
+    "start": [
+      "Pick weekday breakfast or coffee takeaway as the only hero for 30 days.",
+      "Log Mon–Thu covers vs weekend for two weeks.",
+      "Same-day reply rule on info@ / 02 9818.",
+      "One referral ask after each second visit or group order."
+    ],
+    "one": "Name one engine, count weekday covers, and ask for the referral.",
+    "decisions": [
+      "Ideal engine for the 30-day hero.",
+      "Whether lunch stays secondary."
+    ]
   }
 ]
