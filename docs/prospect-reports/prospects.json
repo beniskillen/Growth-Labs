@@ -37647,5 +37647,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether waxing stays secondary to massage."
     ]
+  },
+  {
+    "slug": "motion-chiropractic-campsie",
+    "name": "Motion Chiropractic Clinic",
+    "vertical": "Chiropractic",
+    "place": "Campsie, NSW",
+    "fit": "90",
+    "site": "https://motionchiropracticclinic.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Jessica Sidhom. Public site, 18 Dec 2026. Not sent. Check-band: site plural 'female chiropractors'.",
+    "headline": "Jessica-named Campsie principal chiro is the wedge. Sports, paediatric and general care still compete as equals.",
+    "lead": "Motion Chiropractic Clinic is Jessica Sidhom's principal-led practice at 383 Canterbury Road, Campsie NSW 2194. info@motionchiropracticclinic.com.au; 0478 371 770. ABN 78 651 156 524. MChiro Macquarie; ACA; dry needling; paediatric; Level 1 Sport Trainer; Macquarie associate supervisor. Check-band: site says \"female chiropractors\" plural. The constraint is one counted pathway strangers can choose — and an enquiry-to-first-visit log.",
+    "kpis": [
+      [
+        "Jessica Sidhom",
+        "Principal chiropractor"
+      ],
+      [
+        "Plural chiro · check-band",
+        "Capacity"
+      ],
+      [
+        "Campsie",
+        "Local base"
+      ],
+      [
+        "Chiro + dry needling",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        78
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        53
+      ]
+    ],
+    "score_method": "Website 78: phone, email, address and long principal bio public. Proof 55: qualifications and community scoliosis work claimed; thin review count on pages fetched. Offer clarity 55: sports, paediatric and general equal. Tracking 25: no public enquiry-to-first-visit. Overall is a straight mean. Check-band on plural chiropractors.",
+    "search_lead": "Locals search chiropractor Campsie and paediatric chiro Canterbury Road. Volumes not measured.",
+    "keywords": [
+      [
+        "chiropractor Campsie",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "female chiropractor Inner West",
+        "Principal door",
+        "Not measured"
+      ],
+      [
+        "paediatric chiropractor Campsie",
+        "Kids door",
+        "Not measured"
+      ],
+      [
+        "sports chiropractor Canterbury",
+        "Sports door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Campsie chiros",
+        "does": "Same chair race.",
+        "take": "Win on Jessica reply SLA and one named hero."
+      },
+      {
+        "name": "Multi-practitioner clinics",
+        "does": "Roster race.",
+        "take": "Keep named principal continuity as measured promise."
+      },
+      {
+        "name": "Physio ads",
+        "does": "Adjacent race.",
+        "take": "Name paediatric or sports as counted hero if chosen."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, visit log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Associate chiro presence unresolved. Enquiry-to-first-visit unknown. Fee schedule not public.",
+    "creative": "Honest angle is Jessica as the Campsie principal who owns and directs the clinic. Do not invent equal pathway tiles.",
+    "money": "No confirmed fee schedule. Planning question: enquiries last month that booked a first visit. Unknown.",
+    "money_assumptions": "Principal-led Campsie clinic treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on plural chiropractors.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Sports, paediatric and general equal.",
+        "desired": "Planning: paediatric or sports as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never booked a first visit.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Personalised care claimed.",
+        "desired": "Planning: named care plan after first visit.",
+        "demand": "One checklist.",
+        "ops": "Care plan sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing care claimed; system not coded.",
+        "desired": "Planning: patients due without a booked visit.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed care block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Jessica-named principal trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick paediatric or sports as the only hero for 30 days.",
+      "Log enquiry-to-first-visit for two weeks.",
+      "Same-day reply rule on info@ / 0478.",
+      "One referral ask after each completed care block."
+    ],
+    "one": "Name one pathway, count enquiry-to-first-visit, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether associate chiro presence changes fit."
+    ]
+  },
+  {
+    "slug": "rg-chiropractic-campsie",
+    "name": "RG Chiropractic and Rehabilitation",
+    "vertical": "Chiropractic",
+    "place": "Campsie, NSW",
+    "fit": "91",
+    "site": "https://www.rgchiropractic.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Rinaldo Gulic. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Rinaldo-named Campsie rehab chiro is the wedge. Back/neck care and sports rehab still compete as equals.",
+    "lead": "RG Chiropractic and Rehabilitation is Rinaldo Gulic's practice at Suite 9, Level 1, 260–262 Beamish St, Campsie NSW 2194. info@rgchiropractic.com.au; (02) 9789 1501. ABN 17 254 344 961. B.Chiro.Sc / M.Chiro Macquarie 2003; Chiropractic Australia; 20+ years. DNS certified; McGill Method; dry needling. Site states patients are treated by Rinaldo. The constraint is one counted pathway strangers can choose — and an enquiry-to-first-visit log.",
+    "kpis": [
+      [
+        "Rinaldo Gulic",
+        "Owner chiropractor"
+      ],
+      [
+        "Sole treating · 20+ yrs",
+        "Capacity"
+      ],
+      [
+        "Campsie Beamish St",
+        "Local base"
+      ],
+      [
+        "Chiro + rehab",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Proof",
+        60
+      ],
+      [
+        "Offer clarity",
+        58
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        56
+      ]
+    ],
+    "score_method": "Website 80: phone, email, address and deep credential stack public. Proof 60: longevity and named certifications. Offer clarity 58: rehab clearer than most; back vs sports still compete. Tracking 25: no public enquiry-to-first-visit. Overall is a straight mean.",
+    "search_lead": "Locals search chiropractor Campsie and sports rehab Beamish Street. Volumes not measured.",
+    "keywords": [
+      [
+        "chiropractor Campsie",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "sports chiropractor Campsie",
+        "Sports door",
+        "Not measured"
+      ],
+      [
+        "back pain chiropractor Beamish",
+        "Back door",
+        "Not measured"
+      ],
+      [
+        "DNS chiropractor Sydney",
+        "Method door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Campsie chiros",
+        "does": "Same chair race.",
+        "take": "Win on Rinaldo reply SLA and one named hero."
+      },
+      {
+        "name": "Gym / physio rehab ads",
+        "does": "Adjacent race.",
+        "take": "Keep named DNS rehab chiro as measured promise."
+      },
+      {
+        "name": "Multi-practitioner clinics",
+        "does": "Roster race.",
+        "take": "Name back/neck crisis or sports rehab as counted hero if chosen."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, visit log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Enquiry-to-first-visit unknown. Fee schedule not public. Review volume not counted on pages fetched.",
+    "creative": "Honest angle is Rinaldo as the Campsie chiro with 20+ years and DNS rehab. Do not invent equal pathway tiles.",
+    "money": "No confirmed fee schedule. Planning question: enquiries last month that booked a first visit. Unknown.",
+    "money_assumptions": "Sole-principal Campsie clinic treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Back/neck and sports rehab equal.",
+        "desired": "Planning: acute back/neck or sports rehab as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never booked a first visit.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Functional rehab plan claimed.",
+        "desired": "Planning: named care plan after first visit.",
+        "demand": "One checklist.",
+        "ops": "Care plan sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing rehab claimed; system not coded.",
+        "desired": "Planning: patients due without a booked visit.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed rehab block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Rinaldo-named rehab trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick acute back/neck or sports rehab as the only hero for 30 days.",
+      "Log enquiry-to-first-visit for two weeks.",
+      "Same-day reply rule on info@ / 9789.",
+      "One referral ask after each completed rehab block."
+    ],
+    "one": "Name one pathway, count enquiry-to-first-visit, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether sports rehab leads over general spine care."
+    ]
   }
 ]
