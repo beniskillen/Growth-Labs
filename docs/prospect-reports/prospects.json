@@ -3698,5 +3698,301 @@
       "Whether virtual CFO is a real product or a page tile.",
       "Who covers lodgement peaks when Robin is in advisory meetings."
     ]
+  },
+  {
+    "slug": "rex-marketing",
+    "name": "Rex Marketing",
+    "vertical": "Agency",
+    "place": "Sydney, NSW",
+    "fit": "88",
+    "site": "https://www.rexmarketing.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Adam Lester. Public site and about page, 18 Dec 2026. Not sent.",
+    "headline": "Founder-led is the wedge. Four services still read as a catalogue.",
+    "lead": "Rex Marketing is Adam Lester's lean Sydney studio for web design, performance marketing, AI/automation and graphic design. The site publishes 10+ years in digital, 120+ projects delivered, one direct point of contact, and named client work (Metalforge, OT for Me, Dina Broadhurst). adam@rexmarketing.com.au and +61 448 088 953 are public. ABN 84 433 491 650. The constraint is one measured path from enquiry to signed project for a named niche, not another service tile.",
+    "kpis": [
+      [
+        "Adam Lester",
+        "Founder sole trader"
+      ],
+      [
+        "120+ projects",
+        "Claimed delivery history"
+      ],
+      [
+        "1 direct contact",
+        "No account-manager layer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        78
+      ],
+      [
+        "Proof",
+        62
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 78: founder, email, phone, ABN and case snippets are public. Proof 62: named testimonials and project count. Offer clarity 48: four core services as equals. Tracking 30: no public enquiry-to-signed rate. Overall is a straight mean. Sole-trader agency with 120+ projects sits inside the ICP band on public evidence.",
+    "search_lead": "Owners search Sydney web design and paid ads agency. Volumes not measured.",
+    "keywords": [
+      [
+        "founder led digital agency Sydney",
+        "Site claim",
+        "Not measured"
+      ],
+      [
+        "Wix Studio agency Sydney",
+        "Metalforge case mentions Wix Studio",
+        "Not measured"
+      ],
+      [
+        "Meta Google Ads agency small business Sydney",
+        "Performance marketing pillar",
+        "Not measured"
+      ],
+      [
+        "AI automation for small business Sydney",
+        "AI pillar on homepage",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Junior-staffed agencies",
+        "does": "Pitch then hand off.",
+        "take": "Keep founder-led as the hero; measure reply speed."
+      },
+      {
+        "name": "Mura / RT Digital peers",
+        "does": "One senior, multi-service.",
+        "take": "Win on one niche and a counted close rate."
+      },
+      {
+        "name": "Freelancer marketplaces",
+        "does": "Cheap one-offs.",
+        "take": "Do not compete on price; sell the system."
+      },
+      {
+        "name": "World-class lean studio",
+        "does": "One niche, first-week preview, signed SOW checklist.",
+        "take": "Those are already half-named — count them."
+      }
+    ],
+    "capture_gap": "Fees not published. Google review count not on fetch. Which service actually closes most revenue unknown.",
+    "creative": "Honest angle is lean studio, Cavoodle name story, founder answers the phone. Avoid sounding like another AI automation shop.",
+    "money": "No fees on the site. Planning question: enquiries last month that signed, by service. Unknown.",
+    "money_assumptions": "Sole trader Adam Lester with 120+ projects treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Four services on one homepage.",
+        "desired": "Planning: one niche hero for 30 days (e.g. trade websites or healthcare).",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry niche."
+      },
+      {
+        "title": "2 · Enquiry",
+        "now": "Email and phone. Founder answers claimed.",
+        "desired": "Planning: reply within one business day, written.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "First-week preview claimed on about page.",
+        "desired": "Planning: days from first chat to signed SOW.",
+        "demand": "One SOW template.",
+        "ops": "Log open proposals."
+      },
+      {
+        "title": "4 · Delivery",
+        "now": "Collaborators for capacity. Capacity board not public.",
+        "desired": "Planning: hours booked this week vs available.",
+        "demand": "None until full.",
+        "ops": "Simple weekly board."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Testimonials exist. Ask not coded.",
+        "desired": "Planning: ask after launch week.",
+        "demand": "One intro email.",
+        "ops": "Launch checklist."
+      }
+    ],
+    "constraint": "Founder access is real. Four equal services hide which project type actually pays the month.",
+    "start": [
+      "Pick one niche for 30 days (trade sites or healthcare).",
+      "List last 20 enquiries: signed, stalled, or lost.",
+      "Write a one-business-day reply SLA.",
+      "Count first-week preview delivery against the claim."
+    ],
+    "one": "Name one niche, count enquiry-to-signed, and keep Adam on the first call.",
+    "decisions": [
+      "Which service line carries most revenue.",
+      "Whether AI/automation is a real product or a page tile.",
+      "Capacity when two web builds overlap."
+    ]
+  },
+  {
+    "slug": "majors-bay-dental",
+    "name": "Majors Bay Dental",
+    "vertical": "Dental",
+    "place": "Concord, NSW",
+    "fit": "89",
+    "site": "https://majorsbaydental.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr David Riley. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Independent Concord family practice is the wedge. The service list still reads like a hospital menu.",
+    "lead": "Majors Bay Dental is an independently owned Concord practice led by principal dentist Dr David Riley (University of Sydney 1990), with associate Dr Larissa Savvas. The site publishes late weekday evenings, every second Saturday, free parking, wheelchair access, and mbdental@tpg.com.au / 02 9739 6903. Hygiene, restorative, root canal, extractions, wisdom teeth, cosmetic, implants, dentures and anti-anxiety sit as equal bullets. The constraint is one pathway a Concord family repeats, plus a due list for people already cleaned.",
+    "kpis": [
+      [
+        "Dr David Riley",
+        "Principal since Concord 2010"
+      ],
+      [
+        "Late evenings",
+        "Mon/Thu extended hours claimed"
+      ],
+      [
+        "2 dentists",
+        "David + Larissa"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        42
+      ],
+      [
+        "Offer clarity",
+        44
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        45
+      ]
+    ],
+    "score_method": "Website 68: principal bio, hours, phone, email and address are public; Google review count not on fetch; site feels dated. Offer clarity 44: full service bullet list. Proof 42: experience narrative without a review metric on the pages fetched. Tracking 28: no public recall or new-patient conversion rate. Overall is a straight mean. Independent two-chair-style Concord practice sits inside the ICP band on public evidence.",
+    "search_lead": "Locals search dentist Concord and Majors Bay Road. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Concord NSW",
+        "Address is the wedge",
+        "Not measured"
+      ],
+      [
+        "family dentist Majors Bay Road",
+        "Independent claim",
+        "Not measured"
+      ],
+      [
+        "dentist open Saturday Concord",
+        "Every 2nd Saturday claimed",
+        "Not measured"
+      ],
+      [
+        "anxious patient dentist Concord",
+        "Anti-anxiety on service list",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Corporate chains nearby",
+        "does": "Same menu, call centre.",
+        "take": "Win on named principal and counted recall."
+      },
+      {
+        "name": "Inner West boutiques",
+        "does": "New-patient offers.",
+        "take": "Do not invent a fee war; measure due cleans."
+      },
+      {
+        "name": "Implant specialists",
+        "does": "One high-ticket door.",
+        "take": "Keep implants behind the family pathway."
+      },
+      {
+        "name": "World-class family practice",
+        "does": "Named recall interval and unbooked-emergency list.",
+        "take": "Those two lists are Monday work."
+      }
+    ],
+    "capture_gap": "Google review count not on homepage fetch. New-patient fees not published. Chair count not stated.",
+    "creative": "Honest angle is independent Concord family practice, late evenings, father-to-son practice history. Do not lead with implants if check-ups are the engine.",
+    "money": "No published fees on the pages fetched. Planning question: patients 7–14 months since a clean, and emergency calls that never booked. Unknown.",
+    "money_assumptions": "Independent Concord practice with two dentists treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Service bullet list.",
+        "desired": "Planning: family check-up as front door for 30 days.",
+        "demand": "Cosmetic/implants one click down.",
+        "ops": "Tag new vs returning."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Call and request form.",
+        "desired": "Planning: same-day reply on new-patient enquiries.",
+        "demand": "None.",
+        "ops": "Own the phone log."
+      },
+      {
+        "title": "3 · First visit",
+        "now": "Honest care claim. Finish rate unknown.",
+        "desired": "Planning: treatment plan acceptance this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Recall",
+        "now": "Lifetime free of disease claim. Due list not public.",
+        "desired": "Planning: patients 7–14 months overdue.",
+        "demand": "One SMS/email.",
+        "ops": "Someone owns the list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "No public review ask coded.",
+        "desired": "Planning: ask after a settled clean.",
+        "demand": "Review link.",
+        "ops": "Checkout checklist."
+      }
+    ],
+    "constraint": "Independence is real. The menu hides the family check-up engine and the overdue list.",
+    "start": [
+      "Put family check-up as the only front door for 30 days.",
+      "Export patients 7–14 months since a clean.",
+      "Log emergency calls that did not book for one week.",
+      "One review ask after a settled hygiene visit."
+    ],
+    "one": "Run the overdue clean list, and count emergency calls that never booked.",
+    "decisions": [
+      "Google review baseline. Not on homepage fetch.",
+      "Whether implants are material revenue or a brochure line.",
+      "Who owns recall when both dentists are in chair."
+    ]
   }
 ]
