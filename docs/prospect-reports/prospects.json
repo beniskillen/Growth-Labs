@@ -14695,5 +14695,307 @@
       "Ideal client for the 30-day hero.",
       "Ryde vs Chatswood primary listing."
     ]
+  },
+  {
+    "slug": "the-wright-physio",
+    "name": "The Wright Physio",
+    "vertical": "Physio",
+    "place": "Coogee, NSW",
+    "fit": "90",
+    "site": "https://thewrightphysio.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Tim Wright. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Tim-named Coogee owner-principal is the wedge. Sports, spinal, massage and two clinic doors still compete as equals.",
+    "lead": "The Wright Physio is Tim Wright's owner-operated Coogee practice established in 2011 at 92 Dudley Street (HQ), with a second clinic inside Titan Fitness at 29–31 Alfreda Street since 2015. Phone (02) 9664 9972; tim@thewrightphysio.com.au. Sports injuries and spinal pain are named specialities alongside massage and one-on-one consultations; Cliniko booking and virtual physio are offered. Team page names Ella, Jordan, George and Tim; LinkedIn lists ~6 employees. Google ~5.0 from ~88–91 reviews. Fees not published. The constraint is one counted ideal patient strangers can choose — and a booking-to-show log. Check-band on dual clinic + staff capacity vs A$1.5M.",
+    "kpis": [
+      [
+        "Tim Wright",
+        "Owner / principal physio"
+      ],
+      [
+        "Since 2011",
+        "Dudley St HQ + Alfreda 2015"
+      ],
+      [
+        "~5.0 / ~90 reviews",
+        "Google proof"
+      ],
+      [
+        "~6 staff",
+        "LinkedIn headcount"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        90
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        35
+      ],
+      [
+        "Overall",
+        65
+      ]
+    ],
+    "score_method": "Website 88: owner, two clinics, phones and email public. Proof 90: ~5.0 from ~90 Google reviews. Offer clarity 48: sports/spinal/massage/two sites equal. Tracking 35: Cliniko present; no public booking-to-show rate. Overall is a straight mean. Owner-led Coogee practice treated as inside ICP with check-band on dual clinic capacity.",
+    "search_lead": "Locals search physio Coogee and sports physio Eastern Suburbs Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "physio Coogee",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "sports physio Eastern Suburbs Sydney",
+        "Sports door",
+        "Not measured"
+      ],
+      [
+        "spinal physio Coogee",
+        "Spinal door",
+        "Not measured"
+      ],
+      [
+        "massage Coogee physio",
+        "Massage door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Metro / peer boutiques",
+        "does": "Owner-led menus.",
+        "take": "Win on reply SLA and booking-to-show."
+      },
+      {
+        "name": "Multi-site physio groups",
+        "does": "Junior hand-off.",
+        "take": "Keep Tim-direct as the measured promise."
+      },
+      {
+        "name": "Gym physio desks",
+        "does": "Convenience race.",
+        "take": "Win on owner-principal + 5-star proof."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Booking-to-show rate unknown. Dual clinic capacity is a check-band.",
+    "creative": "Honest angle is Tim + Coogee 5-star owner clinic. Do not lead with a two-clinic menu.",
+    "money": "No fees on pages fetched. Planning question: new bookings last month that showed. Unknown.",
+    "money_assumptions": "Owner-led dual-site Coogee physio treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on capacity.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Sports, spinal, massage and two clinics equal.",
+        "desired": "Planning: sports return-to-play or spinal pain as only hero for 30 days.",
+        "demand": "Second clinic one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Cliniko / phone.",
+        "desired": "Planning: same-day reply; count bookings that never showed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "One-on-one claim.",
+        "desired": "Planning: named plan after first consult.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Return-to-life claim.",
+        "desired": "Planning: past patients due without a booked revisit.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "~90 reviews. Ask not coded.",
+        "desired": "Planning: ask after discharge.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Tim-named Coogee trust is real. Equal doors hide which pathway fills the week. Dual clinic capacity is a check-band.",
+    "start": [
+      "Pick sports return-to-play or spinal pain as the only hero for 30 days.",
+      "Log next 10 new bookings: showed, cancelled, or no-show.",
+      "Same-day reply rule on tim@.",
+      "One review ask after each discharge."
+    ],
+    "one": "Name one pathway, count booking-to-show, and ask for the review.",
+    "decisions": [
+      "Ideal patient for the 30-day hero.",
+      "Dudley vs Alfreda primary listing."
+    ]
+  },
+  {
+    "slug": "koalafied-plumbing",
+    "name": "Koalafied Plumbing & Gas",
+    "vertical": "Trades",
+    "place": "Warriewood, NSW",
+    "fit": "89",
+    "site": "https://www.koalafiedplumbing.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Nathan (owner). Public site, 18 Dec 2026. Not sent.",
+    "headline": "Nathan-named Northern Beaches owner plumber is the wedge. Drains, gas, hot water and emergency still compete as equals.",
+    "lead": "Koalafied Plumbing & Gas is Nathan's owner-operated plumbing and gas business based in Warriewood NSW 2102, serving Northern Beaches, North Shore and Sydney metro. Phone 0434 614 760; gday@koalafiedplumbing.com (also lists koalafiedplumbing@gmail.com). Services span general plumbing, blocked drains, hot water, gas fitting, maintenance and emergency/same-day. Fully licensed and insured claimed. Site claims 5-star Google by Northern Beaches locals — star count not verified on this pass. Surname not published on the about page. Fees not published. The constraint is one counted job type strangers can choose — and a call-to-booked log. Check-band on team size vs owner-direct.",
+    "kpis": [
+      [
+        "Nathan",
+        "Owner & licensed plumber"
+      ],
+      [
+        "Warriewood base",
+        "Northern Beaches coverage"
+      ],
+      [
+        "24/7 emergency claim",
+        "Same-day available claim"
+      ],
+      [
+        "5-star claim",
+        "Count not verified this pass"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        82
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        53
+      ]
+    ],
+    "score_method": "Website 82: owner first name, email, phone and service menu public. Proof 55: 5-star claim without verified count on this pass. Offer clarity 45: plumbing/drains/gas/hot water/emergency equal. Tracking 30: no public call-to-booked rate. Overall is a straight mean. Owner-operator Beaches plumber treated as inside ICP (check-band).",
+    "search_lead": "Locals search plumber Warriewood and emergency plumber Northern Beaches. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Warriewood",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "plumber Northern Beaches",
+        "Coverage door",
+        "Not measured"
+      ],
+      [
+        "blocked drain Northern Beaches",
+        "Drain door",
+        "Not measured"
+      ],
+      [
+        "gas plumber Mona Vale",
+        "Gas door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Doctor Plunger / Flowing Current peers",
+        "does": "Owner-led menus.",
+        "take": "Win on reply SLA and call-to-booked."
+      },
+      {
+        "name": "Franchise / multi-van brands",
+        "does": "Dispatcher hand-off.",
+        "take": "Keep Nathan-direct as the measured promise."
+      },
+      {
+        "name": "Cheapest-quote vans",
+        "does": "Price race.",
+        "take": "Win on licensed owner + do-it-once claim."
+      },
+      {
+        "name": "World-class small trade shop",
+        "does": "One job type, quote SLA, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google star count not verified. Call-to-booked rate unknown. Surname not public.",
+    "creative": "Honest angle is Nathan + Beaches owner plumber. Do not lead with a five-tile service catalogue.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Owner-operator Beaches plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on team size.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Plumbing, drains, gas, hot water and emergency equal.",
+        "desired": "Planning: blocked drains or hot water as only hero for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag job type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count calls that never booked.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Honest advice claim.",
+        "desired": "Planning: named quote after first call.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Long-term relationship claim.",
+        "desired": "Planning: past clients due for maintenance without a booked job.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "5-star claim. Ask not coded.",
+        "desired": "Planning: ask after job complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Nathan-named Beaches trust is real. Equal job tiles hide which pathway fills the week. Team size is a check-band.",
+    "start": [
+      "Pick blocked drains or hot water as the only hero for 30 days.",
+      "Log next 10 enquiries: booked, quote-only, or lost.",
+      "Same-day reply rule on gday@.",
+      "One review ask after each completed job."
+    ],
+    "one": "Name one job type, count call-to-booked, and ask for the review.",
+    "decisions": [
+      "Ideal job type for the 30-day hero.",
+      "Surname confirmation for personalised outreach."
+    ]
   }
 ]
