@@ -42479,5 +42479,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether dual directors + Sydney-wide reach put the firm outside ICP."
     ]
+  },
+  {
+    "slug": "urban-cafe-store",
+    "name": "Urban Cafe + Store",
+    "vertical": "Hospitality",
+    "place": "Leichhardt, NSW",
+    "fit": "89",
+    "site": "https://www.facebook.com/Urbancafestore/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Pete Raad. Public directories + LinkedIn, 18 Dec 2026. Not sent. Phone-only / thin web: Facebook primary; no public email found.",
+    "headline": "Pete-named Leichhardt owner-operator is the wedge. Cafe coffee and convenience retail still compete as equals.",
+    "lead": "Urban Cafe + Store is Pete Raad's owner-operated cafe and convenience store at 81 Allen Street, Leichhardt NSW 2040. (02) 9564 0736; no public email found on pages fetched. LinkedIn lists Pete as director since ~2015. Thin web — Facebook and directory listings. Cafe, convenience and flowers claimed. The constraint is one counted pathway strangers can choose — and a walk-in-to-repeat log.",
+    "kpis": [
+      [
+        "Pete Raad",
+        "Owner on tools"
+      ],
+      [
+        "Phone-only · thin web",
+        "Channel"
+      ],
+      [
+        "Allen St Leichhardt",
+        "Local base"
+      ],
+      [
+        "Cafe + convenience",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        30
+      ],
+      [
+        "Proof",
+        45
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        20
+      ],
+      [
+        "Overall",
+        34
+      ]
+    ],
+    "score_method": "Website 30: phone and address via directories; Facebook primary; no email. Proof 45: LinkedIn owner tenure claimed; review volume not counted. Offer clarity 40: cafe and convenience equal. Tracking 20: no public walk-in-to-repeat. Overall is a straight mean. Phone-only thin-web cafe treated as inside ICP.",
+    "search_lead": "Locals search cafe Allen Street Leichhardt and coffee Leichhardt. Volumes not measured.",
+    "keywords": [
+      [
+        "cafe Leichhardt Allen Street",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "coffee Leichhardt",
+        "Coffee door",
+        "Not measured"
+      ],
+      [
+        "convenience store Leichhardt",
+        "Retail door",
+        "Not measured"
+      ],
+      [
+        "Urban Cafe Store",
+        "Brand door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Leichhardt cafes",
+        "does": "Same foot-traffic race.",
+        "take": "Win on Pete reply SLA and one named hero."
+      },
+      {
+        "name": "Norton St chains",
+        "does": "Scale race.",
+        "take": "Keep owner-operator continuity as measured promise."
+      },
+      {
+        "name": "Delivery apps",
+        "does": "Convenience race.",
+        "take": "Name coffee or convenience as counted hero if chosen."
+      },
+      {
+        "name": "World-class small cafe",
+        "does": "One pathway, repeat log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Phone-only. Walk-in-to-repeat unknown. Menu and fees not public on pages fetched.",
+    "creative": "Honest angle is Pete as the Allen Street cafe owner reachable on 9564. Do not invent a polished website story.",
+    "money": "No confirmed fee schedule. Planning question: new customers last month who returned within two weeks. Unknown.",
+    "money_assumptions": "Single-site Leichhardt cafe-store treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Cafe coffee and convenience equal; thin public story.",
+        "desired": "Planning: coffee or convenience as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / walk-in.",
+        "desired": "Planning: same-day reply on phone; count missed calls.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Offer assumed.",
+        "desired": "Planning: named hero offer after first visit.",
+        "demand": "One checklist.",
+        "ops": "Counter sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat locals assumed; system not coded.",
+        "desired": "Planning: regulars due without a next visit cue.",
+        "demand": "One reminder.",
+        "ops": "Regulars list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed catering or large order.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Pete-named trust is thin online. Equal engines and phone-only hide which pathway fills the week.",
+    "start": [
+      "Pick coffee or convenience as the only hero for 30 days.",
+      "Log walk-in-to-repeat for two weeks.",
+      "Same-day reply rule on 9564.",
+      "One referral ask after each completed catering order."
+    ],
+    "one": "Name one pathway, count walk-in-to-repeat, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether phone-only presence blocks outreach."
+    ]
+  },
+  {
+    "slug": "live-active-annandale",
+    "name": "Live Active Annandale",
+    "vertical": "Podiatry",
+    "place": "Annandale, NSW",
+    "fit": "88",
+    "site": "https://www.liveactiveannandale.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Esther Grant. Public site, 18 Dec 2026. Not sent. Check-band: multi-discipline clinic (physio, osteo, 2 chiros, massage).",
+    "headline": "Esther-named Annandale director podiatrist is the wedge. Heel pain, orthotics and multi-discipline care still compete as equals.",
+    "lead": "Live Active Annandale is director/podiatrist Esther Grant's clinic at Shop 3/36-50 Taylor Street, Annandale NSW 2038. info@liveactiveannandale.com.au; (02) 8531 6000. Biomechanical podiatry focus (heel pain, orthotics, lower limb). Site also lists physiotherapist Thomas Leung, osteopath Louis Serpo, chiros Jasmine Malak and Ian Baker, and massage — check-band multi-discipline capacity. The constraint is one counted pathway strangers can choose — and an enquiry-to-first-visit log.",
+    "kpis": [
+      [
+        "Esther Grant",
+        "Director podiatrist"
+      ],
+      [
+        "Multi-discipline · check-band",
+        "Team"
+      ],
+      [
+        "Taylor St Annandale",
+        "Local base"
+      ],
+      [
+        "Biomechanics · orthotics",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        51
+      ]
+    ],
+    "score_method": "Website 85: phone, email, address, team and conditions public. Proof 55: director role and biomechanics story claimed; review volume not counted. Offer clarity 40: podiatry/physio/osteo/chiro equal. Tracking 25: no public enquiry-to-first-visit. Overall is a straight mean. Check-band multi-discipline.",
+    "search_lead": "Locals search podiatrist Annandale and heel pain Taylor Street. Volumes not measured.",
+    "keywords": [
+      [
+        "podiatrist Annandale",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "heel pain Annandale",
+        "Heel door",
+        "Not measured"
+      ],
+      [
+        "orthotics Inner West",
+        "Orthotics door",
+        "Not measured"
+      ],
+      [
+        "plantar fasciitis Taylor Street",
+        "PF door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Annandale podiatrists",
+        "does": "Same clinic race.",
+        "take": "Win on Esther reply SLA and one named hero."
+      },
+      {
+        "name": "Multi-discipline clinics",
+        "does": "Roster race.",
+        "take": "Keep director podiatry continuity as measured promise."
+      },
+      {
+        "name": "Online podiatry ads",
+        "does": "Lead race.",
+        "take": "Name heel pain or orthotics as counted hero if chosen."
+      },
+      {
+        "name": "World-class small podiatry",
+        "does": "One pathway, visit log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Multi-discipline capacity unresolved. Enquiry-to-first-visit unknown. Fee schedule not public on pages fetched.",
+    "creative": "Honest angle is Esther as the Annandale director podiatrist focused on biomechanics. Do not invent equal modality tiles.",
+    "money": "No confirmed fee schedule. Planning question: enquiries last month that booked a first visit. Unknown.",
+    "money_assumptions": "Director-led Annandale clinic treated as inside A$200k–A$1.5M with check-band on multi-discipline roster unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Podiatry, physio, osteo and chiro equal.",
+        "desired": "Planning: heel pain or orthotics as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / book online.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first visit.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Treatment options listed.",
+        "desired": "Planning: named care path after first visit.",
+        "demand": "One checklist.",
+        "ops": "Visit sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Return care assumed; system not coded.",
+        "desired": "Planning: patients due without a booked return.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed care block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Esther-named director trust is claimed. Equal engines and multi-discipline roster hide which pathway fills the week.",
+    "start": [
+      "Pick heel pain or orthotics as the only hero for 30 days.",
+      "Log enquiry-to-first-visit for two weeks.",
+      "Same-day reply rule on info@ / 8531.",
+      "One referral ask after each completed care block."
+    ],
+    "one": "Name one pathway, count enquiry-to-first-visit, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether multi-discipline roster puts the clinic outside ICP."
+    ]
   }
 ]
