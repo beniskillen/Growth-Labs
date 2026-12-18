@@ -4882,5 +4882,301 @@
       "Whether bookkeeping is a real product or a brochure line.",
       "Capacity in peak lodgement weeks."
     ]
+  },
+  {
+    "slug": "dental-at-kingsway",
+    "name": "Dental at Kingsway",
+    "vertical": "Dental",
+    "place": "South Melbourne, VIC",
+    "fit": "90",
+    "site": "https://www.dentalatkingsway.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Shivani Roy. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Always-see-Shivani boutique care is the wedge. The service grid still reads like a hospital menu.",
+    "lead": "Dental at Kingsway is an independent South Melbourne boutique led by principal dentist Dr Shivani Roy (15+ years Australian clinical career, special interest in implants). The site publishes minimum 30-minute appointments, NIB First Choice Preferred Provider status, same-day/late pain relief, and always being seen by Dr Roy and her hand-picked team. reception@dentalatkingsway.com.au and (03) 9690 8535. Whitening, implants, crowns, root canal, check-ups, fillings, aligners, extractions, dentures, kids and veneers sit as equal tiles. The constraint is one pathway a local family repeats, plus a due list for people already cleaned.",
+    "kpis": [
+      [
+        "Dr Shivani Roy",
+        "Principal / always-seen claim"
+      ],
+      [
+        "30-min minimum",
+        "Unhurried appointments"
+      ],
+      [
+        "NIB First Choice",
+        "Preferred provider claim"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        76
+      ],
+      [
+        "Proof",
+        58
+      ],
+      [
+        "Offer clarity",
+        46
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 76: principal, hours, phone, email and independence claim are public; Google review count not on fetch. Proof 58: named patient testimonials. Offer clarity 46: full service grid. Tracking 30: no public recall rate. Overall is a straight mean. Independent boutique South Melbourne practice sits inside the ICP band.",
+    "search_lead": "Locals search dentist South Melbourne and Kingsway dentist. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist South Melbourne boutique",
+        "Independence claim",
+        "Not measured"
+      ],
+      [
+        "dentist Kingsway South Melbourne",
+        "Address wedge",
+        "Not measured"
+      ],
+      [
+        "nervous patient dentist South Melbourne",
+        "Gentle approach claim",
+        "Not measured"
+      ],
+      [
+        "NIB First Choice dentist South Melbourne",
+        "Preferred provider claim",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Corporate chains nearby",
+        "does": "High volume diaries.",
+        "take": "Keep always-Shivani and 30-minute floor as measured promises."
+      },
+      {
+        "name": "Hayat / Hygge peers",
+        "does": "Named pathway + fees.",
+        "take": "Win on overdue cleans and unbooked emergencies."
+      },
+      {
+        "name": "Implant specialists",
+        "does": "One high-ticket door.",
+        "take": "Keep implants behind the family pathway."
+      },
+      {
+        "name": "World-class boutique practice",
+        "does": "Named recall interval and unbooked-emergency list.",
+        "take": "Those two lists are Monday work."
+      }
+    ],
+    "capture_gap": "Google review count not on fetch. New-patient fees not published as a single package on the hero. Chair count not stated.",
+    "creative": "Honest angle is independent South Melbourne, always Dr Roy, nervous-patient care, NIB rebates. Do not lead with implants if check-ups are the engine.",
+    "money": "No single new-patient package price on the hero fetch. Planning question: patients 7–14 months since a clean, and emergency calls that never booked. Unknown.",
+    "money_assumptions": "Independent boutique with one principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Full service grid.",
+        "desired": "Planning: family check-up as front door for 30 days.",
+        "demand": "Cosmetic/implants one click down.",
+        "ops": "Tag new vs returning."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone and same-day pain claim.",
+        "desired": "Planning: same-day reply on new-patient enquiries.",
+        "demand": "None.",
+        "ops": "Own the phone log."
+      },
+      {
+        "title": "3 · First visit",
+        "now": "30-minute minimum claimed. Acceptance rate unknown.",
+        "desired": "Planning: treatment plan acceptance this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Recall",
+        "now": "Regular cleans recommended. Due list not public.",
+        "desired": "Planning: patients 7–14 months overdue.",
+        "demand": "One SMS/email.",
+        "ops": "Someone owns the list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Testimonials exist. Ask not coded.",
+        "desired": "Planning: ask after a settled clean.",
+        "demand": "Review link.",
+        "ops": "Checkout checklist."
+      }
+    ],
+    "constraint": "Boutique continuity is real. The menu hides the family check-up engine and the overdue list.",
+    "start": [
+      "Put family check-up as the only front door for 30 days.",
+      "Export patients 7–14 months since a clean.",
+      "Log emergency/pain calls that did not book for one week.",
+      "One review ask after a settled hygiene visit."
+    ],
+    "one": "Run the overdue clean list, and count pain calls that never booked.",
+    "decisions": [
+      "Google review baseline. Not on homepage fetch.",
+      "Whether implants are material revenue or a brochure line.",
+      "Who owns recall when Shivani is in chair all day."
+    ]
+  },
+  {
+    "slug": "propel-physiotherapy",
+    "name": "Propel Physiotherapy",
+    "vertical": "Physio",
+    "place": "Essendon, VIC",
+    "fit": "91",
+    "site": "https://propelphysiotherapy.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Aileen Sim. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Postnatal women's health is the wedge. MSK and Pilates still sit as equal doors.",
+    "lead": "Propel Physiotherapy is an Essendon practice founded by physiotherapist Aileen Sim after she experienced the lack of postnatal care for mothers. The site publishes women's and men's pelvic health, mastitis/blocked ducts, musculoskeletal physio, clinical Pilates/exercise rehab and home visits for north-west Melbourne suburbs. info@propelphysiotherapy.com.au and 0421 739 214. The origin story is clear; the homepage still lists multiple service doors as equals. The constraint is one counted pathway for new mums, plus a due list for people who already finished a block.",
+    "kpis": [
+      [
+        "Aileen Sim",
+        "Founder / principal"
+      ],
+      [
+        "Postnatal origin",
+        "Founded after own care gap"
+      ],
+      [
+        "Essendon base",
+        "NW Melbourne suburbs named"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        78
+      ],
+      [
+        "Proof",
+        48
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        53
+      ]
+    ],
+    "score_method": "Website 78: founder story, specialties, phone, email and address are public; fees and Google review count not on fetch. Offer clarity 55: women's health is strong, other doors still compete. Proof 48: origin story without a review metric on fetch. Tracking 30: no public finish or recall rate. Overall is a straight mean. Single-founder Essendon boutique sits inside the ICP band.",
+    "search_lead": "New mums search mastitis physio Melbourne and pelvic floor physio Essendon. Volumes not measured.",
+    "keywords": [
+      [
+        "mastitis physiotherapist Essendon",
+        "Service named",
+        "Not measured"
+      ],
+      [
+        "pelvic floor physio Moonee Ponds",
+        "Suburb named",
+        "Not measured"
+      ],
+      [
+        "womens health physio Brunswick Melbourne",
+        "Catchment named",
+        "Not measured"
+      ],
+      [
+        "clinical pilates Essendon",
+        "Exercise rehab tile",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Hospital outpatient physio",
+        "does": "Generic MSK lists.",
+        "take": "Keep postnatal as the measured front door."
+      },
+      {
+        "name": "Metro / Capaldi peers",
+        "does": "Named specialty pathway.",
+        "take": "Win on mastitis-to-pelvic finish rate."
+      },
+      {
+        "name": "Large Pilates studios",
+        "does": "Classes without clinical pathway.",
+        "take": "Do not compete on class volume."
+      },
+      {
+        "name": "World-class women's health boutique",
+        "does": "One pathway, discharge plan, recall list.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google review count not on fetch. Whether Aileen is solo or has associates not clear on homepage.",
+    "creative": "Honest angle is postnatal founder story, mastitis and pelvic care, Essendon local. Do not lead with generic MSK if women's health fills the diary.",
+    "money": "No fees on the pages fetched. Planning question: new postnatal starts this month that finished the plan, and who is due back. Unknown.",
+    "money_assumptions": "Founder-led Essendon boutique treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Multiple service tiles.",
+        "desired": "Planning: postnatal/mastitis as only front door for 30 days.",
+        "demand": "MSK/Pilates one click down.",
+        "ops": "Tag condition."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone and email.",
+        "desired": "Planning: same-day reply on mastitis enquiries.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Finish",
+        "now": "Individualised care claimed. Finish rate unknown.",
+        "desired": "Planning: plan completion this month.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Recall",
+        "now": "Empower mothers claim. Due list not public.",
+        "desired": "Planning: patients due 6–12 weeks post-discharge.",
+        "demand": "One SMS/email.",
+        "ops": "Someone owns the list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Community space claim. Ask not coded.",
+        "desired": "Planning: ask after a settled postnatal block; midwife/GP intro.",
+        "demand": "One link + one intro email.",
+        "ops": "Discharge checklist."
+      }
+    ],
+    "constraint": "Postnatal origin is the product. Equal tiles hide which pathway actually fills the week.",
+    "start": [
+      "Mastitis/postnatal as the only hero for 30 days.",
+      "List active plans: finished, stalled, or lost.",
+      "Export patients due 6–12 weeks post-discharge.",
+      "One review ask after a settled block."
+    ],
+    "one": "Name the postnatal path, count who finishes it, and recall the people who already did.",
+    "decisions": [
+      "Google review baseline. Not on homepage fetch.",
+      "Published fee for an initial women's health consult.",
+      "Capacity when mastitis demand spikes mid-week."
+    ]
   }
 ]
