@@ -22547,5 +22547,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether waitlist capacity changes ICP check-band."
     ]
+  },
+  {
+    "slug": "frawley-electrical",
+    "name": "Frawley Electrical",
+    "vertical": "Trades",
+    "place": "Northern Beaches, NSW",
+    "fit": "91",
+    "site": "https://frawleyelectrical.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Steven Frawley. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Steven-named owner-only Northern Beaches electrician is the wedge. Residential and commercial still compete as equals.",
+    "lead": "Frawley Electrical is Steven Frawley's owner-operated electrical business covering Northern Beaches, North Shore, Hills, CBD and Eastern Suburbs. steven@frawleyelectrical.com.au; 0448 799 570. NSW Lic 306786C; ABN 71 208 375 478. Site claims you deal directly with the owner — Steven is the only team member. Residential and commercial work. Fees not published. The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Steven Frawley",
+        "Owner on tools"
+      ],
+      [
+        "Lic 306786C",
+        "Sole trader"
+      ],
+      [
+        "Beaches + North Shore",
+        "Service area"
+      ],
+      [
+        "Owner-only claim",
+        "Accountability wedge"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        60
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 88: owner email, phone, licence and ABN public. Proof 60: owner-only claim; Google count not confirmed. Offer clarity 42: residential/commercial equal. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Sole trader treated as inside ICP.",
+    "search_lead": "Locals search electrician Northern Beaches and electrician North Shore. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Northern Beaches",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "electrician North Shore Sydney",
+        "North Shore door",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Manly",
+        "Switchboard door",
+        "Not measured"
+      ],
+      [
+        "emergency electrician Dee Why",
+        "Emergency door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Beaches sole traders",
+        "does": "Same tools race.",
+        "take": "Win on Steven-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "Franchise electrical brands",
+        "does": "Volume race.",
+        "take": "Keep owner-only accountability as measured promise."
+      },
+      {
+        "name": "Call-centre dispatch",
+        "does": "Speed race.",
+        "take": "Name switchboard/fault callout as counted hero."
+      },
+      {
+        "name": "World-class small electrician",
+        "does": "One pathway, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Quote-to-book unknown. Google proof thin on pages fetched.",
+    "creative": "Honest angle is Steven owner-only + Beaches/North Shore. Do not lead with a wide equal service grid.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Sole-trader electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Residential and commercial equal.",
+        "desired": "Planning: switchboard upgrade or fault callout as only hero for 30 days.",
+        "demand": "Other work one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Personalised solutions claimed.",
+        "desired": "Planning: named scope after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied.",
+        "desired": "Planning: past clients due without a booked maintenance date.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after job complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Steven-named owner-only trust is claimed. Equal residential/commercial doors hide which pathway fills the week.",
+    "start": [
+      "Pick switchboard upgrade or fault callout as the only hero for 30 days.",
+      "Log next 10 quotes: booked, stalled, or lost.",
+      "Same-day reply rule on steven@.",
+      "One review ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the review.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether commercial stays secondary for the month."
+    ]
+  },
+  {
+    "slug": "electrix-all-blew",
+    "name": "Electrix All Blew",
+    "vertical": "Trades",
+    "place": "Bilgola Plateau, NSW",
+    "fit": "90",
+    "site": "https://electrixallblew.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Steve Marsh. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Steve-named Bilgola family electrician is the wedge. Switchboards, EV chargers, faults and air-con still compete as equals.",
+    "lead": "Electrix All Blew is Steve Marsh's family-run electrical and air-conditioning business based at 104 Plateau Road, Bilgola Plateau NSW 2107, trading since 2003 with Amber. info@electrixallblew.com.au; 0404 859 222. NSW Lic 298912C / L199536. Claims 38+ years on the tools across Northern Beaches and lower North Shore. Switchboards, EV chargers, complex fault diagnosis and air-con as equal pathways. Site claims ~5.0 from ~187 Google reviews — check-band. Fees not published. The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Steve Marsh",
+        "Owner on tools"
+      ],
+      [
+        "Bilgola since 2003",
+        "Northern Beaches"
+      ],
+      [
+        "~187 reviews claimed",
+        "Check-band proof"
+      ],
+      [
+        "Electrical + air-con",
+        "Dual trade"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        92
+      ],
+      [
+        "Proof",
+        85
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        62
+      ]
+    ],
+    "score_method": "Website 92: owner story, phone, email, address, licence public. Proof 85: ~187 Google reviews claimed plus tenure. Offer clarity 40: switchboard/EV/fault/air-con equal. Tracking 30: no public quote-to-book rate. Overall is a straight mean. Family-run treated as inside ICP with check-band on review volume.",
+    "search_lead": "Locals search electrician Bilgola and electrician Northern Beaches. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Bilgola Plateau",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "electrician Northern Beaches",
+        "Beaches door",
+        "Not measured"
+      ],
+      [
+        "EV charger installer Northern Beaches",
+        "EV door",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Avalon",
+        "Switchboard door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Beaches family electricians",
+        "does": "Same tools race.",
+        "take": "Win on Steve-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "Franchise electrical brands",
+        "does": "Volume race.",
+        "take": "Keep family-run no-franchise as measured promise."
+      },
+      {
+        "name": "Air-con specialists",
+        "does": "HVAC race.",
+        "take": "Name electrical fault/switchboard as counted hero first."
+      },
+      {
+        "name": "World-class small electrician",
+        "does": "One pathway, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Quote-to-book unknown. Review volume is a check-band.",
+    "creative": "Honest angle is Steve family-run Bilgola + referral tenure. Do not lead with four equal service tiles.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Family-run electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on review volume.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Switchboards, EV, faults, air-con equal.",
+        "desired": "Planning: switchboard upgrade or fault diagnosis as only hero for 30 days.",
+        "demand": "Air-con one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Honest quote posture claimed.",
+        "desired": "Planning: named scope after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Decade-long clients claimed.",
+        "desired": "Planning: past clients due without a booked maintenance date.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "~187 reviews claimed. Ask not coded.",
+        "desired": "Planning: ask after job complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Steve-named Bilgola trust is real. Equal doors hide which pathway fills the week. Review volume is a check-band.",
+    "start": [
+      "Pick switchboard upgrade or fault diagnosis as the only hero for 30 days.",
+      "Log next 10 quotes: booked, stalled, or lost.",
+      "Same-day reply rule on info@.",
+      "One review ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the review.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether ~187 reviews changes ICP check-band."
+    ]
   }
 ]
