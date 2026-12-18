@@ -9311,5 +9311,301 @@
       "Published starting retainer.",
       "Ideal client vertical focus."
     ]
+  },
+  {
+    "slug": "hendriks-cafe",
+    "name": "Hendriks Café",
+    "vertical": "Hospitality",
+    "place": "Mordialloc, VIC",
+    "fit": "88",
+    "site": "https://www.hendrikscafe.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Federico Hickman. Public site, 18 Dec 2026. Confirm venue copy (White St Mordialloc vs South Melbourne mention). Not sent.",
+    "headline": "Federico-founded local ritual café is the wedge. Coffee, brunch and hangout still compete as equals.",
+    "lead": "Hendriks Café is Federico Hickman's single-venue café at 105/107 White St, Mordialloc VIC 3195. Founded from a love of Melbourne café culture; ZEST Specialty Coffee; all-day brunch; pet-friendly and laptop-friendly. hello@hendrikscafe.com.au / +61 461 351 735. Coffee, brunch plates and hangout positioning share equal doors. Site footer and about page place the venue in Mordialloc; one homepage block also says South Melbourne — confirm before outreach. The constraint is one counted weekday/weekend pathway strangers can choose — and a return-visit ask.",
+    "kpis": [
+      [
+        "Federico Hickman",
+        "Founder"
+      ],
+      [
+        "White St Mordialloc",
+        "Single venue"
+      ],
+      [
+        "ZEST Specialty",
+        "Coffee partner named"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        72
+      ],
+      [
+        "Proof",
+        40
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        46
+      ]
+    ],
+    "score_method": "Website 72: founder, address, phone and email are public; some template/placeholder blog noise and venue-copy inconsistency. Proof 40: community claims without a public Google rating/count on fetch. Offer clarity 48: coffee vs brunch vs hangout equal. Tracking 25: no public cover/return rate. Overall is a straight mean. Single-venue Mordialloc café treated as inside the ICP band pending revenue confirm.",
+    "search_lead": "Locals search cafe Mordialloc and brunch White Street Mordialloc. Volumes not measured.",
+    "keywords": [
+      [
+        "cafe Mordialloc Melbourne",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "brunch White Street Mordialloc",
+        "Weekend door",
+        "Not measured"
+      ],
+      [
+        "specialty coffee Mordialloc",
+        "Coffee wedge",
+        "Not measured"
+      ],
+      [
+        "pet friendly cafe Bayside Melbourne",
+        "Hangout door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Mokum / peer Bayside cafés",
+        "does": "Local ritual brands.",
+        "take": "Win on weekday return rate."
+      },
+      {
+        "name": "Chain coffee",
+        "does": "Speed and points.",
+        "take": "Keep Federico-founded as the measured promise."
+      },
+      {
+        "name": "Brunch-only destinations",
+        "does": "Weekend queues.",
+        "take": "Time brunch as secondary to weekday coffee ritual."
+      },
+      {
+        "name": "World-class small café",
+        "does": "One pathway, return ask, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Google rating/count not on fetch. Revenue unknown. Venue-copy inconsistency (Mordialloc vs South Melbourne). Cover/return rate unknown.",
+    "creative": "Honest angle is Federico + White St ritual. Do not lead with a three-tile lifestyle catalogue. Confirm address copy first.",
+    "money": "Coffee prices published ($5–$8 range on fetch). Food plates vary. Planning question: weekday coffee guests who returned within 7 days. Unknown.",
+    "money_assumptions": "Single-venue Mordialloc café treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Coffee, brunch and hangout equal.",
+        "desired": "Planning: weekday coffee ritual as only hero for 30 days.",
+        "demand": "Brunch one click down.",
+        "ops": "Tag visit type."
+      },
+      {
+        "title": "2 · Visit",
+        "now": "Walk-in implied.",
+        "desired": "Planning: count first visits that never returned.",
+        "demand": "None.",
+        "ops": "Simple tally."
+      },
+      {
+        "title": "3 · Serve",
+        "now": "Quality claim.",
+        "desired": "Planning: covers vs walkaways this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Return",
+        "now": "Daily ritual claim. System not coded.",
+        "desired": "Planning: one return ask (loyalty stamp or next-visit offer).",
+        "demand": "One offer.",
+        "ops": "Counter checklist."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Community claim. Ask not coded.",
+        "desired": "Planning: ask after a settled regular visit.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Federico-founded local trust is real. Equal tiles hide which pathway fills the week. Venue copy needs confirm.",
+    "start": [
+      "Confirm White St Mordialloc as the only trading address.",
+      "Pick weekday coffee ritual as the only hero for 30 days.",
+      "Tally first visits vs returns for one week.",
+      "One review ask after a settled regular."
+    ],
+    "one": "Confirm address, name one pathway, and count returns.",
+    "decisions": [
+      "Venue copy inconsistency.",
+      "Google review baseline.",
+      "Revenue / capacity confirm."
+    ]
+  },
+  {
+    "slug": "schickerling-real-estate",
+    "name": "Schickerling Real Estate",
+    "vertical": "Real estate",
+    "place": "Essendon, VIC",
+    "fit": "90",
+    "site": "https://schickerling.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Jodie Schickerling. Public site, 18 Dec 2026. Rent roll / sales volume not published — confirm before send. Not sent.",
+    "headline": "Heritage and luxury under Jodie's name with limited listings is the wedge. Sales, management and appraisals still compete.",
+    "lead": "Schickerling Real Estate is Jodie Schickerling's independent boutique agency based in Essendon, focused on heritage and luxury homes across Melbourne's inner north-west. Director, Licensed Estate Agent, CEA, REIV. Small family team (Nicholas Cavka business manager; Stephanie Minas sales/PM). Site emphasises limited select listings, quality over quantity, and one agent exclusively for you. jodie@schickerling.com.au / 0460 028 000; concierge@schickerling.com.au. Sales/marketing, property management and complimentary appraisals share equal doors. The constraint is one counted pathway — and an appraisal-to-listing log — without diluting the heritage wedge into a general franchise menu. Rent roll and sales volume not published; check-band before send.",
+    "kpis": [
+      [
+        "Jodie Schickerling",
+        "Director / licensed agent"
+      ],
+      [
+        "Essendon",
+        "Heritage niche"
+      ],
+      [
+        "Limited listings",
+        "Quality over quantity"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        70
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        60
+      ]
+    ],
+    "score_method": "Website 88: director credentials, niche, phone, email and team are public. Proof 55: positioning strong; Google rating/count and sold prices not on fetch. Offer clarity 70: heritage/luxury clearly named (stronger than peers). Tracking 28: appraisal CTA without a public conversion rate. Overall is a straight mean. Boutique independent treated as inside the ICP band pending rent-roll confirm.",
+    "search_lead": "Vendors search heritage home agent Essendon and luxury real estate Essendon. Volumes not measured.",
+    "keywords": [
+      [
+        "heritage home agent Essendon Melbourne",
+        "Niche wedge",
+        "Not measured"
+      ],
+      [
+        "luxury real estate Essendon",
+        "Premium door",
+        "Not measured"
+      ],
+      [
+        "property management Essendon boutique",
+        "PM door",
+        "Not measured"
+      ],
+      [
+        "Art Deco home sales Melbourne",
+        "Named stock",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Boutique Property Melbourne / peer boutiques",
+        "does": "Selective listings.",
+        "take": "Win on appraisal-to-listing rate."
+      },
+      {
+        "name": "Franchise offices",
+        "does": "Volume listings.",
+        "take": "Keep limited-listings as the measured promise."
+      },
+      {
+        "name": "Heritage specialists elsewhere",
+        "does": "Niche peers.",
+        "take": "Win on Essendon local depth."
+      },
+      {
+        "name": "World-class small agency",
+        "does": "One pathway, appraisal log, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Rent roll and sales volume not published. Google rating/count not on fetch. Appraisal-to-listing rate unknown.",
+    "creative": "Honest angle is Jodie + heritage limited listings. Do not lead with a general sales/PM catalogue. Confirm rent-roll size before send.",
+    "money": "No fees on pages fetched. Planning question: complimentary appraisals last month that became listings. Unknown.",
+    "money_assumptions": "Boutique independent Essendon agency treated as inside A$200k–A$1.5M unless rent-roll evidence places it outside.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Sales, PM and appraisal equal.",
+        "desired": "Planning: heritage vendor listings as only hero for 30 days.",
+        "demand": "PM one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Appraise",
+        "now": "Complimentary appraisal CTA.",
+        "desired": "Planning: same-day reply; appraisal-to-listing log.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · List / manage",
+        "now": "One agent exclusively claim.",
+        "desired": "Planning: active listings vs at-risk this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Expand",
+        "now": "PM available. System not coded.",
+        "desired": "Planning: vendors due for a second service without a scoped offer.",
+        "demand": "One expand ask.",
+        "ops": "Account review."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Discretion claim. Ask not coded.",
+        "desired": "Planning: ask after settled settlement.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Jodie-named heritage niche is real. Equal doors hide which pathway fills capacity. Rent roll needs confirm.",
+    "start": [
+      "Confirm rent-roll / annual sales volume band.",
+      "Pick heritage vendor listings as the only hero for 30 days.",
+      "Log next 10 appraisals: listed, stalled, or lost.",
+      "Same-day reply rule on jodie@."
+    ],
+    "one": "Confirm rent-roll band, name one pathway, and count appraisal-to-listing.",
+    "decisions": [
+      "Rent roll / sales volume confirm.",
+      "Google review baseline.",
+      "Published fee schedule if added later."
+    ]
   }
 ]
