@@ -24963,5 +24963,307 @@
       "Ideal package for the 30-day hero.",
       "Whether purpose-led NFP stays the named niche."
     ]
+  },
+  {
+    "slug": "weiss-real-estate",
+    "name": "Weiss Real Estate",
+    "vertical": "Real estate",
+    "place": "Bondi Junction, NSW",
+    "fit": "90",
+    "site": "https://weissrealestate.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Alan Weiss. Public site, 18 Dec 2026. Not sent. Check-band: prestige Eastern Suburbs / eXp network.",
+    "headline": "Alan-named one-agent Eastern Suburbs practice is the wedge. Selling, buying and dual-move pathways still compete as equals.",
+    "lead": "Weiss Real Estate is Alan Weiss's one-agent mobile practice covering Bondi Junction and the Eastern Suburbs. alan@weissrealestate.com.au; 0412 176 074. By appointment only — meets at the home or local café. Site states he takes a small number of clients and personally runs inspections, buyer calls and negotiation. Selling, buying, and sell-and-buy pathways. Supported by eXp Australia brokerage systems and referral network. Fees not published. Google reviews name Alan (aggregate count not on pages fetched). The constraint is one counted pathway strangers can choose — and an appraisal-to-authority log.",
+    "kpis": [
+      [
+        "Alan Weiss",
+        "One agent"
+      ],
+      [
+        "Eastern Suburbs",
+        "Service area"
+      ],
+      [
+        "eXp Australia",
+        "Brokerage support"
+      ],
+      [
+        "Short client list",
+        "Capacity claim"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        92
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        59
+      ]
+    ],
+    "score_method": "Website 92: owner email, phone, one-agent promise and pathway tiles public. Proof 68: named Google reviews; count not aggregated. Offer clarity 48: sell/buy/dual still compete though clearer than most. Tracking 28: no public appraisal-to-authority rate. Overall is a straight mean. One-agent practice treated as inside ICP with check-band on prestige volume.",
+    "search_lead": "Locals search real estate agent Bondi Junction and Eastern Suburbs selling agent. Volumes not measured.",
+    "keywords": [
+      [
+        "real estate agent Bondi Junction",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "selling agent Eastern Suburbs Sydney",
+        "Sale door",
+        "Not measured"
+      ],
+      [
+        "buyers agent Eastern Suburbs",
+        "Buy door",
+        "Not measured"
+      ],
+      [
+        "apartment agent Bondi",
+        "Unit door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer boutique Eastern Suburbs agents",
+        "does": "Same listing race.",
+        "take": "Win on Alan-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "Franchise volume offices",
+        "does": "Volume race.",
+        "take": "Keep one-agent attendance as measured promise."
+      },
+      {
+        "name": "Buyers-agent specialists",
+        "does": "Buy-side race.",
+        "take": "Name sole-agency sale as counted hero first."
+      },
+      {
+        "name": "World-class small agency",
+        "does": "One pathway, appraisal log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Appraisal-to-authority unknown. Review count not aggregated.",
+    "creative": "Honest angle is Alan one agent on every inspection + negotiation. Do not lead with three equal move tiles.",
+    "money": "No fees on pages fetched. Planning question: appraisals last month that signed. Unknown.",
+    "money_assumptions": "One-agent Eastern Suburbs practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band if prestige volume or eXp network puts revenue outside band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Selling, buying and dual-move equal.",
+        "desired": "Planning: sole-agency sale as only hero for 30 days.",
+        "demand": "Other pathways one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count appraisals that never signed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Personal strategy claimed.",
+        "desired": "Planning: named plan after first appraisal.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Past clients implied by reviews.",
+        "desired": "Planning: past vendors/buyers due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after settlement.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Alan-named one-agent trust is claimed. Equal move tiles hide which pathway fills the week.",
+    "start": [
+      "Pick sole-agency sale as the only hero for 30 days.",
+      "Log next 10 appraisals: signed, stalled, or lost.",
+      "Same-day reply rule on alan@.",
+      "One referral ask after each settlement."
+    ],
+    "one": "Name one pathway, count appraisal-to-authority, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether buy-side stays secondary."
+    ]
+  },
+  {
+    "slug": "boutique-property-agency",
+    "name": "The Boutique Property Agency",
+    "vertical": "Real estate",
+    "place": "Dover Heights, NSW",
+    "fit": "90",
+    "site": "https://theboutiquepropertyagency.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Ralene Carr-Reuveny. Public about page + LinkedIn, 18 Dec 2026. Not sent. Check-band: prestige Eastern Suburbs buyers-agent volume.",
+    "headline": "Ralene-named Eastern Suburbs buyers agent is the wedge. First-home, downsizer and separation audiences still compete as equals.",
+    "lead": "The Boutique Property Agency is Ralene Carr-Reuveny's one-person licensed buyers agency based in Dover Heights, serving Sydney's Eastern Suburbs. hello@theboutiquepropertyagency.com; 0416 455 155. LinkedIn company lists 1 employee; founded 2019. About page: 25 years buying experience claimed, Bachelor of Education (Psychology), Masters of Commerce, Real Estate Agent Licence. Positioning: level the playing field for home buyers — especially women — with exclusive one-at-a-time client partnerships. Fees not published. The constraint is one counted pathway strangers can choose — and an enquiry-to-engage log.",
+    "kpis": [
+      [
+        "Ralene Carr-Reuveny",
+        "Founder / buyers agent"
+      ],
+      [
+        "Dover Heights",
+        "Eastern Suburbs"
+      ],
+      [
+        "1 employee (LinkedIn)",
+        "Sole practice"
+      ],
+      [
+        "Women-focused wedge",
+        "Named niche"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        84
+      ],
+      [
+        "Proof",
+        66
+      ],
+      [
+        "Offer clarity",
+        44
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        56
+      ]
+    ],
+    "score_method": "Website 84: owner email, phone and about story public. Proof 66: tenure and credentials; review count not confirmed. Offer clarity 44: first-home/downsizer/separation compete. Tracking 28: no public enquiry-to-engage rate. Overall is a straight mean. Sole buyers agent treated as inside ICP with check-band on prestige volume.",
+    "search_lead": "Prospects search buyers agent Eastern Suburbs Sydney and buyers agent Dover Heights. Volumes not measured.",
+    "keywords": [
+      [
+        "buyers agent Eastern Suburbs Sydney",
+        "Home corridor",
+        "Not measured"
+      ],
+      [
+        "buyers agent Dover Heights",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "buyers agent for women Sydney",
+        "Niche door",
+        "Not measured"
+      ],
+      [
+        "first home buyers agent Bondi",
+        "First-home door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Eastern Suburbs buyers agents",
+        "does": "Same search race.",
+        "take": "Win on Ralene-owner reply SLA and one named audience."
+      },
+      {
+        "name": "Selling-side offices offering buy advice",
+        "does": "Conflict race.",
+        "take": "Keep exclusive buyer representation as measured promise."
+      },
+      {
+        "name": "National buyers-agent brands",
+        "does": "Volume race.",
+        "take": "Keep one-at-a-time Eastern Suburbs specialty."
+      },
+      {
+        "name": "World-class small advisory",
+        "does": "One pathway, diagnostic, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Enquiry-to-engage unknown. Google count not confirmed.",
+    "creative": "Honest angle is Ralene one-at-a-time Eastern Suburbs buyers agent + women-focused wedge. Do not lead with three equal life-stage tiles.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that engaged. Unknown.",
+    "money_assumptions": "Sole buyers agent treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band if prestige deal volume sits outside band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "First-home, downsizer and separation audiences equal.",
+        "desired": "Planning: one ideal client on the homepage for 30 days.",
+        "demand": "Other audiences one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never engaged.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Personalised buyer journey claimed.",
+        "desired": "Planning: named scope after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Portfolio building named.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after purchase complete.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Ralene-named buyers-agent trust is claimed. Equal life-stage tiles hide which pathway fills the week.",
+    "start": [
+      "Pick one ideal client for the homepage for 30 days.",
+      "Log next 10 enquiries: engaged, stalled, or lost.",
+      "Same-day reply rule on hello@.",
+      "One referral ask after each completed purchase."
+    ],
+    "one": "Name one audience, count enquiry-to-engage, and ask for the referral.",
+    "decisions": [
+      "Ideal audience for the 30-day hero.",
+      "Whether women-focused stays the named niche."
+    ]
   }
 ]
