@@ -15903,5 +15903,307 @@
       "Hero guest roaster for the next 30 days.",
       "Weekday vs weekend capacity."
     ]
+  },
+  {
+    "slug": "haven-eatery",
+    "name": "Haven Eatery",
+    "vertical": "Hospitality",
+    "place": "Marrickville, NSW",
+    "fit": "90",
+    "site": "https://www.haveneatery.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Paul (co-owner). Public site, 18 Dec 2026. Not sent.",
+    "headline": "Paul and Ani’s allergy-aware Marrickville cafe is the wedge. Lunch bar, poke, sandwiches and breakfast still compete as equals.",
+    "lead": "Haven Eatery is a family cafe at 28/49 Carrington Road, Marrickville NSW 2204, owned by Paul and Ani (both coeliac). Phone +61 406 490 059; paul@haveneatery.com.au. Positions affordable breakfast and guilt-free lunch with built-in gluten-free and dairy-free options, allergy-aware kitchen systems and staff training — inclusive rather than exclusive GF premises. Lunch stars named: roast chicken lunch bar, poke bowls, sandwiches; also burgers, chips, coffee, salads, breakfasts. Google ~5.0 from 33 reviews. Surname not published. Menu prices not verified on this pass. The constraint is one counted hero dish/reason strangers return — and a quiet-weekday plan. Check-band on cafe revenue.",
+    "kpis": [
+      [
+        "Paul & Ani",
+        "Coeliac co-owners"
+      ],
+      [
+        "Marrickville",
+        "Carrington Rd cafe"
+      ],
+      [
+        "~5.0 / 33 reviews",
+        "Google proof"
+      ],
+      [
+        "Allergy-aware systems",
+        "GF/DF inclusive claim"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        86
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        58
+      ]
+    ],
+    "score_method": "Website 86: owners, email, phone, address and allergy story public. Proof 72: Google ~5.0 from 33 reviews. Offer clarity 48: lunch bar/poke/sandwiches/breakfast equal. Tracking 25: no public weekday return rate. Overall is a straight mean. Owner cafe treated as inside ICP (check-band).",
+    "search_lead": "Locals search gluten free cafe Marrickville and cafe Carrington Road Marrickville. Volumes not measured.",
+    "keywords": [
+      [
+        "gluten free cafe Marrickville",
+        "Allergy door",
+        "Not measured"
+      ],
+      [
+        "cafe Marrickville",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "poke bowl Marrickville",
+        "Lunch door",
+        "Not measured"
+      ],
+      [
+        "breakfast Marrickville cafe",
+        "Breakfast door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Ashfield Apothecary / Flour Drum peers",
+        "does": "Neighbourhood menus.",
+        "take": "Win on allergy-aware clarity and weekday plan."
+      },
+      {
+        "name": "Exclusive GF venues",
+        "does": "Niche race.",
+        "take": "Keep inclusive family haven as the measured promise."
+      },
+      {
+        "name": "Lunch-bar chains",
+        "does": "Speed/price race.",
+        "take": "Win on owner coeliac systems + roast chicken proof."
+      },
+      {
+        "name": "World-class small cafe",
+        "does": "One hero, return ask, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Menu prices not verified. Surname not public. Weekday vs weekend split unknown.",
+    "creative": "Honest angle is Paul & Ani coeliac owners + allergy-aware haven. Do not lead with a full menu catalogue.",
+    "money": "No prices on pages fetched. Planning question: quiet weekdays last month vs weekend. Unknown.",
+    "money_assumptions": "Owner neighbourhood cafe treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Lunch bar, poke, sandwiches and breakfast equal.",
+        "desired": "Planning: roast chicken lunch bar or allergy-safe staples as only hero for 30 days.",
+        "demand": "Other dishes one click down.",
+        "ops": "Tag visit reason."
+      },
+      {
+        "title": "2 · Visit",
+        "now": "Walk-in neighbourhood cafe.",
+        "desired": "Planning: count first-timers who returned within 14 days.",
+        "demand": "None.",
+        "ops": "Simple return ask."
+      },
+      {
+        "title": "3 · Order",
+        "now": "Broad classics menu.",
+        "desired": "Planning: one default lunch path on the board.",
+        "demand": "One board.",
+        "ops": "Staff brief."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Family/wellbeing claim.",
+        "desired": "Planning: past guests due without a reason to return.",
+        "demand": "Weekly special note.",
+        "ops": "Email/IG list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "33 reviews. Ask not coded.",
+        "desired": "Planning: ask after standout allergy-safe visit.",
+        "demand": "Review link.",
+        "ops": "Close-out habit."
+      }
+    ],
+    "constraint": "Paul & Ani allergy-aware trust is real. Equal menu tiles hide which pathway fills quiet weekdays. Revenue is a check-band.",
+    "start": [
+      "Pick roast chicken lunch bar or allergy-safe staples as the only hero for 30 days.",
+      "Log next 10 first-timers: returned within 14 days or not.",
+      "Same-day reply rule on paul@.",
+      "One review ask after standout visits."
+    ],
+    "one": "Name one hero dish, count first-timer returns, and ask for the review.",
+    "decisions": [
+      "Hero dish for the next 30 days.",
+      "Surname confirmation for personalised outreach."
+    ]
+  },
+  {
+    "slug": "embrace-first-aid",
+    "name": "Embrace First Aid Training",
+    "vertical": "Education",
+    "place": "Cattai, NSW",
+    "fit": "90",
+    "site": "https://embracefirstaid.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Sarah Jones. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Sarah RN + Marty paramedic trainers are the wedge. Six accredited course tiles still compete as equals.",
+    "lead": "Embrace First Aid Training is Sarah Jones's (Director/Instructor, senior RN, ED) and Marty Duncan's (Director/Instructor, NSW Ambulance paramedic) accredited first aid and CPR training business at 79 Mitchell Park Road, Cattai NSW 2756, founded 2022 (formerly Hawkesbury First Aid). Phones +61 412 272 721 (Sarah) / +61 407 661 284 (Marty); sarah@embracefirstaid.com.au and hello@embracefirstaid.com.au. Delivers courses across Greater Sydney, Wollongong, Newcastle and rural NSW; onsite for groups of 6+. Published fees: CPR $75, Basic Emergency Life Support $85, Provide First Aid $145, Education/care setting $145, Advanced First Aid $290, CPR refresher $70. Named participant and school testimonials. Google rating/count not verified on this pass. The constraint is one counted ideal client strangers can book — and an enquiry-to-booked log. Check-band on training revenue.",
+    "kpis": [
+      [
+        "Sarah Jones + Marty Duncan",
+        "RN + paramedic directors"
+      ],
+      [
+        "Published course fees",
+        "$75–$290 range"
+      ],
+      [
+        "Since 2022",
+        "Greater Sydney + regional"
+      ],
+      [
+        "Named testimonials",
+        "Schools + participants"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        92
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        59
+      ]
+    ],
+    "score_method": "Website 92: trainers, emails, phones, address and published fees public. Proof 70: named testimonials; Google rating/count not verified. Offer clarity 45: six equal course tiles. Tracking 30: no public enquiry-to-booked rate. Overall is a straight mean. Boutique training firm treated as inside ICP (check-band).",
+    "search_lead": "Organisations search first aid training Sydney and HLTAID012 childcare first aid Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "first aid training Sydney",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "HLTAID011 Provide First Aid Sydney",
+        "Workplace door",
+        "Not measured"
+      ],
+      [
+        "HLTAID012 education care first aid",
+        "School door",
+        "Not measured"
+      ],
+      [
+        "onsite CPR training Newcastle Wollongong",
+        "Regional door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "First Aid Everyday / Noble peers",
+        "does": "Course menus.",
+        "take": "Win on reply SLA and enquiry-to-booked."
+      },
+      {
+        "name": "National franchise trainers",
+        "does": "Scripted delivery.",
+        "take": "Keep RN/paramedic trainers as the measured promise."
+      },
+      {
+        "name": "Cheapest online refreshers",
+        "does": "Price race.",
+        "take": "Win on hands-on real-scenario + published fees."
+      },
+      {
+        "name": "World-class small trainer",
+        "does": "One ideal client, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Google rating/count not verified. Enquiry-to-booked rate unknown. Capacity across regions is a check-band.",
+    "creative": "Honest angle is Sarah RN + Marty paramedic with published fees. Do not lead with a six-tile catalogue.",
+    "money": "Published: CPR $75; Basic Emergency Life Support $85; Provide First Aid $145; Education/care $145; Advanced $290; CPR refresher $70. Planning question: group enquiries last month that booked. Unknown.",
+    "money_assumptions": "Boutique dual-trainer education business treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Six course tiles equal.",
+        "desired": "Planning: schools (HLTAID012) or workplaces (HLTAID011) as only hero for 30 days.",
+        "demand": "Other courses one click down.",
+        "ops": "Tag audience."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / form.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Tailored/group custom claim.",
+        "desired": "Planning: named quote after first chat.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Refresher course listed.",
+        "desired": "Planning: past clients due for CPR refresh without a booked date.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Testimonials. Ask not coded.",
+        "desired": "Planning: ask after course complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "RN + paramedic trainer trust is real. Equal course tiles hide which pathway fills the week. Regional capacity is a check-band.",
+    "start": [
+      "Pick schools (HLTAID012) or workplaces (HLTAID011) as the only hero for 30 days.",
+      "Log next 10 enquiries: booked, quote-only, or lost.",
+      "Same-day reply rule on sarah@ / hello@.",
+      "One review ask after each completed course."
+    ],
+    "one": "Name one ideal client, count enquiry-to-booked, and ask for the review.",
+    "decisions": [
+      "Ideal client for the 30-day hero.",
+      "Primary inbox: sarah@ vs hello@."
+    ]
   }
 ]
