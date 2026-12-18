@@ -27077,5 +27077,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether leasing stays a named secondary door."
     ]
+  },
+  {
+    "slug": "solstice-summer-hill",
+    "name": "Solstice",
+    "vertical": "Hospitality",
+    "place": "Summer Hill, NSW",
+    "fit": "89",
+    "site": "https://www.solsticesummerhill.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Ben Johnson (with Carolin Jung). Public press + site, 18 Dec 2026. Not sent. Check-band: couple cafe + New Paradigm link.",
+    "headline": "Ben-and-Carolin Summer Hill specialty cafe is the wedge. Cafe covers and coffee retail still compete as equals.",
+    "lead": "Solstice is Ben Johnson and Carolin Jung's couple-founded specialty cafe at 117 Smith Street, Summer Hill NSW 2130. hello@solsticesummerhill.com.au; 0491 658 427. Opened on the winter solstice of 2024. Press (Broadsheet, SMH Good Food) names Ben of Inner West micro-roastery The New Paradigm and Carolin; pour-overs and New Paradigm beans; food menu nods to Chile and Germany heritage. Site hosts a coffee-subscription interest form. Menu prices not confirmed on pages fetched. The constraint is one counted engine strangers can choose — and a weekday cover log. Check-band on couple capacity and Ben's roastery link.",
+    "kpis": [
+      [
+        "Ben Johnson + Carolin Jung",
+        "Couple owners"
+      ],
+      [
+        "Smith St Summer Hill",
+        "Neighbourhood"
+      ],
+      [
+        "Opened mid-2024",
+        "Young site"
+      ],
+      [
+        "New Paradigm beans",
+        "Coffee wedge"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        72
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        53
+      ]
+    ],
+    "score_method": "Website 72: email, phone and address public; homepage fetch flaky. Proof 68: Broadsheet/SMH naming owners. Offer clarity 45: cafe vs subscription/retail equal. Tracking 28: no public weekday return rate. Overall is a straight mean. Couple-run specialty cafe treated as inside ICP with check-band on capacity and roastery link.",
+    "search_lead": "Locals search cafe Summer Hill and specialty coffee Summer Hill. Volumes not measured.",
+    "keywords": [
+      [
+        "cafe Summer Hill",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "specialty coffee Summer Hill",
+        "Coffee door",
+        "Not measured"
+      ],
+      [
+        "brunch Summer Hill",
+        "Weekend door",
+        "Not measured"
+      ],
+      [
+        "pour over coffee Inner West Sydney",
+        "Geek door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Summer Hill cafes",
+        "does": "Same brunch race.",
+        "take": "Win on Ben/Carolin owner reply SLA and one named engine."
+      },
+      {
+        "name": "Multi-site cafe groups",
+        "does": "Volume race.",
+        "take": "Keep single-site specialty as measured promise."
+      },
+      {
+        "name": "Retail coffee subscriptions",
+        "does": "Home brew race.",
+        "take": "Name weekday cafe covers as counted hero."
+      },
+      {
+        "name": "World-class small hospitality",
+        "does": "One engine, cover log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Menu prices not confirmed. Homepage fetch unstable. Weekday return unknown. Roastery overlap capacity unknown.",
+    "creative": "Honest angle is Ben and Carolin pouring New Paradigm on Smith Street. Do not lead with equal cafe and subscription tiles.",
+    "money": "No confirmed menu prices on pages fetched. Planning question: Mon–Thu covers vs Sat–Sun. Unknown.",
+    "money_assumptions": "Couple-run single specialty cafe treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on capacity and New Paradigm link.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Cafe covers and coffee retail/subscription equal.",
+        "desired": "Planning: weekday specialty coffee or weekend brunch as only hero for 30 days.",
+        "demand": "Other door one click down.",
+        "ops": "Tag cover type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Walk-in hours; subscription interest form.",
+        "desired": "Planning: same-day reply on hello@; count subscription interest that never converted.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Pour-over and food menu claimed.",
+        "desired": "Planning: named hero pathway after first visit.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Neighbourhood regulars implied.",
+        "desired": "Planning: past guests due without a midweek return.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after a standout visit.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Couple-named specialty trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick weekday specialty coffee or weekend brunch as the only hero for 30 days.",
+      "Log next 10 days of covers: Mon–Thu vs Sat–Sun.",
+      "Same-day reply rule on hello@.",
+      "One referral ask after standout visits."
+    ],
+    "one": "Name one engine, count weekday returns, and ask for the referral.",
+    "decisions": [
+      "Ideal engine for the 30-day hero.",
+      "Whether coffee subscription stays secondary."
+    ]
+  },
+  {
+    "slug": "sydney-plumb-jobs",
+    "name": "Sydney Plumb Jobs",
+    "vertical": "Trades",
+    "place": "Petersham, NSW",
+    "fit": "90",
+    "site": "https://sydneyplumbjobs.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for John (surname not published). Public site, 18 Dec 2026. Not sent. Check-band: ~140 Google reviews + Sydney-wide coverage.",
+    "headline": "John-named owner plumber is the wedge. Residential, commercial and emergency still compete as equals.",
+    "lead": "Sydney Plumb Jobs is John's owner-on-tools plumbing and gas business (surname not published on pages fetched). sydneyplumbjobs@outlook.com; 0402 115 877. NSW Licence 362395C; ABN 48 005 397 211; licensed for natural gas and LPG. Site promises the same plumber John on every job, no call centre, $0 call-out even weekends, fixed price before work starts. Petersham and Inner West suburb pages sit alongside all-of-Sydney coverage language. Claims about 5.0 from roughly 138–143 Google reviews. Fees not published beyond $0 call-out. The constraint is one counted pathway strangers can choose — and a quote-to-book log. Check-band on review volume and Sydney-wide reach.",
+    "kpis": [
+      [
+        "John",
+        "Owner on tools"
+      ],
+      [
+        "Lic 362395C",
+        "Plumbing + gas"
+      ],
+      [
+        "$0 call-out",
+        "Pricing promise"
+      ],
+      [
+        "~140 Google reviews",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        92
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        59
+      ]
+    ],
+    "score_method": "Website 92: John named, email, phone, licence and ABN public. Proof 72: ~140 Google reviews claimed; licence verify path. Offer clarity 42: residential/commercial/emergency equal. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Owner plumber treated as inside ICP with check-band on review volume and Sydney-wide language.",
+    "search_lead": "Locals search plumber Petersham and plumber Stanmore. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Petersham",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "plumber Stanmore",
+        "Stanmore door",
+        "Not measured"
+      ],
+      [
+        "blocked drain Lewisham",
+        "Drain door",
+        "Not measured"
+      ],
+      [
+        "emergency plumber Inner West Sydney",
+        "Emergency door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West sole traders",
+        "does": "Same tools race.",
+        "take": "Win on John-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "Franchise plumbers",
+        "does": "Volume race.",
+        "take": "Keep no-call-centre owner-on-tools as measured promise."
+      },
+      {
+        "name": "Lead-gen drain brands",
+        "does": "Marketing race.",
+        "take": "Name blocked drains as counted hero."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees beyond $0 call-out not published. Quote-to-book unknown. Surname not public.",
+    "creative": "Honest angle is John on every job + licence + $0 call-out. Do not lead with a multi-door equal menu.",
+    "money": "No job fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Owner-operator plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on ~140 reviews and Sydney-wide coverage.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Residential, commercial and emergency equal.",
+        "desired": "Planning: blocked drains or hot water as only hero for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / photo quote.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Fixed price before tools claimed.",
+        "desired": "Planning: named scope after first visit.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat customers claimed via reviews.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after job complete.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "John-named owner trust is claimed. Equal service doors hide which pathway fills the diary.",
+    "start": [
+      "Pick blocked drains or hot water as the only hero for 30 days.",
+      "Log next 10 quotes: booked, stalled, or lost.",
+      "Same-day reply rule on email / phone.",
+      "One referral ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether commercial stays secondary."
+    ]
   }
 ]
