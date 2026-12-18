@@ -30097,5 +30097,307 @@
       "Ideal engine for the 30-day hero.",
       "Whether catering stays secondary."
     ]
+  },
+  {
+    "slug": "tax-management-consultants",
+    "name": "Tax Management Consultants",
+    "vertical": "Accounting",
+    "place": "Five Dock, NSW",
+    "fit": "90",
+    "site": "http://taxmc.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Max Raiola. Public site, 18 Dec 2026. Not sent. Check-band: Robert Barbariol also named on a guides page.",
+    "headline": "Max-named Five Dock CPA / tax agent is the wedge. Returns, advice and property tax still compete as equals.",
+    "lead": "Tax Management Consultants is Max Raiola's CPA / tax-agent practice at Suite 6, 205–211 Great North Road, Five Dock NSW 2046. info@taxmc.com.au; 02 9712 5633. LinkedIn positions Max as sole practitioner since ~1990. Check-band: a guides page also names Robert Barbariol — confirm sole vs multi before treating as pure sole. The constraint is one counted pathway strangers can choose — and an enquiry-to-retainer log.",
+    "kpis": [
+      [
+        "Max Raiola",
+        "CPA / tax agent"
+      ],
+      [
+        "Since ~1990",
+        "Tenure"
+      ],
+      [
+        "Five Dock Great North Rd",
+        "Local base"
+      ],
+      [
+        "Sole-practitioner claim",
+        "Structure (check-band)"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        70
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        49
+      ]
+    ],
+    "score_method": "Website 70: email, phone and address public. Proof 55: long tenure claimed; thin review volume. Offer clarity 45: returns/advice/property equal. Tracking 25: no public enquiry-to-retainer. Overall is a straight mean. Sole CPA treated as inside ICP with check-band on second name on site.",
+    "search_lead": "Owners search accountant Five Dock and tax agent Canada Bay. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Five Dock",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "tax agent Canada Bay",
+        "Tax door",
+        "Not measured"
+      ],
+      [
+        "CPA Great North Road",
+        "Local door",
+        "Not measured"
+      ],
+      [
+        "SME tax returns Inner West",
+        "SME door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Five Dock accountants",
+        "does": "Same return race.",
+        "take": "Win on Max reply SLA and one named hero."
+      },
+      {
+        "name": "National online tax brands",
+        "does": "Volume race.",
+        "take": "Keep Five Dock CPA tenure as measured promise."
+      },
+      {
+        "name": "Property tax specialists",
+        "does": "Niche race.",
+        "take": "Name SME returns as counted hero if chosen."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, retainer log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Enquiry-to-retainer unknown. Sole vs multi (Barbariol) unresolved.",
+    "creative": "Honest angle is Max as long-tenure Five Dock CPA. Do not lead with equal property/SME tiles until one hero is chosen.",
+    "money": "No confirmed fee schedule on pages fetched. Planning question: enquiries last month that retained. Unknown.",
+    "money_assumptions": "Sole CPA treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on second named accountant.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Returns, advice and property equal.",
+        "desired": "Planning: SME tax returns or business advisory as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never retained.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Guides and spreadsheets claimed.",
+        "desired": "Planning: named onboarding checklist after first meeting.",
+        "demand": "One checklist.",
+        "ops": "Engagement letter."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat not coded.",
+        "desired": "Planning: past clients due without a booked return.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each lodged return.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Max-named tenure is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick SME tax returns or business advisory as the only hero for 30 days.",
+      "Log enquiry-to-retainer for two weeks.",
+      "Same-day reply rule on info@ / 02 9712.",
+      "One referral ask after each lodged return."
+    ],
+    "one": "Name one pathway, count enquiry-to-retainer, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether Barbariol changes sole-practitioner fit."
+    ]
+  },
+  {
+    "slug": "leichhardt-physiotherapy",
+    "name": "Leichhardt Physiotherapy Clinic",
+    "vertical": "Physio",
+    "place": "Leichhardt, NSW",
+    "fit": "91",
+    "site": "https://www.arphysio4all.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Anthony Ruggeri. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Anthony-named Leichhardt physio since 1993 is the wedge. Physio, pilates and hydro still compete as equals.",
+    "lead": "Leichhardt Physiotherapy Clinic is Anthony Ruggeri's owner-operated practice at Shop 48, The Italian Forum, 23 Norton Street, Leichhardt NSW 2040. arphysio@iprimus.com.au; 02 9560 0061 / 0418 165 728. Established 1993; claims longest-established physio in Leichhardt / Inner West. Google ~5.0 from ~4 reviews (thin public proof). Musculoskeletal physio, clinical pilates, hydrotherapy, WorkCover and sports coverage. The constraint is one counted pathway strangers can choose — and a new-patient booking-to-plan log.",
+    "kpis": [
+      [
+        "Anthony Ruggeri",
+        "Owner / principal"
+      ],
+      [
+        "Since 1993",
+        "Tenure"
+      ],
+      [
+        "Italian Forum Leichhardt",
+        "Local base"
+      ],
+      [
+        "~5.0 · ~4 reviews",
+        "Thin proof"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        48
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 85: email, dual phones, address and services public. Proof 48: long tenure claimed but only ~4 Google reviews. Offer clarity 45: physio/pilates/hydro/sports equal. Tracking 28: no public booking-to-plan. Overall is a straight mean. Owner physio treated as inside ICP.",
+    "search_lead": "Locals search physiotherapist Leichhardt and pilates Norton Street. Volumes not measured.",
+    "keywords": [
+      [
+        "physiotherapist Leichhardt",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "clinical pilates Leichhardt",
+        "Pilates door",
+        "Not measured"
+      ],
+      [
+        "sports physio Inner West",
+        "Sports door",
+        "Not measured"
+      ],
+      [
+        "WorkCover physio Leichhardt",
+        "WorkCover door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Norton Street physios",
+        "does": "Same rehab race.",
+        "take": "Win on Anthony reply SLA and one named hero."
+      },
+      {
+        "name": "Multi-site physio brands",
+        "does": "Volume race.",
+        "take": "Keep longest-established local as measured promise."
+      },
+      {
+        "name": "Standalone pilates studios",
+        "does": "Studio race.",
+        "take": "Name clinical pilates as counted hero if chosen."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, plan log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Booking-to-plan unknown. Review volume thin.",
+    "creative": "Honest angle is Anthony since 1993 at the Italian Forum. Do not lead with equal pilates/hydro tiles.",
+    "money": "HICAPS / private health / DVA / Medicare pathways named. Planning question: new patients last month who finished a plan. Unknown.",
+    "money_assumptions": "Owner single-site physio treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Physio, pilates, hydro and sports equal.",
+        "desired": "Planning: musculoskeletal physio or clinical pilates as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag booking type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count bookings that never started a plan.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Initial assessment claimed.",
+        "desired": "Planning: named plan length after first consult.",
+        "demand": "One checklist.",
+        "ops": "Treatment plan sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat not coded.",
+        "desired": "Planning: past patients due without a booked return.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after plan completion.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Anthony-named tenure is claimed. Equal engines hide which pathway fills the diary.",
+    "start": [
+      "Pick musculoskeletal physio or clinical pilates as the only hero for 30 days.",
+      "Log new-patient booking-to-plan for two weeks.",
+      "Same-day reply rule on arphysio@ / 02 9560.",
+      "One referral ask after each completed plan."
+    ],
+    "one": "Name one pathway, count booking-to-plan, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether pilates stays secondary."
+    ]
   }
 ]
