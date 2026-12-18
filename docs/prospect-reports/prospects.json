@@ -24359,5 +24359,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether hospitality clients stay the named niche."
     ]
+  },
+  {
+    "slug": "marques-dental",
+    "name": "Marques Dental",
+    "vertical": "Dental",
+    "place": "Marrickville, NSW",
+    "fit": "90",
+    "site": "https://www.marquesdental.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Regina Marques. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Regina-named Marrickville owner dentist is the wedge. Check-ups, children and cosmetic tiles still compete as equals.",
+    "lead": "Marques Dental is Dr Regina Marques's owner-run practice at Suite 5, 394 Marrickville Road, Marrickville NSW 2204. info@marquesdental.com.au; 0413 454 242 and 02 9560 0659. Founded and run by Regina since 1995; NSW registered 1993 after Brazilian training. Care in English, Portuguese and Spanish. Visiting Dental Officer with NSW Health across Sydney Children's Hospital, Royal Hospital for Women and Prince of Wales. Equal long service menu from general dentistry and professional cleans through nitrous, gum disease, guards, dentures, implants, children's/CDBS, crowns, emergency, root canal, cosmetic and whitening. Fees not published. Google rating/count not on pages fetched. The constraint is one counted pathway strangers can choose — and a recall log.",
+    "kpis": [
+      [
+        "Dr Regina Marques",
+        "Owner since 1995"
+      ],
+      [
+        "Marrickville base",
+        "Inner West"
+      ],
+      [
+        "EN / PT / ES",
+        "Language wedge"
+      ],
+      [
+        "30+ years",
+        "Tenure"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        74
+      ],
+      [
+        "Offer clarity",
+        36
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        57
+      ]
+    ],
+    "score_method": "Website 88: owner email, phones, address and founder story public. Proof 74: tenure since 1995 and VDO roles. Offer clarity 36: long equal service menu. Tracking 28: no public recall rate. Overall is a straight mean. Owner-run single-site practice treated as inside ICP.",
+    "search_lead": "Locals search dentist Marrickville and Portuguese dentist Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Marrickville",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "Portuguese dentist Sydney",
+        "Language door",
+        "Not measured"
+      ],
+      [
+        "family dentist Inner West",
+        "Family door",
+        "Not measured"
+      ],
+      [
+        "children dentist Marrickville",
+        "CDBS door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West owner dentists",
+        "does": "Same chair race.",
+        "take": "Win on Regina-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-dentist clinics",
+        "does": "Capacity race.",
+        "take": "Keep owner-run multilingual care as measured promise."
+      },
+      {
+        "name": "Cosmetic-first practices",
+        "does": "Smile race.",
+        "take": "Name check-up/clean as counted hero."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, recall, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google count not confirmed. Recall unknown.",
+    "creative": "Honest angle is Regina owner since 1995 + Portuguese/Spanish care. Do not lead with a long equal service menu.",
+    "money": "No fees on pages fetched. Planning question: patients 7–14 months past a clean. Unknown.",
+    "money_assumptions": "Owner-run single-site dentist treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "General, cleans, children, cosmetic, emergency equal.",
+        "desired": "Planning: check-up/clean as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / online booking.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Personalised care claimed.",
+        "desired": "Planning: named plan after first visit.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Prevention named.",
+        "desired": "Planning: patients due without a booked recall.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after completed course of care.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Regina-named Marrickville trust is claimed. Equal tiles hide which pathway fills the diary.",
+    "start": [
+      "Pick check-up/clean as the only hero for 30 days.",
+      "Recall list: patients 7–14 months since a clean.",
+      "Same-day reply rule on info@.",
+      "Log next 10 emergencies that did not book."
+    ],
+    "one": "Name one pathway, count recall, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether Portuguese/Spanish stays the named niche."
+    ]
+  },
+  {
+    "slug": "lauren-electrical",
+    "name": "Lauren Electrical",
+    "vertical": "Trades",
+    "place": "Earlwood, NSW",
+    "fit": "91",
+    "site": "https://laurenelectrical.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Lauren Brown. Public site + directories, 18 Dec 2026. Not sent.",
+    "headline": "Lauren-named Inner West owner electrician is the wedge. Domestic, commercial and a long job list still compete as equals.",
+    "lead": "Lauren Electrical is Lauren Brown's owner-operated electrical contracting business based in Earlwood / Sydney Inner West. laurenelectrical@gmail.com; 0407 747 867. NSW Lic 285947C; ABN 55 959 884 492. Working since 2005; site claims 18 years community reputation and a lifetime workmanship guarantee. Domestic and commercial. Directory lists general light and power, LED, safety inspections, switchboard upgrades, garden lighting, smoke detectors, testing and tagging. Fees not published. Google rating/count not confirmed on pages fetched. The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Lauren Brown",
+        "Owner on tools"
+      ],
+      [
+        "Lic 285947C",
+        "Owner-operator"
+      ],
+      [
+        "Earlwood / Inner West",
+        "Service base"
+      ],
+      [
+        "Since 2005",
+        "Tenure"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        84
+      ],
+      [
+        "Proof",
+        66
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 84: owner named on site; email/phone from directories; licence public. Proof 66: tenure and lifetime guarantee; review count not confirmed. Offer clarity 40: domestic/commercial + long job list. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Owner-operator treated as inside ICP.",
+    "search_lead": "Locals search electrician Inner West Sydney and electrician Earlwood. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Inner West Sydney",
+        "Home corridor",
+        "Not measured"
+      ],
+      [
+        "electrician Earlwood",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Marrickville",
+        "Switchboard door",
+        "Not measured"
+      ],
+      [
+        "female electrician Sydney",
+        "Trust door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West sole traders",
+        "does": "Same tools race.",
+        "take": "Win on Lauren-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "Franchise sparkies",
+        "does": "Volume race.",
+        "take": "Keep owner-operator as measured promise."
+      },
+      {
+        "name": "Builder-tied electricians",
+        "does": "Project race.",
+        "take": "Name residential maintenance as counted hero."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Quote-to-book unknown. Google count not confirmed.",
+    "creative": "Honest angle is Lauren owner-operator Inner West + lifetime workmanship. Do not lead with a long equal job list.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Owner-operator electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Domestic, commercial and long job list equal.",
+        "desired": "Planning: switchboard or residential maintenance as only hero for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Obligation-free quote claimed.",
+        "desired": "Planning: named scope after first quote visit.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Lifetime guarantee claimed.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after job complete.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Lauren-named owner trust is claimed. Equal job tiles hide which pathway fills the diary.",
+    "start": [
+      "Pick switchboard upgrade or residential maintenance as the only hero for 30 days.",
+      "Log next 10 quotes: booked, stalled, or lost.",
+      "Same-day reply rule on laurenelectrical@.",
+      "One referral ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether commercial stays secondary."
+    ]
   }
 ]
