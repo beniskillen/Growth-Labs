@@ -21037,5 +21037,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether crew size changes ICP check-band."
     ]
+  },
+  {
+    "slug": "capraro-consulting",
+    "name": "Capraro Consulting",
+    "vertical": "Accounting",
+    "place": "Concord, NSW",
+    "fit": "90",
+    "site": "https://capraroconsulting.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Carla Capraro. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Carla-named Concord CPA is the wedge. Tax compliance, advisory, management accounting and ASIC still compete as equals.",
+    "lead": "Capraro Consulting is Carla Capraro's CPA and registered tax agent practice serving SMEs and start-ups from Concord NSW 2137 (PO Box 478). mail@capraroconsulting.com.au. Almost 30 years Inner West public practice. Equal doors: taxation/bookkeeping/accounting (incl. BAS, ASIC secretarial, payroll, SMSF admin), business consulting/advisory, management accounting, and registered ASIC agent. Fees not published. Phone not on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-engage log.",
+    "kpis": [
+      [
+        "Carla Capraro",
+        "CPA / tax agent"
+      ],
+      [
+        "Concord Inner West",
+        "~30 years practice"
+      ],
+      [
+        "SME + start-ups",
+        "Client focus"
+      ],
+      [
+        "Four equal doors",
+        "Offer clarity gap"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        65
+      ],
+      [
+        "Offer clarity",
+        38
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 85: founder story, email, services and TPB/CPA claims public; phone missing. Proof 65: tenure and credentials. Offer clarity 38: four equal service doors. Tracking 28: no public enquiry-to-engage rate. Overall is a straight mean. Solo practice treated as inside ICP.",
+    "search_lead": "Locals search accountant Concord and tax agent Inner West Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Concord NSW",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "tax agent Inner West Sydney",
+        "Tax door",
+        "Not measured"
+      ],
+      [
+        "SME business advisor Concord",
+        "Advisory door",
+        "Not measured"
+      ],
+      [
+        "SMSF accountant Inner West",
+        "SMSF door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West sole practitioners",
+        "does": "Same compliance race.",
+        "take": "Win on Carla-CPA reply SLA and one named pathway."
+      },
+      {
+        "name": "National accounting brands",
+        "does": "Volume race.",
+        "take": "Keep personal CPA advisor as measured promise."
+      },
+      {
+        "name": "Bookkeeping-only desks",
+        "does": "Price race.",
+        "take": "Name SME tax compliance as counted hero."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, diagnostic, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Phone missing on site. Enquiry-to-engage unknown.",
+    "creative": "Honest angle is Carla CPA + Concord Inner West tenure. Do not lead with four equal service doors.",
+    "money": "No fees on pages fetched. Planning question: new enquiries last month that engaged. Unknown.",
+    "money_assumptions": "Solo CPA practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Tax, advisory, management accounting, ASIC equal.",
+        "desired": "Planning: SME tax compliance or new business advisory as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Email only on site.",
+        "desired": "Planning: same-day reply; count enquiries that never engaged.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Broad service menu claimed.",
+        "desired": "Planning: named scope after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing compliance implied.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after lodgement/advisory complete.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Carla-named Concord trust is claimed. Equal doors hide which pathway fills the week.",
+    "start": [
+      "Pick SME tax compliance or new business advisory as the only hero for 30 days.",
+      "Log next 10 enquiries: engaged, stalled, or lost.",
+      "Same-day reply rule on mail@.",
+      "One referral ask after each completed engagement."
+    ],
+    "one": "Name one pathway, count enquiry-to-engage, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether phone capture should be added to the site."
+    ]
+  },
+  {
+    "slug": "john-perdikaris-co",
+    "name": "John Perdikaris & Co",
+    "vertical": "Accounting",
+    "place": "Hurlstone Park, NSW",
+    "fit": "89",
+    "site": "https://johnperdikaris.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for John Perdikaris. Public listings, 18 Dec 2026. Not sent. Site returned 500 at research time.",
+    "headline": "John-named sole tax practitioner is the wedge. Individual returns and SME tax still compete as equals.",
+    "lead": "John Perdikaris & Co is John Perdikaris's sole tax consulting practice based in Hurlstone Park NSW 2193 (Inner West), after downsizing from a larger practice. john@johnperdikaris.com.au; 0470 112 204. 20+ years SME and individual returns claimed. Online/post document submit claimed. Public site returned HTTP 500 at research time — check-band on current offer detail. Fees not published. The constraint is one counted pathway strangers can choose — and an enquiry-to-engage log.",
+    "kpis": [
+      [
+        "John Perdikaris",
+        "Sole practitioner"
+      ],
+      [
+        "Hurlstone Park",
+        "Inner West"
+      ],
+      [
+        "20+ years tax",
+        "SME + individuals"
+      ],
+      [
+        "Site 500 at research",
+        "Check-band offers"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        45
+      ],
+      [
+        "Proof",
+        60
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        43
+      ]
+    ],
+    "score_method": "Website 45: contact details from public listings; primary site 500 at research. Proof 60: sole-practice story and tenure from public profiles. Offer clarity 40: individual vs SME equal. Tracking 28: no public enquiry-to-engage rate. Overall is a straight mean. Sole practitioner treated as inside ICP with check-band on site/offers.",
+    "search_lead": "Locals search tax agent Hurlstone Park and accountant Canterbury. Volumes not measured.",
+    "keywords": [
+      [
+        "tax agent Hurlstone Park",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "accountant Canterbury Sydney",
+        "Local door",
+        "Not measured"
+      ],
+      [
+        "SME tax return Inner West",
+        "SME door",
+        "Not measured"
+      ],
+      [
+        "individual tax return Dulwich Hill",
+        "Individual door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West sole agents",
+        "does": "Same lodgement race.",
+        "take": "Win on John-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "National tax brands",
+        "does": "Volume race.",
+        "take": "Keep personal sole practitioner as measured promise."
+      },
+      {
+        "name": "Online-only tax apps",
+        "does": "Convenience race.",
+        "take": "Name SME tax as counted hero with human reply."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, diagnostic, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Primary site 500 at research. Fees not published. Enquiry-to-engage unknown.",
+    "creative": "Honest angle is John sole practitioner after downsizing. Do not invent service tiles the site could not confirm.",
+    "money": "No fees confirmed. Planning question: enquiries last month that engaged. Unknown.",
+    "money_assumptions": "Sole tax practitioner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band until site is reachable.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Individual and SME tax equal (from profiles).",
+        "desired": "Planning: SME tax or individual returns as only hero for 30 days.",
+        "demand": "Other work one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never engaged.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Online document submit claimed.",
+        "desired": "Planning: named scope after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Annual returns implied.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after lodgement complete.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "John-named sole-practice trust is claimed. Site outage hides which pathway fills the week. Check-band until offers re-verified.",
+    "start": [
+      "Pick SME tax or individual returns as the only hero for 30 days.",
+      "Log next 10 enquiries: engaged, stalled, or lost.",
+      "Same-day reply rule on john@.",
+      "One referral ask after each completed lodgement."
+    ],
+    "one": "Name one pathway, count enquiry-to-engage, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether site outage changes fit until re-verified."
+    ]
   }
 ]
