@@ -31003,5 +31003,307 @@
       "Ideal engine for the 30-day hero.",
       "Whether lunch stays secondary."
     ]
+  },
+  {
+    "slug": "darling-street-plumbing",
+    "name": "Darling Street Plumbing",
+    "vertical": "Plumbing",
+    "place": "Balmain, NSW",
+    "fit": "92",
+    "site": "https://darlingstreetplumbing.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Chris Billett. Public site, 18 Dec 2026. Not sent. Phone-only public contact.",
+    "headline": "Chris-on-every-job Balmain plumber is the wedge. Emergency, drains and general still compete as equals.",
+    "lead": "Darling Street Plumbing is Chris Billett's owner-run plumbing business (CB & MS Pty Ltd; licence 261581C) at 9 Gladstone St, Balmain NSW 2041. Phone-only public contact: 0475 728 377. Family-run since ~2014; Chris born in the Inner West and lives locally; handles all calls and jobs himself. Google ~5.0 from ~31–32 reviews. Blocked drains and 24/7 emergency named. Serves Balmain, Rozelle, Birchgrove, Lilyfield, Leichhardt, Glebe, Annandale. The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Chris Billett",
+        "Owner on every job"
+      ],
+      [
+        "Licence 261581C",
+        "NSW plumber"
+      ],
+      [
+        "~5.0 · ~31–32 reviews",
+        "Proof"
+      ],
+      [
+        "Balmain local",
+        "Home base"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        75
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 75: phone, licence and Chris-direct claim public; no public email. Proof 70: ~31–32 Google reviews. Offer clarity 48: emergency/drains/general equal. Tracking 28: no public quote-to-book. Overall is a straight mean. Owner plumber treated as inside ICP.",
+    "search_lead": "Locals search plumber Balmain and blocked drain Rozelle. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Balmain",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "blocked drain Rozelle",
+        "Drain door",
+        "Not measured"
+      ],
+      [
+        "emergency plumber Birchgrove",
+        "Emergency door",
+        "Not measured"
+      ],
+      [
+        "plumber Gladstone Street Balmain",
+        "Local door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Balmain/Rozelle plumbers",
+        "does": "Same job race.",
+        "take": "Win on Chris reply SLA and one named hero."
+      },
+      {
+        "name": "Sydney-wide emergency ads",
+        "does": "Lead-gen race.",
+        "take": "Keep Chris-on-every-job as measured promise."
+      },
+      {
+        "name": "Franchise drain brands",
+        "does": "Volume race.",
+        "take": "Name blocked drains as counted hero if chosen."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "No public email. Quote-to-book unknown. Capacity vs 24/7 claim unknown.",
+    "creative": "Honest angle is Chris answering and doing every Balmain job himself. Do not lead with equal emergency/general tiles.",
+    "money": "No confirmed schedule of rates on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Owner plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Emergency, drains and general equal.",
+        "desired": "Planning: blocked drains or emergency call-out as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag job type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone only.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Diagnose on site.",
+        "desired": "Planning: named package after first visit.",
+        "demand": "One checklist.",
+        "ops": "Job sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat not coded.",
+        "desired": "Planning: past customers due without a booked return.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed drain or emergency job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Chris-direct trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick blocked drains or emergency call-out as the only hero for 30 days.",
+      "Log quote-to-book for two weeks.",
+      "Same-day reply rule on 0475 728 377.",
+      "One referral ask after each completed drain or emergency job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether emergency stays secondary."
+    ]
+  },
+  {
+    "slug": "high-point-plumbing",
+    "name": "High Point Plumbing",
+    "vertical": "Plumbing",
+    "place": "Canada Bay, NSW",
+    "fit": "90",
+    "site": "https://highpointplumbing.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Paul (surname not public — staged as Paul Owner). Public site, 18 Dec 2026. Not sent.",
+    "headline": "Paul-local Canada Bay plumber since 2014 is the wedge. Drains, hot water and gas still compete as equals.",
+    "lead": "High Point Plumbing Pty Ltd (ABN 18 613 506 817) is Paul's owner-run plumbing business established ~2014 in the Canada Bay / 2046 area. info@highpointplumbing.com.au; 0422 570 997. Surname not published on the site — staged as Paul Owner. Claims 15+ years in the trade and still lives locally. General plumbing, drainage, hot water, renovations and gas. The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Paul (Owner)",
+        "Owner on tools"
+      ],
+      [
+        "Since ~2014",
+        "Tenure"
+      ],
+      [
+        "Canada Bay / 2046",
+        "Local base"
+      ],
+      [
+        "15+ years trade",
+        "Experience"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Proof",
+        45
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        50
+      ]
+    ],
+    "score_method": "Website 80: email, phone and services public. Proof 45: tenure claimed; thin public review volume on fetch. Offer clarity 45: drains/hot water/gas/renovations equal. Tracking 28: no public quote-to-book. Overall is a straight mean. Owner plumber treated as inside ICP.",
+    "search_lead": "Locals search plumber Drummoyne and blocked drain Five Dock. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Drummoyne",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "blocked drain Five Dock",
+        "Drain door",
+        "Not measured"
+      ],
+      [
+        "hot water plumber Canada Bay",
+        "Hot water door",
+        "Not measured"
+      ],
+      [
+        "gas plumber Abbotsford",
+        "Gas door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Canada Bay sole plumbers",
+        "does": "Same job race.",
+        "take": "Win on Paul reply SLA and one named hero."
+      },
+      {
+        "name": "Sydney-wide emergency ads",
+        "does": "Lead-gen race.",
+        "take": "Keep local Canada Bay as measured promise."
+      },
+      {
+        "name": "Franchise drain brands",
+        "does": "Volume race.",
+        "take": "Name blocked drains as counted hero if chosen."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Surname not public. Licence number not confirmed on pages fetched. Quote-to-book unknown.",
+    "creative": "Honest angle is Paul living locally in Canada Bay since establishing High Point in 2014. Do not invent a surname.",
+    "money": "No confirmed schedule of rates on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Owner plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Drains, hot water, gas and renovations equal.",
+        "desired": "Planning: blocked drains or hot water as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag job type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "General plumbing claimed.",
+        "desired": "Planning: named package after first visit.",
+        "demand": "One checklist.",
+        "ops": "Job sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat not coded.",
+        "desired": "Planning: past customers due without a booked return.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed drain or hot-water job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Paul-local trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick blocked drains or hot water as the only hero for 30 days.",
+      "Log quote-to-book for two weeks.",
+      "Same-day reply rule on info@ / 0422.",
+      "One referral ask after each completed drain or hot-water job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether gas stays secondary."
+    ]
   }
 ]
