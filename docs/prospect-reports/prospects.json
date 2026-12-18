@@ -22245,5 +22245,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether site outage changes fit until re-verified."
     ]
+  },
+  {
+    "slug": "parkside-pilates",
+    "name": "Parkside Pilates",
+    "vertical": "Physio",
+    "place": "Earlwood, NSW",
+    "fit": "91",
+    "site": "https://parksidepilates.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Renee Kera. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Renee-named Earlwood founder studio is the wedge. Group, semi-private and private Pilates still compete as equals.",
+    "lead": "Parkside Pilates is Renee Kera's founder-led intimate Pilates studio at 339 Homer Street, Earlwood NSW 2206. renee@parksidepilates.com.au; 0483 989 252. Polestar Diploma instructor with 26+ years movement experience; women 40+/perimenopause strength focus claimed. Published fees: casual group $45; semi-private $60. Free 15-minute call CTA. Equal doors: group Reformer/Tower/Mat, semi-private, and private. Grew from home garage studio. The constraint is one counted pathway strangers can choose — and a call-to-book log.",
+    "kpis": [
+      [
+        "Renee Kera",
+        "Founder / Polestar"
+      ],
+      [
+        "Earlwood single site",
+        "Inner West"
+      ],
+      [
+        "Group $45 / semi $60",
+        "Fees published"
+      ],
+      [
+        "Free 15-min call",
+        "Capture present"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        94
+      ],
+      [
+        "Proof",
+        75
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        40
+      ],
+      [
+        "Overall",
+        63
+      ]
+    ],
+    "score_method": "Website 94: founder, email, phone, address, fees and call CTA public. Proof 75: tenure and Polestar credential. Offer clarity 42: three equal formats. Tracking 40: free call present; call-to-book not public. Overall is a straight mean. Founder studio treated as inside ICP.",
+    "search_lead": "Locals search pilates Earlwood and reformer pilates Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "pilates Earlwood",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "reformer pilates Inner West Sydney",
+        "Reformer door",
+        "Not measured"
+      ],
+      [
+        "pilates for women over 40 Sydney",
+        "Women 40+ door",
+        "Not measured"
+      ],
+      [
+        "private pilates Earlwood",
+        "Private door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West boutiques",
+        "does": "Same reformer race.",
+        "take": "Win on Renee-founder reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-site pilates brands",
+        "does": "Volume race.",
+        "take": "Keep intimate known-by-name studio as measured promise."
+      },
+      {
+        "name": "Gym pilates desks",
+        "does": "Price race.",
+        "take": "Name free call + intro group as counted hero."
+      },
+      {
+        "name": "World-class small studio",
+        "does": "One pathway, diagnostic, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Call-to-book unknown. Review volume not confirmed on pages fetched.",
+    "creative": "Honest angle is Renee founder + Earlwood intimate / women 40+. Do not lead with three equal formats.",
+    "money": "Published: group $45; semi-private $60. Planning question: free calls last month that booked. Unknown.",
+    "money_assumptions": "Founder intimate studio with published fees treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Group, semi-private, private equal.",
+        "desired": "Planning: free 15-min call into intro group pack as only hero for 30 days.",
+        "demand": "Private one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / free call.",
+        "desired": "Planning: same-day reply; count calls that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Starting-point advice claimed.",
+        "desired": "Planning: named first-pack after call.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Community studio claimed.",
+        "desired": "Planning: past clients due without a booked pack.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after intro pack complete.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Renee-named Earlwood trust is real. Equal formats hide which pathway fills the week.",
+    "start": [
+      "Pick free 15-min call into intro group as the only hero for 30 days.",
+      "Log next 10 free calls: booked, stalled, or lost.",
+      "Same-day reply rule on renee@.",
+      "One referral ask after each completed intro pack."
+    ],
+    "one": "Name one pathway, count call-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether women 40+ stays the named niche."
+    ]
+  },
+  {
+    "slug": "laura-halls-pilates",
+    "name": "Laura Halls Pilates",
+    "vertical": "Physio",
+    "place": "Woollahra, NSW",
+    "fit": "90",
+    "site": "https://laurahallspilates.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Laura Halls. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Laura-named private classical studio is the wedge. Waitlist interest and private sessions still need one counted door.",
+    "lead": "Laura Halls Pilates is Laura Halls's owner-led private classical/Cadillac Pilates studio at Level 2, 36-40 Queen Street, Woollahra (Paddington village). hello@laurahallspilates.com. Intimate member studio; private member interest received by waitlist only. Polestar comprehensive/rehab training claimed. Fees not published. Phone not on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-waitlist log. Check-band on at-capacity waitlist.",
+    "kpis": [
+      [
+        "Laura Halls",
+        "Owner / Polestar"
+      ],
+      [
+        "Woollahra Queen St",
+        "Private studio"
+      ],
+      [
+        "Waitlist only",
+        "Check-band capacity"
+      ],
+      [
+        "Classical / Cadillac",
+        "Named method"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        60
+      ]
+    ],
+    "score_method": "Website 85: founder story, email, address and waitlist posture public; phone missing. Proof 70: personal scoliosis-to-studio story and Polestar training. Offer clarity 55: private/waitlist clearer than multi-tile menus. Tracking 30: no public enquiry-to-waitlist rate. Overall is a straight mean. Private studio treated as inside ICP with check-band on capacity.",
+    "search_lead": "Locals search private pilates Paddington and classical pilates Woollahra. Volumes not measured.",
+    "keywords": [
+      [
+        "private pilates Paddington",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "classical pilates Woollahra",
+        "Method door",
+        "Not measured"
+      ],
+      [
+        "cadillac pilates Eastern Suburbs",
+        "Equipment door",
+        "Not measured"
+      ],
+      [
+        "pilates studio Queen Street Woollahra",
+        "Local door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Eastern Suburbs privates",
+        "does": "Same chair race.",
+        "take": "Win on Laura-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "Group reformer brands",
+        "does": "Volume race.",
+        "take": "Keep private classical as measured promise."
+      },
+      {
+        "name": "Physio-clinic pilates",
+        "does": "Clinical race.",
+        "take": "Name waitlist / private intro as counted hero."
+      },
+      {
+        "name": "World-class small studio",
+        "does": "One pathway, diagnostic, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Phone missing. Enquiry-to-waitlist unknown. Capacity is a check-band.",
+    "creative": "Honest angle is Laura private classical + waitlist discipline. Do not invent open class packs the site does not offer.",
+    "money": "No fees on pages fetched. Planning question: waitlist enquiries last month that became members. Unknown.",
+    "money_assumptions": "Private waitlist studio treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on at-capacity posture.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Waitlist-only member interest.",
+        "desired": "Planning: waitlist / private intro enquiry as only hero for 30 days.",
+        "demand": "None competing tiles.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Email hello@.",
+        "desired": "Planning: same-day reply; count enquiries that never joined waitlist.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Personalised private sessions claimed.",
+        "desired": "Planning: named first private after waitlist open.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Lifelong client relationships claimed.",
+        "desired": "Planning: members due without a booked block.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after first block complete.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Laura-named private trust is real. Waitlist capacity is a check-band — still stage as high-fit with counted enquiry path.",
+    "start": [
+      "Pick waitlist / private intro enquiry as the only hero for 30 days.",
+      "Log next 10 enquiries: waitlisted, stalled, or lost.",
+      "Same-day reply rule on hello@.",
+      "One referral ask after each completed first block."
+    ],
+    "one": "Name one pathway, count enquiry-to-waitlist, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether waitlist capacity changes ICP check-band."
+    ]
   }
 ]
