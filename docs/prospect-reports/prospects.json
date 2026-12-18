@@ -18017,5 +18017,307 @@
       "Ideal pathway for the 30-day hero.",
       "Hands-on-first vs class-first entry."
     ]
+  },
+  {
+    "slug": "bay-dental-studio",
+    "name": "Bay Dental Studio",
+    "vertical": "Dental",
+    "place": "Elizabeth Bay, NSW",
+    "fit": "90",
+    "site": "https://dentalstudio.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Barwin Yee. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Barwin-named Elizabeth Bay owner dentist is the wedge. General care, implants and injectables still compete as equals.",
+    "lead": "Bay Dental Studio is Dr Barwin Yee's owner-operated boutique dental surgery at 39 Elizabeth Bay Rd, Elizabeth Bay NSW 2011, serving Potts Point and surrounding Eastern Suburbs. smile@dentalstudio.com.au; (02) 9327 6856. Owned and operated by Dr Yee for over 20 years; clients claimed via personal recommendation. BDS Otago; certificates in Straumann, Branemark and Osstem implants, Inman Aligner, and injectables; ADA / HKDA / NZDA memberships claimed. Four dental assistants listed; single principal dentist. Google ~4.8 from ~53–54 reviews. Fees not published. The constraint is one counted pathway strangers can book — and a booking-to-show log.",
+    "kpis": [
+      [
+        "Dr Barwin Yee",
+        "Owner 20+ years"
+      ],
+      [
+        "Elizabeth Bay",
+        "Potts Point catchment"
+      ],
+      [
+        "~4.8 / ~53 reviews",
+        "Google proof"
+      ],
+      [
+        "Referral-led",
+        "Personal recommendation claim"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        59
+      ]
+    ],
+    "score_method": "Website 85: owner, email, phone, address and credentials public. Proof 80: Google ~4.8 from ~53 reviews. Offer clarity 42: general, implants and injectables equal. Tracking 30: no public booking-to-show rate. Overall is a straight mean. Owner boutique treated as inside ICP.",
+    "search_lead": "Locals search dentist Elizabeth Bay and dentist Potts Point. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Elizabeth Bay",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "dentist Potts Point",
+        "Catchment",
+        "Not measured"
+      ],
+      [
+        "dental implants Elizabeth Bay",
+        "Implant door",
+        "Not measured"
+      ],
+      [
+        "new patient dentist Potts Point",
+        "Entry door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Corporate dental groups",
+        "does": "Volume race.",
+        "take": "Win on Barwin-principal and reply SLA."
+      },
+      {
+        "name": "Peer Eastern Suburbs boutiques",
+        "does": "Similar menus.",
+        "take": "Win on booking-to-show and referral ask."
+      },
+      {
+        "name": "Implant specialist desks",
+        "does": "Procedure race.",
+        "take": "Keep new-patient exam or implant consult as measured promise."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Booking-to-show unknown. Service mix not measured.",
+    "creative": "Honest angle is Barwin owner + Elizabeth Bay recommendation. Do not lead with a three-tile equal menu.",
+    "money": "No fees on pages fetched. Planning question: new patients last month that showed. Unknown.",
+    "money_assumptions": "Owner Elizabeth Bay boutique treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "General, implants and injectables equal.",
+        "desired": "Planning: new-patient exam/clean or implant consult as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count bookings that never showed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Personalised care claim.",
+        "desired": "Planning: named plan after first visit.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Long-term patients implied.",
+        "desired": "Planning: past patients due without a booked recall.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Recommendation claim + ~53 reviews. Ask not coded.",
+        "desired": "Planning: ask after treatment complete.",
+        "demand": "Review / referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Barwin-named Elizabeth Bay trust is real. Equal service tiles hide which pathway fills the week.",
+    "start": [
+      "Pick new-patient exam/clean or implant consult as the only hero for 30 days.",
+      "Log next 10 new bookings: showed, cancelled, or no-show.",
+      "Same-day reply rule on smile@.",
+      "One review ask after each completed course of care."
+    ],
+    "one": "Name one pathway, count booking-to-show, and ask for the review.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Implant vs general-entry emphasis."
+    ]
+  },
+  {
+    "slug": "dp-electrical",
+    "name": "DP Electrical Installations",
+    "vertical": "Trades",
+    "place": "Eastern Suburbs, NSW",
+    "fit": "91",
+    "site": "https://dp-electrical.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dean Postlethwaite. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Dean-named Eastern Suburbs owner electrician is the wedge. Emergency, switchboards, smart home and strata still compete as equals.",
+    "lead": "DP Electrical Installations is Dean Postlethwaite's owner-operator electrical business serving Sydney's Eastern Suburbs (Randwick–Coogee catchment). info@dp-electrical.com.au; 0431 283 964. Licence 317662C; ABN 91 678 469 682; ~15 years claimed; Master Electricians Australia member claimed. Many equal doors: emergency, safety inspections, strata/RE maintenance, switchboards, residential, commercial, smoke alarms, smart home, CCTV/intercoms, data, lighting and fault finding. Google ~4.9 from ~47–48 reviews; site testimonials name Dean. Fees not published. The constraint is one counted job type strangers can book — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Dean Postlethwaite",
+        "Owner/operator"
+      ],
+      [
+        "Eastern Suburbs",
+        "Randwick–Coogee"
+      ],
+      [
+        "~4.9 / ~47 reviews",
+        "Google proof"
+      ],
+      [
+        "Many equal doors",
+        "Service sprawl"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        82
+      ],
+      [
+        "Offer clarity",
+        38
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        59
+      ]
+    ],
+    "score_method": "Website 88: owner, email, phone, licence/ABN and service menu public. Proof 82: Google ~4.9 from ~47 reviews. Offer clarity 38: many service tiles equal. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Owner electrician treated as inside ICP.",
+    "search_lead": "Locals search electrician Randwick and electrician Eastern Suburbs Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Randwick",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "electrician Eastern Suburbs Sydney",
+        "Catchment",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Coogee",
+        "Upgrade door",
+        "Not measured"
+      ],
+      [
+        "emergency electrician Eastern Suburbs",
+        "Fault door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Call-centre sparkies",
+        "does": "Dispatch race.",
+        "take": "Win on Dean-direct and reply SLA."
+      },
+      {
+        "name": "Peer East sole traders",
+        "does": "Similar menus.",
+        "take": "Win on quote-to-book and 4.9 proof."
+      },
+      {
+        "name": "Strata preferred contractors",
+        "does": "Panel race.",
+        "take": "Keep switchboard or fault find as measured promise."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One job type, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Quote-to-book unknown. Residential vs strata mix not measured.",
+    "creative": "Honest angle is Dean owner + Eastern Suburbs. Do not lead with a twelve-tile service grid.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Owner Eastern Suburbs electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Emergency, switchboards, smart home and strata equal.",
+        "desired": "Planning: switchboard upgrade or residential fault find as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Owner-operator claim.",
+        "desired": "Planning: named scope after first call.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat / strata implied.",
+        "desired": "Planning: past clients due without a booked safety check.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "~47 reviews. Ask not coded.",
+        "desired": "Planning: ask after job complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Dean-named Eastern Suburbs trust is real. Equal service tiles hide which job type fills the week.",
+    "start": [
+      "Pick switchboard upgrade or residential fault find as the only hero for 30 days.",
+      "Log next 10 quotes: booked, stalled, or lost.",
+      "Same-day reply rule on info@.",
+      "One review ask after each completed job."
+    ],
+    "one": "Name one job type, count quote-to-book, and ask for the review.",
+    "decisions": [
+      "Ideal job type for the 30-day hero.",
+      "Residential vs strata emphasis."
+    ]
   }
 ]
