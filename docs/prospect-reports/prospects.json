@@ -6657,5 +6657,301 @@
       "Whether EV charger volume is material or a brochure line.",
       "Published starting fee for a call-out if added later."
     ]
+  },
+  {
+    "slug": "boutique-dental-bondi",
+    "name": "Boutique Dental Bondi",
+    "vertical": "Dental",
+    "place": "Bondi Junction, NSW",
+    "fit": "90",
+    "site": "https://www.boutiquedental.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr William Choi. Public site, 18 Dec 2026. Owner email is Gmail — deliverability risk later. Not sent.",
+    "headline": "The $300 new-patient visit is the wedge. General, cosmetic, implants and Invisalign still compete as equals.",
+    "lead": "Boutique Dental Bondi is Dr William Choi's Bondi Junction clinic (Shop 6/4-12 Waverley St), open 7 days with in-house CEREC crowns. The site publishes a $300 new-patient check-up & clean (valued at $495) including exam, scale, fluoride, bitewings and CBCT. info@boutiquedental.com.au and (02) 9387 2851; owner also lists drwilliamchoi@gmail.com. General, smile restoration, cosmetic and Invisalign share the first screen. The constraint is recall as a counted system — who is 7–14 months past a clean, and which new-patient offers never booked treatment.",
+    "kpis": [
+      [
+        "Dr William Choi",
+        "Owner / principal"
+      ],
+      [
+        "$300",
+        "New-patient check-up & clean"
+      ],
+      [
+        "7 days",
+        "Open every day"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Proof",
+        45
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        51
+      ]
+    ],
+    "score_method": "Website 80: owner, fees offer, phone, email and CEREC claim are public. Proof 45: Google rating/count not on homepage fetch. Offer clarity 50: $300 offer exists but four service tiles still equal. Tracking 30: no public recall or treatment start rate. Overall is a straight mean. Single Bondi Junction boutique clinic sits inside the ICP band.",
+    "search_lead": "Locals search dentist Bondi Junction and new patient dental check up Bondi. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Bondi Junction Sydney",
+        "Suburb home",
+        "Not measured"
+      ],
+      [
+        "new patient dental check up Bondi",
+        "Published offer",
+        "Not measured"
+      ],
+      [
+        "CEREC same day crown Bondi Junction",
+        "Tech wedge",
+        "Not measured"
+      ],
+      [
+        "Invisalign dentist Bondi Junction",
+        "Aligner door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Multi-site Dental Boutique brands",
+        "does": "Cosmetic scale.",
+        "take": "Stay William-named Bondi Junction; do not chase group look."
+      },
+      {
+        "name": "Peer Eastside boutiques",
+        "does": "Similar menus.",
+        "take": "Win on recall + treatment start after the $300 visit."
+      },
+      {
+        "name": "Implant mills",
+        "does": "High-ticket ads.",
+        "take": "Keep check-up engine primary; implants as pathway two."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One hero offer, due list, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Google review rating/count not on homepage fetch. Chair count and associate count unknown. Gmail owner email is a later deliverability risk.",
+    "creative": "Honest angle is William + 7-day Bondi Junction + $300 thorough first visit + CEREC. Do not lead with a four-tile cosmetic catalogue.",
+    "money": "$300 new-patient package published (valued $495). Planning question: new-patient visits last month that started a treatment plan. Unknown.",
+    "money_assumptions": "Single Bondi Junction boutique practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Four equal tiles + $300 offer.",
+        "desired": "Planning: $300 check-up as only hero for 30 days.",
+        "demand": "Cosmetic/implants one click down.",
+        "ops": "Tag source."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Online book + phone. $50 deposit on cleans.",
+        "desired": "Planning: count abandoned books and no-shows.",
+        "demand": "None.",
+        "ops": "Own the diary."
+      },
+      {
+        "title": "3 · Start treatment",
+        "now": "Comprehensive first visit. Start rate unknown.",
+        "desired": "Planning: new patients who started a plan within 14 days.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Recall",
+        "now": "Preventative language. Due list not public.",
+        "desired": "Planning: patients 7–14 months since a clean.",
+        "demand": "One SMS/email.",
+        "ops": "Someone owns the list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Personalised care claim. Ask not coded.",
+        "desired": "Planning: ask after settled visit.",
+        "demand": "Review link.",
+        "ops": "Checkout checklist."
+      }
+    ],
+    "constraint": "The $300 visit is clear. Equal tiles and missing due list hide the money system.",
+    "start": [
+      "Make the $300 new-patient visit the only homepage hero for 30 days.",
+      "List last 20 new patients: started plan, stalled, or lost.",
+      "Export patients 7–14 months since a clean.",
+      "One review ask after each settled visit."
+    ],
+    "one": "Lead with the $300 visit, count treatment starts, and run the due list.",
+    "decisions": [
+      "Google review baseline.",
+      "Whether to contact via clinic email or owner Gmail.",
+      "Chair/associate count before scale assumptions."
+    ]
+  },
+  {
+    "slug": "fine-food-store",
+    "name": "The Fine Food Store",
+    "vertical": "Hospitality",
+    "place": "The Rocks, NSW",
+    "fit": "88",
+    "site": "https://finefoodstore.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Richard Randell & Detlef Haupt. Public site + directory facts, 18 Dec 2026. Not sent.",
+    "headline": "In-house roast coffee is the wedge. Café, wine bar and private events still compete as equals.",
+    "lead": "The Fine Food Store is a family-owned café on the corner of Mill & Kendall Lanes in The Rocks, independently owned by Richard Randell and Detlef Haupt for 15+ years. The site emphasises wholesome food and third-wave coffee roasted in-house; directory sources also note a wine bar Wed–Fri and private events. hey@finefoodstore.com and (02) 9252 1196. Daytime café, specialty coffee and evening bar share the brand without a counted primary engine. The constraint is one weekday return system — and which engine pays the rent.",
+    "kpis": [
+      [
+        "Richard & Detlef",
+        "Independent owners"
+      ],
+      [
+        "15+ years",
+        "The Rocks tenure"
+      ],
+      [
+        "In-house roast",
+        "Coffee claim"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        40
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        45
+      ]
+    ],
+    "score_method": "Website 68: address, phone, email and coffee story are public; hours and wine-bar detail thinner on homepage. Proof 40: longevity claim without a review metric on fetch. Offer clarity 45: café/coffee/events as equals. Tracking 25: no public weekday return or cover count. Overall is a straight mean. Single-site Rocks café sits inside the ICP band.",
+    "search_lead": "Visitors search cafe The Rocks Sydney and specialty coffee Circular Quay. Volumes not measured.",
+    "keywords": [
+      [
+        "cafe The Rocks Sydney",
+        "Location wedge",
+        "Not measured"
+      ],
+      [
+        "specialty coffee roast The Rocks",
+        "In-house roast",
+        "Not measured"
+      ],
+      [
+        "breakfast brunch Mill Lane Sydney",
+        "Day trade",
+        "Not measured"
+      ],
+      [
+        "private event venue The Rocks cafe",
+        "Events door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Circular Quay tourist cafés",
+        "does": "Foot traffic, weak loyalty.",
+        "take": "Win on local weekday returns, not tourist volume."
+      },
+      {
+        "name": "Specialty roast houses",
+        "does": "Bean-first brands.",
+        "take": "Keep roast as measured hero if it pays."
+      },
+      {
+        "name": "Wine-bar peers",
+        "does": "Evening covers.",
+        "take": "Count Wed–Fri covers separately from brunch."
+      },
+      {
+        "name": "World-class single venue",
+        "does": "One primary engine, email capture, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Google review rating/count not on homepage fetch. Cover counts and roast wholesale unknown. Wine-bar hours from directory, confirm before send.",
+    "creative": "Honest angle is family-owned Rocks corner + in-house roast. Do not lead with a three-engine brochure.",
+    "money": "No menu prices on homepage fetch. Planning question: Mon–Thu covers vs weekend. Unknown.",
+    "money_assumptions": "Single-site The Rocks café/wine bar treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Café + coffee + events equal.",
+        "desired": "Planning: one primary engine for 30 days (weekday coffee or brunch).",
+        "demand": "Other offers one click down.",
+        "ops": "Tag ticket type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Email on site. List use unknown.",
+        "desired": "Planning: roast club or weekday loyalty capture.",
+        "demand": "One email ask on receipt.",
+        "ops": "Own the list."
+      },
+      {
+        "title": "3 · Weekday return",
+        "now": "Longevity claim. Return rate unknown.",
+        "desired": "Planning: count Mon–Thu regulars this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Evening / events",
+        "now": "Wine bar / private events named externally.",
+        "desired": "Planning: Wed–Fri covers and enquiry-to-booked events.",
+        "demand": "One events CTA.",
+        "ops": "Separate calendar."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Good vibes claim. Ask not coded.",
+        "desired": "Planning: review ask after settled visit.",
+        "demand": "Review link.",
+        "ops": "Close-of-day checklist."
+      }
+    ],
+    "constraint": "Fifteen years on the corner is real. Equal engines hide which one pays the rent.",
+    "start": [
+      "Pick weekday coffee or brunch as the only hero for 30 days.",
+      "Count Mon–Thu covers vs Sat–Sun for two weeks.",
+      "Capture emails for a roast/weekday offer.",
+      "One review ask after each settled visit."
+    ],
+    "one": "Name the primary engine, count weekday returns, and capture the list.",
+    "decisions": [
+      "Confirm wine-bar hours before any send.",
+      "Google review baseline.",
+      "Whether roast wholesale is material revenue."
+    ]
   }
 ]
