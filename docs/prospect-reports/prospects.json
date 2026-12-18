@@ -44291,5 +44291,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether metro-wide coverage changes fit."
     ]
+  },
+  {
+    "slug": "home-croissanterie",
+    "name": "Home Croissanterie",
+    "vertical": "Hospitality",
+    "place": "Balmain, NSW",
+    "fit": "91",
+    "site": "https://www.homecroissanterie.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Ben Lai. Public site + press, 18 Dec 2026. Not sent. Email-primary: no public phone. Check-band: family help + small staff noted publicly.",
+    "headline": "Ben-named Balmain owner-baker is the wedge. Retail pastries, coffee and online lore still compete as equals.",
+    "lead": "Home Croissanterie is Ben Lai's owner-baker shop at Shop 1/418 Darling Street, Balmain NSW 2041. ben@homecroissanterie.com.au; no public phone on pages fetched. Started as a 2019 recipe blog and Macquarie Park home bakery; bricks-and-mortar opened early 2023. Site names Ben as Owner & Baker; press and podcasts name Ben Lai. Specialises in hand-laminated viennoiserie with named flour and butter suppliers. Hours Tue–Sun mornings. Fees not published. The constraint is one counted pathway strangers can choose — and a walk-in-to-repeat log. Check-band on small staff / family help capacity.",
+    "kpis": [
+      [
+        "Ben Lai",
+        "Owner on tools"
+      ],
+      [
+        "Darling St Balmain",
+        "Single site"
+      ],
+      [
+        "Since 2019 → shop 2023",
+        "Trading arc"
+      ],
+      [
+        "Email-primary",
+        "Contact path"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        78
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        61
+      ]
+    ],
+    "score_method": "Website 88: owner named, address, hours, craft story; phone missing. Proof 78: Broadsheet/SMH/Baking Business coverage and named owner. Offer clarity 48: pastry range equal without one hero SKU. Tracking 28: no public walk-in-to-repeat log. Overall is a straight mean. Owner-baker treated as inside ICP with check-band on staff.",
+    "search_lead": "Locals search croissant Balmain and bakery Darling Street Balmain. Volumes not measured.",
+    "keywords": [
+      [
+        "croissant Balmain",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "bakery Darling Street Balmain",
+        "Street door",
+        "Not measured"
+      ],
+      [
+        "viennoiserie Inner West Sydney",
+        "Craft door",
+        "Not measured"
+      ],
+      [
+        "potato salt croissant Sydney",
+        "Signature door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Balmain bakeries",
+        "does": "Same retail race.",
+        "take": "Win on Ben reply SLA and one named hero pastry."
+      },
+      {
+        "name": "Multi-site patisseries",
+        "does": "Scale race.",
+        "take": "Keep single-site owner-baker as measured promise."
+      },
+      {
+        "name": "Cafe pastry cabinets",
+        "does": "Wholesale race.",
+        "take": "Name one retail hero if chosen."
+      },
+      {
+        "name": "World-class small bakery",
+        "does": "One pathway, repeat log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "No public phone. Walk-in-to-repeat unknown. Fee schedule not public. Staff/family capacity unresolved.",
+    "creative": "Honest angle is Ben as the Balmain owner-baker of laminated pastry. Do not invent equal cafe tiles.",
+    "money": "No confirmed fee schedule. Planning question: new customers last month who returned within two weeks. Unknown.",
+    "money_assumptions": "Single-site Balmain croissanterie treated as inside A$200k–A$1.5M with check-band on small team unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Pastry range and craft story equal.",
+        "desired": "Planning: one named hero pastry as only hero for 30 days.",
+        "demand": "Other SKUs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Email / walk-in; no phone.",
+        "desired": "Planning: same-day reply on ben@; count missed catering or wholesale enquiries.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Retail craft claimed.",
+        "desired": "Planning: named package after first catering enquiry.",
+        "demand": "One checklist.",
+        "ops": "Order sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat locals assumed; system not coded.",
+        "desired": "Planning: regulars due without a next visit cue.",
+        "demand": "One reminder.",
+        "ops": "Regulars list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed catering or wholesale order.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Ben-named owner-baker trust is covered in press. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick one hero pastry as the only hero for 30 days.",
+      "Log walk-in-to-repeat for two weeks.",
+      "Same-day reply rule on ben@.",
+      "One referral ask after each completed catering order."
+    ],
+    "one": "Name one pathway, count walk-in-to-repeat, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether small-staff capacity changes fit."
+    ]
+  },
+  {
+    "slug": "express-jetting-plumbing",
+    "name": "Express Jetting Plumbing",
+    "vertical": "Trades",
+    "place": "Peakhurst / Sydney, NSW",
+    "fit": "90",
+    "site": "https://www.expressjettingplumbing.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Michal Johnson. Public site, 18 Dec 2026. Not sent. Check-band: owned/operated claim vs “our team” / plumbers plural.",
+    "headline": "Michal-named Peakhurst owner plumber is the wedge. Residential, strata, commercial and jetting still compete as equals.",
+    "lead": "Express Jetting, Plumbing & Maintenance Services Pty Ltd is owned and operated by Michal (also Michael) Johnson, licensed plumber, drainer and gas fitter (NSW Lic 324274C; ACN 166 101 122). admin@expressjettingplumbing.com.au; 0421 470 752 for emergencies. Master Plumbers listing shows 24 Johnstone Street, Peakhurst NSW 2210. Site covers blocked drains, sewer, gas, installations and maintenance across residential, commercial and industrial. Fees not published. The constraint is one counted pathway strangers can choose — and a quote-to-book log. Check-band on team language vs sole-owner claim.",
+    "kpis": [
+      [
+        "Michal Johnson",
+        "Owner on tools"
+      ],
+      [
+        "Lic 324274C",
+        "Plumbing"
+      ],
+      [
+        "Peakhurst base",
+        "Local corridor"
+      ],
+      [
+        "20+ years claimed",
+        "Tenure"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        84
+      ],
+      [
+        "Proof",
+        62
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 84: owner named, phone, email, licence and ACN public. Proof 62: tenure claim and Master Plumbers listing; review volume not verified here. Offer clarity 40: residential/commercial/jetting equal. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Owner plumber treated as inside ICP with check-band on team language.",
+    "search_lead": "Locals search blocked drains Peakhurst and emergency plumber Hurstville. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Peakhurst",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "blocked drains Hurstville",
+        "Drains door",
+        "Not measured"
+      ],
+      [
+        "emergency plumber Riverwood",
+        "Emergency door",
+        "Not measured"
+      ],
+      [
+        "gas fitter Peakhurst",
+        "Gas door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer St George sole plumbers",
+        "does": "Same tools race.",
+        "take": "Win on Michal reply SLA and one named pathway."
+      },
+      {
+        "name": "Franchise plumbers",
+        "does": "Volume race.",
+        "take": "Keep owner-on-tools as measured promise."
+      },
+      {
+        "name": "Strata-only contractors",
+        "does": "Contract race.",
+        "take": "Name jetting or emergency as counted hero."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Quote-to-book unknown. Team vs sole-owner language unresolved — check-band.",
+    "creative": "Honest angle is Michal as the named Peakhurst owner plumber. Do not lead with equal residential/commercial tiles.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Owner-operator plumber treated as inside A$200k–A$1.5M with check-band on team size unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Residential, strata, commercial and jetting equal.",
+        "desired": "Planning: blocked drains / jetting as only hero for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email; 24/7 emergency claim.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Transparent pricing claimed.",
+        "desired": "Planning: named scope after first diagnostic.",
+        "demand": "One checklist.",
+        "ops": "Job sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients assumed; system not coded.",
+        "desired": "Planning: past clients due without a booked maintenance cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Michal-named owner trust is claimed. Equal engines and unresolved team size hide which pathway fills the week.",
+    "start": [
+      "Pick blocked drains / jetting as the only hero for 30 days.",
+      "Log quote-to-book for two weeks.",
+      "Same-day reply rule on admin@ / 0421.",
+      "One referral ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether team size changes fit."
+    ]
   }
 ]
