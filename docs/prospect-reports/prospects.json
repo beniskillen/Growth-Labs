@@ -27379,5 +27379,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether commercial stays secondary."
     ]
+  },
+  {
+    "slug": "myras-kitchen",
+    "name": "Myra's Kitchen",
+    "vertical": "Hospitality",
+    "place": "Newtown, NSW",
+    "fit": "91",
+    "site": "https://www.instagram.com/myrasnewtown/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Chris Rummey. Public press, 18 Dec 2026. Not sent. No public email found.",
+    "headline": "Chris-named one-man King Street cafe is the wedge. Walk-in pita and takeaway still compete as equals.",
+    "lead": "Myra's Kitchen is Chris Rummey's one-man Cypriot/Greek cafe at 155 King Street, Newtown NSW 2042. Phone 0413 845 229; Instagram @myrasnewtown. No public email found on pages fetched. Broadsheet and SMH describe Chris as owner-chef-server frying family-recipe falafels (Egyptian method, chickpea and broad bean) and assembling house-made pita with keftedes, lamb or halloumi. Hours about daily 9:30am–3:30pm. Fees/menu prices not confirmed. The constraint is one counted engine strangers can choose — and a weekday cover log.",
+    "kpis": [
+      [
+        "Chris Rummey",
+        "One-man owner"
+      ],
+      [
+        "King St Newtown",
+        "Shopfront"
+      ],
+      [
+        "Family falafel recipe",
+        "Food wedge"
+      ],
+      [
+        "Daily lunch hours",
+        "Day trade"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        45
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        50
+      ]
+    ],
+    "score_method": "Website 45: Instagram + phone only; no public email or menu site. Proof 72: Broadsheet/SMH naming Chris as one-man show. Offer clarity 55: pita proteins listed; walk-in vs takeaway still compete. Tracking 28: no public weekday return rate. Overall is a straight mean. Sole operator cafe treated as inside ICP.",
+    "search_lead": "Locals search falafel Newtown and pita King Street. Volumes not measured.",
+    "keywords": [
+      [
+        "falafel Newtown",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "pita sandwich King Street",
+        "Lunch door",
+        "Not measured"
+      ],
+      [
+        "Cypriot cafe Newtown",
+        "Heritage door",
+        "Not measured"
+      ],
+      [
+        "takeaway lunch Newtown",
+        "Takeaway door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer King Street lunch spots",
+        "does": "Same lunch race.",
+        "take": "Win on Chris-owner reply SLA and one named engine."
+      },
+      {
+        "name": "Chain falafel brands",
+        "does": "Volume race.",
+        "take": "Keep family-recipe one-man as measured promise."
+      },
+      {
+        "name": "Delivery platforms",
+        "does": "Convenience race.",
+        "take": "Name weekday walk-in pita as counted hero."
+      },
+      {
+        "name": "World-class small hospitality",
+        "does": "One engine, cover log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "No public email. Menu prices not confirmed. Weekday return unknown.",
+    "creative": "Honest angle is Chris alone on King Street frying Myra’s falafels. Do not lead with equal walk-in and takeaway tiles.",
+    "money": "No confirmed menu prices on pages fetched. Planning question: Mon–Fri covers vs weekend. Unknown.",
+    "money_assumptions": "One-man lunch cafe treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Walk-in pita and takeaway/online equal.",
+        "desired": "Planning: weekday lunch pita as only hero for 30 days.",
+        "demand": "Other door one click down.",
+        "ops": "Tag order type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Walk-in / Instagram / phone.",
+        "desired": "Planning: same-day reply on phone/DM; count enquiries that never converted.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Pita proteins listed.",
+        "desired": "Planning: named hero sandwich pathway after first visit.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Named regulars claimed in press.",
+        "desired": "Planning: past guests due without a midweek return.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after a standout visit.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Chris-named one-man trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick weekday lunch pita as the only hero for 30 days.",
+      "Log next 10 days of covers: Mon–Fri vs weekend.",
+      "Same-day reply rule on phone / Instagram DM.",
+      "One referral ask after standout visits."
+    ],
+    "one": "Name one engine, count weekday covers, and ask for the referral.",
+    "decisions": [
+      "Ideal engine for the 30-day hero.",
+      "Whether takeaway stays a named secondary door."
+    ]
+  },
+  {
+    "slug": "collabrium",
+    "name": "Collabrium",
+    "vertical": "Agency",
+    "place": "Newtown, NSW",
+    "fit": "88",
+    "site": "https://www.collabrium.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Miroslav Naskovic. Public site, 18 Dec 2026. Not sent. Check-band: ~3-person team.",
+    "headline": "Miroslav-named Newtown MD is the wedge. Websites, paid media and UX still compete as equals.",
+    "lead": "Collabrium is Miroslav Naskovic's Newtown UX/UI and digital marketing agency at 82 Enmore Road, Newtown NSW. miroslav@collabrium.com.au; hello@collabrium.com.au; enquiries@collabrium.com.au; 1300 788 641. Rebranded from Weaving Weblets in 2019 for a 10-year anniversary. Site names paid media, websites and ecommerce. LinkedIn lists about 3 employees / 1–10 size. Fees not published. The constraint is one counted offer strangers can choose — and an enquiry-to-proposal log. Check-band on small team size.",
+    "kpis": [
+      [
+        "Miroslav Naskovic",
+        "Managing Director"
+      ],
+      [
+        "Enmore Rd Newtown",
+        "Home base"
+      ],
+      [
+        "UX/UI + paid media",
+        "Core offer"
+      ],
+      [
+        "~3 staff claimed",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        52
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 85: MD email, 1300, address and service mix public. Proof 52: client quote named; Google count not confirmed. Offer clarity 42: web/paid/UX equal. Tracking 28: no public enquiry-to-proposal rate. Overall is a straight mean. Boutique MD agency treated as inside ICP with check-band on ~3-person team.",
+    "search_lead": "Owners search digital marketing agency Newtown and web design Enmore Road. Volumes not measured.",
+    "keywords": [
+      [
+        "digital marketing agency Newtown",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "web design Enmore Road",
+        "Web door",
+        "Not measured"
+      ],
+      [
+        "UX UI agency Sydney Inner West",
+        "UX door",
+        "Not measured"
+      ],
+      [
+        "paid media agency Sydney boutique",
+        "Paid door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West boutiques",
+        "does": "Same MD race.",
+        "take": "Win on Miroslav reply SLA and one named offer."
+      },
+      {
+        "name": "Larger agencies",
+        "does": "Volume race.",
+        "take": "Keep Newtown boutique as measured promise."
+      },
+      {
+        "name": "Freelance solos",
+        "does": "Price race.",
+        "take": "Name website rebuilds as counted hero."
+      },
+      {
+        "name": "World-class small agency",
+        "does": "One offer, proposal log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Enquiry-to-proposal unknown. Team capacity vs pipeline unknown.",
+    "creative": "Honest angle is Miroslav MD on Enmore Road. Do not lead with equal web/paid/UX tiles.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that became written proposals. Unknown.",
+    "money_assumptions": "Boutique Newtown MD agency treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on ~3-person team.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Websites, paid media and UX equal.",
+        "desired": "Planning: website rebuilds or paid media retainers as only hero for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email CTA.",
+        "desired": "Planning: same-day reply; count enquiries that never proposed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Collaborative process claimed.",
+        "desired": "Planning: named scope after first call.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing PPC/marketing named.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after launch or first campaign quarter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Miroslav-named MD trust is claimed. Equal offer tiles hide which pathway fills the month.",
+    "start": [
+      "Pick website rebuilds or paid media retainers as the only hero for 30 days.",
+      "Log next 10 enquiries: proposed, stalled, or lost.",
+      "Same-day reply rule on miroslav@ / hello@.",
+      "One referral ask after each launch."
+    ],
+    "one": "Name one offer, count enquiry-to-proposal, and ask for the referral.",
+    "decisions": [
+      "Ideal offer for the 30-day hero.",
+      "Whether UX retainers stay secondary."
+    ]
   }
 ]
