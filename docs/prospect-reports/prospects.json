@@ -42781,5 +42781,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether multi-discipline roster puts the clinic outside ICP."
     ]
+  },
+  {
+    "slug": "locantro-bakery",
+    "name": "Locantro Bakery",
+    "vertical": "Hospitality",
+    "place": "Leichhardt, NSW",
+    "fit": "88",
+    "site": "https://www.locantrobakery.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Pino Locantro. Public site, 18 Dec 2026. Not sent. Check-band: co-owner with brother Adriano; family bakery since 1994; artisan team.",
+    "headline": "Pino-named Leichhardt co-owner pastry chef is the wedge. Retail pastry and catering still compete as equals.",
+    "lead": "Locantro Bakery is the Locantro brothers' family bakery at 9-11 Catherine Street, Leichhardt NSW 2040, established 1994. Pino Locantro is co-owner and head pastry chef; brother Adriano co-owns. info@locantrobakery.com.au / contact@locantrobakery.com.au; (02) 9568 3637 / 9569 1693. Artisan team claimed; Sydney Royal Fine Food Show involvement. Check-band on co-ownership and team capacity. The constraint is one counted pathway strangers can choose — and an enquiry-to-order log.",
+    "kpis": [
+      [
+        "Pino Locantro",
+        "Co-owner chef"
+      ],
+      [
+        "Adriano · check-band",
+        "Co-owner"
+      ],
+      [
+        "Catherine St Leichhardt",
+        "Local base"
+      ],
+      [
+        "Since 1994 · artisan team",
+        "Scale"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 80: phones, emails, address and story public. Proof 70: longevity, awards and cookbook claimed. Offer clarity 45: retail and catering equal. Tracking 25: no public enquiry-to-order. Overall is a straight mean. Check-band co-ownership + team.",
+    "search_lead": "Locals search bakery Leichhardt and cannoli Catherine Street. Volumes not measured.",
+    "keywords": [
+      [
+        "bakery Leichhardt",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "cannoli Leichhardt",
+        "Pastry door",
+        "Not measured"
+      ],
+      [
+        "catering bakery Inner West",
+        "Catering door",
+        "Not measured"
+      ],
+      [
+        "Locantro Catherine Street",
+        "Brand door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Leichhardt bakeries",
+        "does": "Same retail race.",
+        "take": "Win on Pino reply SLA and one named hero."
+      },
+      {
+        "name": "Multi-site bakery brands",
+        "does": "Scale race.",
+        "take": "Keep Catherine St co-owner continuity as measured promise."
+      },
+      {
+        "name": "Cafe pastry cabinets",
+        "does": "Wholesale race.",
+        "take": "Name retail or catering as counted hero if chosen."
+      },
+      {
+        "name": "World-class small bakery",
+        "does": "One pathway, order log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Co-owner and team capacity unresolved. Enquiry-to-order unknown. Fee/catering schedule not fully public.",
+    "creative": "Honest angle is Pino as the Leichhardt co-owner pastry chef since 1994. Do not invent equal catering tiles until capacity is clear.",
+    "money": "No confirmed fee schedule. Planning question: enquiries last month that became paid orders. Unknown.",
+    "money_assumptions": "Family Leichhardt bakery treated as inside A$200k–A$1.5M with check-band on co-ownership and team unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Retail pastry and catering equal.",
+        "desired": "Planning: retail hero product or catering as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / quote form.",
+        "desired": "Planning: same-day reply; count enquiries that never became an order.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Quote requested for catering.",
+        "desired": "Planning: named package after first catering enquiry.",
+        "demand": "One checklist.",
+        "ops": "Order sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat locals assumed; system not coded.",
+        "desired": "Planning: catering clients due without a booked reorder.",
+        "demand": "One reminder.",
+        "ops": "Reorder list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed catering order.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Pino-named co-owner trust is claimed. Equal engines and brother/team capacity hide which pathway fills the week.",
+    "start": [
+      "Pick retail hero product or catering as the only hero for 30 days.",
+      "Log enquiry-to-order for two weeks.",
+      "Same-day reply rule on info@ / 9568.",
+      "One referral ask after each completed catering order."
+    ],
+    "one": "Name one pathway, count enquiry-to-order, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether co-ownership + artisan team puts the bakery outside ICP."
+    ]
+  },
+  {
+    "slug": "strava-group",
+    "name": "Strava Group",
+    "vertical": "Trades",
+    "place": "Inner West / Sydney, NSW",
+    "fit": "90",
+    "site": "https://stravagroup.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Stavrow Tobia. Public sites, 18 Dec 2026. Not sent. Check-band: Sydney-wide builder/carpentry coverage with Inner West focus.",
+    "headline": "Stav-named licensed builder-carpenter is the wedge. Decking, wall removal and renovations still compete as equals.",
+    "lead": "Strava Group is Stavrow (Stav) Tobia's director-led carpentry and building business. stav@stravagroup.com.au; 0450 605 080. Licensed NSW builder and carpenter; Master Builders NSW member claimed; started apprenticeship at 15; 10+ years. Sites cover structural carpentry, decking, wall removal, restumping and full builds across Inner West and Sydney-wide — check-band coverage breadth. The constraint is one counted pathway strangers can choose — and a quote-to-booked-job log.",
+    "kpis": [
+      [
+        "Stavrow Tobia",
+        "Director on tools"
+      ],
+      [
+        "Licensed builder + carpenter",
+        "Credential"
+      ],
+      [
+        "Inner West focus",
+        "Local turf"
+      ],
+      [
+        "Sydney-wide · check-band",
+        "Reach"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        60
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 85: phone, email, service and suburb pages public. Proof 60: licence and tenure claimed; review volume not counted. Offer clarity 45: decking/wall removal/renovation equal. Tracking 25: no public quote-to-booked-job. Overall is a straight mean. Check-band Sydney-wide reach.",
+    "search_lead": "Locals search carpenter Inner West and decking Balmain. Volumes not measured.",
+    "keywords": [
+      [
+        "carpenter Inner West",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "decking Balmain",
+        "Deck door",
+        "Not measured"
+      ],
+      [
+        "wall removal Leichhardt",
+        "Renovation door",
+        "Not measured"
+      ],
+      [
+        "licensed builder Inner West",
+        "Builder door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West carpenters",
+        "does": "Same quote race.",
+        "take": "Win on Stav reply SLA and one named hero."
+      },
+      {
+        "name": "Larger building companies",
+        "does": "Scale race.",
+        "take": "Keep director-on-project as measured promise."
+      },
+      {
+        "name": "Lead-gen trade ads",
+        "does": "Lead race.",
+        "take": "Name decking or wall removal as counted hero if chosen."
+      },
+      {
+        "name": "World-class small builder",
+        "does": "One pathway, job log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Sydney-wide capacity unresolved. Quote-to-booked-job unknown. Fee schedule not public on pages fetched.",
+    "creative": "Honest angle is Stav as the licensed builder you deal with directly. Do not invent equal Sydney-suburb tiles.",
+    "money": "No confirmed fee schedule. Planning question: quotes last month that became booked jobs. Unknown.",
+    "money_assumptions": "Director-led carpentry/builder treated as inside A$200k–A$1.5M with check-band on Sydney-wide reach unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Decking, wall removal and renovations equal.",
+        "desired": "Planning: decking or wall removal as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count quotes that never became booked jobs.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Site quote claimed.",
+        "desired": "Planning: named package after site visit.",
+        "demand": "One checklist.",
+        "ops": "Job sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients assumed; system not coded.",
+        "desired": "Planning: past clients due without a booked follow-on.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Stav-named director trust is claimed. Equal engines and Sydney-wide coverage hide which pathway fills the week.",
+    "start": [
+      "Pick decking or wall removal as the only hero for 30 days.",
+      "Log quote-to-booked-job for two weeks.",
+      "Same-day reply rule on stav@ / 0450.",
+      "One referral ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-booked-job, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether Sydney-wide reach puts the firm outside ICP."
+    ]
   }
 ]
