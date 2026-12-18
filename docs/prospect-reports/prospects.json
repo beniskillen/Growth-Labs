@@ -68141,5 +68141,299 @@
       "Same-day reply SLA?",
       "Instruction log owner?"
     ]
+  },
+  {
+    "slug": "lyndon-law",
+    "name": "Lyndon Law",
+    "vertical": "Legal",
+    "place": "Hobart, TAS",
+    "fit": "88",
+    "site": "https://lyndonlaw.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Jess Lyndon. Firm site + Law Society piece, 18 Dec 2026. Not sent. Soft practice-areas check.",
+    "headline": "Jess-named Hobart sole practitioner is the wedge. Soft equal criminal, traffic and family-violence pathways still compete.",
+    "lead": "Lyndon Law is Jess Lyndon's sole practitioner practice at 166 Liverpool St, Hobart TAS 7000. jess@lyndonlaw.com.au; 0489 181 884. Soft check-band: practice areas (criminal, traffic/drink driving/restricted licences, family violence and restraint orders, minor family law). Opened sole practice February 2025 after prosecuting career; UTAS 2012 / TLPC 2013. Solo named principal. Google review count not published on pages fetched. The constraint is one counted matter type strangers can choose — and an enquiry-to-instruction log.",
+    "kpis": [
+      [
+        "Jess Lyndon",
+        "Named principal"
+      ],
+      [
+        "Hobart Liverpool St",
+        "Base"
+      ],
+      [
+        "Sole from Feb 2025",
+        "Tenure"
+      ],
+      [
+        "Soft multi-area",
+        "Practice areas"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        62
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        36
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        48
+      ]
+    ],
+    "score_method": "Website 62: clear sole practice site. Proof 70: named Jess + sole from 2025. Offer clarity 36: equal practice areas. Tracking 24: no public instruction rate. Overall mean.",
+    "search_lead": "Locals search criminal lawyer Hobart and drink driving lawyer Hobart. Volumes not measured.",
+    "keywords": [
+      [
+        "criminal lawyer Hobart",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "drink driving lawyer Hobart",
+        "Traffic door",
+        "Not measured"
+      ],
+      [
+        "family violence lawyer Hobart",
+        "FV door",
+        "Not measured"
+      ],
+      [
+        "restricted licence Hobart",
+        "Licence door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Hobart criminal solos",
+        "does": "Same matter race.",
+        "take": "Win on Jess reply SLA and one named matter type."
+      },
+      {
+        "name": "Multi-partner criminal firms",
+        "does": "Menu race.",
+        "take": "Keep named principal continuity as measured."
+      },
+      {
+        "name": "Duty / legal-aid pathways",
+        "does": "Access race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, instruction log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft practice areas. Enquiry-to-instruction unknown.",
+    "creative": "Honest angle is Jess as the Hobart solicitor you deal with. Do not invent equal practice-area tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that instructed. Unknown.",
+    "money_assumptions": "Named Hobart sole practitioner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft practice-areas check. Newer sole (2025) — still ICP if matter volume holds.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Criminal, traffic and FV listed as equals.",
+        "desired": "Planning: one hero matter type for 30 days.",
+        "demand": "Other areas one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Call/text / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never instructed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Matter by consult; pack not coded publicly.",
+        "desired": "Planning: named first-matter scope after consult.",
+        "demand": "One checklist.",
+        "ops": "Consult note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: open matters due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Matter list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each resolved matter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted matter type — and an enquiry-to-instruction log Jess owns.",
+    "start": "Pick one hero matter type for 30 days. Count enquiries that never instructed.",
+    "one": "Jess replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero matter type for 30 days?",
+      "Same-day reply SLA?",
+      "Instruction log owner?"
+    ]
+  },
+  {
+    "slug": "craig-mckie-lawyer",
+    "name": "Craig McKie Lawyer",
+    "vertical": "Legal",
+    "place": "Perth, WA",
+    "fit": "89",
+    "site": "https://www.mckie.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Craig McKie. Firm site, 18 Dec 2026. Not sent. Soft practice-areas · soft meeting-geography checks.",
+    "headline": "Craig-named Perth sole practitioner is the wedge. Soft equal estate-planning, trusts and disputes pathways still compete.",
+    "lead": "Craig McKie Lawyer is Craig McKie's sole practitioner private-client practice based in Perth WA (meets at advisers' offices, client homes, meeting rooms or video). craig@mckie.com.au; 0449 251 768. Soft check-band: practice areas (complex estate planning, trusts, estate administration, disputed estates) and soft meeting geography (no fixed shopfront). Solicitor since 1985; 37+ years commercial/trust experience claimed; currently sole practice. Solo named principal. Google review count not published on pages fetched. The constraint is one counted matter type strangers can choose — and an enquiry-to-instruction log.",
+    "kpis": [
+      [
+        "Craig McKie",
+        "Named principal"
+      ],
+      [
+        "Perth WA",
+        "Base"
+      ],
+      [
+        "Solicitor since 1985",
+        "Tenure"
+      ],
+      [
+        "Soft multi-area",
+        "Practice areas"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        54
+      ],
+      [
+        "Proof",
+        74
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        48
+      ]
+    ],
+    "score_method": "Website 54: clear sole practice site. Proof 74: named Craig + long tenure. Offer clarity 40: equal estate pathways. Tracking 24: no public instruction rate. Overall mean.",
+    "search_lead": "Locals search estate planning lawyer Perth and wills solicitor Perth. Volumes not measured.",
+    "keywords": [
+      [
+        "estate planning lawyer Perth",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "trusts solicitor Perth",
+        "Trusts door",
+        "Not measured"
+      ],
+      [
+        "probate lawyer Perth",
+        "Admin door",
+        "Not measured"
+      ],
+      [
+        "disputed estate lawyer WA",
+        "Disputes door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Perth estate solos",
+        "does": "Same matter race.",
+        "take": "Win on Craig reply SLA and one named matter type."
+      },
+      {
+        "name": "Multi-partner private-client firms",
+        "does": "Menu race.",
+        "take": "Keep named principal continuity as measured."
+      },
+      {
+        "name": "Accountant-led estate packs",
+        "does": "Referral race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, instruction log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft practice areas. Soft meeting geography. Enquiry-to-instruction unknown.",
+    "creative": "Honest angle is Craig as the Perth estate solicitor you deal with. Do not invent equal practice-area tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that instructed. Unknown.",
+    "money_assumptions": "Named Perth sole practitioner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft practice-areas and soft meeting-geography checks.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Estate planning, trusts and disputes listed as equals.",
+        "desired": "Planning: one hero matter type for 30 days.",
+        "demand": "Other areas one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never instructed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Matter by consult; pack not coded publicly.",
+        "desired": "Planning: named first-matter scope after consult.",
+        "demand": "One checklist.",
+        "ops": "Consult note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Long matters implied; system not coded.",
+        "desired": "Planning: open matters due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Matter list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each settled matter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted matter type — and an enquiry-to-instruction log Craig owns.",
+    "start": "Pick one hero matter type for 30 days. Count enquiries that never instructed.",
+    "one": "Craig replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero matter type for 30 days?",
+      "Same-day reply SLA?",
+      "Instruction log owner?"
+    ]
   }
 ]
