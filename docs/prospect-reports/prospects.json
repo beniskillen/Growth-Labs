@@ -69317,5 +69317,299 @@
       "Same-day reply SLA?",
       "Quote log owner?"
     ]
+  },
+  {
+    "slug": "magnetic-legal",
+    "name": "Magnetic Legal",
+    "vertical": "Legal",
+    "place": "Townsville, QLD",
+    "fit": "88",
+    "site": "https://magneticlegal.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Brendan Marr. Firm about page, 18 Dec 2026. Not sent. Soft practice-areas check.",
+    "headline": "Brendan-named Townsville principal is the wedge. Soft equal family, criminal and PI pathways still compete.",
+    "lead": "Magnetic Legal is Brendan Marr's principal solicitor practice at 51 Sturt Street, Townsville City QLD 4810. brendan@magneticlegal.com.au; 0419 393 276. Soft check-band: practice areas (family law, criminal law, personal injury and compensation, WorkCover, mediation/FDRP). Admitted 2007; unrestricted principal practising certificate; previously partner at Mobbs & Marr Legal; free first consultation claimed. Solo named principal handles matters personally. Google review count not published on pages fetched. The constraint is one counted matter type strangers can choose — and an enquiry-to-instruction log.",
+    "kpis": [
+      [
+        "Brendan Marr",
+        "Named principal"
+      ],
+      [
+        "Townsville Sturt St",
+        "Base"
+      ],
+      [
+        "Admitted 2007",
+        "Tenure"
+      ],
+      [
+        "Soft multi-area",
+        "Practice areas"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        64
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        34
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        48
+      ]
+    ],
+    "score_method": "Website 64: clear principal site. Proof 72: named Brendan + tenure. Offer clarity 34: equal practice areas. Tracking 24: no public instruction rate. Overall mean.",
+    "search_lead": "Locals search family lawyer Townsville and criminal lawyer Townsville. Volumes not measured.",
+    "keywords": [
+      [
+        "family lawyer Townsville",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "criminal lawyer Townsville",
+        "Criminal door",
+        "Not measured"
+      ],
+      [
+        "personal injury lawyer Townsville",
+        "PI door",
+        "Not measured"
+      ],
+      [
+        "WorkCover lawyer Townsville",
+        "WorkCover door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Townsville solos",
+        "does": "Same suburb race.",
+        "take": "Win on Brendan reply SLA and one named matter type."
+      },
+      {
+        "name": "Multi-partner Townsville firms",
+        "does": "Menu race.",
+        "take": "Keep named principal continuity as measured."
+      },
+      {
+        "name": "National PI aggregators",
+        "does": "Lead race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, instruction log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft practice areas. Enquiry-to-instruction unknown.",
+    "creative": "Honest angle is Brendan as the Townsville solicitor you deal with. Do not invent equal practice-area tiles as the hero.",
+    "money": "Free first consultation claimed; fees otherwise not published. Planning question: enquiries last month that instructed. Unknown.",
+    "money_assumptions": "Named Townsville principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft practice-areas check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Family, criminal and PI listed as equals.",
+        "desired": "Planning: one hero matter type for 30 days.",
+        "demand": "Other areas one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path; free first consult.",
+        "desired": "Planning: same-day reply; count enquiries that never instructed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Matter by consult; pack not coded publicly.",
+        "desired": "Planning: named first-matter scope after consult.",
+        "demand": "One checklist.",
+        "ops": "Consult note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Long matters implied; system not coded.",
+        "desired": "Planning: open matters due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Matter list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each resolved matter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted matter type — and an enquiry-to-instruction log Brendan owns.",
+    "start": "Pick one hero matter type for 30 days. Count enquiries that never instructed.",
+    "one": "Brendan replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero matter type for 30 days?",
+      "Same-day reply SLA?",
+      "Instruction log owner?"
+    ]
+  },
+  {
+    "slug": "mtm-law",
+    "name": "MTM Law",
+    "vertical": "Legal",
+    "place": "Cairns / FNQ, QLD",
+    "fit": "87",
+    "site": "https://mtmlaw.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Maree Mazur. Firm site, 18 Dec 2026. Not sent. Soft practice-areas · soft mobile-service · soft geography checks.",
+    "headline": "Maree-named Cairns sole practitioner is the wedge. Soft equal succession, conveyancing and commercial pathways still compete.",
+    "lead": "MTM Law is Maree T. Mazur's sole practitioner mobile legal practice serving Far North Queensland (postal PO Box 311, Bungalow QLD 4870). maree@mtmlaw.com.au; 0438 198 128. Soft check-band: practice areas (succession, conveyancing, commercial), mobile legal services, and soft geography (FNQ region and beyond). Established February 2025 after Marino Lawyers director role; 20+ years Cairns legal industry claimed; ABN 99 434 757 574. Solo named principal. Google review count not published on pages fetched. The constraint is one counted matter type strangers can choose — and an enquiry-to-instruction log.",
+    "kpis": [
+      [
+        "Maree Mazur",
+        "Named principal"
+      ],
+      [
+        "Cairns / FNQ",
+        "Base"
+      ],
+      [
+        "Sole from Feb 2025",
+        "Tenure"
+      ],
+      [
+        "Soft multi-area",
+        "Practice areas"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        58
+      ],
+      [
+        "Proof",
+        66
+      ],
+      [
+        "Offer clarity",
+        36
+      ],
+      [
+        "Tracking",
+        22
+      ],
+      [
+        "Overall",
+        45
+      ]
+    ],
+    "score_method": "Website 58: clear sole site. Proof 66: named Maree + sole from 2025. Offer clarity 36: equal practice areas. Tracking 22: no public instruction rate. Overall mean.",
+    "search_lead": "Locals search wills lawyer Cairns and conveyancing Cairns. Volumes not measured.",
+    "keywords": [
+      [
+        "wills lawyer Cairns",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "conveyancing Cairns",
+        "Conveyancing door",
+        "Not measured"
+      ],
+      [
+        "succession lawyer FNQ",
+        "Succession door",
+        "Not measured"
+      ],
+      [
+        "mobile solicitor Cairns",
+        "Access door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Cairns solos",
+        "does": "Same region race.",
+        "take": "Win on Maree reply SLA and one named matter type."
+      },
+      {
+        "name": "Multi-partner FNQ firms",
+        "does": "Menu race.",
+        "take": "Keep named principal continuity as measured."
+      },
+      {
+        "name": "Online conveyancers",
+        "does": "Price race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, instruction log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft practice areas. Soft mobile service. Soft geography. Enquiry-to-instruction unknown.",
+    "creative": "Honest angle is Maree as the Cairns solicitor you deal with. Do not invent equal practice-area tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that instructed. Unknown.",
+    "money_assumptions": "Named Cairns sole practitioner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft practice-areas, soft mobile-service and soft geography checks. Newer sole (2025) — still ICP if matter volume holds.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Succession, conveyancing and commercial listed as equals.",
+        "desired": "Planning: one hero matter type for 30 days.",
+        "demand": "Other areas one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / mobile book path.",
+        "desired": "Planning: same-day reply; count enquiries that never instructed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Matter by consult; pack not coded publicly.",
+        "desired": "Planning: named first-matter scope after consult.",
+        "demand": "One checklist.",
+        "ops": "Consult note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed matter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted matter type — and an enquiry-to-instruction log Maree owns.",
+    "start": "Pick one hero matter type for 30 days. Count enquiries that never instructed.",
+    "one": "Maree replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero matter type for 30 days?",
+      "Same-day reply SLA?",
+      "Instruction log owner?"
+    ]
   }
 ]
