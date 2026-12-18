@@ -48821,5 +48821,307 @@
       "Pursue or park given dual-role?",
       "Ideal pathway if pursuing."
     ]
+  },
+  {
+    "slug": "cafe-lewi",
+    "name": "Cafe Lewi",
+    "vertical": "Hospitality",
+    "place": "Lewisham, NSW",
+    "fit": "90",
+    "site": "https://www.cafelewi.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for John Laureti. Public site + press, 18 Dec 2026. Not sent.",
+    "headline": "John-named Lewisham chef-owner cafe is the wedge. Breakfast, pastry and dinner service still compete as equals.",
+    "lead": "Cafe Lewi is chef-owner John Laureti's intimate cafe at 8A Victoria Street, Lewisham, run with partner and chef Isabella Leva Laureti. admin@cafelewi.com; 0435 837 003. Soft check-band: couple-owned ~19-seat single site opened late 2025 / early 2026 after fine-dining careers (Rockpool, Pt Leo). Press emphasises made-in-house dishes and pastry. Fees not published. The constraint is one counted pathway strangers can choose — and a cover-to-repeat log.",
+    "kpis": [
+      [
+        "John Laureti",
+        "Chef-owner"
+      ],
+      [
+        "Isabella Leva Laureti",
+        "Partner chef"
+      ],
+      [
+        "Lewisham Victoria St",
+        "Single site"
+      ],
+      [
+        "~19 seats claimed",
+        "Capacity"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        86
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        56
+      ]
+    ],
+    "score_method": "Website 86: phone and email public; owners named in press. Proof 68: SMH/Broadsheet coverage. Offer clarity 42: breakfast/pastry/dinner equal. Tracking 28: no public repeat rate. Overall is a straight mean. Couple-owned single cafe treated as inside ICP with soft capacity check-band.",
+    "search_lead": "Locals search cafe Lewisham and breakfast Lewisham. Volumes not measured.",
+    "keywords": [
+      [
+        "cafe Lewisham",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "breakfast Lewisham",
+        "Breakfast door",
+        "Not measured"
+      ],
+      [
+        "French pastry Lewisham",
+        "Pastry door",
+        "Not measured"
+      ],
+      [
+        "dinner cafe Lewisham",
+        "Dinner door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West cafes",
+        "does": "Same tools race.",
+        "take": "Win on John reply SLA and one named pathway."
+      },
+      {
+        "name": "Station-strip takeaway",
+        "does": "Speed race.",
+        "take": "Keep slow-down promise as measured."
+      },
+      {
+        "name": "Fine-dining leftovers",
+        "does": "Prestige race.",
+        "take": "Name one counted hero dish/daypart."
+      },
+      {
+        "name": "World-class small cafe",
+        "does": "One pathway, repeat log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Cover-to-repeat unknown. Daypart mix unclear.",
+    "creative": "Honest angle is John and Isabella as the Lewisham chef couple behind Cafe Lewi. Do not invent equal daypart tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: covers last month that returned. Unknown.",
+    "money_assumptions": "Single-site couple cafe treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft check-band on seat capacity.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Breakfast, pastry and dinner equal.",
+        "desired": "Planning: weekday breakfast or pastry as only hero for 30 days.",
+        "demand": "Other dayparts one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / walk-in.",
+        "desired": "Planning: same-day reply on catering/group notes; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Menu clear; group path not coded.",
+        "desired": "Planning: named offer after first group enquiry.",
+        "demand": "One checklist.",
+        "ops": "Enquiry sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Locals assumed; system not coded.",
+        "desired": "Planning: past guests due without a booked return cue.",
+        "demand": "One reminder.",
+        "ops": "Guest list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed group booking.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Chef-owner trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick weekday breakfast or pastry as the only hero for 30 days.",
+      "Log enquiry-to-cover for two weeks.",
+      "Same-day reply rule on admin@ / 0435.",
+      "One referral ask after each group booking."
+    ],
+    "one": "Name one pathway, count enquiry-to-cover, and ask for the referral.",
+    "decisions": [
+      "Ideal daypart for the 30-day hero.",
+      "Whether dinner stays a named secondary door."
+    ]
+  },
+  {
+    "slug": "hearthe",
+    "name": "Hearthe",
+    "vertical": "Hospitality",
+    "place": "Stanmore, NSW",
+    "fit": "90",
+    "site": "https://www.hearthe.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Christopher Thé. Public site + press, 18 Dec 2026. Not sent.",
+    "headline": "Christopher-named Stanmore founder cafe is the wedge. Cake shop, cafe meals and native-ingredient pastry still compete as equals.",
+    "lead": "Hearthe is founder Christopher Thé's artisan cake shop and cafe at 16 Douglas Street, Stanmore. info@hearthe.com.au; (02) 8580 3489. Thé is publicly named as founder after Black Star Pastry — soft check-band for brand fame versus single-site capacity. Site emphasises native Australian ingredients and pastry craft. Fees not published. The constraint is one counted pathway strangers can choose — and a cover-to-repeat log.",
+    "kpis": [
+      [
+        "Christopher Thé",
+        "Founder / pastry chef"
+      ],
+      [
+        "Stanmore Douglas St",
+        "Single site"
+      ],
+      [
+        "Native ingredients claim",
+        "Niche"
+      ],
+      [
+        "Ex-Black Star founder",
+        "Brand check"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        90
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        59
+      ]
+    ],
+    "score_method": "Website 90: founder named, phone, email and address public. Proof 72: press and Black Star lineage. Offer clarity 45: cake shop/cafe/pastry equal. Tracking 28: no public repeat rate. Overall is a straight mean. Single-site founder cafe treated as inside ICP with soft fame/capacity check-band.",
+    "search_lead": "Locals search cafe Stanmore and cake shop Stanmore. Volumes not measured.",
+    "keywords": [
+      [
+        "cafe Stanmore",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "cake shop Stanmore",
+        "Cake door",
+        "Not measured"
+      ],
+      [
+        "native ingredient bakery Sydney",
+        "Niche door",
+        "Not measured"
+      ],
+      [
+        "pastry cafe Inner West",
+        "Pastry door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Stanmore / Newtown cafes",
+        "does": "Same tools race.",
+        "take": "Win on Christopher reply SLA and one named pathway."
+      },
+      {
+        "name": "Black Star nostalgia",
+        "does": "Brand race.",
+        "take": "Keep Hearthe native-ingredient promise as measured."
+      },
+      {
+        "name": "Instagram pastry shops",
+        "does": "Visual race.",
+        "take": "Name one counted hero product."
+      },
+      {
+        "name": "World-class small cafe",
+        "does": "One pathway, repeat log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Cover-to-repeat unknown. Wholesale vs retail mix unclear.",
+    "creative": "Honest angle is Christopher as the Stanmore founder behind Hearthe — not a Black Star sequel. Do not invent equal product tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: covers last month that returned. Unknown.",
+    "money_assumptions": "Single-site founder cafe treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft check-band on capacity after brand fame.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Cake shop, cafe meals and pastry equal.",
+        "desired": "Planning: signature native pastry as only hero for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / walk-in.",
+        "desired": "Planning: same-day reply on cake orders; count enquiries that never ordered.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Menu clear; cake-order path not coded.",
+        "desired": "Planning: named order after first cake enquiry.",
+        "demand": "One checklist.",
+        "ops": "Order sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Locals assumed; system not coded.",
+        "desired": "Planning: past buyers due without a booked reorder cue.",
+        "demand": "One reminder.",
+        "ops": "Customer list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed cake order.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Founder trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick signature native pastry as the only hero for 30 days.",
+      "Log enquiry-to-order for two weeks.",
+      "Same-day reply rule on info@ / (02) 8580.",
+      "One referral ask after each cake order."
+    ],
+    "one": "Name one pathway, count enquiry-to-order, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether cafe meals stay a named secondary door."
+    ]
   }
 ]
