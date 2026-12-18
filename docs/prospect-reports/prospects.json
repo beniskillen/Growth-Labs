@@ -5770,5 +5770,301 @@
       "Google review baseline.",
       "Whether books/instruments help or distract from covers."
     ]
+  },
+  {
+    "slug": "rt-digital",
+    "name": "RT Digital",
+    "vertical": "Agency",
+    "place": "St Leonards, NSW",
+    "fit": "88 · check band",
+    "site": "https://rt-digital.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Robin Tabari. Public site, 18 Dec 2026. From $2,500/mo retainer published — confirm client count before assuming mid-band. Not sent.",
+    "headline": "Always-Robin senior paid media is the wedge. The channel catalogue still competes.",
+    "lead": "RT Digital is Robin Tabari's boutique Sydney performance practice (St Leonards, ABN 38 663 588 381) for paid search, paid social, SEO/GEO, CRO and lifecycle retention. The site publishes from $2,500/mo, no juniors, Google Partner / Meta / TikTok / Klaviyo badges, 5.0 from 3 Google reviews, and named outcomes (OAC Clinic −20% cost per booked consult; Philosophy Australia +70% revenue). robin@rt-digital.com.au and WhatsApp 0424 815 788. The constraint is one counted path from enquiry to signed retainer for a named niche — and whether $2,500 × capacity sits above the ICP band.",
+    "kpis": [
+      [
+        "From $2,500/mo",
+        "Published retainer floor"
+      ],
+      [
+        "Robin Tabari",
+        "Founder leads every account"
+      ],
+      [
+        "5.0 · 3 reviews",
+        "Google reviews claimed"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        86
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        38
+      ],
+      [
+        "Overall",
+        61
+      ]
+    ],
+    "score_method": "Website 86: founder, fees, ABN, phone/email and case outcomes are public. Proof 72: named client results and partner badges. Offer clarity 48: many channels as equals. Tracking 38: no public enquiry-to-signed rate. $2,500/mo floor can push revenue above A$1.5M depending on client count — check band.",
+    "search_lead": "Clinic owners search Google Ads agency Sydney and performance marketing consultant. Volumes not measured.",
+    "keywords": [
+      [
+        "Google Ads agency Sydney clinics",
+        "Clinic niche named",
+        "Not measured"
+      ],
+      [
+        "senior led paid media Sydney",
+        "No juniors claim",
+        "Not measured"
+      ],
+      [
+        "Klaviyo agency Sydney",
+        "Retention pillar",
+        "Not measured"
+      ],
+      [
+        "digital marketing consultant St Leonards",
+        "Suburb named",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Junior-staffed agencies",
+        "does": "Hand off after pitch.",
+        "take": "Keep always-Robin as the measured promise."
+      },
+      {
+        "name": "KLE / Go Viral / Rex peers",
+        "does": "Founder-led multi-service.",
+        "take": "Win on one niche and counted close rate; watch band."
+      },
+      {
+        "name": "In-house hires",
+        "does": "Salary overhead.",
+        "take": "Sell senior hours without the hire."
+      },
+      {
+        "name": "World-class boutique performance",
+        "does": "One niche, audit-first, signed retainer checklist.",
+        "take": "Those are already half-named — count them."
+      }
+    ],
+    "capture_gap": "Active client count not stated. Three Google reviews is a thin social proof base. Band risk at $2,500/mo.",
+    "creative": "Honest angle is Domain/ICONIC pedigree, always Robin, audit before spend. Avoid sounding like another omnichannel mega-menu.",
+    "money": "Published: from $2,500/mo. Planning question: enquiries last month that signed, and active retainers × fee. Unknown.",
+    "money_assumptions": "Check band: if Robin runs 10+ retainers at $2,500+, annualised revenue can sit above A$1.5M. Confirm before a long pursuit.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Full-funnel channel catalogue.",
+        "desired": "Planning: clinics or law as only hero niche for 30 days.",
+        "demand": "Other verticals one click down.",
+        "ops": "Tag niche."
+      },
+      {
+        "title": "2 · Enquiry",
+        "now": "Email and WhatsApp; reply within one business day claimed.",
+        "desired": "Planning: count enquiries that never booked an audit.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Audit to sign",
+        "now": "Audit & strategy phase named.",
+        "desired": "Planning: days from first chat to signed retainer.",
+        "demand": "Written roadmap template already claimed.",
+        "ops": "Log open audits."
+      },
+      {
+        "title": "4 · Delivery",
+        "now": "Senior-led capacity claim. Capacity unknown.",
+        "desired": "Planning: hours booked this week vs available.",
+        "demand": "None until full.",
+        "ops": "Simple weekly board."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Case outcomes exist. Ask not coded.",
+        "desired": "Planning: ask after first clean month of CPA/CPL.",
+        "demand": "One intro email.",
+        "ops": "Month-1 checklist."
+      }
+    ],
+    "constraint": "Senior access is real. Channel catalogue and $2,500 floor hide niche and band.",
+    "start": [
+      "Confirm active retainer count × fee vs A$1.5M band.",
+      "Pick clinics or law as the only hero niche for 30 days.",
+      "List last 20 enquiries: signed, stalled, or lost.",
+      "Count days from first chat to signed retainer."
+    ],
+    "one": "Confirm band, name one niche, count enquiry-to-signed, keep Robin on every account.",
+    "decisions": [
+      "Active retainer count. Required for band.",
+      "Whether TikTok/RedNote are core or partner noise.",
+      "Capacity when two clinic accounts need weekly creative."
+    ]
+  },
+  {
+    "slug": "glebe-point-dental",
+    "name": "Glebe Point Dental",
+    "vertical": "Dental",
+    "place": "Glebe, NSW",
+    "fit": "87 · check band",
+    "site": "https://glebepointdental.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Richard Cho. Public site, 18 Dec 2026. Four dentists listed — may sit above A$1.5M. Treat fit as provisional. Not sent.",
+    "headline": "35-year Glebe family practice is the wedge. Four dentists and a full menu still compete.",
+    "lead": "Glebe Point Dental is a boutique practice at 200 Glebe Point Road with 35+ years in the Inner West, now led by principal/owner Dr Richard Cho (BDent Hons USYD) with associates Diego Marquez, Alice Brandon and Jeni Chuang. The site publishes a comprehensive new-patient check-up & clean + whitening kit (normal value $1,020, savings $421 claimed), Child Dental Benefits Schedule acceptance, Happy Gas, implants, clear aligners and cosmetic. reception@glebepointdental.com.au and (02) 9000 1387. The constraint is one pathway a Glebe family repeats — and confirming four dentists still fit the ICP band.",
+    "kpis": [
+      [
+        "35+ years",
+        "Practice history claimed"
+      ],
+      [
+        "Dr Richard Cho",
+        "Principal / owner"
+      ],
+      [
+        "4 dentists",
+        "Listed on team page — check band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        74
+      ],
+      [
+        "Proof",
+        50
+      ],
+      [
+        "Offer clarity",
+        44
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        49
+      ]
+    ],
+    "score_method": "Website 74: principal, offer package, phone, email and address are public; Google review count not on fetch. Offer clarity 44: full menu plus new-patient package. Proof 50: longevity story without a review metric on fetch. Tracking 28: no public recall rate. Four dentists may push revenue above A$1.5M.",
+    "search_lead": "Locals search dentist Glebe and Glebe Point Road dentist. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Glebe Point Road",
+        "Address wedge",
+        "Not measured"
+      ],
+      [
+        "new patient dental offer Glebe",
+        "Package published",
+        "Not measured"
+      ],
+      [
+        "Child Dental Benefits Schedule Glebe",
+        "CDBS claim",
+        "Not measured"
+      ],
+      [
+        "Happy Gas dentist Inner West Sydney",
+        "Anxiety offer named",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Annandale / Hayat peers",
+        "does": "Named pathway + fees.",
+        "take": "Win on overdue cleans; confirm band first."
+      },
+      {
+        "name": "Corporate chains",
+        "does": "Same menu, call centre.",
+        "take": "Keep 35-year family continuity as the measured promise."
+      },
+      {
+        "name": "Implant specialists",
+        "does": "One high-ticket door.",
+        "take": "Keep implants behind the family pathway."
+      },
+      {
+        "name": "World-class family practice",
+        "does": "Named recall interval and unbooked-emergency list.",
+        "take": "Those two lists are Monday work."
+      }
+    ],
+    "capture_gap": "Google review count not on fetch. Chair count not stated. Four dentists = band risk.",
+    "creative": "Honest angle is 35-year Glebe family practice, published new-patient package, Happy Gas. Do not lead with implants if check-ups are the engine.",
+    "money": "Published: new-patient package normal value $1,020 with $421 savings claim. Planning question: patients 7–14 months since a clean. Unknown.",
+    "money_assumptions": "Check band: four dentists can push above A$1.5M. Do not chase until Ben confirms.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Full menu + package.",
+        "desired": "Planning: family check-up as front door for 30 days.",
+        "demand": "Cosmetic/implants one click down.",
+        "ops": "Tag new vs returning."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone and online booking claimed.",
+        "desired": "Planning: same-day reply on new-patient enquiries.",
+        "demand": "None.",
+        "ops": "Own the phone log."
+      },
+      {
+        "title": "3 · First visit",
+        "now": "Package named. Acceptance rate unknown.",
+        "desired": "Planning: treatment plan acceptance this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Recall",
+        "now": "Regular cleans recommended. Due list not public.",
+        "desired": "Planning: patients 7–14 months overdue.",
+        "demand": "One SMS/email.",
+        "ops": "Someone owns the list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Multi-generation family claim. Ask not coded.",
+        "desired": "Planning: ask after a settled clean.",
+        "demand": "Review link.",
+        "ops": "Checkout checklist."
+      }
+    ],
+    "constraint": "Longevity is real. Four dentists and a full menu hide band and the overdue list.",
+    "start": [
+      "Confirm active chairs/dentists vs revenue band.",
+      "If inside band: family check-up as only front door for 30 days.",
+      "Export patients 7–14 months since a clean.",
+      "Log emergency calls that did not book for one week."
+    ],
+    "one": "Confirm band, then run the overdue clean list.",
+    "decisions": [
+      "Active dentist/chair count vs revenue. Required.",
+      "Google review baseline.",
+      "Who owns recall across four diaries."
+    ]
   }
 ]
