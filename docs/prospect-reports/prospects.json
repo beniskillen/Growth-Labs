@@ -11977,5 +11977,307 @@
       "Google review baseline once verified.",
       "Published starting fee if added later."
     ]
+  },
+  {
+    "slug": "chatswood-family-dental",
+    "name": "Chatswood Family Dental Care",
+    "vertical": "Dental",
+    "place": "Chatswood, NSW",
+    "fit": "90",
+    "site": "https://dentistchatswood.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Richard Mumford. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Richard-named North Shore owner care is the wedge. Affordable quality and family dentistry still compete as equals.",
+    "lead": "Chatswood Family Dental Care is Dr Richard Mumford's (BDS Sydney) owner-principal surgery at Suite 20, 56 Neridah Street, Chatswood — 30+ years in Chatswood, recently moved to a new surgery. Positions quality but affordable care in a caring environment. info@dentistchatswood.com.au / (02) 9411 8370. Site claims Womo 5/5 from 26 reviews. The constraint is one counted pathway strangers can book — and a recall list after treatment.",
+    "kpis": [
+      [
+        "Dr Richard Mumford",
+        "Principal & owner"
+      ],
+      [
+        "30+ years Chatswood",
+        "Local tenure"
+      ],
+      [
+        "5 / 5 · 26",
+        "Womo reviews claimed"
+      ],
+      [
+        "New Neridah St surgery",
+        "Recent move"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        82
+      ],
+      [
+        "Proof",
+        78
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        60
+      ]
+    ],
+    "score_method": "Website 82: owner named, address, phone and email public; tenure story clear. Proof 78: Womo 5/5 from 26 reviews claimed. Offer clarity 50: general/family care without a single hero pathway. Tracking 30: no public book/recall rate. Overall is a straight mean. Single-owner North Shore practice treated as inside the ICP band.",
+    "search_lead": "Locals search dentist Chatswood and family dentist North Shore. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Chatswood",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "family dentist North Shore Sydney",
+        "Family door",
+        "Not measured"
+      ],
+      [
+        "affordable dentist Chatswood",
+        "Price-sensitive door",
+        "Not measured"
+      ],
+      [
+        "dental checkup Chatswood",
+        "Recall door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Central Park / Hygge / peer boutiques",
+        "does": "Owner-principal brands.",
+        "take": "Win on reply SLA and recall after treatment."
+      },
+      {
+        "name": "Corporate dental chains",
+        "does": "Junior hand-off.",
+        "take": "Keep Richard-direct as the measured promise."
+      },
+      {
+        "name": "Cosmetic-only clinics",
+        "does": "Smile niche.",
+        "take": "Time cosmetics as secondary without losing family care."
+      },
+      {
+        "name": "World-class small dental shop",
+        "does": "One pathway, recall list, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google rating vs Womo not cross-checked. Enquiry-to-book rate unknown.",
+    "creative": "Honest angle is Richard + 30 years Chatswood + owner-principal. Do not lead with a generic service catalogue.",
+    "money": "No fees on pages fetched. Planning question: new patients last month who completed a plan. Unknown.",
+    "money_assumptions": "Single-owner Chatswood practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Family / affordable / quality equal.",
+        "desired": "Planning: family checkup or one named treatment as only hero for 30 days.",
+        "demand": "Other pathways one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Treat",
+        "now": "Caring environment claim.",
+        "desired": "Planning: plans completed vs DNAs this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Recall",
+        "now": "Established patients implied. System not coded.",
+        "desired": "Planning: patients due for checkup without a booked slot.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "26 Womo reviews. Ask not coded.",
+        "desired": "Planning: ask after settled plan.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Richard-named tenure is real. Equal positioning hides which pathway fills the week.",
+    "start": [
+      "Pick family checkup or one treatment as the only hero for 30 days.",
+      "Log next 10 enquiries: booked, stalled, or lost.",
+      "Same-day reply rule on info@.",
+      "One review ask after each settled plan."
+    ],
+    "one": "Name one pathway, count enquiry-to-book, and ask for the review.",
+    "decisions": [
+      "Published starting fee if added later.",
+      "Google review baseline."
+    ]
+  },
+  {
+    "slug": "drip-master-plumbing",
+    "name": "Drip Master Plumbing",
+    "vertical": "Trades",
+    "place": "Blacktown, NSW",
+    "fit": "91",
+    "site": "https://dripmasterplumbing.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Darius. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Darius-answers-the-phone emergency plumbing is the wedge. Drains, hot water, gas and bathroom reno still compete as equals.",
+    "lead": "Drip Master Plumbing is Darius's owner-directed Blacktown plumbing business (Lic. 463217C, ABN 69 694 443 073) with a claim that when you call, you speak to Darius. Nearly 10 years in the trade; 24/7 emergency positioning. Site claims 5.0 from 149 Google reviews. admin@dripmasterplumbing.com.au / 0478 053 798. Surname not published on pages fetched. Emergency, blocked drains, hot water, gas fitting, general plumbing and bathroom renovations share equal doors. The constraint is two counted offers strangers can buy — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Darius",
+        "Director & owner (surname not on site)"
+      ],
+      [
+        "5.0 / 149",
+        "Google reviews claimed"
+      ],
+      [
+        "Lic. 463217C",
+        "NSW plumber"
+      ],
+      [
+        "Owner answers phone",
+        "Measured trust claim"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        90
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        35
+      ],
+      [
+        "Overall",
+        65
+      ]
+    ],
+    "score_method": "Website 88: owner first name, licence, ABN, phone and email public. Proof 90: 5.0 from 149 Google reviews claimed. Offer clarity 48: six equal service doors. Tracking 35: free quote claim without a public win rate. Overall is a straight mean. Owner-on-tools Blacktown plumber treated as inside the ICP band (check-band vs Sydney-wide team language).",
+    "search_lead": "Homeowners search emergency plumber Blacktown and blocked drain plumber Western Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "emergency plumber Blacktown",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "blocked drain plumber Western Sydney",
+        "Drain door",
+        "Not measured"
+      ],
+      [
+        "hot water plumber Blacktown",
+        "Hot water door",
+        "Not measured"
+      ],
+      [
+        "bathroom renovation plumber Blacktown",
+        "Reno door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "InFront / Norton / peer owner brands",
+        "does": "Owner-on-tools plumbers.",
+        "take": "Win on reply SLA and quote close rate."
+      },
+      {
+        "name": "Franchise call-centre plumbers",
+        "does": "Dispatch model.",
+        "take": "Keep Darius-answers as the measured promise."
+      },
+      {
+        "name": "Bathroom reno specialists",
+        "does": "Niche builds.",
+        "take": "Time reno as secondary without losing emergency/drains."
+      },
+      {
+        "name": "World-class small trade shop",
+        "does": "Two offers, quote log, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Surname not published. Quote-to-book rate unknown. Team vs solo: owner answers + 'our team' language — check-band.",
+    "creative": "Honest angle is Darius + owner answers + 149 five-star reviews. Do not lead with a six-tile catalogue.",
+    "money": "No call-out fee claim on site. Planning question: quotes last fortnight that became booked jobs. Unknown.",
+    "money_assumptions": "Owner-on-tools Blacktown plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band vs Sydney-wide coverage language.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Six equal service doors.",
+        "desired": "Planning: emergency + blocked drains only for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag job type."
+      },
+      {
+        "title": "2 · Quote",
+        "now": "Free quote / call.",
+        "desired": "Planning: same-day quote reply; win/loss log.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Deliver",
+        "now": "Darius on the call claim.",
+        "desired": "Planning: jobs completed vs rescheduled this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Next job",
+        "now": "Repeat implied. System not coded.",
+        "desired": "Planning: one next-job ask on invoice.",
+        "demand": "Hot water / gas check offer.",
+        "ops": "Invoice checklist."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "149 reviews. Ask not coded.",
+        "desired": "Planning: ask after settled invoice.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Darius-answers trust is real. Equal tiles hide which two offers pay the week.",
+    "start": [
+      "Pick emergency + blocked drains as the only heroes for 30 days.",
+      "Log next 10 quotes: won, lost, or stalled.",
+      "Same-day reply rule on 0478.",
+      "One review ask after each settled invoice."
+    ],
+    "one": "Name two offers, count quote win rate, and ask for the review.",
+    "decisions": [
+      "Published call-out fee if added later.",
+      "Surname confirmation."
+    ]
   }
 ]
