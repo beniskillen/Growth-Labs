@@ -26775,5 +26775,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether PM stays a named secondary door."
     ]
+  },
+  {
+    "slug": "true-smiles-dental",
+    "name": "True Smiles Dental",
+    "vertical": "Dental",
+    "place": "Marrickville, NSW",
+    "fit": "90",
+    "site": "https://truesmilesdental.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr John Hua. Public site, 18 Dec 2026. Not sent. Check-band: OHT teammate + multi-service menu.",
+    "headline": "John-named Marrickville principal dentist is the wedge. General, cosmetic, implants and Invisalign still compete as equals.",
+    "lead": "True Smiles Dental is Dr John Hua's principal-led practice at 235 Marrickville Road, Marrickville NSW 2204. info@truesmilesdental.com.au; (02) 7228 7272. John is Principal Dentist (Bachelor of Dentistry, University of Sydney). Team page also names Lien Nguyen, Oral Health Therapist. Services listed as equals include general dentistry, cosmetic, implants, Invisalign, children's dentistry, cosmetic facial injectables and sedation. Site claims gap-free check-up and clean for new health-fund patients and EMS AIRFLOW cleaning. Fees beyond promo offers not published. The constraint is one counted pathway strangers can choose — and a new-patient to booked log. Check-band on OHT teammate and multi-service menu.",
+    "kpis": [
+      [
+        "Dr John Hua",
+        "Principal dentist"
+      ],
+      [
+        "Marrickville Rd",
+        "Shopfront"
+      ],
+      [
+        "Invisalign certified",
+        "Named offer"
+      ],
+      [
+        "OHT on team",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        53
+      ]
+    ],
+    "score_method": "Website 88: principal, email, phone, address and service list public. Proof 55: principal bio and OHT named; Google count not confirmed. Offer clarity 40: general/cosmetic/implants/Invisalign equal. Tracking 28: no public new-patient book rate. Overall is a straight mean. Principal dental practice treated as inside ICP with check-band on teammate and menu breadth.",
+    "search_lead": "Locals search dentist Marrickville and Invisalign Marrickville. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Marrickville",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "Invisalign Marrickville",
+        "Aligner door",
+        "Not measured"
+      ],
+      [
+        "kids dentist Marrickville",
+        "Family door",
+        "Not measured"
+      ],
+      [
+        "dental implants Inner West Sydney",
+        "Implant door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Marrickville clinics",
+        "does": "Same chair race.",
+        "take": "Win on John-principal reply SLA and one named pathway."
+      },
+      {
+        "name": "Corporate dental groups",
+        "does": "Volume race.",
+        "take": "Keep principal-led family care as measured promise."
+      },
+      {
+        "name": "Cosmetic-only clinics",
+        "does": "Category race.",
+        "take": "Name preventative recalls as counted hero."
+      },
+      {
+        "name": "World-class small dental",
+        "does": "One pathway, book log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees beyond promos not published. New-patient book rate unknown. Google count not confirmed.",
+    "creative": "Honest angle is John principal on Marrickville Road. Do not lead with a seven-door equal menu.",
+    "money": "Promo gap-free check-up/clean claimed for new health-fund patients. Planning question: new patients last month that booked a second visit. Unknown.",
+    "money_assumptions": "Principal-led Marrickville dental practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on OHT teammate and multi-service breadth.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "General, cosmetic, implants and Invisalign equal.",
+        "desired": "Planning: family preventative recalls or Invisalign consults as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / online book.",
+        "desired": "Planning: same-day reply; count new enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the diary."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Consult pathways implied.",
+        "desired": "Planning: named pathway after first visit.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Annual review emails claimed.",
+        "desired": "Planning: past patients due without a booked recall.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after a clear outcome visit.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "John-named principal trust is claimed. Equal service doors hide which pathway fills the diary.",
+    "start": [
+      "Pick family preventative recalls or Invisalign consults as the only hero for 30 days.",
+      "Log next 10 new-patient enquiries: booked, stalled, or lost.",
+      "Same-day reply rule on info@.",
+      "One referral ask after clear outcome visits."
+    ],
+    "one": "Name one pathway, count new-patient to book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether implants stay secondary."
+    ]
+  },
+  {
+    "slug": "gerber-properties",
+    "name": "Gerber Properties",
+    "vertical": "Real estate",
+    "place": "Stanmore, NSW",
+    "fit": "90",
+    "site": "https://gerberproperties.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Nicole Gerber. Public site, 18 Dec 2026. Not sent. Check-band: second sales agent + rent-roll unknown.",
+    "headline": "Nicole-named Stanmore boutique principal is the wedge. Sales and lease still compete as equals.",
+    "lead": "Gerber Properties is Nicole Gerber's boutique Inner West agency at 106 Percival Road, Stanmore NSW 2048. nicole@gerberproperties.com.au; (02) 9560 4311; mobile 0408 255 390. Site names Nicole as Principal with over 25 years in the Inner West and a family real-estate background; boutique, not volume. Team page also lists Georgia Zoumas as Sales Agent. Homepage shows homes for sale and lease. Rent-roll size not published. Fees not published. The constraint is one counted pathway strangers can choose — and an appraisal-to-listing log. Check-band on second agent and rent-roll.",
+    "kpis": [
+      [
+        "Nicole Gerber",
+        "Principal"
+      ],
+      [
+        "Percival Rd Stanmore",
+        "Shopfront"
+      ],
+      [
+        "25+ years claimed",
+        "Local tenure"
+      ],
+      [
+        "Sales + lease",
+        "Two doors"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        58
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 85: principal email, phones, address and sold examples public. Proof 58: principal bio and recent sold prices shown; rent-roll and review count not confirmed. Offer clarity 45: sales/lease equal. Tracking 28: no public appraisal-to-listing rate. Overall is a straight mean. Boutique principal agency treated as inside ICP with check-band on second agent and rent-roll.",
+    "search_lead": "Locals search real estate agent Stanmore and sell house Petersham. Volumes not measured.",
+    "keywords": [
+      [
+        "real estate agent Stanmore",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "sell house Stanmore",
+        "Sales door",
+        "Not measured"
+      ],
+      [
+        "property management Stanmore",
+        "Lease door",
+        "Not measured"
+      ],
+      [
+        "property appraisal Inner West Sydney",
+        "Appraisal door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West boutiques",
+        "does": "Same principal race.",
+        "take": "Win on Nicole reply SLA and one named pathway."
+      },
+      {
+        "name": "Franchise networks",
+        "does": "Volume race.",
+        "take": "Keep boutique not-volume promise as measured."
+      },
+      {
+        "name": "PM-only specialists",
+        "does": "Category race.",
+        "take": "Name vendor appraisals as counted hero."
+      },
+      {
+        "name": "World-class small agency",
+        "does": "One pathway, conversion log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Rent-roll not published. Fees not published. Appraisal-to-listing unknown.",
+    "creative": "Honest angle is Nicole principal on Percival Road. Do not lead with equal sales and lease tiles.",
+    "money": "No fees or rent-roll on pages fetched. Planning question: appraisals last month that listed. Unknown.",
+    "money_assumptions": "Boutique Stanmore principal agency treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on second sales agent and rent-roll.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Sales and lease equal.",
+        "desired": "Planning: vendor appraisals as only hero for 30 days.",
+        "demand": "Lease one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / appraisal.",
+        "desired": "Planning: same-day reply; count appraisals that never listed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Hands-on campaign claimed.",
+        "desired": "Planning: named pathway after first appraisal.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Lease named.",
+        "desired": "Planning: past vendors due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after settlement.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Nicole-named boutique trust is claimed. Equal sales/lease doors hide which pathway fills the month.",
+    "start": [
+      "Pick vendor appraisals as the only hero for 30 days.",
+      "Log next 10 appraisals: listed, stalled, or lost.",
+      "Same-day reply rule on nicole@ / mobile.",
+      "One referral ask after each settlement."
+    ],
+    "one": "Name one pathway, count appraisal-to-listing, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether leasing stays a named secondary door."
+    ]
   }
 ]
