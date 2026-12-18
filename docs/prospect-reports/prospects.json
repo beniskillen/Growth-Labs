@@ -10196,5 +10196,300 @@
       "Confirm mobile 0433 if used for outreach later.",
       "Published call-out fee if added later."
     ]
+  },
+  {
+    "slug": "resus-ready",
+    "name": "Resus Ready First Aid Training",
+    "vertical": "Education",
+    "place": "Melbourne, VIC",
+    "fit": "91",
+    "site": "https://resusready.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Karena Hull. Public site, 18 Dec 2026. Confirm national trainer-bench capacity before send. Not sent.",
+    "headline": "ICU-nurse-taught onsite training under Karena's name is the wedge. Course tiles still compete as equals.",
+    "lead": "Resus Ready First Aid Training is Karena Hull's Melbourne onsite CPR and first aid business for workplaces, childcare and private groups across Melbourne and Geelong. Karena is founder, managing director and senior instructor — a practising ICU Critical Care Nurse (18 years claimed). Training delivered on behalf of Allens Training Pty Ltd RTO 90909. Site claims over 300 five-star reviews and publishes per-person fees (e.g. CPR $70–$80, First Aid $140–$160). enrol@resusready.com.au / 0405 770 723. ABN 33 234 819 902. CPR, First Aid, childcare, medication, body systems, asthma and anaphylaxis share equal doors. Site also claims access to trainers all over Australia — check-band capacity. The constraint is two counted hero offers and a quote-to-book log.",
+    "kpis": [
+      [
+        "Karena Hull",
+        "Founder / ICU nurse"
+      ],
+      [
+        "300+",
+        "Five-star reviews claimed"
+      ],
+      [
+        "Fees published",
+        "Per-person pricing"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        92
+      ],
+      [
+        "Proof",
+        90
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        40
+      ],
+      [
+        "Overall",
+        66
+      ]
+    ],
+    "score_method": "Website 92: founder story, RTO partner, phone, email, fees and course list are public. Proof 90: 300+ five-star reviews claimed. Offer clarity 42: many equal course tiles. Tracking 40: portal/renewal claims without a public win rate. Overall is a straight mean. Melbourne-led onsite trainer treated as inside the ICP band pending national-bench confirm.",
+    "search_lead": "Buyers search onsite first aid training Melbourne and HLTAID011 workplace first aid Melbourne. Volumes not measured.",
+    "keywords": [
+      [
+        "onsite first aid training Melbourne",
+        "Core offer",
+        "Not measured"
+      ],
+      [
+        "HLTAID011 first aid Melbourne workplace",
+        "Compliance door",
+        "Not measured"
+      ],
+      [
+        "CPR training childcare Melbourne",
+        "Named industry",
+        "Not measured"
+      ],
+      [
+        "ICU nurse first aid trainer Melbourne",
+        "Karena wedge",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Miller / Noble / Waves peers",
+        "does": "Owner-led first aid.",
+        "take": "Win on reply SLA and quote close rate."
+      },
+      {
+        "name": "National RTO brands",
+        "does": "Catalogue scale.",
+        "take": "Keep Karena-ICU as the measured promise."
+      },
+      {
+        "name": "In-house WHS trainers",
+        "does": "Internal delivery.",
+        "take": "Win on scenario realism and after-hours flexibility."
+      },
+      {
+        "name": "World-class small training shop",
+        "does": "Two offers, quote log, renewal ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "National trainer-bench size unclear. Quote-to-book rate unknown. Exact Melbourne headcount unclear.",
+    "creative": "Honest angle is Karena + ICU experience + 300 reviews + published fees. Do not lead with a nine-tile course catalogue. Confirm national scale before send.",
+    "money": "Published per-person fees on homepage (CPR $70–$80; First Aid $140–$160; others listed). Planning question: quotes last fortnight that became booked sessions. Unknown.",
+    "money_assumptions": "Melbourne-led onsite trainer treated as inside A$200k–A$1.5M unless national bench places it outside.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Many equal course tiles.",
+        "desired": "Planning: workplace First Aid + childcare only for 30 days.",
+        "demand": "Other courses one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Quote",
+        "now": "Phone and enrol email; fees public.",
+        "desired": "Planning: same-day quote reply; win/loss log.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Deliver",
+        "now": "Onsite scenario claim.",
+        "desired": "Planning: sessions delivered vs rescheduled this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Renew",
+        "now": "Portal reminders claimed. System strength unknown.",
+        "desired": "Planning: workplaces due for refresh without a booked date.",
+        "demand": "One reminder.",
+        "ops": "Renewal list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "300+ reviews. Ask not coded.",
+        "desired": "Planning: ask after settled session.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Karena-ICU trust is real. Equal course tiles hide which two offers pay the week. National bench needs confirm.",
+    "start": [
+      "Confirm Melbourne-led vs national trainer mix.",
+      "Pick two hero offers for 30 days (workplace First Aid + childcare).",
+      "Log next 10 quotes: won, lost, or stalled.",
+      "Same-day reply rule on enrol@."
+    ],
+    "one": "Confirm capacity, name two offers, and count quote win rate.",
+    "decisions": [
+      "National trainer-bench capacity.",
+      "Ideal vertical focus (childcare vs corporate)."
+    ]
+  },
+  {
+    "slug": "jk-digital",
+    "name": "JK Digital",
+    "vertical": "Agency",
+    "place": "Brighton-Le-Sands, NSW",
+    "fit": "89",
+    "site": "https://www.jk-digital.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Janina Key. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Janina-named Google Ads for SMEs is the wedge. Google, Bing and social ads still compete as equals.",
+    "lead": "JK Digital is Janina Key's boutique Sydney digital marketing agency (Brighton-Le-Sands NSW 2216), founded ~2017. Certified Google Partner; small named team (Janina, Ben Fowler, Andrea Castellucchio, Federico Castellucchio). hello@jk-digital.com.au. Specialises in Google Ads (Search, Video, Display, Shopping, App), Bing Ads and Social Media Ads (Facebook, Instagram, LinkedIn). Free intro consultation offered. The constraint is two counted hero offers that fill capacity — and a scoped-proposal win log — without diluting Janina-named into a three-channel catalogue.",
+    "kpis": [
+      [
+        "Janina Key",
+        "Founder / consultant"
+      ],
+      [
+        "Google Partner",
+        "Certified"
+      ],
+      [
+        "~4 named",
+        "Small team"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        82
+      ],
+      [
+        "Proof",
+        58
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        32
+      ],
+      [
+        "Overall",
+        56
+      ]
+    ],
+    "score_method": "Website 82: founder, team, partner badge, email and service list are public; phone not on fetch. Proof 58: named client testimonial; Google rating/count not on fetch. Offer clarity 50: three equal paid channels. Tracking 32: free intro CTA without a public scoped-win rate. Overall is a straight mean. Boutique Sydney paid-ads agency treated as inside the ICP band.",
+    "search_lead": "SME owners search Google Ads agency Sydney and Facebook ads manager Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "Google Ads agency Sydney small business",
+        "Core offer",
+        "Not measured"
+      ],
+      [
+        "Facebook ads agency Sydney",
+        "Social door",
+        "Not measured"
+      ],
+      [
+        "Bing Ads agency Sydney",
+        "Secondary search",
+        "Not measured"
+      ],
+      [
+        "Google Partner Sydney boutique",
+        "Trust door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Think Local / peer boutiques",
+        "does": "Full-service menus.",
+        "take": "Win on reply SLA and scoped close rate."
+      },
+      {
+        "name": "Freelance Google Ads specialists",
+        "does": "Single channel.",
+        "take": "Keep Janina accountability as the measured promise."
+      },
+      {
+        "name": "National holding-company shops",
+        "does": "Junior hand-off.",
+        "take": "Lead with founder-named + Google Partner."
+      },
+      {
+        "name": "World-class small agency",
+        "does": "Two offers, proposal log, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Retainers/fees not published. Phone not on pages fetched. Proposal-to-win rate unknown.",
+    "creative": "Honest angle is Janina + Google Partner for SME paid ads. Do not lead with a three-tile channel catalogue.",
+    "money": "No fees on pages fetched. Planning question: intro calls last month that scoped a proposal. Unknown.",
+    "money_assumptions": "Boutique Sydney paid-ads agency treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Google, Bing and social equal.",
+        "desired": "Planning: Google Ads Search + Meta only for 30 days.",
+        "demand": "Other channels one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Scope",
+        "now": "Free intro consultation.",
+        "desired": "Planning: same-day reply; count intros that never scoped.",
+        "demand": "One diagnostic checklist.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Deliver",
+        "now": "Campaign management claim.",
+        "desired": "Planning: active retainers vs at-risk this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Expand",
+        "now": "Bing/social available. System not coded.",
+        "desired": "Planning: clients due for a second channel without a scoped offer.",
+        "demand": "One expand ask.",
+        "ops": "Account review."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Named testimonial. Ask not coded.",
+        "desired": "Planning: ask after settled quarter.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Janina-named trust is real. Equal channels hide which two offers fill capacity.",
+    "start": [
+      "Pick Google Ads Search + Meta as the only heroes for 30 days.",
+      "Log next 10 intro calls: scoped, stalled, or lost.",
+      "Same-day reply rule on hello@.",
+      "One review ask after each settled quarter."
+    ],
+    "one": "Name two offers, count intro-to-scope, and ask for the review.",
+    "decisions": [
+      "Published starting retainer.",
+      "Google review baseline.",
+      "Phone number for outreach later."
+    ]
   }
 ]
