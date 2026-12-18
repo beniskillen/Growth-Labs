@@ -28889,5 +28889,307 @@
       "Ideal engine for the 30-day hero.",
       "Whether takeaway stays secondary."
     ]
+  },
+  {
+    "slug": "eas-electrical",
+    "name": "EAS Electrical",
+    "vertical": "Trades",
+    "place": "Five Dock, NSW",
+    "fit": "89",
+    "site": "https://www.easelectrical.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Adriano Tortura. Public site, 18 Dec 2026. Not sent. Check-band: Sydney-wide language, ~282–286 reviews, team mentions.",
+    "headline": "Adriano-named Five Dock family electrician is the wedge. Repairs, installs, switchboards and 24/7 still compete as equals.",
+    "lead": "EAS Electrical Pty Ltd is Adriano Tortura's family-owned electrical business based in Five Dock, Sydney's Inner West (ABN 53 635 369 701; company licence 398985C; personal licence 340531C). info@easelectrical.com; 0448 955 988. Founded 2019. TradeRefer/Google ~5.0 from ~282–286 reviews. Services: repairs, installations, maintenance, switchboard upgrades, LED lighting, security, fit-outs; 24/7 emergency named. Site also says Sydney-wide and uses team language. Fees not published. The constraint is one counted pathway strangers can choose — and a quote-to-book log. Check-band on review volume, Sydney-wide claim and team mentions.",
+    "kpis": [
+      [
+        "Adriano Tortura",
+        "Director"
+      ],
+      [
+        "Licence 398985C",
+        "Company contractor"
+      ],
+      [
+        "Five Dock base",
+        "Inner West"
+      ],
+      [
+        "~5.0 · ~282–286 reviews",
+        "Proof"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        75
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        60
+      ]
+    ],
+    "score_method": "Website 88: email, phone, services and family-owned claim public. Proof 75: ~282–286 reviews. Offer clarity 48: repairs/installs/switchboards equal. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Family electrician treated as inside ICP with check-band on Sydney-wide + review volume + team mentions.",
+    "search_lead": "Locals search electrician Five Dock and switchboard upgrade Wareemba. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Five Dock",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Wareemba",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "LED lighting electrician Canada Bay",
+        "LED door",
+        "Not measured"
+      ],
+      [
+        "emergency electrician Inner West Sydney",
+        "Emergency door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West sole traders",
+        "does": "Same tools race.",
+        "take": "Win on Adriano reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-electrician teams",
+        "does": "Volume race.",
+        "take": "Keep Five Dock family as measured promise."
+      },
+      {
+        "name": "Lead-gen electrical brands",
+        "does": "Marketing race.",
+        "take": "Name switchboards as counted hero."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Quote-to-book unknown. Team size vs sole director unclear.",
+    "creative": "Honest angle is Adriano from Five Dock. Do not lead with equal repairs/install tiles.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Family Five Dock electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on ~280 reviews and Sydney-wide language.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Repairs, installs, switchboards and 24/7 equal.",
+        "desired": "Planning: switchboards or LED as only hero for 30 days (+ emergency).",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag job type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / quote.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Obligation-free quotes claimed.",
+        "desired": "Planning: named scope after first call.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat claimed in reviews.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Adriano-named family trust is claimed. Equal service tiles hide which pathway fills the diary.",
+    "start": [
+      "Pick switchboards or LED lighting as the only hero for 30 days (+ emergency).",
+      "Log next 10 quotes: booked, stalled, or lost.",
+      "Same-day reply rule on info@ / 0448.",
+      "One referral ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal job type for the 30-day hero.",
+      "Whether commercial stays secondary."
+    ]
+  },
+  {
+    "slug": "michael-piras-dental",
+    "name": "Michael Piras Dental",
+    "vertical": "Dental",
+    "place": "Burwood, NSW",
+    "fit": "91",
+    "site": "https://www.michaelpirasdental.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Michael Piras. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Michael-named sole Burwood dentist is the wedge. Check-ups, crowns, implants and cosmetics still compete as equals.",
+    "lead": "Michael Piras Dental is Dr Michael Piras's sole-practitioner family practice at Level 5 Suite 29/12 Railway Parade, Burwood NSW 2134. michaeljpiras@bigpond.com; 02 9747 5684. BDS Sydney 1981; practice established ~1994; Bupa Members First; CEREC scanner and 3D imaging named. Google ~5.0 from ~8–10 reviews. Cleanbill area averages cite ~$200 check-up/clean and ~$300 new-patient visit (not a practice fee schedule). The constraint is one counted pathway strangers can choose — and a recall / new-enquiry book log.",
+    "kpis": [
+      [
+        "Dr Michael Piras",
+        "Sole practitioner"
+      ],
+      [
+        "Since ~1994",
+        "Tenure"
+      ],
+      [
+        "Bupa Members First",
+        "Fund door"
+      ],
+      [
+        "CEREC / 3D",
+        "Tech signal"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        82
+      ],
+      [
+        "Proof",
+        58
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 82: email, phone, address, Bupa and equipment public; fees not on site. Proof 58: long tenure + ~8–10 Google reviews. Offer clarity 48: full service menu equal. Tracking 30: no public recall rate. Overall is a straight mean. Sole dentist treated as inside ICP.",
+    "search_lead": "Locals search dentist Burwood and family dentist Railway Parade. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Burwood",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "family dentist Burwood",
+        "Family door",
+        "Not measured"
+      ],
+      [
+        "CEREC dentist Burwood",
+        "Tech door",
+        "Not measured"
+      ],
+      [
+        "Bupa dentist Burwood",
+        "Fund door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Burwood sole dentists",
+        "does": "Same check-up race.",
+        "take": "Win on Michael reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-dentist groups",
+        "does": "Volume race.",
+        "take": "Keep sole since 1994 as measured promise."
+      },
+      {
+        "name": "Corporate dental brands",
+        "does": "Marketing race.",
+        "take": "Name six-month recall as counted hero."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, recall log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Practice fee schedule not on site. Recall rate unknown. Google sample thin (~8–10).",
+    "creative": "Honest angle is Michael alone on Railway Parade since the 90s. Do not lead with equal implant/cosmetic tiles.",
+    "money": "Cleanbill area averages only (~$200/$300). Planning question: patients 7–14 months past a clean. Unknown.",
+    "money_assumptions": "Long-run sole Burwood practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Check-ups, crowns, implants and cosmetics equal.",
+        "desired": "Planning: six-month check-up/clean as only hero for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Affordable options claimed.",
+        "desired": "Planning: named plan after exam.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Check-up due not coded.",
+        "desired": "Planning: patients 7–14 months past a clean without a booked recall.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after first completed care block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Michael-named sole trust is claimed. Equal service tiles hide which pathway fills the diary.",
+    "start": [
+      "Make six-month check-up/clean the only hero for 30 days.",
+      "Pull patients 7–14 months since a clean; book recalls.",
+      "Log next 10 new enquiries: booked, stalled, or lost.",
+      "One referral ask after each first care block."
+    ],
+    "one": "Name recall as the engine, count enquiry-to-book, and ask for the referral.",
+    "decisions": [
+      "Whether implants stay off the hero.",
+      "Whether Bupa Members First is the only fund door."
+    ]
   }
 ]
