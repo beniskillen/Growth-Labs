@@ -18621,5 +18621,307 @@
       "Ideal client type for the 30-day hero.",
       "Whether new-practice age changes ICP fit."
     ]
+  },
+  {
+    "slug": "red-bloom-marketing",
+    "name": "Red Bloom Marketing",
+    "vertical": "Agency",
+    "place": "Sydney, NSW",
+    "fit": "88",
+    "site": "https://redbloommarketing.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Katrina Curll. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Katrina-named Sydney automation founder is the wedge. Medspas, fitness, trades and multinational support still compete as equals.",
+    "lead": "Red Bloom Marketing is Katrina Curll's boutique automation and lead-generation agency in Sydney. hello@redbloommarketing.com.au / growth@redbloommarketing.com.au; 0493 325 977. Founder with 20+ years marketing experience and a B.Ec from the University of Sydney; LinkedIn lists a one-person firm founded 2023. Vertical tiles: aesthetics/wellness clinics, boutique fitness studios, home services/trades, and multinational AU support. Site testimonials are largely prior-employer endorsements for Katrina rather than Red Bloom client case metrics. Fees not published. The constraint is one counted vertical strangers can choose — and a brief-to-scope log. Check-band on solo capacity and thin public case proof.",
+    "kpis": [
+      [
+        "Katrina Curll",
+        "Founder / sole"
+      ],
+      [
+        "Automation + lead gen",
+        "Core claim"
+      ],
+      [
+        "Four vertical tiles",
+        "Equal doors"
+      ],
+      [
+        "Thin case proof",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        35
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        47
+      ]
+    ],
+    "score_method": "Website 85: founder, emails, phone and vertical menu public. Proof 35: endorsements are prior-employer, not Red Bloom cases; Google not confirmed. Offer clarity 42: four verticals equal. Tracking 25: no public brief-to-scope rate. Overall is a straight mean. Solo boutique treated as inside ICP with check-band.",
+    "search_lead": "Prospects search marketing automation medspa Sydney and lead generation fitness studio Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "marketing automation medspa Sydney",
+        "Aesthetics door",
+        "Not measured"
+      ],
+      [
+        "lead generation fitness studio Sydney",
+        "Fitness door",
+        "Not measured"
+      ],
+      [
+        "tradie lead generation Sydney",
+        "Trades door",
+        "Not measured"
+      ],
+      [
+        "boutique marketing agency Sydney",
+        "Generic door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Generic digital agencies",
+        "does": "Channel menus.",
+        "take": "Win on vertical-specialist automation and reply SLA."
+      },
+      {
+        "name": "Peer solo consultants",
+        "does": "Similar claims.",
+        "take": "Win on brief-to-scope and one named vertical."
+      },
+      {
+        "name": "SaaS DIY tools",
+        "does": "Self-serve race.",
+        "take": "Keep Katrina-built systems as the measured promise."
+      },
+      {
+        "name": "World-class small agency",
+        "does": "One vertical, diagnostic, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Client case metrics thin. Brief-to-scope unknown. Solo capacity is a check-band.",
+    "creative": "Honest angle is Katrina founder + automation for one vertical. Do not lead with four equal industry tiles.",
+    "money": "No fees on pages fetched. Planning question: briefs last month that scoped. Unknown.",
+    "money_assumptions": "Solo boutique agency treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Medspas, fitness, trades and multinational equal.",
+        "desired": "Planning: aesthetics clinics or boutique fitness as only hero for 30 days.",
+        "demand": "Other verticals one click down.",
+        "ops": "Tag brief type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Email / phone.",
+        "desired": "Planning: same-day reply; count briefs that never scoped.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Automation systems claim.",
+        "desired": "Planning: named diagnostic after first chat.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing systems implied.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after system live.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Katrina-named founder trust is claimed via CV. Equal vertical tiles hide which pathway fills the week. Public case proof is thin.",
+    "start": [
+      "Pick aesthetics clinics or boutique fitness as the only hero for 30 days.",
+      "Log next 10 briefs: scoped, stalled, or lost.",
+      "Same-day reply rule on hello@.",
+      "One referral ask after each system goes live."
+    ],
+    "one": "Name one vertical, count brief-to-scope, and ask for the referral.",
+    "decisions": [
+      "Ideal vertical for the 30-day hero.",
+      "Whether thin case proof blocks outreach timing."
+    ]
+  },
+  {
+    "slug": "blu-jam-digital",
+    "name": "Blu Jam Digital",
+    "vertical": "Agency",
+    "place": "Sydney, NSW",
+    "fit": "88",
+    "site": "https://blujamdigital.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Nada Jamal. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Nada-named Sydney SME marketing director is the wedge. Strategy, brand, SEO, websites, content, paid and CRM still compete as equals.",
+    "lead": "Blu Jam Digital is Nada Jamal's strategy-led digital marketing firm for established SMEs in Sydney. hello@blujamdigital.com; +61 404 03 4583. Founded 2024; LinkedIn lists Nada as director with a one-person company size signal while the site claims specialist capability across strategists, designers, developers, content, SEO and advertising. Equal doors: digital marketing strategy, brand strategy, SEO and AI search, websites, content and social, paid advertising, email/CRM/automation. Google rating/count not confirmed. Fees not published. The constraint is one counted offer strangers can choose — and a brief-to-scope log. Check-band on capacity and thin public proof.",
+    "kpis": [
+      [
+        "Nada Jamal",
+        "Director"
+      ],
+      [
+        "SME strategy-first",
+        "Positioning"
+      ],
+      [
+        "Seven service doors",
+        "Equal tiles"
+      ],
+      [
+        "Thin public proof",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        90
+      ],
+      [
+        "Proof",
+        30
+      ],
+      [
+        "Offer clarity",
+        38
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        46
+      ]
+    ],
+    "score_method": "Website 90: director, email, phone and full service menu public. Proof 30: no Google/case metrics confirmed. Offer clarity 38: seven service tiles equal. Tracking 25: no public brief-to-scope rate. Overall is a straight mean. Boutique SME agency treated as inside ICP with check-band.",
+    "search_lead": "Prospects search digital marketing agency SME Sydney and SEO agency Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "digital marketing agency SME Sydney",
+        "Home door",
+        "Not measured"
+      ],
+      [
+        "SEO AI search agency Sydney",
+        "SEO door",
+        "Not measured"
+      ],
+      [
+        "brand strategy SME Sydney",
+        "Brand door",
+        "Not measured"
+      ],
+      [
+        "website design SME Sydney",
+        "Web door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Full-service digital shops",
+        "does": "Menu race.",
+        "take": "Win on strategy-first roadmap and reply SLA."
+      },
+      {
+        "name": "Peer boutique agencies",
+        "does": "Similar claims.",
+        "take": "Win on brief-to-scope and one named offer."
+      },
+      {
+        "name": "Freelance marketplaces",
+        "does": "Price race.",
+        "take": "Keep Nada-directed strategy as the measured promise."
+      },
+      {
+        "name": "World-class small agency",
+        "does": "One offer, diagnostic, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google/case proof thin. Brief-to-scope unknown. Team vs solo signal is a check-band.",
+    "creative": "Honest angle is Nada strategy-first for SMEs. Do not lead with a seven-tile service grid.",
+    "money": "No fees on pages fetched. Planning question: briefs last month that scoped. Unknown.",
+    "money_assumptions": "Boutique SME agency treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Strategy, brand, SEO, web, content, paid and CRM equal.",
+        "desired": "Planning: digital marketing strategy roadmap or SEO + AI search as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag brief type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Email / phone.",
+        "desired": "Planning: same-day reply; count briefs that never scoped.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Discover–clarify–plan claim.",
+        "desired": "Planning: named roadmap after first chat.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing partner claim.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after roadmap delivered.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Nada-named SME strategy trust is claimed. Equal service tiles hide which offer fills the week. Public proof is thin.",
+    "start": [
+      "Pick digital marketing strategy roadmap or SEO + AI search as the only hero for 30 days.",
+      "Log next 10 briefs: scoped, stalled, or lost.",
+      "Same-day reply rule on hello@.",
+      "One referral ask after each roadmap delivery."
+    ],
+    "one": "Name one offer, count brief-to-scope, and ask for the referral.",
+    "decisions": [
+      "Ideal offer for the 30-day hero.",
+      "Whether capacity claim changes ICP fit."
+    ]
   }
 ]
