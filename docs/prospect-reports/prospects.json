@@ -31305,5 +31305,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether gas stays secondary."
     ]
+  },
+  {
+    "slug": "first-class-accounts-glebe",
+    "name": "First Class Accounts Glebe",
+    "vertical": "Accounting",
+    "place": "Balmain / Glebe, NSW",
+    "fit": "89",
+    "site": "https://www.firstclassaccounts.com/glebe/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Shaun Rafferty. Public site, 18 Dec 2026. Not sent. Check-band: franchise network local owner.",
+    "headline": "Shaun-named Glebe/Balmain bookkeeper is the wedge. Bookkeeping, BAS and virtual CFO still compete as equals.",
+    "lead": "First Class Accounts — Glebe is Shaun Rafferty's owner-operated bookkeeping practice (franchise network; local owner since ~2024/2025). shaun.rafferty@firstclassaccounts.com; 0458 417 568. PO Box 125, Balmain NSW 2041. Bookkeeping, BAS, payroll, Xero/MYOB/QBO and virtual CFO. Check-band: franchise brand vs local sole operator. The constraint is one counted pathway strangers can choose — and an enquiry-to-retainer log.",
+    "kpis": [
+      [
+        "Shaun Rafferty",
+        "Owner/operator"
+      ],
+      [
+        "Since ~2024/25",
+        "Local tenure"
+      ],
+      [
+        "Balmain PO Box",
+        "Local base"
+      ],
+      [
+        "Franchise check-band",
+        "Structure"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        40
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        49
+      ]
+    ],
+    "score_method": "Website 85: email, phone and services public. Proof 40: new local owner; thin public reviews. Offer clarity 45: bookkeeping/BAS/payroll/vCFO equal. Tracking 25: no public enquiry-to-retainer. Overall is a straight mean. Local franchise owner treated as inside ICP with check-band on franchise structure.",
+    "search_lead": "Owners search bookkeeper Glebe and BAS agent Balmain. Volumes not measured.",
+    "keywords": [
+      [
+        "bookkeeper Glebe",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "BAS agent Balmain",
+        "BAS door",
+        "Not measured"
+      ],
+      [
+        "Xero bookkeeper Inner West",
+        "Software door",
+        "Not measured"
+      ],
+      [
+        "payroll Glebe",
+        "Payroll door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West bookkeepers",
+        "does": "Same books race.",
+        "take": "Win on Shaun reply SLA and one named hero."
+      },
+      {
+        "name": "National online bookkeeping brands",
+        "does": "Volume race.",
+        "take": "Keep local owner-operator as measured promise."
+      },
+      {
+        "name": "Virtual CFO boutiques",
+        "does": "Advisory race.",
+        "take": "Name SME bookkeeping as counted hero if chosen."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, retainer log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Enquiry-to-retainer unknown. Franchise vs sole economics unresolved.",
+    "creative": "Honest angle is Shaun as the local Glebe/Balmain owner-operator. Do not lead with equal vCFO tiles.",
+    "money": "Free 1-hour consult named. Planning question: enquiries last month that retained. Unknown.",
+    "money_assumptions": "Local franchise bookkeeper treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on franchise.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Bookkeeping, BAS, payroll and vCFO equal.",
+        "desired": "Planning: SME bookkeeping or BAS lodgement as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never retained.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Free consult claimed.",
+        "desired": "Planning: named onboarding checklist after first meeting.",
+        "demand": "One checklist.",
+        "ops": "Engagement letter."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat not coded.",
+        "desired": "Planning: past clients due without a booked return.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each lodged BAS.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Shaun-named local trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick SME bookkeeping or BAS lodgement as the only hero for 30 days.",
+      "Log enquiry-to-retainer for two weeks.",
+      "Same-day reply rule on shaun.rafferty@ / 0458.",
+      "One referral ask after each lodged BAS."
+    ],
+    "one": "Name one pathway, count enquiry-to-retainer, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether franchise positioning stays secondary."
+    ]
+  },
+  {
+    "slug": "engage-physiotherapy",
+    "name": "Engage Physiotherapy",
+    "vertical": "Physio",
+    "place": "Annandale / Glebe, NSW",
+    "fit": "90",
+    "site": "https://www.engagephysiotherapy.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Stacey Ly. Public site, 18 Dec 2026. Not sent. Phone-only. Check-band: also Mater + Women in Focus Bondi Junction.",
+    "headline": "Stacey-named women's health Inner West physio is the wedge. Pregnancy, pelvic floor and sports still compete as equals.",
+    "lead": "Engage Physiotherapy is Stacey Ly's owner-operated women's health physiotherapy practice local to Annandale, Leichhardt and Balmain. Phone-only public contact: 0410 654 147. Owner/principal since ~2014; clinic appointments plus mobile home visits. Also works Mater Hospital maternity and Women in Focus Bondi Junction — check-band multi-site capacity. Pregnancy-related pain, pelvic floor, post-pregnancy and sports. The constraint is one counted pathway strangers can choose — and a new-patient booking-to-plan log.",
+    "kpis": [
+      [
+        "Stacey Ly",
+        "Owner / principal"
+      ],
+      [
+        "Since ~2014",
+        "Tenure"
+      ],
+      [
+        "Women's health focus",
+        "Specialism"
+      ],
+      [
+        "Clinic + mobile",
+        "Delivery"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        75
+      ],
+      [
+        "Proof",
+        45
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        51
+      ]
+    ],
+    "score_method": "Website 75: phone and services public; no public email. Proof 45: long tenure; thin public reviews. Offer clarity 55: women's health primary but sports still present. Tracking 28: no public booking-to-plan. Overall is a straight mean. Owner physio treated as inside ICP with check-band on multi-site work.",
+    "search_lead": "Locals search women's health physio Annandale and pelvic floor physio Glebe. Volumes not measured.",
+    "keywords": [
+      [
+        "women's health physio Annandale",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "pelvic floor physio Glebe",
+        "Pelvic door",
+        "Not measured"
+      ],
+      [
+        "pregnancy physio Leichhardt",
+        "Pregnancy door",
+        "Not measured"
+      ],
+      [
+        "postnatal physio Balmain",
+        "Postnatal door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West women's health physios",
+        "does": "Same rehab race.",
+        "take": "Win on Stacey reply SLA and one named hero."
+      },
+      {
+        "name": "Hospital outpatient physio",
+        "does": "Referral race.",
+        "take": "Keep private women's-health focus as measured promise."
+      },
+      {
+        "name": "Multi-site women's health brands",
+        "does": "Volume race.",
+        "take": "Name pregnancy pain as counted hero if chosen."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, plan log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "No public email. Fees not published. Booking-to-plan unknown. Capacity vs Mater/Bondi work unresolved.",
+    "creative": "Honest angle is Stacey as women's-health principal for Annandale/Leichhardt/Balmain. Do not lead with equal sports tiles.",
+    "money": "No confirmed fee schedule on pages fetched. Planning question: new patients last month who finished a plan. Unknown.",
+    "money_assumptions": "Owner women's-health physio treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on multi-site capacity.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Pregnancy, pelvic floor and sports equal.",
+        "desired": "Planning: pregnancy-related pain or pelvic floor as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag booking type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / contact form.",
+        "desired": "Planning: same-day reply; count bookings that never started a plan.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Comprehensive assessment claimed.",
+        "desired": "Planning: named plan length after first consult.",
+        "demand": "One checklist.",
+        "ops": "Treatment plan sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat not coded.",
+        "desired": "Planning: past patients due without a booked return.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after plan completion.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Stacey-named women's health trust is claimed. Equal engines hide which pathway fills the diary.",
+    "start": [
+      "Pick pregnancy-related pain or pelvic floor as the only hero for 30 days.",
+      "Log new-patient booking-to-plan for two weeks.",
+      "Same-day reply rule on 0410 654 147.",
+      "One referral ask after each completed plan."
+    ],
+    "one": "Name one pathway, count booking-to-plan, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether sports stays secondary."
+    ]
   }
 ]
