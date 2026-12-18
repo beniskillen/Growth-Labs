@@ -63921,5 +63921,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether paint finishes stay the named secondary door."
     ]
+  },
+  {
+    "slug": "probuilding-and-carpentry",
+    "name": "Probuilding & Carpentry",
+    "vertical": "Trades",
+    "place": "Peakhurst, NSW",
+    "fit": "87",
+    "site": "https://probc.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Hamzah Elfoul. Site, 18 Dec 2026. Not sent. Soft geography check.",
+    "headline": "Hamzah-named owner-led carpentry firm is the wedge. Soft Peakhurst base with Inner West / Canada Bay jobs still leaves equal carpentry pathways competing.",
+    "lead": "Probuilding & Carpentry is Hamzah Elfoul's owner-led carpentry and building business based at 9 Walker Avenue, Peakhurst NSW 2210, taking work into Drummoyne, Five Dock, Abbotsford, Concord and wider Inner West. hamzah@probc.com.au; 0449 576 839. Soft check-band: geography (Peakhurst base; longer drive to IW so prefers day-plus jobs). NSW contractor licence 458148C claimed. Decking, verandahs, heritage restoration and renovation carpentry listed as equals. Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and a quote-to-booked-job log.",
+    "kpis": [
+      [
+        "Hamzah Elfoul",
+        "Named owner"
+      ],
+      [
+        "Peakhurst Walker Ave",
+        "Base"
+      ],
+      [
+        "Licence 458148C",
+        "Credential"
+      ],
+      [
+        "Soft geography",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        60
+      ],
+      [
+        "Proof",
+        56
+      ],
+      [
+        "Offer clarity",
+        36
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        44
+      ]
+    ],
+    "score_method": "Website 60: clear trade site. Proof 56: named Hamzah + licence. Offer clarity 36: equal pathways. Tracking 24: no public book rate. Overall mean.",
+    "search_lead": "Locals search carpenter Drummoyne and carpenter Five Dock. Volumes not measured.",
+    "keywords": [
+      [
+        "carpenter Drummoyne",
+        "IW door",
+        "Not measured"
+      ],
+      [
+        "carpenter Five Dock",
+        "Canada Bay door",
+        "Not measured"
+      ],
+      [
+        "decking carpenter Inner West",
+        "Deck door",
+        "Not measured"
+      ],
+      [
+        "heritage verandah repair",
+        "Heritage door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West / Canada Bay carpenters",
+        "does": "Same suburb race.",
+        "take": "Win on Hamzah reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-crew builders",
+        "does": "Scale race.",
+        "take": "Keep owner-led continuity as measured."
+      },
+      {
+        "name": "Platform lead aggregators",
+        "does": "Lead race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo carpenter",
+        "does": "One pathway, job log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft geography. Equal pathways. Quote-to-book unknown.",
+    "creative": "Honest angle is Hamzah as the owner-led carpenter you deal with. Do not invent equal pathway tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Named owner-led carpenter treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft geography (Peakhurst base · IW jobs).",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Pathways listed as equals.",
+        "desired": "Planning: one hero pathway for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / SMS / email quote path.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Job by engagement; pack not coded publicly.",
+        "desired": "Planning: named scope pack after first contact.",
+        "demand": "One checklist.",
+        "ops": "Job note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients claimed; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Hamzah-named owner-led trust is claimed. Soft geography and equal pathway engines hide which fills the week.",
+    "start": [
+      "Pick one hero carpentry pathway for 30 days.",
+      "Log quote-to-booked job for two weeks.",
+      "Same-day reply rule on hamzah@ / 0449.",
+      "One referral ask after each completed job."
+    ],
+    "one": "Name one carpentry pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether heritage verandah work stays the named secondary door."
+    ]
+  },
+  {
+    "slug": "integrity-psychology",
+    "name": "Integrity Psychology",
+    "vertical": "Psychology",
+    "place": "Burwood, NSW",
+    "fit": "90",
+    "site": "https://integrity-psychology.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Lili Hu. Site + APS listing, 18 Dec 2026. Not sent. Soft dual-location check.",
+    "headline": "Lili-named Burwood psychologist is the wedge. Soft dual-location (Norwest + Burwood) still leaves equal child and adult pathways competing.",
+    "lead": "Integrity Psychology is Lili Hu's Registered Psychologist practice with a Burwood clinic at Suite 17, Level 1, Block B, 1 Railway Parade, Burwood NSW 2134 and a Norwest clinic. info@integrity-psychology.com.au; (02) 9053 8740. Soft check-band: dual-location (Norwest + Burwood). Children/families, adults and psychological assessment listed as equals. English and Mandarin consultations claimed. Solo principal. Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-booked session log.",
+    "kpis": [
+      [
+        "Lili Hu",
+        "Named principal"
+      ],
+      [
+        "Burwood Railway Parade",
+        "IW base"
+      ],
+      [
+        "English + Mandarin",
+        "Language"
+      ],
+      [
+        "Soft dual-location",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        64
+      ],
+      [
+        "Proof",
+        60
+      ],
+      [
+        "Offer clarity",
+        38
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        47
+      ]
+    ],
+    "score_method": "Website 64: clear practice site. Proof 60: named Lili + APS. Offer clarity 38: equal pathways. Tracking 24: no public book rate. Overall mean.",
+    "search_lead": "Locals search psychologist Burwood and Mandarin psychologist Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "psychologist Burwood",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "Mandarin psychologist Inner West",
+        "Language door",
+        "Not measured"
+      ],
+      [
+        "child psychologist Burwood",
+        "Child door",
+        "Not measured"
+      ],
+      [
+        "EMDR psychologist Burwood",
+        "Specialty door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Burwood / Inner West psychologists",
+        "does": "Same suburb race.",
+        "take": "Win on Lili reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-psychologist group practices",
+        "does": "Scale race.",
+        "take": "Keep named continuity as measured."
+      },
+      {
+        "name": "Online therapy platforms",
+        "does": "Convenience race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, book log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft dual-location. Equal pathways. Enquiry-to-book unknown.",
+    "creative": "Honest angle is Lili as the Burwood psychologist you deal with. Do not invent equal pathway tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Burwood solo psychologist treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft dual-location check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Pathways listed as equals.",
+        "desired": "Planning: one hero pathway for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / online book path.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Session by engagement; pack not coded publicly.",
+        "desired": "Planning: named scope pack after first contact.",
+        "demand": "One checklist.",
+        "ops": "Intake note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Therapy blocks claimed; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Lili-named local trust is claimed. Soft dual-location and equal pathway engines hide which fills the week.",
+    "start": [
+      "Pick one hero pathway (child vs adult) for 30 days.",
+      "Log enquiry-to-booked session for two weeks.",
+      "Same-day reply rule on info@ / 9053.",
+      "One referral ask after each completed therapy block."
+    ],
+    "one": "Name one presenting pathway, count enquiry-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether Norwest stays the named secondary door."
+    ]
   }
 ]
