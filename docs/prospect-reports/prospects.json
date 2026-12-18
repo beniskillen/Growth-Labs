@@ -39459,5 +39459,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether fine-dining covers sit outside ICP."
     ]
+  },
+  {
+    "slug": "great-north-health",
+    "name": "Great North Health",
+    "vertical": "Physiotherapy",
+    "place": "Five Dock, NSW",
+    "fit": "89",
+    "site": "https://greatnorthhealth.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Theodore Kavourmas. Public site, 18 Dec 2026. Not sent. Check-band: multi-discipline (physio + speech + psychology).",
+    "headline": "Theo-named principal physio is the wedge. Physio, speech and psychology still compete as equals.",
+    "lead": "Great North Health is Theodore (Theo) Kavourmas's owner-led allied health clinic at Shop 1/146 Great North Road, Five Dock NSW 2046. info@greatnorthhealth.com.au; (02) 7266 5100. Principal Physiotherapist (B Sport & Exercise Science; Master of Physiotherapy). Site also names Madelyn Morris (speech pathology) and Stacey Walker (psychology). LinkedIn positions Theo as owner; clinic founded ~2026. Check-band on multi-discipline capacity. The constraint is one counted pathway strangers can choose — and an enquiry-to-first-book log.",
+    "kpis": [
+      [
+        "Theodore Kavourmas",
+        "Owner · Principal Physio"
+      ],
+      [
+        "Multi-discipline · check-band",
+        "Capacity"
+      ],
+      [
+        "Five Dock Great North Rd",
+        "Local base"
+      ],
+      [
+        "MSK + sports",
+        "Offer angle"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Proof",
+        40
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        49
+      ]
+    ],
+    "score_method": "Website 80: phone, email, address and named clinicians public. Proof 40: new clinic (~2026); review volume not counted on pages fetched. Offer clarity 50: three equal disciplines. Tracking 25: no public enquiry-to-first-book. Overall is a straight mean. Check-band multi-discipline.",
+    "search_lead": "Locals search physio Five Dock and physio Drummoyne. Volumes not measured.",
+    "keywords": [
+      [
+        "physio Five Dock",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "physiotherapist Drummoyne",
+        "Local door",
+        "Not measured"
+      ],
+      [
+        "speech pathologist Five Dock",
+        "Speech door",
+        "Not measured"
+      ],
+      [
+        "psychologist Five Dock",
+        "Psych door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Five Dock physios",
+        "does": "Same MSK race.",
+        "take": "Win on Theo reply SLA and one named hero."
+      },
+      {
+        "name": "Multi-site physio brands",
+        "does": "Roster race.",
+        "take": "Keep principal-on-the-file as measured promise."
+      },
+      {
+        "name": "Hospital outpatients",
+        "does": "Referral race.",
+        "take": "Name sports or aged-care pathway as counted hero if chosen."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, booking log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Multi-discipline beyond sole physio. Enquiry-to-first-book unknown. Fee schedule not public.",
+    "creative": "Honest angle is Theo as the Five Dock owner-physio building a local allied roof. Do not invent equal service tiles.",
+    "money": "No confirmed fee schedule. Planning question: enquiries last month that became first books. Unknown.",
+    "money_assumptions": "Owner-led Five Dock clinic treated as inside A$200k–A$1.5M with check-band on multi-discipline headcount unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Physio, speech and psychology equal.",
+        "desired": "Planning: MSK physio or paediatric speech as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / online book.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first book.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Individualised care claimed.",
+        "desired": "Planning: named first-visit package.",
+        "demand": "One checklist.",
+        "ops": "Intake sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Return visits assumed; system not coded.",
+        "desired": "Planning: patients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Review list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed care plan.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Theo-named owner trust is claimed. Equal disciplines hide which pathway fills the week.",
+    "start": [
+      "Pick MSK physio or paediatric speech as the only hero for 30 days.",
+      "Log enquiry-to-first-book for two weeks.",
+      "Same-day reply rule on info@ / 7266.",
+      "One referral ask after each completed care plan."
+    ],
+    "one": "Name one pathway, count enquiry-to-first-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether multi-discipline puts the clinic outside ICP."
+    ]
+  },
+  {
+    "slug": "effective-services",
+    "name": "Effective Services",
+    "vertical": "Bookkeeping",
+    "place": "Rozelle / Inner West, NSW",
+    "fit": "88",
+    "site": "https://effectiveservices.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Sue Tayler. Public site, 18 Dec 2026. Not sent. Check-band geography: LinkedIn Sanctuary Point / Old Erowal Bay while site markets Inner West; team of bookkeepers claimed.",
+    "headline": "Sue-named founder is the wedge. BAS, MYOB and management reporting still compete as equals.",
+    "lead": "Effective Services is Sue Tayler's owner bookkeeping and accounting practice (ABN 24 277 438 320). sue@effectiveservices.com.au; 0411 218 570. Site markets Rozelle / Inner West / Drummoyne bookkeeping; historic Oxford St Rozelle address and PO Box Balmain appear in directories. LinkedIn currently lists Sue in Sanctuary Point / Old Erowal Bay while still describing an Inner West boutique. Registered BAS and tax agent; site mentions a team of specialist bookkeepers. Check-band geography and team. The constraint is one counted pathway strangers can choose — and an enquiry-to-retainer log.",
+    "kpis": [
+      [
+        "Sue Tayler",
+        "Founder"
+      ],
+      [
+        "Geography · check-band",
+        "Sanctuary Point vs IW"
+      ],
+      [
+        "BAS + tax agent",
+        "Credentials"
+      ],
+      [
+        "20+ years",
+        "Longevity"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        70
+      ],
+      [
+        "Proof",
+        45
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        48
+      ]
+    ],
+    "score_method": "Website 70: Sue email and mobile public; address thin on current pages. Proof 45: longevity and ICB advisory claimed; thin review count on pages fetched. Offer clarity 50: BAS/MYOB/management equal. Tracking 25: no public enquiry-to-retainer. Overall is a straight mean. Check-band geography + team.",
+    "search_lead": "Locals search bookkeeper Rozelle and bookkeeper Drummoyne. Volumes not measured.",
+    "keywords": [
+      [
+        "bookkeeper Rozelle",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "bookkeeper Drummoyne",
+        "Local door",
+        "Not measured"
+      ],
+      [
+        "BAS agent Inner West",
+        "BAS door",
+        "Not measured"
+      ],
+      [
+        "MYOB bookkeeper Balmain",
+        "Software door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West bookkeepers",
+        "does": "Same compliance race.",
+        "take": "Win on Sue reply SLA and one named hero."
+      },
+      {
+        "name": "Franchise bookkeeping networks",
+        "does": "Brand race.",
+        "take": "Keep founder-on-the-file as measured promise."
+      },
+      {
+        "name": "DIY Xero apps",
+        "does": "Self-serve race.",
+        "take": "Name BAS retainers as counted hero if chosen."
+      },
+      {
+        "name": "World-class small bookkeeping",
+        "does": "One pathway, retainer log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Primary operating geography unresolved (IW vs South Coast). Team size unresolved. Enquiry-to-retainer unknown.",
+    "creative": "Honest angle is Sue as the long-run Inner West bookkeeper reachable on 0411. Do not invent a multi-city brand story.",
+    "money": "No confirmed fee schedule. Planning question: enquiries last month that became retainers. Unknown.",
+    "money_assumptions": "Founder-led bookkeeping practice treated as inside A$200k–A$1.5M with check-band on geography and team unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "BAS, MYOB and management reporting equal.",
+        "desired": "Planning: BAS retainers or SME books as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Mobile / sue@ email.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first meeting.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Bookkeeping packages assumed.",
+        "desired": "Planning: named package after first consult.",
+        "demand": "One checklist.",
+        "ops": "Engagement sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing clients assumed; system not coded.",
+        "desired": "Planning: clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Review list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed year-end.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Sue-named founder trust is claimed. Geography and equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick BAS retainers or SME books as the only hero for 30 days.",
+      "Log enquiry-to-retainer for two weeks.",
+      "Same-day reply rule on sue@ / 0411.",
+      "One referral ask after each completed year-end."
+    ],
+    "one": "Name one pathway, count enquiry-to-retainer, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether Sanctuary Point location blocks Inner West outreach."
+    ]
   }
 ]
