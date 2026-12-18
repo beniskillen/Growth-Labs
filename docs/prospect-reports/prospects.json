@@ -25265,5 +25265,307 @@
       "Ideal audience for the 30-day hero.",
       "Whether women-focused stays the named niche."
     ]
+  },
+  {
+    "slug": "ladies-and-gentlemen-cafe",
+    "name": "Ladies & Gentlemen Cafe",
+    "vertical": "Hospitality",
+    "place": "Marrickville, NSW",
+    "fit": "89",
+    "site": "https://ladiesandgentlemencafe.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Fiona Chiang (with Ben Li). Public site + press, 18 Dec 2026. Not sent. Check-band: couple-run single site.",
+    "headline": "Fiona-and-Ben neighbourhood cafe diner is the wedge. Cafe, diner and coffee engines still compete as equals.",
+    "lead": "Ladies & Gentlemen is Fiona Chiang and Benjamin Li's couple-founded cafe diner at 295 Enmore Road, Marrickville NSW 2204. hello@ladiesandgentlemencafe.com; 0433 288 313. Fiona trained in French cuisine in Paris and worked fine dining in Paris and Singapore; Ben is a medical scientist with a coffee passion. Open Tue–Fri 7am–3pm and Sat–Sun 8am–3pm. Fusion cafe diner positioning. Fees/menu prices not on pages fetched. Google rating/count not confirmed. The constraint is one counted engine strangers can choose — and a weekday return log.",
+    "kpis": [
+      [
+        "Fiona Chiang + Ben Li",
+        "Couple owners"
+      ],
+      [
+        "Enmore Rd Marrickville",
+        "Neighbourhood"
+      ],
+      [
+        "Paris-trained kitchen",
+        "Food wedge"
+      ],
+      [
+        "Cafe diner hours",
+        "Day trade"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        78
+      ],
+      [
+        "Proof",
+        58
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 78: owners named, email, phone and hours public. Proof 58: press naming founders; review count not confirmed. Offer clarity 42: cafe/diner/coffee equal. Tracking 28: no public weekday return rate. Overall is a straight mean. Couple-run single site treated as inside ICP with check-band on capacity.",
+    "search_lead": "Locals search cafe Enmore and cafe Marrickville brunch. Volumes not measured.",
+    "keywords": [
+      [
+        "cafe Enmore Road",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "brunch Marrickville",
+        "Weekend door",
+        "Not measured"
+      ],
+      [
+        "French cafe Inner West Sydney",
+        "Food door",
+        "Not measured"
+      ],
+      [
+        "coffee Marrickville cafe",
+        "Coffee door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Enmore/Marrickville cafes",
+        "does": "Same brunch race.",
+        "take": "Win on Fiona/Ben owner reply SLA and one named engine."
+      },
+      {
+        "name": "Multi-site cafe groups",
+        "does": "Volume race.",
+        "take": "Keep couple-run neighbourhood as measured promise."
+      },
+      {
+        "name": "Fine-dining spin-offs",
+        "does": "Prestige race.",
+        "take": "Name weekday lunch as counted hero."
+      },
+      {
+        "name": "World-class small hospitality",
+        "does": "One engine, cover log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Menu prices not on pages fetched. Google count not confirmed. Weekday return unknown.",
+    "creative": "Honest angle is Fiona Paris kitchen + Ben coffee on Enmore Road. Do not lead with equal cafe/diner/coffee tiles.",
+    "money": "No menu prices on pages fetched. Planning question: Mon–Thu covers vs Sat–Sun. Unknown.",
+    "money_assumptions": "Couple-run single cafe diner treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on capacity.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Cafe, diner and coffee equal.",
+        "desired": "Planning: weekday lunch or weekend brunch as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag cover type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Walk-in hours published.",
+        "desired": "Planning: count covers that never return midweek.",
+        "demand": "None.",
+        "ops": "Own the diary."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Fusion menu claimed.",
+        "desired": "Planning: named hero dish pathway after first visit.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Neighbourhood regulars implied.",
+        "desired": "Planning: past guests due without a midweek return.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after a standout visit.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Couple-named neighbourhood trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick weekday lunch or weekend brunch as the only hero for 30 days.",
+      "Log next 10 days of covers: Mon–Thu vs Sat–Sun.",
+      "Same-day reply rule on hello@.",
+      "One referral ask after standout visits."
+    ],
+    "one": "Name one engine, count weekday returns, and ask for the referral.",
+    "decisions": [
+      "Ideal engine for the 30-day hero.",
+      "Whether coffee stays a named secondary door."
+    ]
+  },
+  {
+    "slug": "clear-plumbing-solutions",
+    "name": "Clear Plumbing Solutions",
+    "vertical": "Trades",
+    "place": "Haberfield, NSW",
+    "fit": "91",
+    "site": "https://www.clearplumbingsolutions.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Flynn Beaufils. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Flynn-named Haberfield owner plumber is the wedge. Residential, rental, strata and emergency still compete as equals.",
+    "lead": "Clear Plumbing Solutions is Flynn Beaufils's owner-on-tools plumbing business based at 3 Dickson Street, Haberfield NSW 2045. info@clearplumbingsolutions.com.au; 0452 397 044. NSW Lic 475685C covering plumbing, drainage and gasfitting. Site states Flynn owns the business and works on the tools — explanation and price come from the plumber who does the work. 24/7 for repairs, maintenance and emergencies across homes, rentals and strata in the Inner West. Fees not published. The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Flynn Beaufils",
+        "Owner on tools"
+      ],
+      [
+        "Lic 475685C",
+        "Plumbing + gas"
+      ],
+      [
+        "Haberfield base",
+        "Inner West"
+      ],
+      [
+        "24/7 claimed",
+        "Emergency door"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        90
+      ],
+      [
+        "Proof",
+        60
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 90: owner email, phone, licence, address and owner-on-tools claim public. Proof 60: licence verify path; Google count not confirmed. Offer clarity 42: residential/rental/strata/emergency equal. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Owner-operator plumber treated as inside ICP.",
+    "search_lead": "Locals search plumber Haberfield and plumber Inner West Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Haberfield",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "plumber Marrickville",
+        "Marrickville door",
+        "Not measured"
+      ],
+      [
+        "blocked drain Leichhardt",
+        "Drain door",
+        "Not measured"
+      ],
+      [
+        "emergency plumber Inner West Sydney",
+        "Emergency door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West sole traders",
+        "does": "Same tools race.",
+        "take": "Win on Flynn-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "Franchise plumbers",
+        "does": "Volume race.",
+        "take": "Keep owner-on-tools as measured promise."
+      },
+      {
+        "name": "Strata-only contractors",
+        "does": "Contract race.",
+        "take": "Name residential maintenance as counted hero."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Quote-to-book unknown. Google count not confirmed.",
+    "creative": "Honest angle is Flynn owner on tools + Haberfield licence. Do not lead with a four-door equal menu.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Owner-operator plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Residential, rental, strata and emergency equal.",
+        "desired": "Planning: blocked drains or hot water as only hero for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / photo.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Price from the plumber claimed.",
+        "desired": "Planning: named scope after first quote visit.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Maintenance named.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after job complete.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Flynn-named owner trust is claimed. Equal service doors hide which pathway fills the diary.",
+    "start": [
+      "Pick blocked drains or hot water as the only hero for 30 days.",
+      "Log next 10 quotes: booked, stalled, or lost.",
+      "Same-day reply rule on info@.",
+      "One referral ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether strata stays secondary."
+    ]
   }
 ]
