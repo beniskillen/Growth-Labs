@@ -18319,5 +18319,307 @@
       "Ideal job type for the 30-day hero.",
       "Residential vs strata emphasis."
     ]
+  },
+  {
+    "slug": "hodgson-accounting",
+    "name": "Hodgson Accounting & Tax",
+    "vertical": "Accounting",
+    "place": "Berala / Inner West, NSW",
+    "fit": "90",
+    "site": "https://hodgsonat.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Rod Hodgson. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Rod-named Inner West principal accountant is the wedge. Individuals, contractors and SMEs still compete as equals.",
+    "lead": "Hodgson Accounting & Tax is Rod Hodgson's owner-principal practice serving Berala, Lidcombe and the greater Inner West of NSW. Rod@hodgsonat.com.au; 0413 133 072. Registered Tax Agent (TPB No. 26002622); IPA member; Xero Certified Advisor; ABN 25 435 087 150. Offers bookkeeping, activity statements, financial reports and tax returns for individuals, contractors and SMEs, with on-site visits including after hours and weekends claimed. Google rating/count not confirmed on this pass. Fees not published. The constraint is one counted client type strangers can choose — and an enquiry-to-engage log. Check-band on Google proof.",
+    "kpis": [
+      [
+        "Rod Hodgson",
+        "Owner & principal"
+      ],
+      [
+        "Inner West NSW",
+        "Berala / Lidcombe"
+      ],
+      [
+        "Xero + TPB",
+        "Credentials public"
+      ],
+      [
+        "Thin Google proof",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Proof",
+        35
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        47
+      ]
+    ],
+    "score_method": "Website 80: owner, email, phone, credentials and service range public. Proof 35: Google rating/count not confirmed. Offer clarity 45: individuals, contractors and SMEs equal. Tracking 28: no public enquiry-to-engage rate. Overall is a straight mean. Sole principal treated as inside ICP with check-band on proof.",
+    "search_lead": "Locals search accountant Berala and tax agent Lidcombe. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Berala",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "tax agent Lidcombe",
+        "Catchment",
+        "Not measured"
+      ],
+      [
+        "Xero accountant Inner West Sydney",
+        "Software door",
+        "Not measured"
+      ],
+      [
+        "contractor tax agent Sydney",
+        "Contractor door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "National online tax brands",
+        "does": "Price race.",
+        "take": "Win on Rod-visit and reply SLA."
+      },
+      {
+        "name": "Peer Inner West sole agents",
+        "does": "Similar menus.",
+        "take": "Win on enquiry-to-engage and one named client type."
+      },
+      {
+        "name": "Mid-tier firms",
+        "does": "Junior hand-off.",
+        "take": "Keep principal-direct as the measured promise."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One client type, diagnostic, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google proof thin. Enquiry-to-engage unknown.",
+    "creative": "Honest angle is Rod principal + Inner West visits. Do not lead with a generic accounting slogan.",
+    "money": "No fees on pages fetched. Planning question: new enquiries last month that engaged. Unknown.",
+    "money_assumptions": "Sole principal Inner West practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Individuals, contractors and SMEs equal.",
+        "desired": "Planning: contractors/sole traders or SME Xero + BAS as only hero for 30 days.",
+        "demand": "Other work one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never engaged.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Personalised services claim.",
+        "desired": "Planning: named scope after first chat.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Relationship claim.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after lodgement complete.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Rod-named Inner West trust is claimed. Equal client tiles hide which type fills the week. Public Google proof is thin.",
+    "start": [
+      "Pick contractors/sole traders or SME Xero + BAS as the only hero for 30 days.",
+      "Log next 10 enquiries: engaged, stalled, or lost.",
+      "Same-day reply rule on Rod@.",
+      "One referral ask after each completed lodgement."
+    ],
+    "one": "Name one client type, count enquiry-to-engage, and ask for the referral.",
+    "decisions": [
+      "Ideal client type for the 30-day hero.",
+      "Whether to build Google proof before outreach."
+    ]
+  },
+  {
+    "slug": "kalaro-australia",
+    "name": "Kalaro Australia",
+    "vertical": "Accounting",
+    "place": "Ryde / Sydney, NSW",
+    "fit": "91",
+    "site": "https://www.kalaro.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Keno Diamante. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Keno-named Ryde solo CA is the wedge. Five client tiles still compete as equals.",
+    "lead": "Kalaro Australia is Keno Diamante's solo chartered accounting practice (Diamante Consulting Pty Ltd, ABN 27 637 219 688), Ryde local, serving individuals, families and businesses across Australia. hello@kalaro.com.au. CA ANZ; Registered Tax Agent 26011482; Xero Certified Advisor; Certificate of Public Practice 2025. Founded after 14+ years at Grant Thornton Australia and Aristocrat Leisure. Client tiles: employees with shares, property investors, sole traders/contractors, companies/family trusts, and complex/ATO matters. Individual tax returns from $330 with fixed fee confirmed upfront claimed; free 15-minute chat. Google rating/count not confirmed. The constraint is one counted client type strangers can choose — and a chat-to-engage log. Check-band on new practice age.",
+    "kpis": [
+      [
+        "Keno Diamante",
+        "Solo CA / MD"
+      ],
+      [
+        "Founded 2025/26",
+        "New practice"
+      ],
+      [
+        "$330+ individual returns",
+        "Fee published"
+      ],
+      [
+        "Five client tiles",
+        "Equal doors"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        92
+      ],
+      [
+        "Proof",
+        40
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        53
+      ]
+    ],
+    "score_method": "Website 92: founder, email, credentials, process and fee floor public. Proof 40: big-firm CV strong; Google count not confirmed. Offer clarity 48: five client tiles equal. Tracking 30: no public chat-to-engage rate. Overall is a straight mean. Solo CA treated as inside ICP with check-band on practice age.",
+    "search_lead": "Prospects search tax agent Ryde and chartered accountant Sydney sole trader. Volumes not measured.",
+    "keywords": [
+      [
+        "tax agent Ryde",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "chartered accountant Sydney sole trader",
+        "Contractor door",
+        "Not measured"
+      ],
+      [
+        "property investor accountant Sydney",
+        "Investor door",
+        "Not measured"
+      ],
+      [
+        "employee share scheme tax Sydney",
+        "ESS door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Online tax brands",
+        "does": "Price race.",
+        "take": "Win on Keno-direct and reply SLA."
+      },
+      {
+        "name": "Peer boutique CAs",
+        "does": "Similar menus.",
+        "take": "Win on chat-to-engage and one named client type."
+      },
+      {
+        "name": "Mid-tier firms",
+        "does": "Junior hand-off.",
+        "take": "Keep solo CA access as the measured promise."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One client type, diagnostic, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Google proof thin. Chat-to-engage unknown. Practice is new — check-band.",
+    "creative": "Honest angle is Keno solo CA + big-firm tax depth. Do not lead with five equal client tiles.",
+    "money": "Individual returns from $330 claimed. Planning question: free chats last month that engaged. Unknown.",
+    "money_assumptions": "New solo CA practice treated as inside A$200k–A$1.5M trajectory unless Ben has contrary evidence. Check-band on practice age.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Five client tiles equal.",
+        "desired": "Planning: sole traders/contractors or property investors as only hero for 30 days.",
+        "demand": "Other tiles one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Free 15-min chat / email.",
+        "desired": "Planning: same-day reply; count chats that never engaged.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Onboarding package claim.",
+        "desired": "Planning: named package after first chat.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Grow and optimise stage.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after first lodgement.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Keno-named Ryde trust is claimed via CV. Equal client tiles hide which type fills the week. Practice is new.",
+    "start": [
+      "Pick sole traders/contractors or property investors as the only hero for 30 days.",
+      "Log next 10 free chats: engaged, stalled, or lost.",
+      "Same-day reply rule on hello@.",
+      "One referral ask after each first lodgement."
+    ],
+    "one": "Name one client type, count chat-to-engage, and ask for the referral.",
+    "decisions": [
+      "Ideal client type for the 30-day hero.",
+      "Whether new-practice age changes ICP fit."
+    ]
   }
 ]
