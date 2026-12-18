@@ -1,0 +1,37 @@
+name: PR gate
+
+# Sorts every pull request into a lane (see .github/lanes.json) and sets the
+# `ben-gate` status. Low risk merges itself; high risk waits for the owner's
+# `ben-approved` label. pull_request_target runs this file and the script from the
+# base branch, so a pull request can't change its own gate. Nothing from the PR
+# branch is checked out or run.
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft, labeled, unlabeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  statuses: write
+
+concurrency:
+  group: pr-gate-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  gate:
+    # Forks never get the write token's help.
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+      - name: Sort into a lane and set ben-gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GATE_OWNER: ${{ vars.GATE_OWNER }}
+        run: python3 .github/scripts/pr_gate.py
