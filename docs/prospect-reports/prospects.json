@@ -37949,5 +37949,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether sports rehab leads over general spine care."
     ]
+  },
+  {
+    "slug": "massageology-croydon-park",
+    "name": "Massageology",
+    "vertical": "Wellness",
+    "place": "Croydon Park, NSW",
+    "fit": "90",
+    "site": "https://massageology.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Karen D'Aprile. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Karen-named Croydon Park massage therapist is the wedge. Remedial, pregnancy and lymphatic still compete as equals.",
+    "lead": "Massageology is Karen D'Aprile's appointment-only home clinic at 1 Daisy Street, Croydon Park NSW 2133. karen@massageology.com.au; 0412 444 492. Established 2004 after Diploma of Remedial Massage (ACNT). Remedial, pregnancy, postpartum, sports, manual lymphatic drainage and corporate massage. Published prices $130–$180. Site claims 5.0 from 60 Google reviews. The constraint is one counted pathway strangers can choose — and an enquiry-to-first-visit log.",
+    "kpis": [
+      [
+        "Karen D'Aprile",
+        "Owner / therapist"
+      ],
+      [
+        "Sole · since 2004",
+        "Capacity"
+      ],
+      [
+        "Croydon Park",
+        "Local base"
+      ],
+      [
+        "Remedial + pregnancy",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        60
+      ]
+    ],
+    "score_method": "Website 85: phone, email, address, prices and service menu public. Proof 70: 60 Google reviews at 5.0 claimed; HOPES research contribution. Offer clarity 55: six equal service doors. Tracking 30: prices public but no enquiry-to-first-visit log. Overall is a straight mean.",
+    "search_lead": "Locals search massage Croydon Park and pregnancy massage Ashfield. Volumes not measured.",
+    "keywords": [
+      [
+        "massage Croydon Park",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "pregnancy massage Ashfield",
+        "Pregnancy door",
+        "Not measured"
+      ],
+      [
+        "lymphatic drainage Croydon",
+        "MLD door",
+        "Not measured"
+      ],
+      [
+        "remedial massage Burwood",
+        "Neighbour door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West massage clinics",
+        "does": "Same appointment race.",
+        "take": "Win on Karen reply SLA and one named hero."
+      },
+      {
+        "name": "Spa chains",
+        "does": "Convenience race.",
+        "take": "Keep sole home-clinic continuity as measured promise."
+      },
+      {
+        "name": "Marketplace booking ads",
+        "does": "Lead race.",
+        "take": "Name pregnancy or remedial as counted hero if chosen."
+      },
+      {
+        "name": "World-class small wellness",
+        "does": "One pathway, visit log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Enquiry-to-first-visit unknown beyond published prices. Diary capacity not public.",
+    "creative": "Honest angle is Karen as the Croydon Park massage therapist since 2004 with published prices. Do not invent equal service tiles.",
+    "money": "Published: $130 / 60 min or $180 / 90 min for most services; pregnancy and MLD $180 / 90 min. Planning question: enquiries last month that booked a first visit. Unknown.",
+    "money_assumptions": "Sole-operator Croydon Park clinic treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Remedial, pregnancy and lymphatic equal.",
+        "desired": "Planning: pregnancy or remedial as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / appointment-only.",
+        "desired": "Planning: same-day reply; count enquiries that never booked a first visit.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Personalised treatment claimed; prices public.",
+        "desired": "Planning: named package after first visit.",
+        "demand": "One checklist.",
+        "ops": "Treatment plan sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Return clients claimed; system not coded.",
+        "desired": "Planning: past clients due without a booked visit.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed treatment block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Karen-named sole-clinic trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick pregnancy or remedial as the only hero for 30 days.",
+      "Log enquiry-to-first-visit for two weeks.",
+      "Same-day reply rule on karen@ / 0412.",
+      "One referral ask after each completed treatment block."
+    ],
+    "one": "Name one pathway, count enquiry-to-first-visit, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether pregnancy massage leads the diary."
+    ]
+  },
+  {
+    "slug": "chisholm-business-services",
+    "name": "Chisholm Business Services",
+    "vertical": "Accounting",
+    "place": "Croydon, NSW",
+    "fit": "90",
+    "site": "http://www.chisholmbookkeeping.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Myreeann Tchopourian. Public directories + IPA profile, 18 Dec 2026. Not sent.",
+    "headline": "Myreeann-named Croydon bookkeeper is the wedge. BAS, payroll and day-to-day books still compete as equals.",
+    "lead": "Chisholm Business Services is Myreeann Tchopourian's bookkeeping and BAS practice at 2 Bay Street, Croydon NSW 2132. myreeann@chisholmbookkeeping.com.au / info@chisholmbookkeeping.com.au; 0408 687 240. Registered BAS Agent; ICB Member in Practice since 2011; practice since ~2000 after GST introduction; 35 years finance experience claimed. Bookkeeping, BAS and payroll for small-to-medium businesses. The constraint is one counted pathway strangers can choose — and an enquiry-to-retainer log.",
+    "kpis": [
+      [
+        "Myreeann Tchopourian",
+        "Managing Director"
+      ],
+      [
+        "Owner-led · 18+ yrs practice",
+        "Capacity"
+      ],
+      [
+        "Croydon",
+        "Local base"
+      ],
+      [
+        "BAS + bookkeeping",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        55
+      ],
+      [
+        "Proof",
+        60
+      ],
+      [
+        "Offer clarity",
+        58
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        50
+      ]
+    ],
+    "score_method": "Website 55: thin public site; phone and emails confirmed via directories. Proof 60: IPA feature and long practice tenure claimed. Offer clarity 58: BAS/bookkeeping/payroll clear; equal doors. Tracking 25: no public enquiry-to-retainer. Overall is a straight mean.",
+    "search_lead": "Locals search bookkeeper Croydon and BAS agent Ashfield. Volumes not measured.",
+    "keywords": [
+      [
+        "bookkeeper Croydon",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "BAS agent Inner West",
+        "BAS door",
+        "Not measured"
+      ],
+      [
+        "payroll bookkeeper Ashfield",
+        "Payroll door",
+        "Not measured"
+      ],
+      [
+        "MYOB bookkeeper Croydon",
+        "Software door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West bookkeepers",
+        "does": "Same compliance race.",
+        "take": "Win on Myreeann reply SLA and one named hero."
+      },
+      {
+        "name": "Franchise bookkeeping brands",
+        "does": "Volume race.",
+        "take": "Keep named BAS agent continuity as measured promise."
+      },
+      {
+        "name": "DIY Xero / BAS apps",
+        "does": "Self-serve race.",
+        "take": "Name first BAS tidy-up or monthly retainer as counted hero if chosen."
+      },
+      {
+        "name": "World-class small accounting",
+        "does": "One pathway, retainer log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Team size unresolved. Enquiry-to-retainer unknown. Fee schedule not public.",
+    "creative": "Honest angle is Myreeann as the Croydon bookkeeper since GST. Do not invent equal service tiles.",
+    "money": "No confirmed fee schedule. Planning question: enquiries last month that became retainers. Unknown.",
+    "money_assumptions": "Owner-led Croydon practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "BAS, payroll and day-to-day books equal.",
+        "desired": "Planning: monthly BAS retainer or payroll as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first meeting.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Tailored services claimed.",
+        "desired": "Planning: named package after first consult.",
+        "demand": "One checklist.",
+        "ops": "Engagement sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing clients claimed; system not coded.",
+        "desired": "Planning: clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Review list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed year-end or onboarding.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Myreeann-named bookkeeping trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick monthly BAS retainer or payroll as the only hero for 30 days.",
+      "Log enquiry-to-retainer for two weeks.",
+      "Same-day reply rule on myreeann@ / 0408.",
+      "One referral ask after each completed year-end."
+    ],
+    "one": "Name one pathway, count enquiry-to-retainer, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether payroll leads over BAS."
+    ]
   }
 ]
