@@ -35835,5 +35835,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether money-back guarantee leads the 30-day message."
     ]
+  },
+  {
+    "slug": "mr-goodbooks",
+    "name": "Mr Goodbooks",
+    "vertical": "Accounting",
+    "place": "Ashbury, NSW",
+    "fit": "90",
+    "site": "https://www.mrgb.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Peter Kokkonis. Public directories + TPB/FIZO, 18 Dec 2026. Not sent. Primary site returned 500 on fetch.",
+    "headline": "Peter-named Ashbury BAS agent is the wedge. Bookkeeping and BAS still compete as equals.",
+    "lead": "Mr Goodbooks is Peter Kokkonis' sole-trader bookkeeping practice at 31 Goodlet St, Ashbury NSW 2193. peter@mrgoodbooks.com.au; 0417 654 503; BAS Agent 83840002 since 2010 (FIZO / TPB). Croydon Park Business Chamber member. Primary site mrgb.com.au returned 500 on fetch — details from directories and LinkedIn. The constraint is one counted pathway strangers can choose — and a discovery-to-engagement log.",
+    "kpis": [
+      [
+        "Peter Kokkonis",
+        "Owner / BAS agent"
+      ],
+      [
+        "Sole trader",
+        "Capacity"
+      ],
+      [
+        "Ashbury",
+        "Local base"
+      ],
+      [
+        "BAS 83840002",
+        "Credential"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        55
+      ],
+      [
+        "Proof",
+        60
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        49
+      ]
+    ],
+    "score_method": "Website 55: primary site failed on fetch; phone/email/address from directories. Proof 60: TPB BAS registration since 2010. Offer clarity 55: bookkeeping and BAS equal from directory copy. Tracking 25: no public discovery-to-engagement. Overall is a straight mean. Sole trader treated as inside ICP.",
+    "search_lead": "Locals search bookkeeper Ashbury and BAS agent Croydon Park. Volumes not measured.",
+    "keywords": [
+      [
+        "bookkeeper Ashbury",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "BAS agent Croydon Park",
+        "BAS door",
+        "Not measured"
+      ],
+      [
+        "bookkeeper Inner West Sydney",
+        "Area door",
+        "Not measured"
+      ],
+      [
+        "Xero bookkeeper Ashbury",
+        "Software door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Ashbury bookkeepers",
+        "does": "Same compliance race.",
+        "take": "Win on Peter reply SLA and one named hero."
+      },
+      {
+        "name": "Franchise bookkeeping brands",
+        "does": "Brand race.",
+        "take": "Keep sole BAS agent as measured promise."
+      },
+      {
+        "name": "Online bookkeeping ads",
+        "does": "Price race.",
+        "take": "Name monthly books or BAS as counted hero if chosen."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, discovery log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Primary website unavailable on fetch. Discovery-to-engagement unknown. Fee schedule not public.",
+    "creative": "Honest angle is Peter as the Ashbury BAS agent who takes the bookwork off the desk. Do not invent equal engine tiles.",
+    "money": "Free consultation claimed on chamber page; no public rates. Planning question: discoveries last month that engaged. Unknown.",
+    "money_assumptions": "Sole trader treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Bookkeeping and BAS equal.",
+        "desired": "Planning: monthly books or BAS lodgement as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count discoveries that never engaged.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Free consult claimed.",
+        "desired": "Planning: named package after first consult.",
+        "demand": "One checklist.",
+        "ops": "Engagement letter."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing claimed; system not coded.",
+        "desired": "Planning: clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed onboarding or EOFY cycle.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Peter-named local BAS-agent trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick monthly books or BAS lodgement as the only hero for 30 days.",
+      "Log discovery-to-engagement for two weeks.",
+      "Same-day reply rule on peter@ / 0417.",
+      "One referral ask after each completed onboarding or EOFY cycle."
+    ],
+    "one": "Name one pathway, count discovery-to-engagement, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether site recovery changes public proof score."
+    ]
+  },
+  {
+    "slug": "sba-strathfield",
+    "name": "Small Business Accounting Strathfield",
+    "vertical": "Accounting",
+    "place": "Strathfield, NSW",
+    "fit": "78",
+    "site": "https://sbaaccounting.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Veronica Aye. Chamber + TPB directories, 18 Dec 2026. Not sent. HARD check-band: live sbaaccounting.com.au now brands as Smart Business Accounting with 400+ businesses / national — may be outside ICP.",
+    "headline": "Veronica-named SBA Strathfield MD is the wedge — if the boutique listing still matches the live brand. Monthly accounts, BAS and tax still compete as equals.",
+    "lead": "Chamber and TPB directories list Veronica Aye as Managing Director of Small Business Accounting Strathfield / SBA Strathfield: veronica@sbaaccounting.com.au; 0404 055 735; Tax Agent 24781619 since 2014; Freedom Plus small-business package. Live fetch of sbaaccounting.com.au shows Smart Business Accounting claiming 400+ businesses, Australia-wide, 1300 number and hello@smartbusinessaccounting.com.au — hard check-band / possible rebrand or domain change. Do not treat as confirmed sole boutique until Ben verifies. The constraint is one counted pathway — and a discovery-to-engagement log — only if boutique fit holds.",
+    "kpis": [
+      [
+        "Veronica Aye",
+        "MD / tax agent"
+      ],
+      [
+        "400+ claim · check-band",
+        "Capacity"
+      ],
+      [
+        "Strathfield / Burwood",
+        "Local base"
+      ],
+      [
+        "Tax Agent 24781619",
+        "Credential"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        70
+      ],
+      [
+        "Proof",
+        40
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        46
+      ]
+    ],
+    "score_method": "Website 70: live site polished but brand mismatch vs chamber listing. Proof 40: TPB registration solid; 400+ claim conflicts with boutique ICP. Offer clarity 50: four pillars still equal. Tracking 25: no public discovery-to-engagement. Overall is a straight mean. Fit score reduced for oversized risk.",
+    "search_lead": "Locals search accountant Strathfield and small business tax agent Burwood. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Strathfield",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "small business accountant Burwood",
+        "SME door",
+        "Not measured"
+      ],
+      [
+        "BAS lodgement Strathfield",
+        "BAS door",
+        "Not measured"
+      ],
+      [
+        "tax agent Inner West Sydney",
+        "Tax door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Strathfield tax agents",
+        "does": "Same compliance race.",
+        "take": "Win on Veronica reply SLA only if boutique capacity holds."
+      },
+      {
+        "name": "National online accounting brands",
+        "does": "Scale race.",
+        "take": "If live site is the real brand, skip — outside ICP."
+      },
+      {
+        "name": "Franchise bookkeeping ads",
+        "does": "Price race.",
+        "take": "Name Freedom Plus monthly as counted hero only if boutique confirmed."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, discovery log, referral ask.",
+        "take": "Write those only after fit confirmed."
+      }
+    ],
+    "capture_gap": "Brand/identity mismatch between chamber listing and live site. 400+ / national claim may put outside ICP. Discovery-to-engagement unknown.",
+    "creative": "Honest angle is Veronica as the Strathfield MD — but only if Ben confirms the boutique listing is still the operating brand. Do not invent scale tiles.",
+    "money": "Live site publishes from-$ fees; chamber Freedom Plus package claimed. Planning question: whether 400+ claim is accurate. Unknown.",
+    "money_assumptions": "Treat as check-band / possible outside ICP until Ben verifies boutique vs national brand. Do not assume inside A$200k–A$1.5M if 400+ national holds.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Monthly accounts, BAS and tax equal.",
+        "desired": "Planning: Freedom Plus monthly or BAS as only hero for 30 days — if boutique fit holds.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / 1300 on live site.",
+        "desired": "Planning: same-day reply; count discoveries that never engaged.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Fixed-fee quotes claimed on live site.",
+        "desired": "Planning: named package after first call.",
+        "demand": "One checklist.",
+        "ops": "Engagement letter."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing claimed; system not coded.",
+        "desired": "Planning: clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed tax or BAS cycle.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Veronica-named MD trust from chamber listing conflicts with national 400+ live brand. Equal engines hide which pathway fills the week. Fit unresolved.",
+    "start": [
+      "Ben: confirm boutique SBA Strathfield vs Smart Business Accounting national brand.",
+      "If boutique holds: pick Freedom Plus monthly or BAS as only hero for 30 days.",
+      "Log discovery-to-engagement for two weeks.",
+      "Same-day reply rule on veronica@ / 0404."
+    ],
+    "one": "Confirm boutique fit first — then name one pathway and count discovery-to-engagement.",
+    "decisions": [
+      "Whether live national brand puts this outside ICP.",
+      "Ideal pathway for the 30-day hero if boutique holds."
+    ]
   }
 ]
