@@ -27681,5 +27681,307 @@
       "Ideal offer for the 30-day hero.",
       "Whether UX retainers stay secondary."
     ]
+  },
+  {
+    "slug": "petros-vournelis",
+    "name": "Petros Vournelis Chiropractor",
+    "vertical": "Physio",
+    "place": "Marrickville, NSW",
+    "fit": "89",
+    "site": "https://www.petrosvournelis.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Petros Vournelis. Public site, 18 Dec 2026. Not sent. Check-band: Marrickville + Bondi Junction listings.",
+    "headline": "Petros-named dance and movement care is the wedge. Marrickville MSK and Bondi dance brand still compete as equals.",
+    "lead": "Petros Vournelis Chiropractor is Petros Vournelis's sole-clinician practice at Unit 7/324 Marrickville Rd, Marrickville NSW 2204, with a Dance Chiropractor Sydney listing at Tower 1 Suite 1504/520 Oxford St, Bondi Junction NSW 2022. pvournelis@gmail.com; 0419 559 609. Site: petrosvournelis.com.au. B.Sc., M.Chiro, Dip. Health Sci; registered osteopath. Marrickville Google ~5.0 from ~34–36 reviews; Bondi Junction ~5.0 from ~6. Dance/performance niche; 2024 DWTS Australia support named. Acupuncture, cupping and massage alongside chiropractic. Fees not published on pages fetched. The constraint is one counted pathway strangers can choose — and a new-enquiry book log. Check-band on two clinic listings.",
+    "kpis": [
+      [
+        "Petros Vournelis",
+        "Sole clinician"
+      ],
+      [
+        "Marrickville rooms",
+        "Primary base"
+      ],
+      [
+        "Dance / DWTS niche",
+        "Performance wedge"
+      ],
+      [
+        "~5.0 · ~34–36 reviews",
+        "Marrickville proof"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        58
+      ]
+    ],
+    "score_method": "Website 88: email, phone, quals, Marrickville address and dance brand public. Proof 68: ~34–36 Marrickville Google reviews + DWTS mention. Offer clarity 48: Marrickville MSK and Bondi dance brand equal. Tracking 28: no public new-patient book rate. Overall is a straight mean. Sole clinician treated as inside ICP with check-band on two clinic listings.",
+    "search_lead": "Locals search chiropractor Marrickville and dance chiropractor Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "chiropractor Marrickville",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "dance chiropractor Sydney",
+        "Niche door",
+        "Not measured"
+      ],
+      [
+        "osteopath Marrickville",
+        "Reg door",
+        "Not measured"
+      ],
+      [
+        "sports injury chiropractor Bondi Junction",
+        "East door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West sole chiros",
+        "does": "Same MSK race.",
+        "take": "Win on Petros reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-site chiro groups",
+        "does": "Volume race.",
+        "take": "Keep sole clinician + dance niche as measured promise."
+      },
+      {
+        "name": "Sports physio clinics",
+        "does": "Rehab race.",
+        "take": "Name dance performance as counted hero."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, book log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. New-enquiry-to-book unknown. Bondi vs Marrickville mix unknown.",
+    "creative": "Honest angle is Petros alone on Marrickville Road with a dance brand. Do not lead with equal Marrickville and Bondi tiles.",
+    "money": "No fees on pages fetched. Planning question: new enquiries last month that booked. Unknown.",
+    "money_assumptions": "Sole clinician with two listings treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on multi-site.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Marrickville MSK and dance brand equal.",
+        "desired": "Planning: Marrickville MSK or dance performance as only hero for 30 days.",
+        "demand": "Other brand one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / site.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Holistic multi-modal claimed.",
+        "desired": "Planning: named first-visit pathway after enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Long-term care claimed.",
+        "desired": "Planning: past patients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after first block complete.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Petros-named dance trust is claimed. Equal Marrickville and Bondi doors hide which pathway fills the diary.",
+    "start": [
+      "Pick Marrickville MSK or dance performance as the only hero for 30 days.",
+      "Log next 10 new enquiries: booked, stalled, or lost.",
+      "Same-day reply rule on pvournelis@ / 0419.",
+      "One referral ask after each first care block."
+    ],
+    "one": "Name one pathway, count enquiry-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether Bondi Junction stays secondary."
+    ]
+  },
+  {
+    "slug": "mcgregor-accounts",
+    "name": "McGregor Accounts",
+    "vertical": "Accounting",
+    "place": "Marrickville, NSW",
+    "fit": "90",
+    "site": "https://mcgregoraccounts.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dominique Le Page. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Dominique-named small Marrickville practice is the wedge. Personal returns, business books and advisory still compete as equals.",
+    "lead": "McGregor Accounts is Dominique Le Page's founder-led tax and accounting practice at 136 Marrickville Road, Marrickville NSW 2204, with Jordan McGregor as director/accountant since 2023. info@mcgregoraccounts.com.au; 02 9090 4748. McGregor Accounts Pty Ltd. Personal tax returns plus company, trust and partnership returns; BAS/GST, bookkeeping and payroll; video or online Australia-wide. Site stresses a small practice where the person who answers prepares the work. Fees not published on pages fetched. The constraint is one counted line strangers can choose — and an enquiry-to-scope log.",
+    "kpis": [
+      [
+        "Dominique Le Page",
+        "Founder / director"
+      ],
+      [
+        "Jordan McGregor",
+        "Director since 2023"
+      ],
+      [
+        "136 Marrickville Rd",
+        "Inner West base"
+      ],
+      [
+        "Small practice intent",
+        "Named promise"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        90
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        56
+      ]
+    ],
+    "score_method": "Website 90: email, phone, address, directors and service mix public. Proof 55: founder story and small-practice claim; Google count not confirmed. Offer clarity 50: personal returns, books and advisory equal. Tracking 30: no public enquiry-to-scope rate. Overall is a straight mean. Two-director boutique treated as inside ICP.",
+    "search_lead": "Owners search accountant Marrickville and tax agent Inner West Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Marrickville",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "tax agent Inner West Sydney",
+        "ICP door",
+        "Not measured"
+      ],
+      [
+        "small business bookkeeping Marrickville",
+        "Books door",
+        "Not measured"
+      ],
+      [
+        "online accountant Sydney",
+        "Remote door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West boutiques",
+        "does": "Same compliance race.",
+        "take": "Win on Dominique reply SLA and one named line."
+      },
+      {
+        "name": "Multi-partner firms",
+        "does": "Volume race.",
+        "take": "Keep small-practice same-person promise as measured."
+      },
+      {
+        "name": "Bookkeeping-only shops",
+        "does": "Price race.",
+        "take": "Name small-business books as counted hero."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One line, scope log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google count not confirmed. Enquiry-to-scope unknown.",
+    "creative": "Honest angle is Dominique founding a small Marrickville practice. Do not lead with equal personal/business/advisory tiles.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that became scoped engagements. Unknown.",
+    "money_assumptions": "Two-director Marrickville boutique treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Personal returns, books and advisory equal.",
+        "desired": "Planning: personal returns or small-business books as only hero for 30 days.",
+        "demand": "Other lines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / booking.",
+        "desired": "Planning: same-day reply; count enquiries that never scoped.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Personal conversation claimed.",
+        "desired": "Planning: named scope after first call.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Year-round books claimed.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after first lodged return or quarter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Dominique-named small-practice trust is claimed. Equal service doors hide which line fills the month.",
+    "start": [
+      "Pick personal returns or small-business books as the only hero for 30 days.",
+      "Log next 10 enquiries: scoped, stalled, or lost.",
+      "Same-day reply rule on info@ / 02 9090.",
+      "One referral ask after each first lodgement."
+    ],
+    "one": "Name one line, count enquiry-to-scope, and ask for the referral.",
+    "decisions": [
+      "Ideal line for the 30-day hero.",
+      "Whether advisory stays secondary."
+    ]
   }
 ]
