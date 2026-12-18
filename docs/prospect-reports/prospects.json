@@ -72551,5 +72551,593 @@
       "Same-day reply SLA?",
       "Instruction log owner?"
     ]
+  },
+  {
+    "slug": "dj-mackie-plumbing",
+    "name": "DJ Mackie Plumbing",
+    "vertical": "Trades",
+    "place": "Cairns / Holloways Beach, QLD",
+    "fit": "86",
+    "site": "https://djmackieplumbing.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dennis Mackie. Firm site, 18 Dec 2026. Not sent. Soft small-team wording check.",
+    "headline": "Dennis-named Cairns owner plumber is the wedge. Soft equal residential pathways still compete.",
+    "lead": "DJ Mackie Plumbing is Dennis Mackie's owner practice at 76 Wistaria St, Holloways Beach QLD 4878, started 2017. djmackieplumbing@gmail.com / info@djmackieplumbing.com.au; 0403 644 557. Soft check-band: small-team wording (\"we operate as a small team\"). Residential plumbing focus across northern beaches and Cairns. Solo named owner. Review quotes on site; aggregate Google count not published on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-quoted job log.",
+    "kpis": [
+      [
+        "Dennis Mackie",
+        "Named owner"
+      ],
+      [
+        "Holloways Beach Cairns",
+        "Base"
+      ],
+      [
+        "Est. 2017",
+        "Tenure"
+      ],
+      [
+        "Soft small-team",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        58
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        22
+      ],
+      [
+        "Overall",
+        48
+      ]
+    ],
+    "score_method": "Website 58: clear owner site. Proof 70: named Dennis + testimonials. Offer clarity 40: residential menu. Tracking 22: no public quote rate. Overall mean.",
+    "search_lead": "Locals search plumber Cairns and emergency plumber Cairns. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Cairns",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "emergency plumber Cairns",
+        "Emergency door",
+        "Not measured"
+      ],
+      [
+        "blocked drain Cairns",
+        "Drain door",
+        "Not measured"
+      ],
+      [
+        "hot water plumber Cairns",
+        "Hot water door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Cairns plumbers",
+        "does": "Same suburb race.",
+        "take": "Win on Dennis reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-crew plumbing firms",
+        "does": "Scale race.",
+        "take": "Keep named owner continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft small-team wording. Enquiry-to-quoted-job unknown.",
+    "creative": "Honest angle is Dennis as the Cairns plumber you deal with. Do not invent equal service tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that quoted. Unknown.",
+    "money_assumptions": "Named Cairns owner plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft small-team check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Residential services listed as equals.",
+        "desired": "Planning: one hero job type for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / form book path.",
+        "desired": "Planning: same-day reply; count enquiries that never quoted.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Job by call; pack not coded publicly.",
+        "desired": "Planning: named first-job scope after call.",
+        "demand": "One checklist.",
+        "ops": "Call note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-quoted job log Dennis owns.",
+    "start": "Pick one hero job type for 30 days. Count enquiries that never quoted.",
+    "one": "Dennis replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero job type for 30 days?",
+      "Same-day reply SLA?",
+      "Quote log owner?"
+    ]
+  },
+  {
+    "slug": "lth-plumbing",
+    "name": "LTH Plumbing",
+    "vertical": "Trades",
+    "place": "Yeppoon / Rockhampton, QLD",
+    "fit": "87",
+    "site": "https://www.lthplumbing.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Luke Hohmann. Firm site, 18 Dec 2026. Not sent. Soft dual-region · soft multi-service checks.",
+    "headline": "Luke-named Capricorn Coast owner plumber is the wedge. Soft equal hot water, drains and renovation pathways still compete.",
+    "lead": "LTH Plumbing is Luke Hohmann's owner-operated practice based in Yeppoon, servicing Rockhampton and the Capricorn Coast. admin@lthplumbing.com.au; 0455 869 383. Soft check-band: dual-region geography (Yeppoon + Rockhampton + Emu Park); soft multi-service (hot water, CCTV drains, renovations, emergency). QBCC 1300686; ABN 48 414 715 170 sole trader. Google rating 5.0 from 65 reviews claimed on third-party score page. Solo named owner. The constraint is one counted pathway strangers can choose — and an enquiry-to-quoted job log.",
+    "kpis": [
+      [
+        "Luke Hohmann",
+        "Named owner"
+      ],
+      [
+        "Yeppoon Capricorn Coast",
+        "Base"
+      ],
+      [
+        "QBCC 1300686",
+        "Licence"
+      ],
+      [
+        "65 Google reviews",
+        "Proof sample"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        64
+      ],
+      [
+        "Proof",
+        74
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        26
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 64: clear owner site with fixed-price cues. Proof 74: named Luke + review sample. Offer clarity 42: multi-service menu. Tracking 26: no public quote rate. Overall mean.",
+    "search_lead": "Locals search plumber Yeppoon and plumber Rockhampton. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Yeppoon",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "plumber Rockhampton",
+        "Region door",
+        "Not measured"
+      ],
+      [
+        "blocked drain Yeppoon",
+        "Drain door",
+        "Not measured"
+      ],
+      [
+        "hot water Yeppoon",
+        "Hot water door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Capricorn Coast plumbers",
+        "does": "Same region race.",
+        "take": "Win on Luke reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-crew plumbing firms",
+        "does": "Scale race.",
+        "take": "Keep named owner continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft dual-region. Soft multi-service. Enquiry-to-quoted-job unknown.",
+    "creative": "Honest angle is Luke as the Capricorn Coast plumber you deal with. Do not invent equal service tiles as the hero.",
+    "money": "Some fixed-price floors published (e.g. blocked drains from $355; heat pump from $5,200 installed). Planning question: enquiries last month that quoted. Unknown.",
+    "money_assumptions": "Named Capricorn Coast owner plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft dual-region and soft multi-service checks.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Hot water, drains and renovations listed as equals.",
+        "desired": "Planning: one hero job type for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / form book path.",
+        "desired": "Planning: same-day reply; count enquiries that never quoted.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Fixed price where standard; quote from plans for larger jobs.",
+        "desired": "Planning: named first-job scope after call.",
+        "demand": "One checklist.",
+        "ops": "Call note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-quoted job log Luke owns.",
+    "start": "Pick one hero job type for 30 days. Count enquiries that never quoted.",
+    "one": "Luke replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero job type for 30 days?",
+      "Same-day reply SLA?",
+      "Quote log owner?"
+    ]
+  },
+  {
+    "slug": "clarity-lawyers-hervey-bay",
+    "name": "Clarity Lawyers & Associates",
+    "vertical": "Legal",
+    "place": "Hervey Bay / Pialba, QLD",
+    "fit": "86",
+    "site": "https://www.lawclarity.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Irana Gray. Firm site, 18 Dec 2026. Not sent. Soft multi-practice-area check.",
+    "headline": "Irana-named Hervey Bay principal is the wedge. Soft equal family, DFV, criminal and estates pathways still compete.",
+    "lead": "Clarity Lawyers & Associates is Irana Gray's founder and principal practice at 4/152 Boat Harbour Drive, Pialba, Hervey Bay QLD 4655, established 2021. inbox@lawclarity.com.au; 07 4136 5701. Soft check-band: multi-practice-area (family law, domestic and family violence, criminal law, wills and estates). Admitted 2017; Master's in Family Law. Solo named principal on pages fetched. Google review count not published on pages fetched. The constraint is one counted matter type strangers can choose — and an enquiry-to-instruction log.",
+    "kpis": [
+      [
+        "Irana Gray",
+        "Named principal"
+      ],
+      [
+        "Pialba Hervey Bay",
+        "Base"
+      ],
+      [
+        "Est. 2021",
+        "Tenure"
+      ],
+      [
+        "Soft multi-area",
+        "Practice areas"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        58
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        36
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        46
+      ]
+    ],
+    "score_method": "Website 58: clear principal site. Proof 68: named Irana. Offer clarity 36: equal practice areas. Tracking 24: no public instruction rate. Overall mean.",
+    "search_lead": "Locals search family lawyer Hervey Bay and solicitor Hervey Bay. Volumes not measured.",
+    "keywords": [
+      [
+        "family lawyer Hervey Bay",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "solicitor Hervey Bay",
+        "Brand door",
+        "Not measured"
+      ],
+      [
+        "wills Hervey Bay",
+        "Wills door",
+        "Not measured"
+      ],
+      [
+        "criminal lawyer Hervey Bay",
+        "Criminal door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Hervey Bay solos",
+        "does": "Same suburb race.",
+        "take": "Win on Irana reply SLA and one named matter type."
+      },
+      {
+        "name": "Multi-partner regional firms",
+        "does": "Menu race.",
+        "take": "Keep named principal continuity as measured."
+      },
+      {
+        "name": "Online legal marketplaces",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, instruction log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft multi-practice-area. Enquiry-to-instruction unknown.",
+    "creative": "Honest angle is Irana as the Hervey Bay solicitor you deal with. Do not invent equal practice-area tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that instructed. Unknown.",
+    "money_assumptions": "Named Hervey Bay principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-practice-area check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Family, DFV, criminal and estates listed as equals.",
+        "desired": "Planning: one hero matter type for 30 days.",
+        "demand": "Other areas one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never instructed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Matter by consult; pack not coded publicly.",
+        "desired": "Planning: named first-matter scope after consult.",
+        "demand": "One checklist.",
+        "ops": "Consult note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed matter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted matter type — and an enquiry-to-instruction log Irana owns.",
+    "start": "Pick one hero matter type for 30 days. Count enquiries that never instructed.",
+    "one": "Irana replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero matter type for 30 days?",
+      "Same-day reply SLA?",
+      "Instruction log owner?"
+    ]
+  },
+  {
+    "slug": "milburns-law",
+    "name": "Milburns Law",
+    "vertical": "Legal",
+    "place": "Hervey Bay / Torquay, QLD",
+    "fit": "87",
+    "site": "https://milburns.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Lesley Powell. Firm site, 18 Dec 2026. Not sent. Soft practice-areas check.",
+    "headline": "Lesley-named Hervey Bay principal is the wedge. Soft equal family and wills/estates pathways still compete.",
+    "lead": "Milburns Law is Lesley Powell's principal boutique practice at Level 1, 419 The Esplanade, Torquay QLD 4655. law@milburns.com.au; 07 4125 6333. Soft check-band: practice areas (family law, wills, estate planning & probate, will disputes). Site states 1 lawyer. Admitted 1999. Solo named principal. Google review count not published on pages fetched; named testimonials on about page. The constraint is one counted matter type strangers can choose — and an enquiry-to-instruction log.",
+    "kpis": [
+      [
+        "Lesley Powell",
+        "Named principal"
+      ],
+      [
+        "Torquay Esplanade",
+        "Base"
+      ],
+      [
+        "Admitted 1999",
+        "Tenure"
+      ],
+      [
+        "1 lawyer stated",
+        "Solo"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        60
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        49
+      ]
+    ],
+    "score_method": "Website 60: clear principal site. Proof 72: named Lesley + testimonials. Offer clarity 40: family/estates dual focus. Tracking 24: no public instruction rate. Overall mean.",
+    "search_lead": "Locals search family lawyer Hervey Bay and wills lawyer Hervey Bay. Volumes not measured.",
+    "keywords": [
+      [
+        "family lawyer Hervey Bay",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "wills lawyer Hervey Bay",
+        "Wills door",
+        "Not measured"
+      ],
+      [
+        "estate planning Hervey Bay",
+        "Estates door",
+        "Not measured"
+      ],
+      [
+        "solicitor Hervey Bay",
+        "Brand door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Hervey Bay solos",
+        "does": "Same suburb race.",
+        "take": "Win on Lesley reply SLA and one named matter type."
+      },
+      {
+        "name": "Multi-partner regional firms",
+        "does": "Menu race.",
+        "take": "Keep named principal continuity as measured."
+      },
+      {
+        "name": "Online legal marketplaces",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, instruction log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft practice-areas. Enquiry-to-instruction unknown.",
+    "creative": "Honest angle is Lesley as the Hervey Bay solicitor you deal with. Do not invent equal practice-area tiles as the hero.",
+    "money": "Reduced-cost first appointments may be offered; fees not published on pages fetched. Planning question: enquiries last month that instructed. Unknown.",
+    "money_assumptions": "Named Hervey Bay principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft practice-areas check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Family and wills/estates listed as dual focus.",
+        "desired": "Planning: one hero matter type for 30 days.",
+        "demand": "Other areas one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / online book path.",
+        "desired": "Planning: same-day reply; count enquiries that never instructed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Matter by consult; pack not coded publicly.",
+        "desired": "Planning: named first-matter scope after consult.",
+        "demand": "One checklist.",
+        "ops": "Consult note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed matter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted matter type — and an enquiry-to-instruction log Lesley owns.",
+    "start": "Pick one hero matter type for 30 days. Count enquiries that never instructed.",
+    "one": "Lesley replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero matter type for 30 days?",
+      "Same-day reply SLA?",
+      "Instruction log owner?"
+    ]
   }
 ]
