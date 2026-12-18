@@ -57277,5 +57277,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether biomechanics stays a named secondary door."
     ]
+  },
+  {
+    "slug": "balmain-podiatry",
+    "name": "Balmain Podiatry",
+    "vertical": "Allied health",
+    "place": "Balmain, NSW",
+    "fit": "90",
+    "site": "https://balmainpodiatry.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for M'lane Field. Public site, 18 Dec 2026. Not sent. Phone-primary. Soft reception/staff check.",
+    "headline": "M'lane-named Balmain podiatrist is the wedge. General foot care and chronic-care pathways still compete as equals — soft reception/staff check.",
+    "lead": "Balmain Podiatry is M'lane Field's owner-operated podiatry practice at Suite 14, 2 Beattie Street, Balmain NSW 2041. Phone-primary (02) 9555 1413; fax (02) 9554 7445; balmainpodiatry.com.au. Australian Podiatry Association (NSW) member; AHPRA registered; DVA and Medicare GP Chronic Care Management Plan provider claimed; 35 years Inner West practice claimed. Soft check-band: site refers to reception staff ready five days a week. Fees and Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and a booking-to-return log.",
+    "kpis": [
+      [
+        "M'lane Field",
+        "Named owner"
+      ],
+      [
+        "Balmain Beattie St",
+        "Single clinic"
+      ],
+      [
+        "35 years claimed",
+        "Tenure"
+      ],
+      [
+        "Phone-primary",
+        "Contact"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        68
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        44
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 68: clear owner; thin email. Proof 70: long tenure. Offer clarity 44: pathways equal. Tracking 28: no public return rate. Overall mean.",
+    "search_lead": "Locals search podiatrist Balmain and podiatry Rozelle. Volumes not measured.",
+    "keywords": [
+      [
+        "podiatrist Balmain",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "podiatry Rozelle",
+        "Local door",
+        "Not measured"
+      ],
+      [
+        "ingrown toenail Balmain",
+        "Acute door",
+        "Not measured"
+      ],
+      [
+        "diabetic foot Balmain",
+        "Chronic door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Balmain podiatry clinics",
+        "does": "Same tools race.",
+        "take": "Win on M'lane reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-site chains",
+        "does": "Menu race.",
+        "take": "Keep named continuity as measured."
+      },
+      {
+        "name": "GP referral pathways",
+        "does": "Clinical race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, return log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Phone-primary. Soft reception/staff. Fees not published. Booking-to-return unknown.",
+    "creative": "Honest angle is M'lane as the Balmain podiatrist you deal with. Do not invent equal condition tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: first visits last month that rebooked. Unknown.",
+    "money_assumptions": "Named Balmain podiatry practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft reception/staff check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Services listed as equals.",
+        "desired": "Planning: one hero pathway for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Care/order by engagement; pack not coded publicly.",
+        "desired": "Planning: named scope pack after first visit.",
+        "demand": "One checklist.",
+        "ops": "Intake note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Continuity claimed; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed care/order.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "M'lane-named local trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick general foot care as the only hero for 30 days.",
+      "Log enquiry-to-book for two weeks.",
+      "Same-day reply rule on 9555.",
+      "One referral ask after each care block."
+    ],
+    "one": "Name one pathway, count enquiry-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether chronic-care plans stay a named secondary door."
+    ]
+  },
+  {
+    "slug": "caffe-bianchi",
+    "name": "Caffe Bianchi",
+    "vertical": "Hospitality",
+    "place": "Leichhardt, NSW",
+    "fit": "89",
+    "site": "https://caffebianchi.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Angelo Bianchi. Public site, 18 Dec 2026. Not sent. Soft family/staff check.",
+    "headline": "Angelo-named Leichhardt coffee house is the wedge. Retail beans, equipment and machine-repair pathways still compete as equals — soft family/staff check.",
+    "lead": "Caffe Bianchi is Angelo Bianchi's family coffee roasting and retail business at 180 Marion Street, Leichhardt NSW 2040. sales@caffebianchi.com.au; (02) 9569 1671; caffebianchi.com.au. Artisan hand-blended beans roasted weekly since 1972 claimed; founder Alvaro Bianchi lineage claimed. Soft check-band: LinkedIn lists ~4 staff; product range spans beans, tea, machines and repairs. Public bean prices from about $15–$46 on pages fetched; machine prices vary. The constraint is one counted pathway strangers can choose — and an enquiry-to-order log.",
+    "kpis": [
+      [
+        "Angelo Bianchi",
+        "Named director"
+      ],
+      [
+        "Leichhardt Marion St",
+        "Single shop"
+      ],
+      [
+        "Since 1972 claimed",
+        "Tenure"
+      ],
+      [
+        "Family-owned",
+        "Structure soft"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        76
+      ],
+      [
+        "Proof",
+        62
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 76: clear shop and catalogue. Proof 62: tenure story. Offer clarity 40: pathways equal. Tracking 30: thin public order rate. Overall mean.",
+    "search_lead": "Locals search coffee beans Leichhardt and Italian coffee Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "coffee beans Leichhardt",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "Italian coffee Inner West",
+        "Retail door",
+        "Not measured"
+      ],
+      [
+        "coffee machine repairs Leichhardt",
+        "Repair door",
+        "Not measured"
+      ],
+      [
+        "wholesale coffee Sydney",
+        "Wholesale door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West roasters",
+        "does": "Same tools race.",
+        "take": "Win on Angelo reply SLA and one named pathway."
+      },
+      {
+        "name": "Supermarket beans",
+        "does": "Price race.",
+        "take": "Keep artisan continuity as measured."
+      },
+      {
+        "name": "Online coffee clubs",
+        "does": "Convenience race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class family roaster",
+        "does": "One pathway, order log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft family/staff. Enquiry-to-order unknown across retail vs repair.",
+    "creative": "Honest angle is Angelo as the Leichhardt coffee house you deal with. Do not invent equal catalogue tiles as the hero.",
+    "money": "Bean packs from about $15–$46 on pages fetched. Planning question: enquiries last month that ordered. Unknown.",
+    "money_assumptions": "Named Leichhardt coffee retail/roast practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft family/staff check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Services listed as equals.",
+        "desired": "Planning: one hero pathway for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Care/order by engagement; pack not coded publicly.",
+        "desired": "Planning: named scope pack after first visit.",
+        "demand": "One checklist.",
+        "ops": "Intake note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Continuity claimed; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed care/order.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Angelo-named local trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick retail bean subscriptions as the only hero for 30 days.",
+      "Log enquiry-to-order for two weeks.",
+      "Same-day reply rule on sales@ / 9569.",
+      "One referral ask after each completed order."
+    ],
+    "one": "Name one pathway, count enquiry-to-order, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether machine repairs stay a named secondary door."
+    ]
   }
 ]
