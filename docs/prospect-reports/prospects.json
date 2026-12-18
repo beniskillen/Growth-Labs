@@ -10491,5 +10491,299 @@
       "Google review baseline.",
       "Phone number for outreach later."
     ]
+  },
+  {
+    "slug": "the-grumpy-barista",
+    "name": "The Grumpy Barista",
+    "vertical": "Hospitality",
+    "place": "Alexandria, NSW",
+    "fit": "88",
+    "site": "https://thegrumpybarista.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Carmelo Tripodi. Public site, 18 Dec 2026. Owner email is Gmail — deliverability risk later. Not sent.",
+    "headline": "Carmelo-founded neighbourhood ritual café is the wedge. Coffee, brunch signatures and hangout still compete as equals.",
+    "lead": "The Grumpy Barista is Carmelo Tripodi's single-venue café at 34 Henderson Rd, Alexandria NSW 2015, established 2017. Owner with 20+ years hospitality experience; Toby's Estate specialty coffee; signature items include Grumpy's Hot Pot, Egg Benedict and Will Walker Wrap. thegrumpybaristasyd@gmail.com / (02) 9690 1791. Coffee, brunch signatures and community hangout share equal doors. The constraint is one counted weekday pathway strangers can choose — and a return-visit ask.",
+    "kpis": [
+      [
+        "Carmelo Tripodi",
+        "Owner"
+      ],
+      [
+        "Est. 2017",
+        "Alexandria"
+      ],
+      [
+        "Toby's Estate",
+        "Coffee partner named"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Proof",
+        45
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        50
+      ]
+    ],
+    "score_method": "Website 80: owner, address, phone, email, hours and signatures are public. Proof 45: community claim without a public Google rating/count on fetch. Offer clarity 48: coffee vs brunch vs hangout equal. Tracking 25: no public cover/return rate. Overall is a straight mean. Single-venue Alexandria café treated as inside the ICP band.",
+    "search_lead": "Locals search cafe Alexandria Sydney and brunch Henderson Road. Volumes not measured.",
+    "keywords": [
+      [
+        "cafe Alexandria Sydney",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "brunch Henderson Road Alexandria",
+        "Weekend door",
+        "Not measured"
+      ],
+      [
+        "Toby Estate coffee Alexandria",
+        "Coffee wedge",
+        "Not measured"
+      ],
+      [
+        "neighbourhood cafe Alexandria",
+        "Hangout door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Hendriks / peer neighbourhood cafés",
+        "does": "Local ritual brands.",
+        "take": "Win on weekday return rate."
+      },
+      {
+        "name": "Chain coffee",
+        "does": "Speed and points.",
+        "take": "Keep Carmelo-founded as the measured promise."
+      },
+      {
+        "name": "Brunch-only destinations",
+        "does": "Weekend queues.",
+        "take": "Time brunch as secondary to weekday coffee ritual."
+      },
+      {
+        "name": "World-class small café",
+        "does": "One pathway, return ask, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Google rating/count not on fetch. Revenue unknown. Cover/return rate unknown.",
+    "creative": "Honest angle is Carmelo + home-away-from-home Alexandria. Do not lead with a three-tile lifestyle catalogue.",
+    "money": "No fees on pages fetched. Planning question: weekday coffee guests who returned within 7 days. Unknown.",
+    "money_assumptions": "Single-venue Alexandria café treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Coffee, brunch and hangout equal.",
+        "desired": "Planning: weekday coffee ritual as only hero for 30 days.",
+        "demand": "Brunch one click down.",
+        "ops": "Tag visit type."
+      },
+      {
+        "title": "2 · Visit",
+        "now": "Walk-in implied.",
+        "desired": "Planning: count first visits that never returned.",
+        "demand": "None.",
+        "ops": "Simple tally."
+      },
+      {
+        "title": "3 · Serve",
+        "now": "Quality and community claim.",
+        "desired": "Planning: covers vs walkaways this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Return",
+        "now": "Home away from home claim. System not coded.",
+        "desired": "Planning: one return ask (loyalty stamp or next-visit offer).",
+        "demand": "One offer.",
+        "ops": "Counter checklist."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Community claim. Ask not coded.",
+        "desired": "Planning: ask after a settled regular visit.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Carmelo-founded local trust is real. Equal tiles hide which pathway fills the week.",
+    "start": [
+      "Pick weekday coffee ritual as the only hero for 30 days.",
+      "Tally first visits vs returns for one week.",
+      "Same-day reply rule on Gmail (or move to domain email).",
+      "One review ask after a settled regular."
+    ],
+    "one": "Name one pathway, count returns, and ask for the review.",
+    "decisions": [
+      "Google review baseline.",
+      "Domain email vs Gmail for outreach later."
+    ]
+  },
+  {
+    "slug": "infront-plumbing",
+    "name": "InFront Plumbing",
+    "vertical": "Trades",
+    "place": "Sydney, NSW",
+    "fit": "91",
+    "site": "https://infrontplumbing.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Kyle (surname not public). Public site, 18 Dec 2026. Not sent.",
+    "headline": "Kyle quotes and does the job is the wedge. Drains, emergency and hot water still compete as equals.",
+    "lead": "InFront Plumbing is Kyle's owner-operated Sydney plumbing business focused on blocked drains, emergency plumbing and hot water, with strong coverage in the Hills District. NSW Contractor Licence 371893C, ABN 49 694 381 434. Fixed quote before work; no call-out fee claim; same-day service claim. info@infrontplumbing.com.au / 0452 110 163. Blocked drains, emergency and hot water share equal doors. Some reviews mention a team / Simon on bathroom work — confirm solo vs bench. The constraint is two counted hero offers and a quote-to-book log.",
+    "kpis": [
+      [
+        "Kyle",
+        "Owner on tools"
+      ],
+      [
+        "Licence 371893C",
+        "NSW contractor"
+      ],
+      [
+        "Fixed quote first",
+        "Process claim"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        86
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        35
+      ],
+      [
+        "Overall",
+        62
+      ]
+    ],
+    "score_method": "Website 86: owner first name, licence, ABN, phone, email and process are public. Proof 72: multiple named Google reviews on page; exact rating/count not summarised. Offer clarity 55: three equal urgency doors (stronger than six-tile peers). Tracking 35: fixed-quote process without a public win rate. Overall is a straight mean. Owner-led Sydney plumber treated as inside the ICP band.",
+    "search_lead": "Homeowners search blocked drain plumber Sydney Hills and hot water plumber Castle Hill. Volumes not measured.",
+    "keywords": [
+      [
+        "blocked drain plumber Hills District Sydney",
+        "Core offer",
+        "Not measured"
+      ],
+      [
+        "emergency plumber Sydney Hills",
+        "Urgency door",
+        "Not measured"
+      ],
+      [
+        "hot water plumber Castle Hill",
+        "Named job",
+        "Not measured"
+      ],
+      [
+        "owner operated plumber Sydney",
+        "Kyle wedge",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "The Bays / Grove / peer owner plumbers",
+        "does": "Owner-on-tools brands.",
+        "take": "Win on reply SLA and quote close rate."
+      },
+      {
+        "name": "Franchise call-centre plumbers",
+        "does": "Dispatch model.",
+        "take": "Keep Kyle-answers as the measured promise."
+      },
+      {
+        "name": "Drain-only specialists",
+        "does": "CCTV niche.",
+        "take": "Time drains as hero without dropping hot water."
+      },
+      {
+        "name": "World-class small trade shop",
+        "does": "Two offers, quote log, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Surname not public. Exact Google rating/count not summarised. Quote-to-book rate unknown. Team vs solo mix: some reviews mention others.",
+    "creative": "Honest angle is Kyle + fixed quote + drains/hot water. Do not lead with a broad plumbing catalogue.",
+    "money": "No fees published beyond fixed-quote-after-assessment. Planning question: quotes last fortnight that became booked jobs. Unknown.",
+    "money_assumptions": "Owner-led Sydney plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Drains, emergency and hot water equal.",
+        "desired": "Planning: blocked drains + hot water only for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag job type."
+      },
+      {
+        "title": "2 · Quote",
+        "now": "Fixed quote before work.",
+        "desired": "Planning: same-day quote reply; win/loss log.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Deliver",
+        "now": "Kyle on every job claim.",
+        "desired": "Planning: jobs completed vs rescheduled this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Next job",
+        "now": "Proactive checks in reviews. System not coded.",
+        "desired": "Planning: one next-job ask on invoice.",
+        "demand": "Hot-water / maintenance offer.",
+        "ops": "Invoice checklist."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Named Google reviews. Ask not coded.",
+        "desired": "Planning: ask after settled invoice.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Kyle-named trust is real. Equal urgency doors still hide which two offers pay the week.",
+    "start": [
+      "Pick blocked drains + hot water as heroes for 30 days.",
+      "Log next 10 quotes: won, lost, or stalled.",
+      "Same-day reply rule on calls.",
+      "One review ask after each settled invoice."
+    ],
+    "one": "Name two offers, count quote win rate, and ask for the review.",
+    "decisions": [
+      "Confirm surname for outreach personalisation.",
+      "Confirm solo vs team bench."
+    ]
   }
 ]
