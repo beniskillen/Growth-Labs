@@ -47009,5 +47009,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether battery stays a named secondary door."
     ]
+  },
+  {
+    "slug": "brushworks-painters",
+    "name": "Brushworks Painters",
+    "vertical": "Trades",
+    "place": "Summer Hill / Inner West, NSW",
+    "fit": "90",
+    "site": "https://paintersinnerwest.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Nick Kyriacou. Public site + ABN, 18 Dec 2026. Not sent.",
+    "headline": "Nick-named Summer Hill owner painter is the wedge. Interior, exterior and colour consulting still compete as equals.",
+    "lead": "Brushworks Painters is Nick Kyriacou's owner-led painting business based on Lackey St, Summer Hill. info@brushworks.com.au; 0401 533 408. NSW Lic 243481C; ABN 54 154 412 727; Dulux Accredited; painting since 2008. Site promises free on-site quotes within 48 hours and names Nick as the person who quotes and supervises. Reviews mention a painting team — check-band for capacity. Fees not published. The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Nick Kyriacou",
+        "Owner on tools / quote"
+      ],
+      [
+        "Lic 243481C",
+        "Painter"
+      ],
+      [
+        "Summer Hill base",
+        "Inner West"
+      ],
+      [
+        "Since 2008",
+        "Tenure"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        90
+      ],
+      [
+        "Proof",
+        65
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        56
+      ]
+    ],
+    "score_method": "Website 90: owner named, licence, ABN, phone and email public. Proof 65: tenure and reviews; team size not verified. Offer clarity 42: interior/exterior/colour equal. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Owner painter treated as inside ICP with soft team check-band.",
+    "search_lead": "Locals search painters Inner West and house painter Summer Hill. Volumes not measured.",
+    "keywords": [
+      [
+        "painters Inner West",
+        "Home corridor",
+        "Not measured"
+      ],
+      [
+        "house painter Summer Hill",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "heritage painter Haberfield",
+        "Heritage door",
+        "Not measured"
+      ],
+      [
+        "interior painter Newtown",
+        "Interior door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West painters",
+        "does": "Same tools race.",
+        "take": "Win on Nick reply SLA and one named pathway."
+      },
+      {
+        "name": "Franchise painters",
+        "does": "Volume race.",
+        "take": "Keep owner-quote promise as measured."
+      },
+      {
+        "name": "Colour consultants only",
+        "does": "Niche race.",
+        "take": "Name colour or interior as counted hero if chosen."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Quote-to-book unknown. Team size unclear.",
+    "creative": "Honest angle is Nick as the Summer Hill owner who quotes in person. Do not invent equal service tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Owner-operator painter with small team treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft check-band on team.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Interior, exterior and colour consulting equal.",
+        "desired": "Planning: interior repaints or pre-sale refreshes as only hero for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email; 48-hour quote claim.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "On-site written quote claimed.",
+        "desired": "Planning: named scope after first visit.",
+        "demand": "One checklist.",
+        "ops": "Quote sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients assumed; system not coded.",
+        "desired": "Planning: past clients due without a booked refresh cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Nick-named owner trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick interior repaints or pre-sale refreshes as the only hero for 30 days.",
+      "Log quote-to-book for two weeks.",
+      "Same-day reply rule on info@ / 0401.",
+      "One referral ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether team capacity needs a harder check before proposal."
+    ]
+  },
+  {
+    "slug": "sebastien-sans-gluten",
+    "name": "Sebastien Sans Gluten",
+    "vertical": "Hospitality",
+    "place": "Leichhardt, NSW",
+    "fit": "90",
+    "site": "https://www.sebastiensansgluten.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Sebastien Syidalza. Public site + ABN + press, 18 Dec 2026. Not sent.",
+    "headline": "Sebastien-named Leichhardt gluten-free patisserie is the wedge. Retail pastry, wholesale and catering still compete as equals.",
+    "lead": "Sébastien Sans Gluten is chef-owner Sébastien Syidalza's single-site gluten-free French patisserie at 131 Marion Street, Leichhardt. bonjour@sansgluten.com.au; (02) 9564 0539. ABN 79 649 763 593. Press names Sebastien as chef/owner with wife Heidi on front of house — couple-owned with one named principal. Site emphasises croissants, Danishes, pies, tarts and cakes from a 100% gluten-free kitchen. Fees not published. The constraint is one counted pathway strangers can choose — and a repeat-order log.",
+    "kpis": [
+      [
+        "Sebastien Syidalza",
+        "Chef-owner"
+      ],
+      [
+        "Leichhardt single site",
+        "Geography"
+      ],
+      [
+        "100% gluten-free kitchen",
+        "Niche"
+      ],
+      [
+        "ABN public",
+        "Identity"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        58
+      ]
+    ],
+    "score_method": "Website 88: owner named in press, phone, email and ABN public. Proof 70: SMH/press coverage and niche clarity. Offer clarity 45: retail/wholesale/catering not ranked. Tracking 28: no public repeat-order rate. Overall is a straight mean. Single-site hospitality treated as inside ICP.",
+    "search_lead": "Locals search gluten free bakery Leichhardt and gluten free croissants Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "gluten free bakery Leichhardt",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "gluten free croissants Sydney",
+        "Hero product",
+        "Not measured"
+      ],
+      [
+        "gluten free catering Inner West",
+        "Catering door",
+        "Not measured"
+      ],
+      [
+        "French patisserie Leichhardt",
+        "Brand door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer gluten-free bakeries",
+        "does": "Same niche race.",
+        "take": "Win on Sebastien reply SLA and one counted pathway."
+      },
+      {
+        "name": "Mainstream Inner West bakeries",
+        "does": "Volume race.",
+        "take": "Keep 100% GF kitchen as measured promise."
+      },
+      {
+        "name": "GF supermarket pastry",
+        "does": "Convenience race.",
+        "take": "Name fresh daily croissants as hero."
+      },
+      {
+        "name": "World-class small hospitality",
+        "does": "One pathway, repeat log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Repeat-order rate unknown. Wholesale vs retail mix unclear.",
+    "creative": "Honest angle is Sebastien as the Leichhardt chef behind a 100% gluten-free French kitchen. Do not invent equal product tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: repeat customers last month. Unknown.",
+    "money_assumptions": "Single-site specialty bakery treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Retail pastry, wholesale and catering equal.",
+        "desired": "Planning: gluten-free croissants / weekend pastry as only hero for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / collection orders.",
+        "desired": "Planning: same-day reply; count enquiries that never ordered.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Collection dates and 72-hour cancel rule claimed.",
+        "desired": "Planning: named offer after first catering enquiry.",
+        "demand": "One checklist.",
+        "ops": "Order sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat customers assumed; system not coded.",
+        "desired": "Planning: past buyers due without a booked reorder cue.",
+        "demand": "One reminder.",
+        "ops": "Customer list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each catering or large order.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Sebastien-named chef trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick gluten-free croissants or weekend pastry as the only hero for 30 days.",
+      "Log enquiry-to-order for two weeks.",
+      "Same-day reply rule on bonjour@ / (02) 9564.",
+      "One referral ask after each catering or large order."
+    ],
+    "one": "Name one pathway, count enquiry-to-order, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether catering stays a named secondary door."
+    ]
   }
 ]
