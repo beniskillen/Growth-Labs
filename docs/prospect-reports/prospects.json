@@ -2810,5 +2810,301 @@
       "Whether commercial/industrial is real revenue or homepage wishful.",
       "Crew size beyond Cormac."
     ]
+  },
+  {
+    "slug": "capaldi-physiotherapy",
+    "name": "Capaldi Physiotherapy",
+    "vertical": "Physio",
+    "place": "Melbourne CBD, VIC",
+    "fit": "88",
+    "site": "https://www.capaldiphysio.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Rob Capaldi. Public site and contact page, 18 Dec 2026. Review count from aggregator ~49–50 at 4.9; not a live Maps screenshot. Not sent.",
+    "headline": "Twenty years and AIS experience. The site still sells every condition.",
+    "lead": "Capaldi Physiotherapy is a boutique Collins Street practice led by Rob Capaldi, with over 20 years across Australia and the UK including time at the Australian Institute of Sport. The site publishes physio and remedial massage, appointment-only hours Tuesday to Friday, and info@capaldiphysio.com.au. Aggregators show about 4.9 from roughly 50 Google reviews. The homepage lists back, neck, headaches, sciatica, sports, tendinitis, post-surgical, arthritis and more as equals. The constraint is one pathway a CBD worker can repeat, and a recall list for people who already finished.",
+    "kpis": [
+      [
+        "4.9 · ~50",
+        "Google reviews via aggregator, not live Maps"
+      ],
+      [
+        "20+ years",
+        "Rob Capaldi experience on the site"
+      ],
+      [
+        "Tues–Fri",
+        "Appointment-only CBD hours"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        64
+      ],
+      [
+        "Reviews",
+        76
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        22
+      ],
+      [
+        "Overall",
+        51
+      ]
+    ],
+    "score_method": "Website 64: address, phone, email, hours and principal bio are public; fees are not. Offer clarity 40: physio plus massage, then a long condition list. Reviews 76: ~50 at 4.9 from aggregator dated Nov 2026. Tracking 22: no public recall metric. Overall is a straight mean. CBD boutique fits the band.",
+    "search_lead": "CBD workers search the condition or the suburb. Volumes not measured.",
+    "keywords": [
+      [
+        "physio Collins Street Melbourne",
+        "Location job",
+        "Not measured"
+      ],
+      [
+        "sports physio Melbourne CBD",
+        "AIS background on the site",
+        "Not measured"
+      ],
+      [
+        "shoulder physio Melbourne CBD",
+        "Review topics name shoulder",
+        "Not measured"
+      ],
+      [
+        "remedial massage Collins Street",
+        "Second service on the site",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Large CBD physio groups",
+        "does": "Multi-clinician diaries.",
+        "take": "Do not out-menu them. Own Rob's diagnosis reputation."
+      },
+      {
+        "name": "Gym-based rehab studios",
+        "does": "Return-to-lift pathways.",
+        "take": "Pick one post-op or desk-shoulder pathway."
+      },
+      {
+        "name": "Remedial massage chains",
+        "does": "Volume massage.",
+        "take": "Massage is the ascension product, not the hero."
+      },
+      {
+        "name": "World-class single clinic",
+        "does": "One program and a recall rule.",
+        "take": "Write that."
+      }
+    ],
+    "capture_gap": "No fees. Review count from aggregator, not homepage widget. Team size beyond Rob not quantified on the fetch.",
+    "creative": "Reviews emphasise accurate diagnosis and clear explanation. Use that. The angle is not every joint. It is the CBD consult that names the problem once.",
+    "money": "No prices published. Planning question: discharged patients without a next booking, and enquiries that did not book. Unknown.",
+    "money_assumptions": "ICP band estimated for a boutique CBD practice. Capacity is the appointment diary Tue–Fri.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Condition list and CBD address.",
+        "desired": "Planning: one pathway page (shoulder or post-surgical).",
+        "demand": "Homepage leads with that pathway.",
+        "ops": "Tag bookings."
+      },
+      {
+        "title": "2 · Enquiry to booked",
+        "now": "Phone and form. Conversion unknown.",
+        "desired": "Planning: log calls that do not book.",
+        "demand": "Missed-call text.",
+        "ops": "Own unbooked list."
+      },
+      {
+        "title": "3 · Plan accepted",
+        "now": "Diagnosis in the room.",
+        "desired": "Planning: next visit date before they leave.",
+        "demand": "None.",
+        "ops": "Shared plan note."
+      },
+      {
+        "title": "4 · Stay",
+        "now": "Massage exists. Recall not public.",
+        "desired": "Planning: recall after discharge or desk-worker block.",
+        "demand": "One message.",
+        "ops": "Due list weekly."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "~50 reviews. Ask not on homepage.",
+        "desired": "Planning: ask after outcome review.",
+        "demand": "Review link.",
+        "ops": "Discharge checklist."
+      }
+    ],
+    "constraint": "Reputation is diagnosis. The missing system is one pathway and a recall list.",
+    "start": [
+      "Pick one pathway reviews already prove (shoulder or post-surgical).",
+      "Pull last quarter's discharged patients. One reactivation note.",
+      "Log the next 10 enquiries that do not book.",
+      "Count replies before any ads."
+    ],
+    "one": "Name one pathway and recall the people who already finished it.",
+    "decisions": [
+      "Whether Rob is still the only physio on most days.",
+      "Published fees. Not on the site.",
+      "Real new-patient source mix."
+    ]
+  },
+  {
+    "slug": "hayat-dental",
+    "name": "Hayat Dental",
+    "vertical": "Dental",
+    "place": "Chippendale / Broadway, NSW",
+    "fit": "90",
+    "site": "https://hayatdental.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Abhishek Aggarwal (principal dentist). Public site fees and team page language, 18 Dec 2026. Clinic also names Dr Joanne McGilp and founder OHT Masi Hashimi. Not sent.",
+    "headline": "Fees and the Continuum are on the page. The first screen still sells every door.",
+    "lead": "Hayat Dental is a Chippendale clinic on Broadway opposite UTS. The site publishes a $249 new-patient check-up and clean, a $59 emergency consult, 130-plus five-star Google reviews, and named methods (CALM, Smile Concept, Clarity Commitment, Hayat Continuum). Principal dentist Dr Abhishek Aggarwal leads implants and surgery interest; the team includes a second dentist and an oral health therapist. The homepage still offers general, emergency, Invisalign, implants, cosmetic, root canal and gum care as equal tiles. The constraint is who is due back on the Continuum, and which emergency calls never booked.",
+    "kpis": [
+      [
+        "130+ · 5-star",
+        "Google reviews claimed on suburb pages"
+      ],
+      [
+        "$249 / $59",
+        "New check-up & clean / emergency consult"
+      ],
+      [
+        "Opposite UTS",
+        "Broadway Chippendale location"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Reviews",
+        82
+      ],
+      [
+        "Offer clarity",
+        52
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        63
+      ]
+    ],
+    "score_method": "Website 88: fees, hours, team roles, methods and booking are public. Offer clarity 52: Continuum language is strong, then seven equal service tiles. Reviews 82: 130-plus five-star is their claim. Tracking 30: Continuum is described; due-list metrics are not public. Overall is a straight mean. Single Broadway clinic with published fees fits the band.",
+    "search_lead": "Students and locals search dentist Broadway, Ultimo or emergency. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Chippendale Broadway",
+        "Homepage location job",
+        "Not measured"
+      ],
+      [
+        "dentist near UTS",
+        "Opposite UTS is the wedge",
+        "Not measured"
+      ],
+      [
+        "emergency dentist Ultimo",
+        "$59 consult published",
+        "Not measured"
+      ],
+      [
+        "Invisalign Chippendale",
+        "Complimentary weekday consult",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Inner Sydney multi-chair clinics",
+        "does": "Full menus and student ads.",
+        "take": "Hayat already has fees. Do not add more treatments to the first screen."
+      },
+      {
+        "name": "Anxiety-focused practices",
+        "does": "Sedation and calm branding.",
+        "take": "CALM Method is already named. Measure bookings from it."
+      },
+      {
+        "name": "Implant and Invisalign studios",
+        "does": "One high-ticket door.",
+        "take": "Keep those behind the Continuum recall."
+      },
+      {
+        "name": "World-class single practice",
+        "does": "Named recall interval and unbooked-emergency list.",
+        "take": "Those two lists are Monday work."
+      }
+    ],
+    "capture_gap": "No Maps screenshot. Review figure from site claims. Ownership split between Abhishek, Joanne and founder Masi not fully mapped for outreach ownership — principal dentist used for first contact.",
+    "creative": "Clarity Commitment and written fees are the honest angle. Pair with $249 so a new patient knows the visit. Do not lead with veneers.",
+    "money": "Published: $249 new check-up and clean (standard package also cites $590 with terms), $59 emergency, free weekday Invisalign consult. Planning question: patients 7–14 months since a clean, and emergency calls that did not book. Unknown.",
+    "money_assumptions": "ICP band estimated. Chair count and OHT production unknown. Do not invent lift.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Four methods plus a full service catalogue.",
+        "desired": "Planning: check-up and emergency as two front doors.",
+        "demand": "Cosmetic one click deeper.",
+        "ops": "Tag the door at booking."
+      },
+      {
+        "title": "2 · Call to chair",
+        "now": "Book online or call. Emergency same-day when available.",
+        "desired": "Planning: log emergency calls that do not book the $59.",
+        "demand": "Same-day text with booking link.",
+        "ops": "Own that list before close."
+      },
+      {
+        "title": "3 · Plan accepted",
+        "now": "Clarity Commitment: written fees first.",
+        "desired": "Planning: next visit date in the written plan.",
+        "demand": "None.",
+        "ops": "Shared quote template."
+      },
+      {
+        "title": "4 · Continuum / recall",
+        "now": "Hayat Continuum is named. Due list not public.",
+        "desired": "Planning: 7–14 month clean list, one recall.",
+        "demand": "One message with the fee line.",
+        "ops": "Weekly. Count replies."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "130-plus ratings. Ask not on first screen.",
+        "desired": "Planning: ask after a completed plan.",
+        "demand": "Review link.",
+        "ops": "On Continuum checklist."
+      }
+    ],
+    "constraint": "Methods and fees are already public. The missing system is the Continuum due list and unbooked emergencies.",
+    "start": [
+      "Pull patients 7–14 months since a clean. One Continuum recall.",
+      "For one week, log emergency calls that did not book.",
+      "Keep implants and veneers off the first screen.",
+      "Count booked recalls before new ads."
+    ],
+    "one": "Run the Continuum due list, and count emergency calls that never booked.",
+    "decisions": [
+      "Who owns Continuum if Abhishek is in surgery.",
+      "Whether Masi as founder owns recall ops.",
+      "Real new-patient source mix (UTS vs local)."
+    ]
   }
 ]
