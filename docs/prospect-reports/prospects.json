@@ -67243,5 +67243,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether community visits stay the named secondary door."
     ]
+  },
+  {
+    "slug": "heather-warne",
+    "name": "Heather Warne",
+    "vertical": "Occupational therapy",
+    "place": "Parkside, SA",
+    "fit": "88",
+    "site": "https://www.heatherwarne.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Heather Warne. Site, 18 Dec 2026. Not sent. Soft dual-modality check.",
+    "headline": "Heather-named Parkside mental health OT is the wedge. Soft dual-modality still leaves equal counselling and psychotherapy pathways competing.",
+    "lead": "Heather Warne is an accredited mental health occupational therapist and psychotherapist in private practice at 48 Porter Street, Parkside SA 5063. contact@heatherwarne.com.au; 0407 188 760. Soft check-band: dual-modality (face-to-face, telehealth and phone). Mental health support, counselling and psychotherapy for people of all ages. Solo principal. Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-booked session log.",
+    "kpis": [
+      [
+        "Heather Warne",
+        "Named principal"
+      ],
+      [
+        "Parkside Porter St",
+        "Adelaide base"
+      ],
+      [
+        "Mental health OT",
+        "Credential"
+      ],
+      [
+        "Soft dual-modality",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        58
+      ],
+      [
+        "Proof",
+        60
+      ],
+      [
+        "Offer clarity",
+        36
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        44
+      ]
+    ],
+    "score_method": "Website 58: clear practice site. Proof 60: named Heather + MH OT. Offer clarity 36: equal pathways. Tracking 24: no public book rate. Overall mean.",
+    "search_lead": "Locals search occupational therapist Parkside and mental health OT Adelaide. Volumes not measured.",
+    "keywords": [
+      [
+        "occupational therapist Parkside",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "mental health OT Adelaide",
+        "MH door",
+        "Not measured"
+      ],
+      [
+        "psychotherapist Parkside",
+        "Therapy door",
+        "Not measured"
+      ],
+      [
+        "counsellor Unley",
+        "Nearby door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Parkside / Unley therapists",
+        "does": "Same suburb race.",
+        "take": "Win on Heather reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-therapist clinics",
+        "does": "Scale race.",
+        "take": "Keep named continuity as measured."
+      },
+      {
+        "name": "Online therapy platforms",
+        "does": "Convenience race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, book log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft dual-modality. Equal pathways. Enquiry-to-book unknown.",
+    "creative": "Honest angle is Heather as the Parkside mental health OT you deal with. Do not invent equal pathway tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Parkside sole MH OT treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft dual-modality check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Counselling and psychotherapy listed as equals.",
+        "desired": "Planning: one hero pathway for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Session by presentation; pack not coded publicly.",
+        "desired": "Planning: named scope pack after first contact.",
+        "demand": "One checklist.",
+        "ops": "Intake note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat care implied; system not coded.",
+        "desired": "Planning: clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed episode.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Heather-named local trust is claimed. Soft dual-modality and equal pathway engines hide which fills the week.",
+    "start": [
+      "Pick one hero pathway (counselling vs psychotherapy) for 30 days.",
+      "Log enquiry-to-booked session for two weeks.",
+      "Same-day reply rule on contact@ / 0407.",
+      "One referral ask after each completed episode."
+    ],
+    "one": "Name one pathway, count enquiry-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether telehealth stays the named secondary door."
+    ]
+  },
+  {
+    "slug": "adapt-wellbeing",
+    "name": "Adapt Wellbeing",
+    "vertical": "Occupational therapy",
+    "place": "Adelaide, SA",
+    "fit": "88",
+    "site": "https://www.adaptwellbeing.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Lisa Alexandrides. Site, 18 Dec 2026. Not sent. Soft geography · soft dual-modality (mobile) checks.",
+    "headline": "Lisa-named Adelaide mobile OT is the wedge. Soft geography still leaves equal women's health, medicolegal and disability pathways competing.",
+    "lead": "Adapt Wellbeing is Lisa Alexandrides's founder occupational therapy practice offering mobile OT across metropolitan Adelaide (inner south / western suburbs base). hello@adaptwellbeing.com.au; 0416 961 286. Soft check-band: geography (metro Adelaide mobile) and dual-modality (mobile clinic, no fixed office). BAppSc(OT)(Hons), mental health endorsed, MBA, GAICD. Women's health & perinatal, medicolegal & workplace rehab, disability & independent living, and life transitions listed. Solo principal. Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-booked session log.",
+    "kpis": [
+      [
+        "Lisa Alexandrides",
+        "Named principal"
+      ],
+      [
+        "Mobile Adelaide",
+        "Service base"
+      ],
+      [
+        "Mental health endorsed",
+        "Credential"
+      ],
+      [
+        "Soft geography",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        66
+      ],
+      [
+        "Proof",
+        64
+      ],
+      [
+        "Offer clarity",
+        38
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        48
+      ]
+    ],
+    "score_method": "Website 66: clear practice site. Proof 64: named Lisa + MH endorsement. Offer clarity 38: equal pathways. Tracking 24: no public book rate. Overall mean.",
+    "search_lead": "Locals search occupational therapist Adelaide and perinatal OT Adelaide. Volumes not measured.",
+    "keywords": [
+      [
+        "occupational therapist Adelaide",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "perinatal OT Adelaide",
+        "Women's door",
+        "Not measured"
+      ],
+      [
+        "medicolegal OT Adelaide",
+        "Medicolegal door",
+        "Not measured"
+      ],
+      [
+        "NDIS OT Adelaide south",
+        "Disability door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Adelaide mobile OTs",
+        "does": "Same metro race.",
+        "take": "Win on Lisa reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-OT clinics",
+        "does": "Scale race.",
+        "take": "Keep named continuity as measured."
+      },
+      {
+        "name": "Online OT platforms",
+        "does": "Convenience race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, book log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft geography. Soft mobile modality. Equal pathways. Enquiry-to-book unknown.",
+    "creative": "Honest angle is Lisa as the Adelaide OT you deal with. Do not invent equal pathway tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Adelaide sole OT treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft geography · soft mobile.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Four focus areas listed as equals.",
+        "desired": "Planning: one hero pathway for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Email / phone / referral form book path.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Session by goals; pack not coded publicly.",
+        "desired": "Planning: named scope pack after first contact.",
+        "demand": "One checklist.",
+        "ops": "Intake note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat care implied; system not coded.",
+        "desired": "Planning: clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed episode.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Lisa-named local trust is claimed. Soft geography and equal pathway engines hide which fills the week.",
+    "start": [
+      "Pick one hero pathway (women's health vs medicolegal vs disability) for 30 days.",
+      "Log enquiry-to-booked session for two weeks.",
+      "Same-day reply rule on hello@ / 0416.",
+      "One referral ask after each completed episode."
+    ],
+    "one": "Name one pathway, count enquiry-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether medicolegal stays the named secondary door."
+    ]
   }
 ]
