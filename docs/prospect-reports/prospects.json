@@ -25869,5 +25869,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether strata stays secondary."
     ]
+  },
+  {
+    "slug": "bertas",
+    "name": "Bertas",
+    "vertical": "Hospitality",
+    "place": "Marrickville, NSW",
+    "fit": "89",
+    "site": "https://www.bertas.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for William Tooley. Public press + site, 18 Dec 2026. Not sent. Check-band: ~234 ratings + young single site.",
+    "headline": "William-named Marrickville sandwich deli is the wedge. Walk-in sandwiches and catering still compete as equals.",
+    "lead": "Bertas is William Tooley's owner-run sandwich deli at 100B Sydenham Road, Marrickville NSW 2204. hello@bertas.com.au; 0435 353 516. Opened around May 2025 after converting a rundown cafe; press coverage in Broadsheet and SMH Good Food. Menu centres on Turkish-bread sandwiches (pastrami, mortadella, hot salami, veggie), breakfast rolls and catering boxes. House-made pickles and sauces; meat from LP's Quality Meats and Whole Beast Butchery; bread from Infinity Bakery. Place listings claim about 4.6 from ~234 ratings. Menu prices not confirmed on pages fetched. The constraint is one counted engine strangers can choose — and a weekday cover vs catering log. Check-band on review volume and young single-site capacity.",
+    "kpis": [
+      [
+        "William Tooley",
+        "Owner"
+      ],
+      [
+        "Sydenham Rd Marrickville",
+        "Neighbourhood"
+      ],
+      [
+        "Opened ~May 2025",
+        "Young site"
+      ],
+      [
+        "Catering published",
+        "Second door"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        70
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 70: email, phone and address public; homepage fetch flaky. Proof 68: Broadsheet/SMH naming William; ~234 ratings claimed. Offer clarity 48: walk-in vs catering equal. Tracking 28: no public weekday return or catering conversion rate. Overall is a straight mean. Single-site owner deli treated as inside ICP with check-band on ratings and capacity.",
+    "search_lead": "Locals search sandwich Marrickville and deli Sydenham Road. Volumes not measured.",
+    "keywords": [
+      [
+        "sandwich Marrickville",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "deli Sydenham Road",
+        "Local door",
+        "Not measured"
+      ],
+      [
+        "catering Marrickville lunch",
+        "Catering door",
+        "Not measured"
+      ],
+      [
+        "breakfast roll Marrickville",
+        "Breakfast door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Marrickville cafes",
+        "does": "Same brunch race.",
+        "take": "Win on William-owner reply SLA and one named engine."
+      },
+      {
+        "name": "National sandwich chains",
+        "does": "Volume race.",
+        "take": "Keep house-made neighbourhood as measured promise."
+      },
+      {
+        "name": "Office catering platforms",
+        "does": "Convenience race.",
+        "take": "Name weekday lunch as counted hero."
+      },
+      {
+        "name": "World-class small hospitality",
+        "does": "One engine, cover log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Menu prices not confirmed. Homepage fetch unstable. Weekday vs catering mix unknown.",
+    "creative": "Honest angle is William building sandwiches for Marrickville. Do not lead with equal walk-in and catering tiles.",
+    "money": "No confirmed menu prices on pages fetched. Planning question: Mon–Fri covers vs catering orders last month. Unknown.",
+    "money_assumptions": "Young single-site sandwich deli treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on ~234 ratings and capacity.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Walk-in sandwiches and catering equal.",
+        "desired": "Planning: weekday lunch sandwiches or catering as only hero for 30 days.",
+        "demand": "Other door one click down.",
+        "ops": "Tag order type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Walk-in + catering email.",
+        "desired": "Planning: same-day reply on hello@; count catering enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Sandwich menu claimed.",
+        "desired": "Planning: named hero sandwich pathway after first visit.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Neighbourhood regulars implied.",
+        "desired": "Planning: past guests due without a midweek return.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after a standout visit or catering job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "William-named neighbourhood trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick weekday lunch sandwiches or catering as the only hero for 30 days.",
+      "Log next 10 days: walk-in covers vs catering orders.",
+      "Same-day reply rule on hello@.",
+      "One referral ask after standout visits."
+    ],
+    "one": "Name one engine, count weekday vs catering, and ask for the referral.",
+    "decisions": [
+      "Ideal engine for the 30-day hero.",
+      "Whether catering stays a named secondary door."
+    ]
+  },
+  {
+    "slug": "thing-accounts",
+    "name": "Thing Accounts",
+    "vertical": "Accounting",
+    "place": "Newtown, NSW",
+    "fit": "91",
+    "site": "https://thingaccounts.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Sam Thing. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Sam-named Newtown year-round accountant is the wedge. Books, Numbers and Decisions still compete as equals.",
+    "lead": "Thing Accounts is Sam Thing's sole-founder accounting practice based in Newtown NSW (ABN 71 671 654 158; registered tax agent 26234114). hello@thingaccounts.com. Founded from zero in 2023 after eight years at Xero. Site promises one accountant in the client's numbers all year on a fixed monthly fee agreed in writing before work starts. Published company lines: Books, Numbers at $550/month and Decisions at $690/month (sole trader/partnership lower). Claims 5.0 from 5 Google reviews. CPA Australia member; Xero Silver Partner. No public mobile. The constraint is one counted line strangers can choose — and a call-to-proposal log.",
+    "kpis": [
+      [
+        "Sam Thing",
+        "Sole founder"
+      ],
+      [
+        "Fixed monthly fee",
+        "Pricing promise"
+      ],
+      [
+        "Newtown base",
+        "Inner West"
+      ],
+      [
+        "Tax agent 26234114",
+        "Registered"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        95
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        32
+      ],
+      [
+        "Overall",
+        63
+      ]
+    ],
+    "score_method": "Website 95: email, ABN, tax agent, pricing and process public. Proof 70: 5 Google reviews + named client quotes; Xero/CPA badges. Offer clarity 55: Books/Numbers/Decisions equal tiles. Tracking 32: no public call-to-proposal rate. Overall is a straight mean. Solo accountant treated as inside ICP.",
+    "search_lead": "Owners search accountant Newtown and small business accountant Inner West Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Newtown",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "small business accountant Inner West Sydney",
+        "ICP door",
+        "Not measured"
+      ],
+      [
+        "Xero accountant Newtown",
+        "Tool door",
+        "Not measured"
+      ],
+      [
+        "fixed fee accountant Sydney",
+        "Offer door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West sole practices",
+        "does": "Same compliance race.",
+        "take": "Win on Sam reply SLA and one named line."
+      },
+      {
+        "name": "Multi-partner firms",
+        "does": "Volume race.",
+        "take": "Keep one-accountant year-round as measured promise."
+      },
+      {
+        "name": "Bookkeeping-only shops",
+        "does": "Price race.",
+        "take": "Name Numbers as counted hero."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One line, proposal log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "No public mobile. Call-to-proposal unknown. Capacity vs published fees not public.",
+    "creative": "Honest angle is Sam alone in the numbers + fixed fee. Do not lead with equal Books/Numbers/Decisions tiles.",
+    "money": "Published monthly fees ($550 Numbers / $690 Decisions company). Planning question: 20-minute calls last month that became signed proposals. Unknown.",
+    "money_assumptions": "Solo CPA practice with published retainers treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Books, Numbers and Decisions equal.",
+        "desired": "Planning: Numbers or Decisions as only hero for 30 days.",
+        "demand": "Other lines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "20-minute call / start online.",
+        "desired": "Planning: same-day reply; count calls that never proposed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Written proposal before work claimed.",
+        "desired": "Planning: named line after first call.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Working sessions claimed.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after first working quarter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Sam-named year-round trust is claimed. Equal line tiles hide which pathway fills the month.",
+    "start": [
+      "Pick Numbers or Decisions as the only hero for 30 days.",
+      "Log next 10 calls: proposed, stalled, or lost.",
+      "Same-day reply rule on hello@.",
+      "One referral ask after each first working quarter."
+    ],
+    "one": "Name one line, count call-to-proposal, and ask for the referral.",
+    "decisions": [
+      "Ideal line for the 30-day hero.",
+      "Whether Books stays a named secondary door."
+    ]
   }
 ]
