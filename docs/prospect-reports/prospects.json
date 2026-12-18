@@ -9607,5 +9607,299 @@
       "Google review baseline.",
       "Published fee schedule if added later."
     ]
+  },
+  {
+    "slug": "performance-physio",
+    "name": "Performance Physio",
+    "vertical": "Physio",
+    "place": "Caulfield South, VIC",
+    "fit": "91",
+    "site": "https://performancephysio.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Lauren Ferguson. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Lauren-named one-to-one hands-on care is the wedge. Orthopaedic, sports, rehab and work still compete as equals.",
+    "lead": "Performance Physio is Lauren Ferguson's sole-practitioner clinic at 542 Hawthorn Rd, Caulfield South, established 2007. Clinic director and physiotherapist; professional 1:1 treatment sessions; hands-on manual treatments; open early until late weekdays. lauren@performancephysio.au / 0416 033 977. Orthopaedic, sports, rehabilitation and occupational/work-related physio share equal doors, with a long treatment menu (manual therapy, dry needling, headache, exercise programs, desk setup). The constraint is one counted pathway strangers can book — and a recall list after discharge.",
+    "kpis": [
+      [
+        "Lauren Ferguson",
+        "Director / sole physio"
+      ],
+      [
+        "Est. 2007",
+        "Caulfield South"
+      ],
+      [
+        "1:1 sessions",
+        "Hands-on claim"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        84
+      ],
+      [
+        "Proof",
+        50
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        53
+      ]
+    ],
+    "score_method": "Website 84: director named, address, phone, email, hours and service list are public. Proof 50: longevity claim; Google rating/count not on homepage fetch. Offer clarity 48: four equal service doors plus long treatment list. Tracking 28: contact CTA without a public finish or rebook rate. Overall is a straight mean. Sole-practitioner Caulfield physio treated as inside the ICP band.",
+    "search_lead": "Locals search physio Caulfield South and sports physio Hawthorn Road. Volumes not measured.",
+    "keywords": [
+      [
+        "physiotherapist Caulfield South Melbourne",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "sports physio Caulfield",
+        "Sports door",
+        "Not measured"
+      ],
+      [
+        "hands on physio Hawthorn Road",
+        "Wedge",
+        "Not measured"
+      ],
+      [
+        "post surgery rehab physio Caulfield",
+        "Rehab door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Hands-On / LVE / peer boutiques",
+        "does": "Owner-named 1:1.",
+        "take": "Win on reply SLA and recall after discharge."
+      },
+      {
+        "name": "Multi-physio clinics",
+        "does": "Junior hand-off.",
+        "take": "Keep Lauren-only as the measured promise."
+      },
+      {
+        "name": "Sports-only clinics",
+        "does": "Athlete niche.",
+        "take": "Time sports as secondary without losing weekday musculoskeletal."
+      },
+      {
+        "name": "World-class small physio shop",
+        "does": "One pathway, recall list, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google rating/count not on homepage fetch. Finish/rebook rate unknown.",
+    "creative": "Honest angle is Lauren + 1:1 hands-on since 2007. Do not lead with a four-tile catalogue.",
+    "money": "No fees on pages fetched. Planning question: new patients last month who completed a block. Unknown.",
+    "money_assumptions": "Sole-practitioner Caulfield South clinic treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Four equal service doors.",
+        "desired": "Planning: musculoskeletal 1:1 as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone and email.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Treat",
+        "now": "1:1 hands-on claim.",
+        "desired": "Planning: blocks completed vs DNAs this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Recall",
+        "now": "Implied maintenance. System not coded.",
+        "desired": "Planning: patients due without a booked slot.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Reviews page exists. Ask not coded on homepage.",
+        "desired": "Planning: ask after settled block.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Lauren-named 1:1 trust is real. Equal tiles hide which pathway fills the diary.",
+    "start": [
+      "Pick musculoskeletal 1:1 as the only hero for 30 days.",
+      "List last 20 new-patient enquiries: booked, stalled, or lost.",
+      "Same-day reply rule on lauren@.",
+      "One recall list for patients due without a slot."
+    ],
+    "one": "Name one pathway, count enquiry-to-book, and run recall.",
+    "decisions": [
+      "Google review baseline.",
+      "Published new-patient fee if added later."
+    ]
+  },
+  {
+    "slug": "bayview-accounting",
+    "name": "Bayview Accounting & Tax",
+    "vertical": "Accounting",
+    "place": "Rosebud, VIC",
+    "fit": "90",
+    "site": "https://bayviewaccounting.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Nicole Wright. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Nicole-direct Chartered advice is the wedge. Tax, SMSF, advisory and BAS still compete as equals.",
+    "lead": "Bayview Accounting & Tax is Nicole Wright's boutique Chartered practice serving Melbourne's Bayside and south-eastern suburbs through to the Mornington Peninsula from PO Box 2165 Rosebud. Principal & Chartered Accountant (CA ANZ), Tax Agent, 30+ years. info@bayviewaccounting.com.au / 03 9587 7316. Tax returns & compliance, SMSF, business advisory & structuring, and payroll/BAS/bookkeeping share equal doors, with six equal client-type tiles (tradies, small business, salary earners, property investors, SMSF trustees, trading businesses). The constraint is one counted ideal client — and a chat-to-scope log — without diluting Nicole-direct into a full-menu firm.",
+    "kpis": [
+      [
+        "Nicole Wright",
+        "Principal / CA"
+      ],
+      [
+        "30+ years",
+        "Profession"
+      ],
+      [
+        "Rosebud PO Box",
+        "Peninsula base"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 88: principal credentials, phone, email, process and service list are public. Proof 55: 30+ years claim; Google rating/count not on fetch. Offer clarity 42: four service pillars plus six client tiles. Tracking 30: enquiry flow without a public scoped-win rate. Overall is a straight mean. Boutique Peninsula CA practice treated as inside the ICP band.",
+    "search_lead": "Locals search accountant Mornington Peninsula and SMSF accountant Rosebud. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Mornington Peninsula",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "SMSF accountant Rosebud Bayside",
+        "SMSF door",
+        "Not measured"
+      ],
+      [
+        "tax agent tradie Mornington Peninsula",
+        "Tradie door",
+        "Not measured"
+      ],
+      [
+        "chartered accountant small business Bayside",
+        "SME door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "JM / AM Financial / peer boutiques",
+        "does": "Principal-led menus.",
+        "take": "Win on reply SLA and chat-to-scope."
+      },
+      {
+        "name": "Multi-partner firms",
+        "does": "Junior hand-off.",
+        "take": "Keep Nicole-direct as the measured promise."
+      },
+      {
+        "name": "Online lodgement brands",
+        "does": "Price race.",
+        "take": "Win on CA depth + Peninsula local."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One audience, diagnostic, reply SLA.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google rating/count not on fetch. Chat-to-scope rate unknown.",
+    "creative": "Honest angle is Nicole-direct CA + Peninsula care. Do not lead with a six-tile client catalogue.",
+    "money": "No fees on pages fetched. Planning question: first chats last month that scoped. Unknown.",
+    "money_assumptions": "Boutique Peninsula CA practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Four pillars and six client tiles equal.",
+        "desired": "Planning: tradies/SMEs or SMSF trustees as only hero for 30 days.",
+        "demand": "Other audiences one click down.",
+        "ops": "Tag audience."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone and email.",
+        "desired": "Planning: same-day reply; count chats that never scoped.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Initial consultation claim.",
+        "desired": "Planning: named diagnostic after first chat.",
+        "demand": "One checklist.",
+        "ops": "Nicole owns the form."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Ongoing support claim.",
+        "desired": "Planning: clients due for BAS/year-end without a booked slot.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Personal service claim. Ask not coded.",
+        "desired": "Planning: ask after settled lodgement.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Nicole-direct is real. Equal tiles hide which client type fills the week.",
+    "start": [
+      "Pick tradies/SMEs or SMSF as the only hero for 30 days.",
+      "List last 20 first chats: scoped, stalled, or lost.",
+      "Same-day reply rule on info@.",
+      "One review ask after each settled lodgement."
+    ],
+    "one": "Name one ideal client, count chat-to-scope, and ask for the review.",
+    "decisions": [
+      "Published starting fee.",
+      "Google review baseline."
+    ]
   }
 ]
