@@ -41875,5 +41875,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether thin web presence blocks outreach."
     ]
+  },
+  {
+    "slug": "tmf-chiropractic",
+    "name": "TMF Chiropractic",
+    "vertical": "Chiro",
+    "place": "Ashfield, NSW",
+    "fit": "90",
+    "site": "https://tmfchiropractic.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Theo Fengaros. Public site, 18 Dec 2026. Not sent. Check-band: second chiro Dr Nicholas Kebbe listed.",
+    "headline": "Theo-named Ashfield owner chiro is the wedge. Back, neck and sports injury still compete as equals.",
+    "lead": "TMF Chiropractic is Dr Theo Fengaros's owner-principal clinic at 38 Holden Street, Ashfield NSW 2131. tmfchiropractic@gmail.com; (02) 9264 8870. BChiroSc / MChiro Macquarie; AHPRA-registered. Site also lists Dr Nicholas Kebbe — check-band on plural chiros / capacity. Focus claimed on MSK, sports injuries and prevention. The constraint is one counted pathway strangers can choose — and an enquiry-to-first-visit log.",
+    "kpis": [
+      [
+        "Theo Fengaros",
+        "Owner principal"
+      ],
+      [
+        "Nicholas Kebbe · check-band",
+        "Second chiro"
+      ],
+      [
+        "Ashfield Holden St",
+        "Local base"
+      ],
+      [
+        "MSK · sports",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        51
+      ]
+    ],
+    "score_method": "Website 80: phone, email, address and bios public. Proof 55: credentials claimed; review volume not counted. Offer clarity 45: back/neck/sports equal. Tracking 25: no public enquiry-to-first-visit. Overall is a straight mean. Check-band second chiro.",
+    "search_lead": "Locals search chiropractor Ashfield and sports chiro Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "chiropractor Ashfield",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "sports chiro Inner West",
+        "Sports door",
+        "Not measured"
+      ],
+      [
+        "back pain chiro Ashfield",
+        "Back door",
+        "Not measured"
+      ],
+      [
+        "neck pain chiro Holden Street",
+        "Neck door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Ashfield chiros",
+        "does": "Same clinic race.",
+        "take": "Win on Theo reply SLA and one named hero."
+      },
+      {
+        "name": "Multi-practitioner clinics",
+        "does": "Roster race.",
+        "take": "Keep named principal continuity as measured promise."
+      },
+      {
+        "name": "Online chiro ads",
+        "does": "Lead race.",
+        "take": "Name back pain or sports as counted hero if chosen."
+      },
+      {
+        "name": "World-class small chiro",
+        "does": "One pathway, visit log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Second-chiro capacity unresolved. Enquiry-to-first-visit unknown. Fee schedule not public on pages fetched.",
+    "creative": "Honest angle is Theo as the Ashfield owner chiro on Holden Street. Do not invent equal sports tiles until capacity is clear.",
+    "money": "No confirmed fee schedule. Planning question: enquiries last month that booked a first visit. Unknown.",
+    "money_assumptions": "Owner-principal Ashfield chiro treated as inside A$200k–A$1.5M with check-band on second chiro unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Back, neck and sports equal.",
+        "desired": "Planning: back pain or sports as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / book online claimed.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first visit.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Treatment modalities listed.",
+        "desired": "Planning: named care path after first visit.",
+        "demand": "One checklist.",
+        "ops": "Visit sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Return care assumed; system not coded.",
+        "desired": "Planning: patients due without a booked return.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed care block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Theo-named owner trust is claimed. Equal engines and second chiro hide which pathway fills the week.",
+    "start": [
+      "Pick back pain or sports as the only hero for 30 days.",
+      "Log enquiry-to-first-visit for two weeks.",
+      "Same-day reply rule on tmfchiropractic@ / 9264.",
+      "One referral ask after each completed care block."
+    ],
+    "one": "Name one pathway, count enquiry-to-first-visit, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether second chiro puts the clinic outside ICP."
+    ]
+  },
+  {
+    "slug": "jessys-remedial-massage",
+    "name": "Jessy's Remedial Massage",
+    "vertical": "Massage",
+    "place": "Petersham, NSW",
+    "fit": "90",
+    "site": "https://www.jessyremedial.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Jessy Chopra. Public site, 18 Dec 2026. Not sent. Check-band: multi-host clinic locations (Petersham Sundays, Haberfield, Melrose Park).",
+    "headline": "Jessy-named sole remedial therapist is the wedge. Pain relief and sports recovery still compete as equals.",
+    "lead": "Jessy's Remedial Massage is Jessy Chopra's sole remedial and sports massage practice. admin@jessyremedial.com; SMS 0421 595 478. Sunday clinic at Your Integrative Health Clinic, Shop 25/301 Stanmore Road, Petersham NSW 2049; site also lists Haberfield Health Clinic and Melrose Park hosting — check-band multi-host locations. AMT-registered; HICAPS. The constraint is one counted pathway strangers can choose — and an enquiry-to-first-visit log.",
+    "kpis": [
+      [
+        "Jessy Chopra",
+        "Sole therapist"
+      ],
+      [
+        "Petersham Sundays",
+        "Local base"
+      ],
+      [
+        "Multi-host · check-band",
+        "Capacity"
+      ],
+      [
+        "Remedial · sports",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        75
+      ],
+      [
+        "Proof",
+        50
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        50
+      ]
+    ],
+    "score_method": "Website 75: email, SMS, Petersham address and approach public. Proof 50: AMT registration claimed; review volume not counted. Offer clarity 50: remedial and sports equal. Tracking 25: no public enquiry-to-first-visit. Overall is a straight mean. Check-band multi-host.",
+    "search_lead": "Locals search remedial massage Petersham and sports massage Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "remedial massage Petersham",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "sports massage Inner West",
+        "Sports door",
+        "Not measured"
+      ],
+      [
+        "massage Stanmore Road",
+        "Local door",
+        "Not measured"
+      ],
+      [
+        "deep tissue massage Haberfield",
+        "Host door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Petersham massage",
+        "does": "Same clinic race.",
+        "take": "Win on Jessy reply SLA and one named hero."
+      },
+      {
+        "name": "Multi-therapist clinics",
+        "does": "Roster race.",
+        "take": "Keep sole therapist continuity as measured promise."
+      },
+      {
+        "name": "Online massage ads",
+        "does": "Lead race.",
+        "take": "Name remedial pain or sports as counted hero if chosen."
+      },
+      {
+        "name": "World-class small massage",
+        "does": "One pathway, visit log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Multi-host capacity unresolved. Enquiry-to-first-visit unknown. Fee schedule not public on pages fetched.",
+    "creative": "Honest angle is Jessy as the sole remedial therapist reachable by SMS. Do not invent equal host-location tiles.",
+    "money": "No confirmed fee schedule. Planning question: enquiries last month that booked a first visit. Unknown.",
+    "money_assumptions": "Sole therapist with hosted rooms treated as inside A$200k–A$1.5M with check-band on multi-host unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Remedial and sports equal.",
+        "desired": "Planning: remedial pain relief or sports recovery as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "SMS / email.",
+        "desired": "Planning: same-day reply; count enquiries that never became a first visit.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Personalised plans claimed.",
+        "desired": "Planning: named care path after first visit.",
+        "demand": "One checklist.",
+        "ops": "Visit sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Return visits assumed; system not coded.",
+        "desired": "Planning: clients due without a booked return.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed care block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Jessy-named trust is claimed. Equal engines and multi-host rooms hide which pathway fills the week.",
+    "start": [
+      "Pick remedial pain or sports recovery as the only hero for 30 days.",
+      "Log enquiry-to-first-visit for two weeks.",
+      "Same-day reply rule on admin@ / SMS 0421.",
+      "One referral ask after each completed care block."
+    ],
+    "one": "Name one pathway, count enquiry-to-first-visit, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether multi-host locations put the practice outside ICP."
+    ]
   }
 ]
