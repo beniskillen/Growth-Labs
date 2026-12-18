@@ -8130,5 +8130,300 @@
       "Google review baseline.",
       "Evening hours confirmation for outreach timing."
     ]
+  },
+  {
+    "slug": "am-financial",
+    "name": "AM Financial Services",
+    "vertical": "Accounting",
+    "place": "Armadale, VIC",
+    "fit": "88",
+    "site": "https://amfinancial.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Affy M. Public site, 18 Dec 2026. Concurrent SMSF role at another firm noted on site — confirm capacity before send. Not sent.",
+    "headline": "Affy-named personal advice is the wedge. Tax, crypto, SMSF and CFO still compete as equals.",
+    "lead": "AM Financial Services is Affy M.'s Armadale boutique (founded Oct 2023), Monash-qualified with SSA® SMSF credentials. info@amfinancial.com.au and 0434 827 997. Services span individual tax (incl. WHV), crypto CGT, SMSF, bookkeeping/BAS, virtual CFO and wealth structuring. The site also lists a concurrent SMSF accountant role at The Bongiorno Group — confirm how Affy splits capacity before pursuit. The constraint is one ideal client on the homepage and a counted path from first chat to scoped engagement.",
+    "kpis": [
+      [
+        "Affy M.",
+        "Founder / principal"
+      ],
+      [
+        "Oct 2023",
+        "Practice founded"
+      ],
+      [
+        "SSA® SMSF",
+        "Credential named"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Proof",
+        42
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        49
+      ]
+    ],
+    "score_method": "Website 80: founder, phone, email and service list are public. Proof 42: 100+ clients claim without a Google review metric. Offer clarity 45: six equal service doors. Tracking 28: no public chat-to-scope rate. Overall is a straight mean. New boutique treated as inside band; concurrent employment is a capacity flag.",
+    "search_lead": "Locals search accountant Armadale Melbourne and crypto tax accountant Melbourne. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Armadale Melbourne Affy",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "crypto tax accountant Melbourne",
+        "Niche door",
+        "Not measured"
+      ],
+      [
+        "SMSF specialist Armadale",
+        "SMSF credential",
+        "Not measured"
+      ],
+      [
+        "working holiday visa tax return Melbourne",
+        "WHV door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer boutique principals",
+        "does": "Similar menus.",
+        "take": "Name one ideal client; count scoped work."
+      },
+      {
+        "name": "Online tax lodgement brands",
+        "does": "Price race.",
+        "take": "Win on Affy-personal + planning after first chat."
+      },
+      {
+        "name": "Multi-partner firms",
+        "does": "Junior hand-off.",
+        "take": "Keep Affy-direct as the measured promise."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One audience, diagnostic, reply SLA.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google rating/count not on fetch. Concurrent Bongiorno role capacity unknown.",
+    "creative": "Honest angle is Affy-personal + crypto/SMSF clarity. Do not lead with a six-tile menu. Confirm capacity before send.",
+    "money": "No fees on pages fetched. Planning question: first chats last month that scoped. Unknown.",
+    "money_assumptions": "Boutique Armadale practice treated as inside A$200k–A$1.5M unless concurrent employment changes capacity assumptions.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Six equal services.",
+        "desired": "Planning: crypto investors or WHV/individual tax as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag audience."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone and email.",
+        "desired": "Planning: same-day reply; count chats that never scoped.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Personalised service claim.",
+        "desired": "Planning: named diagnostic after first chat.",
+        "demand": "One checklist.",
+        "ops": "Affy owns the form."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Compliance calendar implied.",
+        "desired": "Planning: clients due for BAS/year-end without a booked slot.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "100+ clients claim. Ask not coded.",
+        "desired": "Planning: ask after settled lodgement.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Affy-personal is real. Equal tiles hide which client type fills the week. Capacity vs concurrent role needs confirm.",
+    "start": [
+      "Confirm how Affy splits capacity with the concurrent SMSF role.",
+      "Pick crypto or WHV/individual as the only hero for 30 days.",
+      "List last 20 first chats: scoped, stalled, or lost.",
+      "One review ask after each settled lodgement."
+    ],
+    "one": "Confirm capacity, name one ideal client, count chat-to-scope.",
+    "decisions": [
+      "Capacity / conflict with concurrent employment.",
+      "Published starting fee.",
+      "Google review baseline."
+    ]
+  },
+  {
+    "slug": "thunderman-electrical",
+    "name": "Thunderman Electrical",
+    "vertical": "Trades",
+    "place": "Craigieburn, VIC",
+    "fit": "91",
+    "site": "https://thunderman.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Yiannis Knodarites. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Yiannis quotes and does the job is the wedge. Seven trade tiles still compete as equals.",
+    "lead": "Thunderman Electrical and Air Conditioning is Yiannis Knodarites' owner-operated Melbourne business (est. 2015) from Craigieburn. REC 28523, ARCtick, VBA 126068, SAA solar S6375256. The site states 4.9 from 53 Google reviews and yiannis@thunderman.com.au / 0434 254 474. Residential, commercial, industrial, aircon, solar, specialty and emergency share seven equal doors. The constraint is two counted offers that fill the diary — and a quote win/loss log.",
+    "kpis": [
+      [
+        "Yiannis Knodarites",
+        "Owner on tools"
+      ],
+      [
+        "REC 28523",
+        "ESV licence"
+      ],
+      [
+        "4.9 / 53",
+        "Google reviews claimed"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        85
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        63
+      ]
+    ],
+    "score_method": "Website 88: owner, licences, phone, email and review count are public. Proof 85: 4.9 from 53 reviews. Offer clarity 48: seven equal trade tiles. Tracking 30: free quote claim without a public win rate. Overall is a straight mean. Owner-operator Melbourne sparky sits inside the ICP band.",
+    "search_lead": "Homeowners search electrician Craigieburn and EV charger installation Melbourne north. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Craigieburn Melbourne",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Melbourne north",
+        "Safety job",
+        "Not measured"
+      ],
+      [
+        "EV charger electrician Melbourne",
+        "Named job in reviews",
+        "Not measured"
+      ],
+      [
+        "air conditioning electrician REC Melbourne",
+        "AC door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Amped Up / Nicholas peers",
+        "does": "Owner-on-tools brands.",
+        "take": "Win on reply SLA and quote close rate."
+      },
+      {
+        "name": "Franchise sparkies",
+        "does": "Call centres.",
+        "take": "Keep Yiannis-answers as the measured promise."
+      },
+      {
+        "name": "Solar-only installers",
+        "does": "Panel niche.",
+        "take": "Time solar as secondary; do not dilute core electrical."
+      },
+      {
+        "name": "World-class small trade shop",
+        "does": "Two offers, quote log, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Quote-to-book rate unknown. Team vs solo mix: reviews sometimes mention a second person.",
+    "creative": "Honest angle is Yiannis quotes and wires + 53 five-star reviews. Do not lead with a seven-tile catalogue.",
+    "money": "No fees on pages fetched. Planning question: quotes last fortnight that became booked jobs. Unknown.",
+    "money_assumptions": "Owner-operator Craigieburn electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Seven equal tiles.",
+        "desired": "Planning: switchboard + EV/AC only for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag job type."
+      },
+      {
+        "title": "2 · Quote",
+        "now": "Free quote in 24h claim.",
+        "desired": "Planning: same-day quote reply; win/loss log.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Deliver",
+        "now": "Same hands claim.",
+        "desired": "Planning: jobs completed vs rescheduled this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Next job",
+        "now": "Repeat customers in reviews. System not coded.",
+        "desired": "Planning: one next-job ask on invoice.",
+        "demand": "Safety switch / smoke alarm offer.",
+        "ops": "Invoice checklist."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "53 reviews. Ask not coded.",
+        "desired": "Planning: ask after settled invoice.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Yiannis is the product. Seven equal tiles hide which two offers pay the week.",
+    "start": [
+      "Pick two hero offers for 30 days (e.g. switchboard + EV/AC).",
+      "Log next 10 quotes: won, lost, or stalled.",
+      "Same-day reply rule on quote requests.",
+      "One review ask after each settled invoice."
+    ],
+    "one": "Name two offers, count quote win rate, and ask for the review.",
+    "decisions": [
+      "Whether solar volume is material or brochure.",
+      "Published call-out fee if added later."
+    ]
   }
 ]
