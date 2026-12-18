@@ -1034,5 +1034,301 @@
       "Whether the practice software can export a 7 to 14 month due list.",
       "Real new-patient source mix. Unknown until they say."
     ]
+  },
+  {
+    "slug": "midas-dental",
+    "name": "Midas Dental",
+    "vertical": "Dental",
+    "place": "Erskineville, NSW",
+    "fit": "91",
+    "site": "https://midasdental.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Katrina Zhao. Public site, fees on homepage, contact page and team bio, 18 Dec 2026. Not sent.",
+    "headline": "The family check-up is the engine. The homepage still sells the whole catalogue.",
+    "lead": "Midas Dental is an owner-led Erskineville clinic founded by Dr Katrina Zhao in 2019. The site publishes a 4.9 from 230-plus Google reviews, a $280-capped new-patient check-up and clean, and Saturday hours with free underground parking. The same first screen offers emergency, children, Invisalign, veneers and All-on-4. The constraint is not proof. It is which path fills the diary, and who is due back for the six-month clean.",
+    "kpis": [
+      [
+        "4.9 · 230+",
+        "Google reviews on the homepage"
+      ],
+      [
+        "$280 / $200",
+        "New check-up & clean cap / exam"
+      ],
+      [
+        "Founded 2019",
+        "Principal-led, Erskineville"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        82
+      ],
+      [
+        "Reviews",
+        86
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        62
+      ]
+    ],
+    "score_method": "Website 82: fees, hours, parking, principal and booking are public. Offer clarity 50: six-month check-up language is strong, then general, cosmetic and surgical tiles compete. Reviews 86: 230-plus at 4.9 is their published figure, not a live Maps screenshot. Tracking 28: no public recall rate or unbooked-emergency count. Overall is a straight mean. Single Inner West clinic and published fees make the ICP band plausible. It is still an estimate.",
+    "search_lead": "People search the suburb and the job. Volumes are not measured.",
+    "keywords": [
+      [
+        "dentist Erskineville",
+        "Homepage job and station line",
+        "Not measured"
+      ],
+      [
+        "emergency dentist Erskineville",
+        "Same-day claim, subject to availability",
+        "Not measured"
+      ],
+      [
+        "Invisalign Inner West",
+        "Platinum Provider, free consult with deposit",
+        "Not measured"
+      ],
+      [
+        "family dentist Newtown Alexandria",
+        "Contact page names neighbouring suburbs",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Inner West multi-chair clinics",
+        "does": "A full fee menu and same-day emergency ads.",
+        "take": "Midas already has the fee cap. Do not add more treatments to the first screen."
+      },
+      {
+        "name": "City implant and All-on-4 studios",
+        "does": "Surgical brand and a consult funnel.",
+        "take": "Keep implants behind a written quote. The local check-up is the front door."
+      },
+      {
+        "name": "Aligner-only shops",
+        "does": "One product, one scan, one price band.",
+        "take": "Invisalign can be the paid pathway. Family recall stays the base."
+      },
+      {
+        "name": "World-class single practice",
+        "does": "A named recall interval and a same-day list of emergency calls that did not book.",
+        "take": "Those two lists are the Monday work."
+      }
+    ],
+    "capture_gap": "No Maps screenshot. Review count is the homepage '230+' figure. Fees page URL 404'd; prices were taken from the homepage. AHPRA number not captured in this pass.",
+    "creative": "The useful line is already there: nothing is decided without you, and you know the cost first. Pair that with the $280 cap so a new patient knows the visit before they arrive. Do not lead with All-on-4.",
+    "money": "Published prices are the only money facts: $280 new check-up and clean cap, $200 exam, single implant from $5,000 with written quote. Planning question: how many patients are 7 to 14 months past a clean, and how many emergency calls last month did not book. We do not know either number.",
+    "money_assumptions": "Revenue band is an estimate from one clinic and public fees, not their books. No chair count, no show rate, no ad spend. Implant and All-on-4 volume is unknown.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Family check-up story plus a full service catalogue.",
+        "desired": "Planning: check-up and emergency as the two front doors.",
+        "demand": "Cosmetic and surgical one click deeper.",
+        "ops": "Front desk tags the door at booking."
+      },
+      {
+        "title": "2 · Call to chair",
+        "now": "Book online or call. Emergency keeps time aside where possible.",
+        "desired": "Planning: log emergency calls that do not book.",
+        "demand": "A same-day text with the booking link.",
+        "ops": "One person owns that list before close."
+      },
+      {
+        "title": "3 · Plan accepted",
+        "now": "Options and costs before treatment. Acceptance not public.",
+        "desired": "Planning: the next visit date is in the quote.",
+        "demand": "None. This is the chair.",
+        "ops": "Katrina's quote template, shared."
+      },
+      {
+        "title": "4 · Recall",
+        "now": "Six-month check-up language is on the page. The due list is not.",
+        "desired": "Planning: patients 7 to 14 months since a clean, one recall.",
+        "demand": "One message, the $280 or routine line, the book link.",
+        "ops": "Run it weekly. Count replies."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "230-plus ratings. No ask on the first screen.",
+        "desired": "Planning: ask after a completed plan, not after a toothache.",
+        "demand": "Review link.",
+        "ops": "On the recall checklist, not the emergency one."
+      }
+    ],
+    "constraint": "Fees and the principal are already public. The missing system is the due list and the emergency calls that never sat down.",
+    "start": [
+      "Pull patients whose last clean was 7 to 14 months ago. Send one recall with the published fee line.",
+      "For one week, write down every emergency call that did not book.",
+      "Keep All-on-4 and veneers off the first screen.",
+      "Count booked recalls before any new ads."
+    ],
+    "one": "Recall the people already due, and count the emergency calls that never booked.",
+    "decisions": [
+      "Who owns the recall list if Katrina is in surgery.",
+      "Whether practice software can export a 7 to 14 month due list.",
+      "Real new-patient source mix. Unknown until they say."
+    ]
+  },
+  {
+    "slug": "movefree-sports-rehab",
+    "name": "MoveFree Sports Rehab",
+    "vertical": "Physio",
+    "place": "Notting Hill, VIC",
+    "fit": "89",
+    "site": "https://movefreesportsrehab.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Tommy Lin. Public site and founder bio, 18 Dec 2026. Google rating stated as 5.0; review count not published on the pages fetched. Not sent.",
+    "headline": "Physio in the gym is the wedge. The service list still reads like a hospital menu.",
+    "lead": "MoveFree is a gym-based physiotherapy clinic inside Hi Super Fitness in Notting Hill, founded by Tommy Lin. The site says 5.0 on Google, bilingual English and Mandarin care, and a Doctor of Physiotherapy from the University of Melbourne. Tommy, TJ and Jerry are named. The same page offers sports injury, back and neck, joints, posture, pre and post-surgery, Cross Bracing for ACL, strength rehab and telehealth. The constraint is one pathway a stranger can repeat, not another condition tile.",
+    "kpis": [
+      [
+        "5.0",
+        "Google rating on the site; count not stated"
+      ],
+      [
+        "Physio in the gym",
+        "Inside Hi Super Fitness, Notting Hill"
+      ],
+      [
+        "tommy@…",
+        "Direct founder email on the site"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        74
+      ],
+      [
+        "Reviews",
+        70
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        53
+      ]
+    ],
+    "score_method": "Website 74: founder, team, address, hours, email and phone are public; fees are not. Offer clarity 42: the gym-rehab idea is clear, then nine equal service tiles. Reviews 70: 5.0 is their claim; volume was not on the pages fetched, so this is not a Maps audit. Tracking 24: no public finish or return-to-gym rate. Overall is a straight mean. Small team in one gym makes the ICP band plausible. Confirm caseload before a long pursuit.",
+    "search_lead": "Demand is job-shaped: return to gym, ACL, Mandarin-speaking physio. Volumes not measured.",
+    "keywords": [
+      [
+        "physio Notting Hill",
+        "Suburb plus gym location",
+        "Not measured"
+      ],
+      [
+        "gym based physio Melbourne",
+        "Their stated wedge",
+        "Not measured"
+      ],
+      [
+        "ACL Cross Bracing Melbourne",
+        "Named specialty on the site",
+        "Not measured"
+      ],
+      [
+        "Chinese speaking physiotherapist Melbourne",
+        "English and Mandarin are published",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Table-based suburban clinics",
+        "does": "Hands-on physio in a treatment room.",
+        "take": "Do not out-menu them. Own the gym progression they cannot copy easily."
+      },
+      {
+        "name": "Performance physio brands",
+        "does": "Athlete language and a return-to-sport funnel.",
+        "take": "Match the pathway, not the brand headcount."
+      },
+      {
+        "name": "Hospital outpatient and large groups",
+        "does": "Post-op volume with a known brand.",
+        "take": "Cross Bracing and Mandarin support are the differentiation, if measured."
+      },
+      {
+        "name": "World-class pattern: one program",
+        "does": "One named pathway and a recall rule after discharge.",
+        "take": "Pick gym return or ACL. Market that delivery."
+      }
+    ],
+    "capture_gap": "No fee page. No Google review count on the fetched pages. No Maps screenshot. Team of three may still sit inside the band; weekly caseload unknown.",
+    "creative": "Review language on the page is assessment, clear exercises, return to the gym. Use that. The angle is not every joint. It is physio coached on the floor, in English or Mandarin.",
+    "money": "No prices published. Planning question: of people who start a gym-based plan, how many complete the staged return, and how many rebook a strength block after discharge. That ratio is the business. Ads before that number are a guess.",
+    "money_assumptions": "ICP band is an estimate. Founder plus two physios can still be under A$1.5M or above it depending on caseload. Do not invent session fees.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Broad service list and bilingual claim. Source mix not measured.",
+        "desired": "Planning: one pathway page (return to gym, or ACL Cross Bracing).",
+        "demand": "Homepage leads with that pathway plus a phone.",
+        "ops": "Tag every new patient with the pathway."
+      },
+      {
+        "title": "2 · Enquiry to booked",
+        "now": "Book appointment CTA and a form. Conversion not public.",
+        "desired": "Planning: log enquiries that do not book.",
+        "demand": "Missed-call text with the booking link.",
+        "ops": "One person owns the unbooked list each day."
+      },
+      {
+        "title": "3 · Plan accepted",
+        "now": "Five-step journey on the site. Acceptance not measured.",
+        "desired": "Planning: written plan with the next gym session date before they leave.",
+        "demand": "None. This is the consult.",
+        "ops": "Shared plan template across Tommy, TJ and Jerry."
+      },
+      {
+        "title": "4 · Stay and step up",
+        "now": "Strength-based rehab exists inside the gym. Ascension not coded.",
+        "desired": "Planning: a six-week strength block offered at discharge.",
+        "demand": "One discharge note.",
+        "ops": "Date in the diary, not only an exercise sheet."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Reviews and WeChat/Rednote channels exist. No ask on the homepage.",
+        "desired": "Planning: ask after return-to-gym, not at visit one.",
+        "demand": "Review link plus one named intro.",
+        "ops": "Ask sits on the discharge checklist."
+      }
+    ],
+    "constraint": "The wedge is already named. The menu dilutes it. Codify one pathway and a discharge-to-strength step before buying more demand.",
+    "start": [
+      "Choose return-to-gym or ACL Cross Bracing as the only promoted pathway for 30 days.",
+      "Pull last quarter's discharged patients on that pathway. One reactivation note.",
+      "Log time-to-book for the next 10 enquiries.",
+      "Count finish rate before any new ads."
+    ],
+    "one": "Name one pathway and measure whether people finish it, then step into a strength block.",
+    "decisions": [
+      "Which pathway Tommy will refuse to dilute for 90 days.",
+      "Published or quoted session fees. Not on the site.",
+      "Real new-patient source mix across English and Mandarin channels."
+    ]
   }
 ]
