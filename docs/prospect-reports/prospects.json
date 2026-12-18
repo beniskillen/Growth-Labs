@@ -4290,5 +4290,301 @@
       "Published fee for an initial TMJ consult.",
       "Capacity when vestibular and TMJ demand overlap."
     ]
+  },
+  {
+    "slug": "kle-digital",
+    "name": "KLE Digital",
+    "vertical": "Agency",
+    "place": "Hughesdale, VIC",
+    "fit": "90",
+    "site": "https://www.kledigital.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Kate Eddelbuttel. Public site, 18 Dec 2026. Published from $600/mo management and $150/hr. Not sent.",
+    "headline": "Always-Kate paid media is the wedge. Seven service tiles still compete.",
+    "lead": "KLE Digital is Kate Eddelbuttel's Melbourne solo practice for Google Ads, Meta, SEO, website support, CRO, strategy and AI efficiency. The site publishes from $600/mo day-to-day management, $150/hr consulting and ad hoc, no lock-in, accounts stay in the client's name, and 15% off for Monash/Glen Eira. kate@kledigital.com and 0412 059 617 (text preferred). Named outcomes include 127% more bookings for Yes Dental. The constraint is one counted path from text enquiry to signed month for a named niche.",
+    "kpis": [
+      [
+        "From $600/mo",
+        "Day-to-day management published"
+      ],
+      [
+        "Always Kate",
+        "No juniors claim"
+      ],
+      [
+        "127% bookings",
+        "Yes Dental case claim"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        84
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        52
+      ],
+      [
+        "Tracking",
+        35
+      ],
+      [
+        "Overall",
+        60
+      ]
+    ],
+    "score_method": "Website 84: founder, fees, phone, email and packing are public. Proof 70: named client outcomes and brand strip. Offer clarity 52: seven help tiles as equals. Tracking 35: no public enquiry-to-signed rate. Overall is a straight mean. Solo operator with published retainers sits inside the ICP band.",
+    "search_lead": "Owners search Google Ads Melbourne and marketing consultant small business. Volumes not measured.",
+    "keywords": [
+      [
+        "Google Ads management Melbourne small business",
+        "From $600/mo published",
+        "Not measured"
+      ],
+      [
+        "Meta ads consultant Hughesdale",
+        "Suburb office",
+        "Not measured"
+      ],
+      [
+        "no lock-in marketing agency Melbourne",
+        "Site claim",
+        "Not measured"
+      ],
+      [
+        "dental Google Ads Melbourne",
+        "Yes Dental case",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Junior-staffed agencies",
+        "does": "Hand off after pitch.",
+        "take": "Keep always-Kate as the measured promise."
+      },
+      {
+        "name": "Rex / Mura peers",
+        "does": "Founder-led multi-service.",
+        "take": "Win on one niche and a counted close rate."
+      },
+      {
+        "name": "Freelance marketplaces",
+        "does": "Cheap hours.",
+        "take": "Do not compete on price; sell the no-junior SLA."
+      },
+      {
+        "name": "World-class solo media buyer",
+        "does": "One niche, reply SLA, signed month checklist.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Active client count not stated. Google review count not on fetch. Which niche closes most months unknown.",
+    "creative": "Honest angle is coffee-first plain English, mum efficiency, no lock-in. Avoid sounding like another AI agency.",
+    "money": "Published: from $600/mo management, $150/hr consulting/ad hoc, $1,000/day Shopify builds (FAQ). Planning question: texts last month that signed. Unknown.",
+    "money_assumptions": "Solo Kate with published retainers treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Seven service tiles.",
+        "desired": "Planning: Google Ads for clinics/trades as only hero for 30 days.",
+        "demand": "Other tiles one click down.",
+        "ops": "Tag niche."
+      },
+      {
+        "title": "2 · Enquiry",
+        "now": "Text preferred; reply within one business day claimed.",
+        "desired": "Planning: count texts that never booked a chat.",
+        "demand": "None.",
+        "ops": "Own the phone log."
+      },
+      {
+        "title": "3 · Sign",
+        "now": "Three-month suggest, no lock-in.",
+        "desired": "Planning: days from first text to signed month.",
+        "demand": "One-page plan template already claimed.",
+        "ops": "Log open chats."
+      },
+      {
+        "title": "4 · Delivery",
+        "now": "Weekly checks claimed. Capacity unknown.",
+        "desired": "Planning: hours booked this week vs available.",
+        "demand": "None until full.",
+        "ops": "Simple weekly board."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Case outcomes exist. Ask not coded.",
+        "desired": "Planning: ask after first clean month.",
+        "demand": "One intro text.",
+        "ops": "Month-1 checklist."
+      }
+    ],
+    "constraint": "Always-Kate is the product. Seven tiles hide which niche actually pays the month.",
+    "start": [
+      "Pick one niche for 30 days (clinics or trades Google Ads).",
+      "List last 20 texts: signed, stalled, or lost.",
+      "Write the one-business-day reply as a counted SLA.",
+      "If capacity is full, stop new acquisition and productise consulting."
+    ],
+    "one": "Name one niche, count text-to-signed, and keep Kate on every account.",
+    "decisions": [
+      "Active retainer count and average fee.",
+      "Whether SEO is a real product or a page tile.",
+      "Capacity when Yes Dental–style accounts need weekly care."
+    ]
+  },
+  {
+    "slug": "flowing-current",
+    "name": "Flowing Current",
+    "vertical": "Trades",
+    "place": "Northern Beaches, NSW",
+    "fit": "88",
+    "site": "https://www.flowingcurrent.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dave. Public site and about page, 18 Dec 2026. Licence 321105C. Not sent.",
+    "headline": "Dual-licensed owner on the Northern Beaches is the wedge. Plumbing and electrical still compete as equals.",
+    "lead": "Flowing Current is a family-owned Northern Beaches plumbing and electrical business led by Dave, dual-licensed after plumbing then electrical apprenticeships, 15+ years trade experience. The site publishes residential, strata, real estate and commercial work across Sydney metro, licence 321105C, ABN 57 699 325 721, hello@flowingcurrent.com.au and 0400 304 965. Plumbing and electrical share the homepage as equals. The constraint is one counted path from call to booked job for a named job type in the Beaches core.",
+    "kpis": [
+      [
+        "Dave",
+        "Dual-licensed owner"
+      ],
+      [
+        "321105C",
+        "Licence number public"
+      ],
+      [
+        "N Beaches",
+        "Home base claimed"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        65
+      ],
+      [
+        "Proof",
+        45
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        45
+      ]
+    ],
+    "score_method": "Website 65: owner story, licence, phone and email are public; fees and Google review count not on fetch; site is thin. Offer clarity 42: plumbing and electrical as equals. Proof 45: one named testimonial on homepage. Tracking 28: no public call-to-book rate. Overall is a straight mean. Dual-licensed solo/family Beaches operator sits inside the ICP band.",
+    "search_lead": "Locals search plumber Northern Beaches and electrician Forestville. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Northern Beaches Sydney",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "electrician Northern Beaches",
+        "Dual licence wedge",
+        "Not measured"
+      ],
+      [
+        "strata plumber Northern Beaches",
+        "Client types named",
+        "Not measured"
+      ],
+      [
+        "emergency plumber Dee Why",
+        "Emergency readiness claim",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Call-centre dual-trade brands",
+        "does": "Dispatch many vans.",
+        "take": "Keep Dave-attended as the hero."
+      },
+      {
+        "name": "Doctor Plunger / Norton peers",
+        "does": "Named owner specialty.",
+        "take": "Pick one job type to count first."
+      },
+      {
+        "name": "Single-trade locals",
+        "does": "One licence only.",
+        "take": "Use dual licence only after one path converts."
+      },
+      {
+        "name": "World-class Beaches tradie",
+        "does": "One hero job, same-day SLA, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google review count not on fetch. Surname not on about page. Team size unclear beyond family-owned.",
+    "creative": "Honest angle is dual-licensed Beaches local, honest five-minute fix story. Do not lead with commercial/strata if residential clears the diary.",
+    "money": "No fees on the pages fetched. Planning question: calls last week that booked vs lost, plumbing vs electrical. Unknown.",
+    "money_assumptions": "Family-owned dual-trade Beaches operator treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Plumbing and electrical equal.",
+        "desired": "Planning: one hero job type for 30 days.",
+        "demand": "Other trade one click down.",
+        "ops": "Tag job type and suburb."
+      },
+      {
+        "title": "2 · Call to book",
+        "now": "Phone and email.",
+        "desired": "Planning: same-day book rate written.",
+        "demand": "None.",
+        "ops": "Log every missed call."
+      },
+      {
+        "title": "3 · Job",
+        "now": "Quality workmanship claim. First-visit fix rate unknown.",
+        "desired": "Planning: first-visit permanent vs return.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Follow-up",
+        "now": "One testimonial. Ask not coded.",
+        "desired": "Planning: review ask after settled job.",
+        "demand": "One SMS.",
+        "ops": "Job checklist."
+      },
+      {
+        "title": "5 · Strata / RE",
+        "now": "Client types named. Conversion unknown.",
+        "desired": "Planning: one strata relationship counted.",
+        "demand": "None until capacity.",
+        "ops": "Separate tag."
+      }
+    ],
+    "constraint": "Dual licence is real. Two equal trades hide which job type actually pays the week.",
+    "start": [
+      "Pick plumbing or electrical as the only hero for 30 days.",
+      "Log every call: booked, quote-only, or missed.",
+      "Review ask after each settled job.",
+      "Count jobs by Beaches suburb this week."
+    ],
+    "one": "Name one trade path, count calls that never booked, and keep Dave on the first answer.",
+    "decisions": [
+      "Dave's surname for CRM naming.",
+      "Google review baseline. Not on homepage fetch.",
+      "Whether strata/commercial is material or a brochure line."
+    ]
   }
 ]
