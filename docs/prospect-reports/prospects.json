@@ -21641,5 +21641,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether SMSF stays secondary for the month."
     ]
+  },
+  {
+    "slug": "sydney-links-real-estate",
+    "name": "Sydney Links Real Estate",
+    "vertical": "Real estate",
+    "place": "Potts Point, NSW",
+    "fit": "90",
+    "site": "https://www.sydneylinks.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Trisiana Muljono. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Trish-named Potts Point boutique principal is the wedge. Furnished corporate rentals and sales appraisals still compete as equals.",
+    "lead": "Sydney Links Real Estate is Trisiana (Trish) Muljono's principal-led boutique agency at 194-196 Victoria Street, Potts Point NSW 2011, established 1999. trish@sydneylinks.com.au; 0404 893 883; office (02) 7209 0002 / pottspoint@sydneylinks.com.au. Claims market leadership in corporate fully furnished rentals across Eastern Suburbs and Inner City. Sales appraisal pathway also present. Fees not published. The constraint is one counted pathway strangers can choose — and an enquiry-to-listing log. Check-band on furnished-rental specialty vs sales mix.",
+    "kpis": [
+      [
+        "Trisiana Muljono",
+        "Principal since 1999"
+      ],
+      [
+        "Potts Point office",
+        "Eastern Suburbs / Inner City"
+      ],
+      [
+        "Furnished corporate rentals",
+        "Named niche"
+      ],
+      [
+        "Sales appraisal also present",
+        "Equal door risk"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        58
+      ]
+    ],
+    "score_method": "Website 88: principal, emails, phones and niche claim public. Proof 70: tenure since 1999; review volume not confirmed. Offer clarity 42: rentals vs sales equal. Tracking 30: no public enquiry-to-listing rate. Overall is a straight mean. Boutique single office treated as inside ICP with check-band on offer mix.",
+    "search_lead": "Prospects search furnished rental Potts Point and property manager Eastern Suburbs. Volumes not measured.",
+    "keywords": [
+      [
+        "furnished rental Potts Point",
+        "Home niche",
+        "Not measured"
+      ],
+      [
+        "corporate rental Eastern Suburbs Sydney",
+        "Corporate door",
+        "Not measured"
+      ],
+      [
+        "real estate agent Potts Point",
+        "Sales door",
+        "Not measured"
+      ],
+      [
+        "property manager Elizabeth Bay",
+        "Management door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Potts Point boutiques",
+        "does": "Same listing race.",
+        "take": "Win on Trish-principal reply SLA and one named pathway."
+      },
+      {
+        "name": "Franchise agencies",
+        "does": "Volume race.",
+        "take": "Keep boutique furnished niche as measured promise."
+      },
+      {
+        "name": "Corporate housing brands",
+        "does": "Corporate race.",
+        "take": "Name furnished landlord enquiry as counted hero."
+      },
+      {
+        "name": "World-class small agency",
+        "does": "One pathway, diagnostic, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Enquiry-to-listing unknown. Sales vs rental mix is a check-band.",
+    "creative": "Honest angle is Trish principal + furnished corporate niche. Do not lead with equal sales and rental doors.",
+    "money": "No fees on pages fetched. Planning question: landlord enquiries last month that listed. Unknown.",
+    "money_assumptions": "Boutique single-office agency treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on specialty vs sales mix.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Furnished rentals and sales appraisal equal.",
+        "desired": "Planning: furnished corporate landlord enquiry as only hero for 30 days.",
+        "demand": "Sales one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never listed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Appraisal pathway claimed.",
+        "desired": "Planning: named scope after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Long landlord relationships implied.",
+        "desired": "Planning: past landlords due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after tenancy/settlement complete.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Trish-named Potts Point trust is claimed. Equal rental/sales doors hide which pathway fills the week.",
+    "start": [
+      "Pick furnished corporate landlord enquiry as the only hero for 30 days.",
+      "Log next 10 enquiries: listed, stalled, or lost.",
+      "Same-day reply rule on trish@.",
+      "One referral ask after each completed tenancy or sale."
+    ],
+    "one": "Name one pathway, count enquiry-to-listing, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether sales stays secondary for the month."
+    ]
+  },
+  {
+    "slug": "agostini-property-buyers",
+    "name": "Agostini Property Buyers & Advisory",
+    "vertical": "Real estate",
+    "place": "Waverley, NSW",
+    "fit": "88",
+    "site": "https://agostini.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for James Agostini. Public site, 18 Dec 2026. Not sent.",
+    "headline": "James-named independent buyers agent is the wedge. Buy search, negotiation, auction bidding and vendor advocacy still compete as equals.",
+    "lead": "Agostini Property Buyers & Advisory is James Agostini's independent buyers agency and vendor advocacy practice based in Waverley, Sydney. james@agostini.com.au; 0409 88 88 77. Founded ~2021 after 18+ years on the selling side (McGrath, The Agency, LJ Hooker, Raine & Horne, Laing + Simmons). Covers Eastern Suburbs, Lower North Shore and Inner West. Equal doors: complete buy search, evaluate & negotiate, auction bidding, vendor advocacy. Book a strategy call CTA. Claims deals from $500k to $36M+ — check-band prestige deal sizes vs practice fee revenue. Fees not published. The constraint is one counted pathway strangers can choose — and a strategy-call-to-engage log.",
+    "kpis": [
+      [
+        "James Agostini",
+        "Founder / sole practitioner"
+      ],
+      [
+        "Waverley base",
+        "East / North Shore / Inner West"
+      ],
+      [
+        "Strategy call CTA",
+        "Capture present"
+      ],
+      [
+        "$36M+ deal claim",
+        "Check-band prestige"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        92
+      ],
+      [
+        "Proof",
+        80
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        35
+      ],
+      [
+        "Overall",
+        62
+      ]
+    ],
+    "score_method": "Website 92: founder, phone, email, process and book CTA public. Proof 80: press, testimonials and named suburbs secured. Offer clarity 40: buy vs vendor advocacy equal. Tracking 35: strategy call present; engage rate not public. Overall is a straight mean. Independent buyers agent treated as inside ICP with check-band on prestige deal sizes vs fee band.",
+    "search_lead": "Prospects search buyers agent Eastern Suburbs and buyers agent Waverley. Volumes not measured.",
+    "keywords": [
+      [
+        "buyers agent Eastern Suburbs Sydney",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "buyers agent Waverley",
+        "Local door",
+        "Not measured"
+      ],
+      [
+        "off market property Sydney",
+        "Off-market door",
+        "Not measured"
+      ],
+      [
+        "vendor advocate Eastern Suburbs",
+        "Vendor door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer boutique buyers agents",
+        "does": "Same search race.",
+        "take": "Win on James-founder reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-agent buyers firms",
+        "does": "Volume race.",
+        "take": "Keep one-person start-to-finish as measured promise."
+      },
+      {
+        "name": "Selling agencies advising buyers",
+        "does": "Conflict race.",
+        "take": "Name independent buy-side as counted hero."
+      },
+      {
+        "name": "World-class small buyers agent",
+        "does": "One pathway, diagnostic, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Strategy-call-to-engage unknown. Prestige deal sizes are a check-band vs ICP fee band.",
+    "creative": "Honest angle is James independent + East local network. Do not lead with four equal service doors or $36M headlines.",
+    "money": "No fees on pages fetched. Planning question: strategy calls last month that engaged. Unknown.",
+    "money_assumptions": "Independent buyers agent treated as inside A$200k–A$1.5M fee revenue unless Ben has contrary evidence. Check-band on prestige deal sizes.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Buy search, negotiate, auction, vendor advocacy equal.",
+        "desired": "Planning: Eastern Suburbs buy search / strategy call as only hero for 30 days.",
+        "demand": "Vendor advocacy one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / book strategy call.",
+        "desired": "Planning: same-day reply; count calls that never engaged.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Four-step process claimed.",
+        "desired": "Planning: named brief after first call.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Referral stories implied.",
+        "desired": "Planning: past clients due without a next brief.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Testimonials + Google review CTA. Ask not coded.",
+        "desired": "Planning: ask after settlement.",
+        "demand": "Referral / review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "James-named independent trust is real. Equal doors hide which pathway fills the week. Prestige deal sizes are a check-band.",
+    "start": [
+      "Pick Eastern Suburbs buy search / strategy call as the only hero for 30 days.",
+      "Log next 10 strategy calls: engaged, stalled, or lost.",
+      "Same-day reply rule on james@.",
+      "One referral ask after each settlement."
+    ],
+    "one": "Name one pathway, count strategy-call-to-engage, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether prestige deal sizes change ICP check-band."
+    ]
   }
 ]
