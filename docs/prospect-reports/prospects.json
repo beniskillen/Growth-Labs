@@ -1,0 +1,1038 @@
+[
+  {
+    "slug": "physiofix-sydney",
+    "name": "PhysioFIX Sydney",
+    "vertical": "Physio",
+    "place": "Rose Bay, NSW",
+    "fit": "93",
+    "site": "https://physiofixsydney.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Sam and Sara Bartlett. Built from the public site, fees page and Google review snippets on 18 Dec 2026. Not sent.",
+    "headline": "You already have the proof. The site still sells every body part.",
+    "lead": "PhysioFIX is a one-to-one Rose Bay clinic with a public 5.0 from about 348 Google reviews, named physios, and published fees. The homepage still lists eight problems and five types of patient. The constraint is not reputation. It is an unwritten delivery equation: which pathway fills the diary, and who comes back.",
+    "kpis": [
+      [
+        "5.0 · ~348",
+        "Google reviews on the homepage"
+      ],
+      [
+        "$175 / $150",
+        "Initial 60 min / follow-up 45 min"
+      ],
+      [
+        "7am–7pm",
+        "Weekday clinical hours"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        72
+      ],
+      [
+        "Reviews",
+        94
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        61
+      ]
+    ],
+    "score_method": "Website 72: booking, fees, team and hours are public. Offer clarity 48: services are a list, not one pathway a stranger can repeat. Reviews 94: volume and rating are rare for a single clinic; names in reviews match the team page. Tracking 30: no public evidence of enquiry source, reactivation or show-rate. Overall is a straight mean, not a traffic score.",
+    "search_lead": "Local intent is the demand. These clusters are the jobs the site and reviews already imply. Volumes are not measured.",
+    "keywords": [
+      [
+        "Rose Bay physio",
+        "Where Maps and the homepage already compete",
+        "Not measured"
+      ],
+      [
+        "post surgery rehab Rose Bay",
+        "Reviews name shoulder, knee, ACL and hip work",
+        "Not measured"
+      ],
+      [
+        "running physio eastern suburbs",
+        "Lauren reviews are return-to-running",
+        "Not measured"
+      ],
+      [
+        "kids sports physio Rose Bay",
+        "Harry reviews are paediatric sport",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Other Eastern Suburbs physio clinics",
+        "does": "Same suburb search, often a multi-location brand or a single-name practice.",
+        "take": "PhysioFIX wins on review depth. They lose if the click lands on a menu."
+      },
+      {
+        "name": "Hospital outpatient and large groups",
+        "does": "Cover work and post-op volume with a brand patients already know.",
+        "take": "Do not out-shout them. Own one post-op or return-to-run pathway."
+      },
+      {
+        "name": "Exercise physiology inside the same clinic",
+        "does": "Saturday EP hours are already on the site.",
+        "take": "That is the ascension product. It is not on the homepage as a next step after physio."
+      },
+      {
+        "name": "World-class pattern: one program",
+        "does": "Category clinics publish one named program (knee, jaw, runners) and a recall rule.",
+        "take": "MTP-style move: one pathway, then marketing around that delivery. Not a second site."
+      }
+    ],
+    "capture_gap": "No competitor landing-page screenshots and no Maps pack screenshot in this draft. Review count moved between about 344 and 348 across pages fetched the same day. Treat 348 as the homepage figure.",
+    "creative": "The line people repeat is a person, not a condition list. Sam for shoulders and backs. Harry for kids' sport and complicated rehab. Lauren for running. A useful angle is the named pathway those reviews already prove, with the app-based exercise plan Charlie Beaumont described as the thing that made it easy to stay consistent.",
+    "money": "Published price is the only money fact: $175 initial, $150 follow-up, $120 EP, $70 late cancel. A planning question, not a forecast: if one in five finished plans rebooked one EP block or a six-week return-to-run block, that is found revenue inside the current rooms. We do not know the finish rate.",
+    "money_assumptions": "Revenue band on the outreach card (A$400k–A$1.0M) is an ICP estimate, not their books. No close rate, no ad spend, no show rate. Do not quote a revenue lift.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Google reviews and a broad homepage. Source of new patients not measured.",
+        "desired": "One pathway page plus Maps for that pathway. Planning: track new patients by pathway, not by vibes.",
+        "demand": "One page and one Maps category for the chosen pathway.",
+        "ops": "Front desk tags the pathway at booking."
+      },
+      {
+        "title": "2 · Enquiry to booked",
+        "now": "Book online in under two minutes, or call. Conversion not measured.",
+        "desired": "Planning: log calls that do not book. Desired test is a same-day callback script, not more ads.",
+        "demand": "Missed-call text with the booking link.",
+        "ops": "One person owns the unbooked list each day."
+      },
+      {
+        "title": "3 · Plan accepted",
+        "now": "Clinician sells the plan in the room. Acceptance not measured.",
+        "desired": "Planning: written plan with the next visit date before they leave.",
+        "demand": "None. This is the consult.",
+        "ops": "Plan template shared by Sam, Sara, Harry, Lauren."
+      },
+      {
+        "title": "4 · Stay and step up",
+        "now": "EP exists. Reviews mention an exercise app. Recall after discharge not public.",
+        "desired": "Planning: EP or a six-week block offered at discharge, not a new clinic.",
+        "demand": "One discharge note.",
+        "ops": "App exercises plus one recall date."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "348 reviews suggest people tell friends. No ask is visible.",
+        "desired": "Planning: ask after the outcome review, not at visit one.",
+        "demand": "Review link plus one named intro.",
+        "ops": "Ask sits on the discharge checklist."
+      }
+    ],
+    "constraint": "The binding constraint is a menu where a system should be. Capacity is already a team. A second clinic is the expensive version of a problem the recall list would answer first.",
+    "start": [
+      "Pick one pathway the reviews already prove: return to running, or post-surgical shoulder and knee.",
+      "Write that pathway in one sentence a stranger can repeat.",
+      "Pull last quarter's discharged patients on that pathway. One reactivation note. Not a newsletter.",
+      "Count replies and rebooks for two weeks before any ad spend."
+    ],
+    "one": "Name one pathway and recall the people who already finished it.",
+    "decisions": [
+      "Which pathway Sam and Sara will refuse to dilute for 90 days.",
+      "Whether the exercise app can export a list of people who stopped logging.",
+      "Real new-patient source mix. Unknown until they say."
+    ]
+  },
+  {
+    "slug": "annandale-dental",
+    "name": "Annandale Dental",
+    "vertical": "Dental",
+    "place": "Annandale, NSW",
+    "fit": "91",
+    "site": "https://annandaledental.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Corbin Barry. Public site, principal bio, Inner West Mums 2020 profile, and review aggregators. Not sent.",
+    "headline": "A 1909 practice with a 5.0, and a homepage that could be any dentist.",
+    "lead": "Annandale Dental publishes family, preventative, restorative, cosmetic and Invisalign, and almost nothing else on the home page. Patients write about Corbin by name. He is also listed at a Darlinghurst practice. The constraint is chair time and an uncoded recall, not a missing logo.",
+    "kpis": [
+      [
+        "5.0 · ~183",
+        "Aggregated Google reviews"
+      ],
+      [
+        "Since 1909",
+        "Practice line on the site"
+      ],
+      [
+        "Also Darlinghurst",
+        "Second location on dentist.com.au"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        44
+      ],
+      [
+        "Reviews",
+        88
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        22
+      ],
+      [
+        "Overall",
+        49
+      ]
+    ],
+    "score_method": "Website 44: address, phone, email and five service labels. Thin for a principal-led practice. Offer clarity 40: five equal tiles, no recall promise, no fee, no who-it-is-for beyond Inner West suburbs. Reviews 88: about 183 at 5.0 on two aggregators fetched 18 Dec 2026; not a live Maps screenshot. Tracking 22: no public source or recall metric.",
+    "search_lead": "Inner West dental search is crowded. The clusters below match what Corbin has already said in public. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Annandale",
+        "Suburb plus practice name is the current site job",
+        "Not measured"
+      ],
+      [
+        "Invisalign Inner West",
+        "Bio and 2020 interview both name aligners",
+        "Not measured"
+      ],
+      [
+        "family dentist Leichhardt",
+        "Site lists neighbouring suburbs",
+        "Not measured"
+      ],
+      [
+        "gentle dentist Annandale",
+        "Review language is thorough, no pressure",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Inner West multi-chair brands",
+        "does": "Heavy Maps ads and a full fee menu.",
+        "take": "Do not copy the menu. Copy the one promise reviews already give you."
+      },
+      {
+        "name": "Aligner-only clinics",
+        "does": "One product, one consult, one price band.",
+        "take": "Invisalign can be the paid pathway. Family check-ups stay the base."
+      },
+      {
+        "name": "Sage Space, Darlinghurst",
+        "does": "Same principal, second chair list.",
+        "take": "Capacity is split until Annandale has a written recall owner."
+      },
+      {
+        "name": "World-class single practice",
+        "does": "Hygiene recall with a named interval and a same-week fill of failed appointments.",
+        "take": "That system prints money before a new campaign."
+      }
+    ],
+    "capture_gap": "Homepage is a Wolf IQ medical template. No fee page captured. No Ad Library check. Darlinghurst split is from a directory, not confirmed with Corbin.",
+    "creative": "The 2020 Inner West Mums interview is the angle: prevention first, Inner West as a small-business community, Invisalign as the brightening offer. Reviews say thorough and no pressure. Use that. Do not invent a smile-gallery claim.",
+    "money": "No fees on the pages reviewed. Planning only: a failed hygiene recall is an empty chair Corbin cannot be in two suburbs at once to fill. The first number to know is hygiene visits due this month that are not booked.",
+    "money_assumptions": "ICP revenue band A$600k–A$1.5M is an estimate. Second-location time split is unverified. No production per chair figure.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Suburb list and a five-tile menu. Reviews carry the trust.",
+        "desired": "Planning: one Inner West family page and one aligner page. Track which one books.",
+        "demand": "Rewrite the homepage around prevention plus one paid pathway.",
+        "ops": "Reception tags family recall vs aligner consult."
+      },
+      {
+        "title": "2 · New patient booked",
+        "now": "Phone and email on the page. Booking path not obvious in the fetch.",
+        "desired": "Planning: every new enquiry gets a time before the call ends.",
+        "demand": "Click-to-call plus one online book.",
+        "ops": "Script for the unbooked."
+      },
+      {
+        "title": "3 · Treatment accepted",
+        "now": "Reviews say no pressure. Acceptance rate unknown.",
+        "desired": "Planning: written options with the recommended one marked. Patient decides.",
+        "demand": "None in the room.",
+        "ops": "Same options sheet for every dentist."
+      },
+      {
+        "title": "4 · Recall",
+        "now": "Not visible. This is the likely leak.",
+        "desired": "Planning: 6-month recall booked before they leave, failed recalls texted in week one.",
+        "demand": "One recall message.",
+        "ops": "One owner of the due list. Not Corbin."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Community language in the interview. No ask on the site.",
+        "desired": "Planning: ask families after the second hygiene visit.",
+        "demand": "One line at recall.",
+        "ops": "On the recall checklist."
+      }
+    ],
+    "constraint": "The practice is older than the website. The simple system is recall and one high-value pathway, owned by someone who is not also in Darlinghurst that day.",
+    "start": [
+      "Count hygiene patients due in the next 30 days who have no appointment.",
+      "Book the next recall before the current visit ends. Measure it for two weeks.",
+      "Give Invisalign one page and one consult type. Leave the other tiles off the homepage.",
+      "Confirm whether Darlinghurst days are fixed. If they are, Annandale recall cannot depend on Corbin."
+    ],
+    "one": "Book the next hygiene visit before the patient leaves.",
+    "decisions": [
+      "Is Corbin the only dentist, or is there an associate who can own recall?",
+      "Current recall interval and software. Unknown.",
+      "Whether aligner cases are the margin he wants more of."
+    ]
+  },
+  {
+    "slug": "moritz-electrical",
+    "name": "Moritz Electrical",
+    "vertical": "Trades",
+    "place": "Brisbane, QLD",
+    "fit": "88",
+    "site": "https://moritzelectrical.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dillon Moritz. Public site and SureQuote listing, 18 Dec 2026. Review counts disagree across pages (about 27 to 31). Not sent.",
+    "headline": "The quote promise is one hour. The menu is twelve trades.",
+    "lead": "Moritz Electrical, founded 2021, licence 89128, tells Brisbane it will answer with a free quote inside one business hour. The same homepage sells residential, commercial, EV, split systems, ducted, smoke alarms, rewires and smart home. Dillon is the name in the reviews. The constraint is a feast-and-famine diary sitting on one person who also has to be the system.",
+    "kpis": [
+      [
+        "Lic. 89128",
+        "Electrical contractor"
+      ],
+      [
+        "~4.6–4.7",
+        "Google, about 27–31 reviews"
+      ],
+      [
+        "1 hour",
+        "Stated quote reply"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        70
+      ],
+      [
+        "Reviews",
+        62
+      ],
+      [
+        "Offer clarity",
+        36
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        49
+      ]
+    ],
+    "score_method": "Website 70: licence, hours, suburbs, quote promise, founder name. Offer clarity 36: too many equal services for a small crew. Reviews 62: strong words, thin volume versus a category leader; count conflict noted. Tracking 28: no public quote-to-book rate. About page also lists QBCC 15366938 and a 1300 number that does not match the mobile on the homepage. Flag, do not merge them.",
+    "search_lead": "Trade demand is job-shaped. Pick one job that already has reviews before buying the others.",
+    "keywords": [
+      [
+        "electrician Brisbane eastern suburbs",
+        "Service area is the current net",
+        "Not measured"
+      ],
+      [
+        "split system installation Brisbane",
+        "Reviews name air con installs",
+        "Not measured"
+      ],
+      [
+        "smoke alarm installation Brisbane",
+        "Site has a compliance section",
+        "Not measured"
+      ],
+      [
+        "EV charger installation Brisbane",
+        "Listed as a specialty, few public proof points",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Same-day Brisbane sparkies",
+        "does": "One phone number and a short service list.",
+        "take": "Speed is already your promise. A long menu makes speed harder."
+      },
+      {
+        "name": "Air con specialists",
+        "does": "One product, a brand list, a price band.",
+        "take": "Air con is where reviews already are. Lead with that or with smoke alarms, not both in week one."
+      },
+      {
+        "name": "Smoke-alarm compliance crews",
+        "does": "A dated legal job landlords must book.",
+        "take": "A compliance calendar is a system. Emergency call-outs are not."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "Two offers only: a booked maintenance product and a quoted project. Missed calls get a text in minutes.",
+        "take": "Write those two. Park the rest."
+      }
+    ],
+    "capture_gap": "No call-tracking number check. No Google Business profile screenshot. 1300 264 816 appears on the about page and 0422 089 906 on the homepage. Which one rings Dillon is unknown.",
+    "creative": "Review language is the same three beats: quick to quote, tidy, Dillon by name. Use that. The angle is not 'full-service electrical'. It is 'you deal with Dillon, the price is clear, the house is clean'.",
+    "money": "No prices published. Planning question: how many quote requests last month became a booked job, and how many died because the reply missed the one-hour promise. That ratio is the business. Ads before that number are a guess.",
+    "money_assumptions": "ICP band and crew size are estimates. Founded 2021 is from the about page and SureQuote. Do not claim same-day capacity.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Broad local SEO site. Source of leads not measured.",
+        "desired": "Planning: one suburb page for one job (split system or smoke alarms).",
+        "demand": "Cut the homepage to that job plus a phone.",
+        "ops": "Tag every lead with the job type."
+      },
+      {
+        "title": "2 · Quote",
+        "now": "Promise: reply within one business hour. Kept or broken: unknown.",
+        "desired": "Planning: missed call texts a booking link in five minutes. Quote out the same day for the chosen job.",
+        "demand": "One auto text. Human still sends the price.",
+        "ops": "Quote template with inclusions and a yes link."
+      },
+      {
+        "title": "3 · Booked job",
+        "now": "Dillon schedules. Utilisation not measured.",
+        "desired": "Planning: a weekly capacity number. Say no when the week is full.",
+        "demand": "None.",
+        "ops": "One calendar. Not twelve."
+      },
+      {
+        "title": "4 · Second job",
+        "now": "Reviews say people plan to call again. No system.",
+        "desired": "Planning: smoke-alarm service date booked at the end of an install.",
+        "demand": "One line on the invoice.",
+        "ops": "Date in the job system."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Word of mouth implied. Volume of reviews is still small.",
+        "desired": "Planning: ask the day the job is done, while the house is clean.",
+        "demand": "SMS with the Google review link.",
+        "ops": "Sent by the person who was on the tools, or it will not sound like Dillon."
+      }
+    ],
+    "constraint": "Twelve services is a task list. Two offers plus a kept reply-time is a system. That is the delivery equation for a founder still on the tools.",
+    "start": [
+      "For the next 10 enquiries, log time-to-first-reply and won or lost.",
+      "Choose smoke alarms or split systems as the only promoted job for 30 days.",
+      "One quote template. One missed-call text. Dillon still approves the price.",
+      "Put the review ask on the last invoice line."
+    ],
+    "one": "Measure whether the one-hour quote promise is true, on one job type.",
+    "decisions": [
+      "Which number is live: 0422 or 1300.",
+      "Crew size this month. Unknown.",
+      "Whether air con or compliance is the job he wants full."
+    ]
+  },
+  {
+    "slug": "real-solution-partners",
+    "name": "Real Solution Partners",
+    "vertical": "Accounting",
+    "place": "Sydney CBD",
+    "fit": "88",
+    "site": "https://rspartners.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Rick Sun. Public site only, 18 Dec 2026. Case studies have no figures. Not sent.",
+    "headline": "Four kinds of client, one principal, no packaged way in.",
+    "lead": "Real Solution Partners is partner-led advisory: Rick Sun, CA and CPA, Clarence Street, 15-plus years. The site speaks to growing businesses, property groups, international groups and families at once. The work is described. The way a new client starts is a confidential consultation. The constraint is an uncoded offer. Compliance keeps the lights on. Advisory is still a conversation, not a product.",
+    "kpis": [
+      [
+        "Partner-led",
+        "Stated on the site"
+      ],
+      [
+        "Suite 703, 80 Clarence St",
+        "Sydney CBD"
+      ],
+      [
+        "rick@rspartners.com.au",
+        "Direct email"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        66
+      ],
+      [
+        "Proof",
+        40
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        18
+      ],
+      [
+        "Overall",
+        42
+      ]
+    ],
+    "score_method": "Website 66: clear principal, four audiences, five services, address. Proof 40: three case labels (multi-site retail, family office, international family) with no outcome numbers. Offer clarity 42: 'more than compliance' is a position, not a scope or price. Tracking 18: no public path from visit to consult to proposal. LinkedIn is linked; posts were not captured.",
+    "search_lead": "Buyers in this category search a problem, not a firm name. Clusters below are inferred from the four audiences. Volumes not measured. This is a LinkedIn and referral business as much as a Google one.",
+    "keywords": [
+      [
+        "small business accountant Sydney",
+        "Growing-business tile",
+        "Not measured"
+      ],
+      [
+        "property developer tax adviser Sydney",
+        "Property and investment tile",
+        "Not measured"
+      ],
+      [
+        "cross border tax accountant Sydney",
+        "International tile",
+        "Not measured"
+      ],
+      [
+        "family office structuring Sydney",
+        "Private client tile",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "CBD compliance firms",
+        "does": "A fixed-fee annual package and a portal.",
+        "take": "Rick already says he is not that. The site still has to show the alternative in one sentence."
+      },
+      {
+        "name": "Big-four private-client teams",
+        "does": "Cross-border and family office with a brand.",
+        "take": "Do not fight the brand. Fight response time and principal access, which the site already claims."
+      },
+      {
+        "name": "Boutique virtual CFOs",
+        "does": "A monthly advisory fee and a dashboard.",
+        "take": "That is the packaged version of 'ongoing strategic support'."
+      },
+      {
+        "name": "World-class boutique",
+        "does": "One ideal client, one diagnostic, one advisory tier. Referral ask is written.",
+        "take": "Pick the growing owner-managed business. Park the other three on the homepage."
+      }
+    ],
+    "capture_gap": "No LinkedIn post capture. No competitor proposal comparison. Case studies are unnamed and unnumbered. Do not invent savings.",
+    "creative": "The true line is already there: direct access to the principal, commercial not just compliant, long-term. The missing creative is a single client story with one before and after that Rick is willing to show. Until then, the angle is the diagnostic, not a tax-saving claim.",
+    "money": "No fees published. Planning shape used with other professional-service boutiques: a paid diagnostic, then a monthly advisory tier, compliance scoped separately. Numbers wait for Rick. Do not send a price.",
+    "money_assumptions": "ICP band on the outreach card is an estimate. '100% partner-led' caps capacity. If every lead needs Rick, volume is the enemy.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Referral and a four-audience homepage. Source mix not measured.",
+        "desired": "Planning: one audience on the homepage. Others become pages, not the hero.",
+        "demand": "Homepage rewrite plus LinkedIn from Rick, not a logo.",
+        "ops": "A one-page 'who we are for'."
+      },
+      {
+        "title": "2 · Diagnostic booked",
+        "now": "Confidential consultation. Show rate unknown.",
+        "desired": "Planning: a named 90-minute diagnostic with a prep list.",
+        "demand": "One email that books it.",
+        "ops": "Prep questions sent before the call."
+      },
+      {
+        "title": "3 · Advisory started",
+        "now": "Custom. Hard to refer and hard to deliver without Rick.",
+        "desired": "Planning: three written tiers. Compliance, diagnostic, ongoing advisory.",
+        "demand": "One proposal template.",
+        "ops": "Scope that a second person could run."
+      },
+      {
+        "title": "4 · Stay",
+        "now": "Long-term thinking is the claim. Renewal trigger not public.",
+        "desired": "Planning: a quarterly decision note, not a surprise tax bill.",
+        "demand": "Calendar hold.",
+        "ops": "Same note structure every quarter."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Implied by partner-led work. No ask.",
+        "desired": "Planning: ask after the first quarterly note lands.",
+        "demand": "One sentence Rick will actually say.",
+        "ops": "On the quarterly checklist."
+      }
+    ],
+    "constraint": "Four audiences is four businesses. Codifying delivery starts by choosing the growing owner-managed business and writing the diagnostic as the product.",
+    "start": [
+      "Rewrite the hero for one client: owner-managed Sydney businesses that have outgrown compliance-only.",
+      "Write the diagnostic: what Rick reads before the call, what the client leaves with.",
+      "Turn one real engagement into numbers Rick is allowed to publish. If he cannot, say so and use process proof only.",
+      "Count consults last quarter that did not become a scoped engagement."
+    ],
+    "one": "One ideal client on the homepage, and a diagnostic with a name.",
+    "decisions": [
+      "Which of the four audiences actually produced last year's revenue.",
+      "Whether a second adviser exists. Site says partner-led, headcount unknown.",
+      "What Rick will and will not put in a public case."
+    ]
+  },
+  {
+    "slug": "abe-education",
+    "name": "ABE Education",
+    "vertical": "Education",
+    "place": "Summer Hill, NSW",
+    "fit": "87 · check band",
+    "site": "https://www.abeeducation.edu.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dominic Ogburn. Public site, 18 Dec 2026. Cumulative student claim may put revenue outside the A$200k–A$1.5M band. Treat fit as provisional. Not sent.",
+    "headline": "31,000 students on the page. The next step is a menu and an insurance ad.",
+    "lead": "ABE Education says it has trained 31,000-plus students since 2007, is based in Summer Hill, and rates 4.8 from 51 Google reviews. Courses are owner-builder, white card and CPD, studied online, certificate at the end. The homepage then offers insurance quotes and names other RTOs. The constraint is a coded path from one finished course to the next licence, not more courses on the menu.",
+    "kpis": [
+      [
+        "31,000+",
+        "Students since 2007, their claim"
+      ],
+      [
+        "4.8 · 51",
+        "Google reviews, their claim"
+      ],
+      [
+        "ABN 64 125 455 272",
+        "On the footer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        58
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        34
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        47
+      ]
+    ],
+    "score_method": "Website 58: course paths exist, contact is public, but insurance blocks and partner RTOs crowd the job. Proof 70: a cumulative student number and a modest review count. The 31,000 figure is not annual enrolments. Offer clarity 34: owner-builder, building CPD, real-estate CPD and insurance sit as equals. Tracking 25: no public completion-to-next-course rate. Fit risk: cumulative volume since 2007 can hide a business above the ICP revenue band. Confirm before a long pursuit.",
+    "search_lead": "Demand is a licence deadline. People search the course their state names. Volumes not measured.",
+    "keywords": [
+      [
+        "NSW owner builder course",
+        "Homepage leads with owner builders",
+        "Not measured"
+      ],
+      [
+        "white card online",
+        "Named in the title",
+        "Not measured"
+      ],
+      [
+        "real estate CPD NSW",
+        "Second path on the page",
+        "Not measured"
+      ],
+      [
+        "building CPD online",
+        "First industry prompt",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Blue Dog Training and AlertForce",
+        "does": "Named on the ABE footer as RTOs.",
+        "take": "If ABE resells, the moat is the path and the reminder, not the certificate PDF."
+      },
+      {
+        "name": "State-specific CPD shops",
+        "does": "One licence, one state, a renewal reminder.",
+        "take": "That is the shape to copy. ABE currently shows every state problem at once."
+      },
+      {
+        "name": "Insurance affiliates",
+        "does": "A quote form next to the course.",
+        "take": "It pays a click and confuses the promise. Separate it from the course decision."
+      },
+      {
+        "name": "World-class licence educator",
+        "does": "One state, one licence, a finish rate, an automatic next-course offer on completion.",
+        "take": "Start with NSW owner-builder. Measure finish rate. Then the next unit."
+      }
+    ],
+    "capture_gap": "Did not verify RTO status versus reseller status beyond the footer names. Did not pull ads. Student total is a lifetime claim.",
+    "creative": "The honest angle is speed to a certificate the state will accept, on a phone, from an Australian company since 2007. The insurance block fights that sentence. Tasmania CPD record-keeping copy on the homepage is useful and buried.",
+    "money": "No prices captured in this pass. Planning question: of people who start the NSW owner-builder course, how many finish, and how many buy the next unit within 30 days. That is the delivery equation. Ads on a low finish rate buy refunds and quiet.",
+    "money_assumptions": "Do not treat 31,000 since 2007 as current monthly demand. About 1,600 a year if spread evenly, which it will not be. Revenue unknown.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Search for a named course. Homepage is a directory.",
+        "desired": "Planning: one state and one course as the front door.",
+        "demand": "A single NSW owner-builder page.",
+        "ops": "Other courses one click deeper."
+      },
+      {
+        "title": "2 · Enrol",
+        "now": "Online, own pace. Start rate not public.",
+        "desired": "Planning: price, hours and the certificate line above the fold.",
+        "demand": "Cut the insurance block off that page.",
+        "ops": "Checkout asks the state and the licence."
+      },
+      {
+        "title": "3 · Finish",
+        "now": "Certificate when you finish. Finish rate not public.",
+        "desired": "Planning: a day-3 and day-10 nudge. Measure finish.",
+        "demand": "Two emails already written.",
+        "ops": "Someone reads the drop-off."
+      },
+      {
+        "title": "4 · Next licence",
+        "now": "Menu of more courses and insurance.",
+        "desired": "Planning: one next course offered the hour the certificate issues.",
+        "demand": "Completion email with one button.",
+        "ops": "Map of which certificate leads to which."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "51 reviews on a large cumulative base is a thin ask.",
+        "desired": "Planning: review ask in the certificate email.",
+        "demand": "One link.",
+        "ops": "Only after finish, not after purchase."
+      }
+    ],
+    "constraint": "The catalogue is the task list. The system is one licence path with a finish rate and a next step. Confirm the revenue band before writing a full proposal.",
+    "start": [
+      "Ask, or read the checkout: price and usual days-to-finish for NSW owner-builder.",
+      "Put insurance and partner RTO links off that page.",
+      "Send the certificate email with one next course and one review link.",
+      "If lifetime students imply a business well above A$1.5M, park and keep the page as a pattern, not a pursuit."
+    ],
+    "one": "One course page, a finish nudge, and the next unit only after they pass.",
+    "decisions": [
+      "RTO or reseller. Footer names other RTOs.",
+      "Actual annual revenue. Required before pursuit.",
+      "Who Dominic is operationally versus the brand. Not on the homepage."
+    ]
+  },
+  {
+    "slug": "the-gallery-real-estate",
+    "name": "The Gallery Real Estate",
+    "vertical": "Real estate",
+    "place": "Moore Park Gardens / Redfern, NSW",
+    "fit": "88 · check band",
+    "site": "https://www.thegalleryrealestate.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Thomas Tamine. Public site and team page, 18 Dec 2026. Management book size is unknown, so the revenue band is unchecked. Not sent.",
+    "headline": "You already refused sales. The homepage still offers four ways in.",
+    "lead": "The Gallery is a boutique Sydney agency that only manages and leases property. Thomas Tamine is principal. The site says a median 7 days to lease and 4.9 from 171 Google reviews as at 24 October 2026. A landlord still has to choose between switching, renting out, a free rental report, or booking a call. The constraint is one path from first conversation to a signed management, not another service.",
+    "kpis": [
+      [
+        "4.9 · 171",
+        "Google reviews, their figure, 24 Oct 2026"
+      ],
+      [
+        "7 days",
+        "Median days to lease, their claim"
+      ],
+      [
+        "Licence 10103433",
+        "Corporation licence on the footer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        76
+      ],
+      [
+        "Reviews",
+        84
+      ],
+      [
+        "Offer clarity",
+        52
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        60
+      ]
+    ],
+    "score_method": "Website 76: one job is stated, fees and owner guide exist as links, office and phone are public. Offer clarity 52: the sentence is clear, then the page splits into switch, new lease, free report and book a call. Reviews 84: 171 at 4.9 is their published figure, not a live Maps screenshot. Tracking 28: no public count of reports that became agreements, or of days from first call to signed management. Overall is a straight mean. Fit risk: 2026 award lines and an unknown rent roll can sit above A$1.5M. Confirm before a long pursuit.",
+    "search_lead": "Landlords search a switch or a rent appraisal, not a brand. Volumes are not measured.",
+    "keywords": [
+      [
+        "property management Moore Park",
+        "They sit inside Moore Park Gardens",
+        "Not measured"
+      ],
+      [
+        "change property manager Sydney",
+        "The switch page is the offer",
+        "Not measured"
+      ],
+      [
+        "rental appraisal Redfern",
+        "Free rental report is the lead magnet",
+        "Not measured"
+      ],
+      [
+        "property manager inner Sydney",
+        "Boutique, not a sales office",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Sales-led inner-city agencies",
+        "does": "Management is the leftover after the auction.",
+        "take": "Gallery already wins by refusing sales. Do not add a sales desk to look bigger."
+      },
+      {
+        "name": "Large rent-roll brands",
+        "does": "A portal, a call centre, a promised response time.",
+        "take": "Match the response rule. Do not match the headcount."
+      },
+      {
+        "name": "Software and PM coaches",
+        "does": "Named on the site as partners.",
+        "take": "Tools are not the delivery equation. Vacant days and the signed agreement are."
+      },
+      {
+        "name": "World-class boutique PM",
+        "does": "One landlord path, a vacant-day number, a same-week lease review.",
+        "take": "Write that path. Park the other buttons one click down."
+      }
+    ],
+    "capture_gap": "No Maps screenshot. No fee schedule captured in this pass, only that a fees page exists. The 7-day median and 171 reviews are their published claims.",
+    "creative": "The line they already use is the one to keep: we do not sell homes, we look after them. Reviews name Thomas and a team that answers. The useful proof is a landlord who switched because calls had gone to voicemail, then a number: days from the first call to the management agreement.",
+    "money": "No management fee captured here. Planning question, not a forecast: of the last 20 free rental reports, how many booked a call, and how many of those calls signed. That rate is the found revenue. We do not know it.",
+    "money_assumptions": "Revenue band is an ICP estimate, not their books. A rent roll with awards can sit above A$1.5M. Do not quote a revenue lift. Do not treat 7 days to lease as a verified median.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Switch story, free rental report, book a call.",
+        "desired": "Planning: one front door for a landlord who is unhappy or about to lease.",
+        "demand": "The switch page, with the report inside it.",
+        "ops": "Other pages stay, one click down."
+      },
+      {
+        "title": "2 · Report to call",
+        "now": "Report promised within one business day.",
+        "desired": "Planning: count reports that never book the call.",
+        "demand": "One follow-up the next morning.",
+        "ops": "Someone owns the unbooked report list."
+      },
+      {
+        "title": "3 · Call to agreement",
+        "now": "Book a call. Conversion not public.",
+        "desired": "Planning: days from first call to signed management, written down.",
+        "demand": "None. This is the conversation.",
+        "ops": "One checklist Thomas already runs, shared."
+      },
+      {
+        "title": "4 · Lease and stay",
+        "now": "Median 7 days to lease is the claim. Vacant-day list not public.",
+        "desired": "Planning: a weekly vacant list with an owner and a next action.",
+        "demand": "None until a property is empty.",
+        "ops": "The list is the Monday meeting."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Reviews exist. No ask is on the homepage.",
+        "desired": "Planning: ask after the first settled lease, not at the report.",
+        "demand": "One review link.",
+        "ops": "Ask sits on the lease checklist."
+      }
+    ],
+    "constraint": "The product is already one thing. The intake is still a menu. The unplug is the path from report to signed management, counted.",
+    "start": [
+      "Put the free rental report inside the switch path. One button.",
+      "List the last 20 new managements: days from first call to signed agreement.",
+      "List rental reports from the last 30 days that never booked a call. One follow-up each.",
+      "If the rent roll is well above A$1.5M, keep the page as a pattern and do not chase."
+    ],
+    "one": "One landlord path, and a count of reports that never became a call.",
+    "decisions": [
+      "Size of the rent roll. Required before pursuit.",
+      "Whether Thomas still does the first call, or a coordinator does.",
+      "The real management fee. Not captured in this pass."
+    ]
+  },
+  {
+    "slug": "y3-smiles-dental",
+    "name": "Y3 Smiles Dental",
+    "vertical": "Dental",
+    "place": "Broadmeadows, VIC",
+    "fit": "90",
+    "site": "https://y3smilesdental.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Fatima Kurnaz. Public site, fees and AHPRA number, 18 Dec 2026. Not sent.",
+    "headline": "The fees are already on the page. The recall is not.",
+    "lead": "Y3 Smiles is one clinic in Broadmeadows, led by principal dentist Dr Fatima Kurnaz. The site publishes 4.9 from 107 Google ratings, a $229 new-patient check-up, a $199 recall clean, and a from-$65 emergency consult. The homepage then offers four equal doors: pain, check-up, child, or a new smile. The constraint is who is due back, and which emergency call never booked.",
+    "kpis": [
+      [
+        "4.9 · 107",
+        "Google ratings on the homepage"
+      ],
+      [
+        "$229 / $199",
+        "New check-up / routine clean"
+      ],
+      [
+        "DEN0001925511",
+        "AHPRA number on the site"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Reviews",
+        78
+      ],
+      [
+        "Offer clarity",
+        58
+      ],
+      [
+        "Tracking",
+        26
+      ],
+      [
+        "Overall",
+        61
+      ]
+    ],
+    "score_method": "Website 80: fees, hours, address, principal and booking are public. Offer clarity 58: four jobs are named, none is the recall system. Reviews 78: 107 at 4.9 is solid for one clinic; not a live Maps screenshot. Tracking 26: no public recall rate or unbooked-emergency count. Overall is a straight mean. Single clinic and published fees make the ICP band plausible. It is still an estimate.",
+    "search_lead": "People search the job, then the suburb. Volumes are not measured.",
+    "keywords": [
+      [
+        "dentist Broadmeadows",
+        "The homepage job",
+        "Not measured"
+      ],
+      [
+        "emergency dentist Broadmeadows",
+        "A named door, from $65",
+        "Not measured"
+      ],
+      [
+        "kids dentist Broadmeadows",
+        "CDBS bulk bill is published",
+        "Not measured"
+      ],
+      [
+        "check up and clean Broadmeadows",
+        "Two prices are already public",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Northern suburbs multi-chair clinics",
+        "does": "A full fee menu and same-day emergency ads.",
+        "take": "Y3 already has the fees. Do not add more treatments to the first screen."
+      },
+      {
+        "name": "nib network clinics",
+        "does": "They already name First Choice.",
+        "take": "The fund brings a check-up. The recall brings the second one."
+      },
+      {
+        "name": "Cosmetic studios",
+        "does": "Aligners and veneers as the front door.",
+        "take": "Keep the smile conversation behind the check-up, which the site already says."
+      },
+      {
+        "name": "World-class single practice",
+        "does": "A recall interval with a name, and a same-day list of emergency calls that did not book.",
+        "take": "Those two lists are the Monday work."
+      }
+    ],
+    "capture_gap": "No Maps screenshot. Review count is the homepage figure. No email address captured on the homepage.",
+    "creative": "The useful line is already there: call first if it hurts, and we will tell you what to do before you come in. Pair that with the $229 figure so a new patient knows the visit before they arrive. Do not lead with veneers.",
+    "money": "Published prices are the only money facts: $229 new, $199 routine, from $65 emergency, $0 for eligible children under CDBS. Planning question: how many patients are 7 to 14 months past a clean, and how many emergency calls last month did not book. We do not know either number.",
+    "money_assumptions": "Revenue band is an estimate from one clinic and public fees, not their books. No chair count, no show rate, no ad spend.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Four doors and suburb pages.",
+        "desired": "Planning: check-up and emergency as the two front doors.",
+        "demand": "Child and smile one click deeper.",
+        "ops": "Front desk tags the door at booking."
+      },
+      {
+        "title": "2 · Call to chair",
+        "now": "Book online or call. Emergency says call first.",
+        "desired": "Planning: log emergency calls that do not book the from-$65 consult.",
+        "demand": "A same-day text with the booking link.",
+        "ops": "One person owns that list before close."
+      },
+      {
+        "title": "3 · Plan accepted",
+        "now": "Written quote before other treatment. Acceptance not public.",
+        "desired": "Planning: the next visit date is in the quote.",
+        "demand": "None. This is the chair.",
+        "ops": "Fatima's quote template, shared."
+      },
+      {
+        "title": "4 · Recall",
+        "now": "$199 routine clean is published. The due list is not.",
+        "desired": "Planning: patients 7 to 14 months since a clean, one recall.",
+        "demand": "One message, the $199 line, the book link.",
+        "ops": "Run it weekly. Count replies."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "107 ratings. No ask on the first screen.",
+        "desired": "Planning: ask after a completed plan, not after a toothache.",
+        "demand": "Review link.",
+        "ops": "On the recall checklist, not the emergency one."
+      }
+    ],
+    "constraint": "Fees and the principal are already public. The missing system is the due list and the emergency calls that never sat down.",
+    "start": [
+      "Pull patients whose last clean was 7 to 14 months ago. Send one recall with the $199 line.",
+      "For one week, write down every emergency call that did not book.",
+      "Keep veneers and aligners off the first screen.",
+      "Count booked recalls before any new ads."
+    ],
+    "one": "Recall the people already due, and count the emergency calls that never booked.",
+    "decisions": [
+      "Who owns the recall list if Fatima is in the chair.",
+      "Whether the practice software can export a 7 to 14 month due list.",
+      "Real new-patient source mix. Unknown until they say."
+    ]
+  }
+]
