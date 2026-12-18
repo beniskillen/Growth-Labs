@@ -19829,5 +19829,307 @@
       "Ideal course for the 30-day hero.",
       "Whether trained-volume claim changes ICP fit."
     ]
+  },
+  {
+    "slug": "indus-plumb",
+    "name": "Indus Plumb",
+    "vertical": "Trades",
+    "place": "Dulwich Hill, NSW",
+    "fit": "91",
+    "site": "https://www.indusplumb.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Mark Clarkson. Public site + ABN, 18 Dec 2026. Not sent.",
+    "headline": "Mark-named Inner West sole-trader plumber is the wedge. Drain, gas, hot water and bathroom refresh still compete as equals.",
+    "lead": "Indus Plumb is Mark Peter Clarkson's sole-trader plumbing business based in Barnsbury Grove, Dulwich Hill NSW 2203. info@indusplumb.com.au; 0419 523 373. ABN 68 676 816 048; NSW Lic 394593C (plumber, drainer, gas fitter). Career-change owner on the tools; live-and-work Inner West story; also serves North Shore and Eastern Suburbs. Site lists backflow/TMV, drain cleaning/repairs, gas, hot water, leaks, fixtures, roof/gutter, stormwater, bathroom refresh and more as equal tiles. Google reviews on site quote Mark by name and claim 5.0. Fees not published (after-hours call-out fee noted). The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Mark Clarkson",
+        "Sole trader / on tools"
+      ],
+      [
+        "Dulwich Hill",
+        "Inner West base"
+      ],
+      [
+        "Lic 394593C",
+        "Plumber / gas / drain"
+      ],
+      [
+        "5.0 claimed",
+        "Google proof on site"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        90
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        58
+      ]
+    ],
+    "score_method": "Website 90: owner contact, phone, email, ABN and service menu public. Proof 72: named Google quotes on site; review count not independently confirmed. Offer clarity 40: many equal service tiles. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Sole trader treated as inside ICP.",
+    "search_lead": "Locals search plumber Dulwich Hill and blocked drain Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Dulwich Hill",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "blocked drain Inner West Sydney",
+        "Drain door",
+        "Not measured"
+      ],
+      [
+        "hot water plumber Marrickville",
+        "Hot water door",
+        "Not measured"
+      ],
+      [
+        "gas fitter Newtown",
+        "Gas door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West sole traders",
+        "does": "Same tools race.",
+        "take": "Win on Mark-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "National plumbing brands",
+        "does": "Volume race.",
+        "take": "Keep owner-on-tools as measured promise."
+      },
+      {
+        "name": "Emergency call centres",
+        "does": "Speed race.",
+        "take": "Name same-day drain/hot water as counted hero."
+      },
+      {
+        "name": "World-class small plumber",
+        "does": "One pathway, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Quote-to-book unknown. Independent Google count not confirmed.",
+    "creative": "Honest angle is Mark sole trader + Inner West live-and-work. Do not lead with a twenty-tile service grid.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Sole-trader plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Drain, gas, hot water, bathroom refresh equal.",
+        "desired": "Planning: blocked drain or hot water as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Service menu claimed.",
+        "desired": "Planning: named scope after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Go-to plumber implied in reviews.",
+        "desired": "Planning: past clients due without a booked maintenance date.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Reviews on site. Ask not coded.",
+        "desired": "Planning: ask after job complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Mark-named Inner West trust is real. Equal service tiles hide which pathway fills the week.",
+    "start": [
+      "Pick blocked drain or hot water as the only hero for 30 days.",
+      "Log next 10 quotes: booked, stalled, or lost.",
+      "Same-day reply rule on info@.",
+      "One review ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the review.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether second business name R&G Lobster Plumbing changes focus."
+    ]
+  },
+  {
+    "slug": "rival-plumbing",
+    "name": "Rival Plumbing",
+    "vertical": "Trades",
+    "place": "Frenchs Forest, NSW",
+    "fit": "90",
+    "site": "https://rivalplumbing.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Bruce Walker. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Bruce-named boutique Northern Beaches plumber is the wedge. Stormwater, sewer, relining, gas and diagnostic still compete as equals.",
+    "lead": "Rival Plumbing is Bruce Walker's family-owned boutique plumbing company serving Northern Beaches, North Shore and Eastern Suburbs. info@rivalplumbing.com.au; 0419 500 520. PO Box Frenchs Forest NSW 1640; head office listed at Wisemans Ferry. Bruce named with 30+ years in the trade. Services include stormwater drains, sewer drains, commercial waste drainage, pipe relining, gas plumbing and diagnostic plumbing as equal tiles. Claims $0 call-out fees, 10% seniors discount and 100% quality workmanship guarantee. Book Online CTA present. Fees otherwise not published. Google review volume not confirmed on pages fetched. The constraint is one counted pathway strangers can choose — and a book-online-to-job log. Check-band on crew size vs boutique claim.",
+    "kpis": [
+      [
+        "Bruce Walker",
+        "Owner / 30+ years"
+      ],
+      [
+        "Frenchs Forest base",
+        "Beaches / North Shore / East"
+      ],
+      [
+        "$0 call-out claimed",
+        "Booking wedge"
+      ],
+      [
+        "Boutique claim",
+        "Check-band crew size"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        32
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 88: owner story, phone, email, areas and book CTA public. Proof 55: owner tenure strong; Google count not confirmed. Offer clarity 40: six equal service tiles. Tracking 32: book online present; book-to-job rate not public. Overall is a straight mean. Boutique owner-led treated as inside ICP with check-band on crew size.",
+    "search_lead": "Locals search plumber Northern Beaches and blocked drain North Shore. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Northern Beaches",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "blocked drain Frenchs Forest",
+        "Drain door",
+        "Not measured"
+      ],
+      [
+        "gas plumber North Shore Sydney",
+        "Gas door",
+        "Not measured"
+      ],
+      [
+        "pipe relining Eastern Suburbs",
+        "Relining door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer boutique plumbers",
+        "does": "Same tools race.",
+        "take": "Win on Bruce-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "National plumbing brands",
+        "does": "Volume race.",
+        "take": "Keep boutique family-owned as measured promise."
+      },
+      {
+        "name": "Emergency call centres",
+        "does": "Speed race.",
+        "take": "Name $0 call-out drain/gas as counted hero."
+      },
+      {
+        "name": "World-class small plumber",
+        "does": "One pathway, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Book-to-job unknown. Crew size is a check-band. Google proof thin on pages fetched.",
+    "creative": "Honest angle is Bruce owner + boutique Beaches/North Shore. Do not lead with six equal service tiles.",
+    "money": "No job fees on pages fetched. Planning question: online bookings last month that became jobs. Unknown.",
+    "money_assumptions": "Boutique owner-led plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on crew size.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Stormwater, sewer, relining, gas, diagnostic equal.",
+        "desired": "Planning: blocked drain or gas emergency as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / book online.",
+        "desired": "Planning: same-day reply; count bookings that never became jobs.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Service menu claimed.",
+        "desired": "Planning: named scope after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat work implied.",
+        "desired": "Planning: past clients due without a booked maintenance date.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Google review CTA present. Ask not coded.",
+        "desired": "Planning: ask after job complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Bruce-named boutique trust is claimed. Equal service tiles hide which pathway fills the week. Crew size is a check-band.",
+    "start": [
+      "Pick blocked drain or gas emergency as the only hero for 30 days.",
+      "Log next 10 online bookings: job completed, stalled, or lost.",
+      "Same-day reply rule on info@.",
+      "One review ask after each completed job."
+    ],
+    "one": "Name one pathway, count book-to-job, and ask for the review.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether crew size changes ICP check-band."
+    ]
   }
 ]
