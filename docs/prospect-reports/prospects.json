@@ -7836,5 +7836,299 @@
       "Published management fee.",
       "Google review baseline."
     ]
+  },
+  {
+    "slug": "akoya-dental",
+    "name": "Akoya Dental Boutique",
+    "vertical": "Dental",
+    "place": "Bondi Junction, NSW",
+    "fit": "89",
+    "site": "https://www.akoyadental.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Maria Avis. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Maria works personally with all clients is the wedge. Cosmetic, implants and All-on-4 still compete as equals.",
+    "lead": "Akoya Dental Boutique is Dr Maria Avis' Bondi Junction practice (Suite 101, 28 Spring Street). She claims 20 years as a cosmetic dentist in Sydney, works personally with all clients, and publishes clear upfront pricing as a promise. info@akoyadental.com.au and (02) 9386 0700. Check-ups sit beside veneers, implants, All-on-4, orthodontics and facial PRP. The constraint is recall as a counted system — and which new patients start a plan after the first visit.",
+    "kpis": [
+      [
+        "Dr Maria Avis",
+        "Principal / owner"
+      ],
+      [
+        "20 years",
+        "Cosmetic dentist claim"
+      ],
+      [
+        "Bondi Junction",
+        "Suite 101, 28 Spring St"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        76
+      ],
+      [
+        "Proof",
+        38
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        47
+      ]
+    ],
+    "score_method": "Website 76: owner, phone, email and service list are public. Proof 38: experience claims without a Google review metric on fetch. Offer clarity 45: check-up vs cosmetic/implants as equals. Tracking 28: no public recall or treatment start rate. Overall is a straight mean. Single Bondi Junction boutique sits inside the ICP band.",
+    "search_lead": "Locals search dentist Bondi Junction and cosmetic dentist Spring Street. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Bondi Junction Spring Street",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "cosmetic dentist Bondi Junction Maria Avis",
+        "Owner name",
+        "Not measured"
+      ],
+      [
+        "dental implants Bondi Junction boutique",
+        "Implant door",
+        "Not measured"
+      ],
+      [
+        "anxiety dentist Bondi Junction gentle",
+        "Phobia claim",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Boutique Dental Bondi peers",
+        "does": "Same suburb menus.",
+        "take": "Win on Maria-personal + recall, not on tile count."
+      },
+      {
+        "name": "Multi-site Dental Boutique brands",
+        "does": "Cosmetic scale.",
+        "take": "Stay single-site Maria-named."
+      },
+      {
+        "name": "Implant mills",
+        "does": "High-ticket ads.",
+        "take": "Keep check-up engine primary."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One hero offer, due list, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Published dollar fees not on homepage fetch (upfront pricing claimed). Google rating/count not on fetch. Chair/associate count unknown.",
+    "creative": "Honest angle is Maria works with you personally + Bondi Junction. Do not lead with All-on-4 and PRP catalogue.",
+    "money": "No dollar fees on homepage fetch. Planning question: new patients last month that started a plan. Unknown.",
+    "money_assumptions": "Single Bondi Junction boutique practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Full catalogue + Maria personal.",
+        "desired": "Planning: check-up/clean as only hero for 30 days.",
+        "demand": "Cosmetic/implants one click down.",
+        "ops": "Tag source."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone and email.",
+        "desired": "Planning: same-day reply; count abandoned books.",
+        "demand": "None.",
+        "ops": "Own the diary."
+      },
+      {
+        "title": "3 · Start treatment",
+        "now": "Transparent pricing claim.",
+        "desired": "Planning: new patients who started a plan within 14 days.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Recall",
+        "now": "Regular visit language. Due list not public.",
+        "desired": "Planning: patients 7–14 months since a clean.",
+        "demand": "One SMS/email.",
+        "ops": "Someone owns the list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Friends for life claim. Ask not coded.",
+        "desired": "Planning: ask after settled visit.",
+        "demand": "Review link.",
+        "ops": "Checkout checklist."
+      }
+    ],
+    "constraint": "Maria-personal is real. Equal tiles and missing due list hide the money system.",
+    "start": [
+      "Make check-up/clean the only homepage hero for 30 days.",
+      "List last 20 new patients: started plan, stalled, or lost.",
+      "Export patients 7–14 months since a clean.",
+      "One review ask after each settled visit."
+    ],
+    "one": "Lead with the check-up, count treatment starts, and run the due list.",
+    "decisions": [
+      "Published new-patient fee if available on a fees page.",
+      "Google review baseline."
+    ]
+  },
+  {
+    "slug": "mokum-cafe",
+    "name": "Mokum Café & Bar",
+    "vertical": "Hospitality",
+    "place": "Brunswick, VIC",
+    "fit": "90",
+    "site": "https://mokum.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Albert Sikkens. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Only dedicated Dutch cafe in Australia is the wedge. Brunch, bar and events still compete as equals.",
+    "lead": "Mokum Café & Bar is Albert Sikkens' Dutch cafe and bar at 359 Sydney Road, Brunswick (opened Oct 2023). In-house roast coffee, 100+ Dutch/Belgian beers, and Amsterdam-inspired brunch prices are published on the menu. lekker@mokum.au and 0421 147 424. Daytime brunch, all-day snacks, evening drinks and upstairs events share the brand. The constraint is one weekday return system — and which engine pays the rent.",
+    "kpis": [
+      [
+        "Albert Sikkens",
+        "Founder / owner"
+      ],
+      [
+        "359 Sydney Rd",
+        "Brunswick"
+      ],
+      [
+        "Dutch only",
+        "Positioning claim"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        45
+      ],
+      [
+        "Offer clarity",
+        52
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        53
+      ]
+    ],
+    "score_method": "Website 85: founder, address, phone, email, menu prices and events calendar are public. Proof 45: story strong; Google rating/count not on fetch. Offer clarity 52: Dutch wedge clear but brunch/bar/events equal. Tracking 28: no public weekday return count. Overall is a straight mean. Single-site Brunswick venue sits inside the ICP band.",
+    "search_lead": "Locals search Dutch restaurant Melbourne and cafe Sydney Road Brunswick. Volumes not measured.",
+    "keywords": [
+      [
+        "Dutch cafe restaurant Brunswick Melbourne",
+        "Category wedge",
+        "Not measured"
+      ],
+      [
+        "Sydney Road Brunswick brunch",
+        "Suburb home",
+        "Not measured"
+      ],
+      [
+        "Dutch beer bar Melbourne",
+        "Drinks door",
+        "Not measured"
+      ],
+      [
+        "pannenkoek Melbourne Mokum",
+        "Menu signature",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Sydney Road brunch peers",
+        "does": "Generic brunch.",
+        "take": "Keep Dutch-only as the measured promise."
+      },
+      {
+        "name": "European specialty venues",
+        "does": "Niche cuisine.",
+        "take": "Win on weekday returns + email list."
+      },
+      {
+        "name": "Beer-bar specialists",
+        "does": "Evening covers.",
+        "take": "Count evening separately from brunch."
+      },
+      {
+        "name": "World-class single venue",
+        "does": "One primary engine, capture, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Google review rating/count not on fetch. Cover mix brunch vs evening unknown.",
+    "creative": "Honest angle is Albert + only Dutch cafe + Brunswick. Do not lead with a three-engine brochure.",
+    "money": "Menu prices public (e.g. avo toast $17, uitsmijter $19, stamppot $26). Planning question: Mon–Thu covers vs weekend. Unknown.",
+    "money_assumptions": "Single-site Brunswick cafe/bar opened 2023 treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Brunch + bar + events equal.",
+        "desired": "Planning: weekday Dutch brunch as only hero for 30 days.",
+        "demand": "Events one click down.",
+        "ops": "Tag ticket type."
+      },
+      {
+        "title": "2 · Capture",
+        "now": "Email on site. List use unknown.",
+        "desired": "Planning: Dutch market / conversation night list capture.",
+        "demand": "One email ask on receipt.",
+        "ops": "Own the list."
+      },
+      {
+        "title": "3 · Weekday return",
+        "now": "Safe place claim. Return rate unknown.",
+        "desired": "Planning: count Mon–Thu regulars this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Evening / events",
+        "now": "Beer list + upstairs events named.",
+        "desired": "Planning: evening covers and event enquiry-to-booked.",
+        "demand": "One events CTA.",
+        "ops": "Separate calendar."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Community events. Ask not coded.",
+        "desired": "Planning: review ask after settled visit.",
+        "demand": "Review link.",
+        "ops": "Close-of-day checklist."
+      }
+    ],
+    "constraint": "Dutch-only positioning is real. Equal engines hide which one pays the rent.",
+    "start": [
+      "Pick weekday brunch as the only hero for 30 days.",
+      "Count Mon–Thu covers vs Sat–Sun for two weeks.",
+      "Capture emails for Dutch market / conversation nights.",
+      "One review ask after each settled visit."
+    ],
+    "one": "Name the primary engine, count weekday returns, and capture the list.",
+    "decisions": [
+      "Google review baseline.",
+      "Evening hours confirmation for outreach timing."
+    ]
   }
 ]
