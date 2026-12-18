@@ -34325,5 +34325,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether Hindi/Chinese language capability leads messaging."
     ]
+  },
+  {
+    "slug": "small-talk-coffee",
+    "name": "Small Talk Coffee & Snacks",
+    "vertical": "Hospitality",
+    "place": "Dulwich Hill, NSW",
+    "fit": "89",
+    "site": "https://www.smalltalkcoffee.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Samuel Terrey. Public site, 18 Dec 2026. Not sent. Phone-only.",
+    "headline": "Samuel-named one-man Dulwich Hill bagel café is the wedge. Coffee and bagels still compete as equals.",
+    "lead": "Small Talk Coffee & Snacks is Samuel Terrey's one-man café at Shop 2/355 New Canterbury Road, Dulwich Hill NSW 2203. Phone-only 0409 503 641 — no public email on pages fetched. Former Mecca barista; Montreal-style bagels and specialty coffee. The constraint is one counted pathway strangers can choose — and a first-visit-to-return log.",
+    "kpis": [
+      [
+        "Samuel Terrey",
+        "Owner on tools"
+      ],
+      [
+        "One-man show",
+        "Capacity"
+      ],
+      [
+        "Dulwich Hill",
+        "Local base"
+      ],
+      [
+        "Bagels + coffee",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        72
+      ],
+      [
+        "Proof",
+        50
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        51
+      ]
+    ],
+    "score_method": "Website 72: phone and menu story public; no email. Proof 50: press coverage; thin review count on pages fetched. Offer clarity 55: bagels and coffee clearer than most. Tracking 25: no public first-visit-to-return. Overall is a straight mean. Sole café treated as inside ICP.",
+    "search_lead": "Locals search cafe Dulwich Hill and bagels Dulwich Hill. Volumes not measured.",
+    "keywords": [
+      [
+        "cafe Dulwich Hill",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "bagels Dulwich Hill",
+        "Bagel door",
+        "Not measured"
+      ],
+      [
+        "coffee New Canterbury Road",
+        "Coffee door",
+        "Not measured"
+      ],
+      [
+        "breakfast Dulwich Hill",
+        "Breakfast door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Dulwich Hill cafés",
+        "does": "Same morning race.",
+        "take": "Win on Samuel reply SLA and one named hero."
+      },
+      {
+        "name": "Chain coffee brands",
+        "does": "Convenience race.",
+        "take": "Keep one-man bagel café as measured promise."
+      },
+      {
+        "name": "Delivery marketplace ads",
+        "does": "Platform race.",
+        "take": "Name weekday bagels as counted hero if chosen."
+      },
+      {
+        "name": "World-class small hospitality",
+        "does": "One pathway, visit log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "No public email. First-visit-to-return unknown. Review volume not counted.",
+    "creative": "Honest angle is Samuel as the one-man bagel and coffee shop on New Canterbury Road. Do not invent equal channel tiles.",
+    "money": "No confirmed average spend. Planning question: first visits last month that returned. Unknown.",
+    "money_assumptions": "Sole café treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Coffee and bagels equal.",
+        "desired": "Planning: weekday bagels or specialty coffee as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag visit type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Walk-in / phone.",
+        "desired": "Planning: same-day reply on catering enquiries; count first visits that never returned.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Menu focused.",
+        "desired": "Planning: named catering package after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Enquiry sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Community café claimed; system not coded.",
+        "desired": "Planning: past customers due without a return visit.",
+        "demand": "One reminder.",
+        "ops": "Simple list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed catering or regular visit block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One-man bagel story is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick weekday bagels or specialty coffee as the only hero for 30 days.",
+      "Log first-visit-to-return for two weeks.",
+      "Same-day reply rule on 0409.",
+      "One referral ask after each completed catering job."
+    ],
+    "one": "Name one pathway, count first-visit-to-return, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether catering stays secondary."
+    ]
+  },
+  {
+    "slug": "ademus-business",
+    "name": "Ademus Business Solutions",
+    "vertical": "Accounting",
+    "place": "Leichhardt, NSW",
+    "fit": "89",
+    "site": "https://ademus.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Lina De Marco. Public site, 18 Dec 2026. Not sent. Check-band: supported by professional team.",
+    "headline": "Lina-named Leichhardt CA principal is the wedge. Tax, bookkeeping and SMSF engines still compete as equals.",
+    "lead": "Ademus Business Solutions is led by principal Lina De Marco at Unit 1A / 267-277 Norton Street, Leichhardt NSW 2040. lina@ademus.com.au; 0404 003 670 / 02 7226 2346. CA with 25+ years; registered tax agent and SMSF auditor. Check-band: site says she is supported by professional accountants, bookkeepers, tax experts and finance brokers. The constraint is one counted pathway strangers can choose — and a discovery-to-engagement log.",
+    "kpis": [
+      [
+        "Lina De Marco",
+        "Principal CA"
+      ],
+      [
+        "25+ years",
+        "Tenure"
+      ],
+      [
+        "Leichhardt Norton St",
+        "Local base"
+      ],
+      [
+        "SMSF auditor",
+        "Credential"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        82
+      ],
+      [
+        "Proof",
+        58
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        53
+      ]
+    ],
+    "score_method": "Website 82: email, phones and credentials public. Proof 58: CA/tax/SMSF auditor claims. Offer clarity 42: tax/bookkeeping/SMSF equal. Tracking 28: no public discovery-to-engagement. Overall is a straight mean. Principal accountant treated as inside ICP with check-band on team.",
+    "search_lead": "Locals search accountant Leichhardt and SMSF auditor Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "accountant Leichhardt",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "tax agent Inner West",
+        "Tax door",
+        "Not measured"
+      ],
+      [
+        "SMSF auditor Sydney",
+        "SMSF door",
+        "Not measured"
+      ],
+      [
+        "bookkeeper Leichhardt",
+        "Bookkeeping door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Leichhardt sole accountants",
+        "does": "Same compliance race.",
+        "take": "Win on Lina reply SLA and one named hero."
+      },
+      {
+        "name": "Mid-tier CBD firms",
+        "does": "Brand race.",
+        "take": "Keep women-led Inner West advice as measured promise."
+      },
+      {
+        "name": "Online bookkeeping ads",
+        "does": "Price race.",
+        "take": "Name SMSF audit or tax planning as counted hero if chosen."
+      },
+      {
+        "name": "World-class small practice",
+        "does": "One pathway, discovery log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Team size unresolved. Discovery-to-engagement unknown. Fee schedule not on pages fetched.",
+    "creative": "Honest angle is Lina as the Leichhardt CA and SMSF auditor who mentors clients. Do not invent equal engine tiles.",
+    "money": "No confirmed fee schedule on pages fetched. Planning question: discoveries last month that engaged. Unknown.",
+    "money_assumptions": "Principal accountant treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on team.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Tax, bookkeeping and SMSF equal.",
+        "desired": "Planning: SMSF audit or tax planning as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Email / phone; meetings by appointment.",
+        "desired": "Planning: same-day reply; count discoveries that never engaged.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Advisory claimed.",
+        "desired": "Planning: named package after first meeting.",
+        "demand": "One checklist.",
+        "ops": "Engagement letter."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Long-term claimed; system not coded.",
+        "desired": "Planning: clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed tax or SMSF engagement.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Lina-named CA trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick SMSF audit or tax planning as the only hero for 30 days.",
+      "Log discovery-to-engagement for two weeks.",
+      "Same-day reply rule on lina@ / 0404.",
+      "One referral ask after each completed tax or SMSF engagement."
+    ],
+    "one": "Name one pathway, count discovery-to-engagement, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether team size changes sole-principal fit."
+    ]
   }
 ]
