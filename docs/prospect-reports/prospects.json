@@ -2514,5 +2514,301 @@
       "How much of the file runs without Tejal.",
       "Published full package price sheet Tejal will allow."
     ]
+  },
+  {
+    "slug": "ezpz-property",
+    "name": "EZPZ Property Management",
+    "vertical": "Real estate",
+    "place": "Melbourne, VIC",
+    "fit": "91",
+    "site": "https://ezpzproperty.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Daniel Hillier. Public site, published fee and Google review claims, 18 Dec 2026. Not sent.",
+    "headline": "The fee and the reply promise are clear. The intake still needs a counted path.",
+    "lead": "EZPZ is boutique residential property management in Melbourne, founded by landlord-turned-operator Daniel Hillier. The site publishes a flat 5.45% + GST management fee, no lock-in, a written reply within 24 hours, 5.0 from 220-plus Google reviews, and a 9-day average time to rent as their claim. Free appraisals lead into a three-step switch. The constraint is whether appraisals become signed managements, and whether vacant days stay a weekly owned list.",
+    "kpis": [
+      [
+        "5.45% + GST",
+        "Published flat management fee"
+      ],
+      [
+        "5.0 · 220+",
+        "Google reviews on the homepage"
+      ],
+      [
+        "24 hrs",
+        "Written reply guarantee"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        86
+      ],
+      [
+        "Reviews",
+        88
+      ],
+      [
+        "Offer clarity",
+        72
+      ],
+      [
+        "Tracking",
+        34
+      ],
+      [
+        "Overall",
+        70
+      ]
+    ],
+    "score_method": "Website 86: fee, guarantee, process, phone, email and address are public. Offer clarity 72: one job (management) with a clear price; appraisal and switch path are named. Reviews 88: 220-plus at 5.0 is their figure. Tracking 34: no public appraisal-to-signed rate. Overall is a straight mean. Boutique PM with published fee makes the ICP band plausible; confirm rent-roll size before a long pursuit.",
+    "search_lead": "Landlords search a switch or a flat fee. Volumes not measured.",
+    "keywords": [
+      [
+        "property management Melbourne flat fee",
+        "Their published wedge",
+        "Not measured"
+      ],
+      [
+        "change property manager Melbourne",
+        "Switch path on the site",
+        "Not measured"
+      ],
+      [
+        "property manager St Kilda Road",
+        "Office address",
+        "Not measured"
+      ],
+      [
+        "rental appraisal Melbourne",
+        "Free appraisal lead magnet",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Sales-led agencies",
+        "does": "Management as leftovers after auction.",
+        "take": "EZPZ already wins by being PM-only in practice. Keep that."
+      },
+      {
+        "name": "Large rent-roll brands",
+        "does": "Call centres and rotating PMs.",
+        "take": "Match the 24-hour reply. Do not match headcount."
+      },
+      {
+        "name": "Other boutique flat-fee PMs",
+        "does": "Published fees and no lock-in.",
+        "take": "Differentiate on kept reply-time and vacant-day count."
+      },
+      {
+        "name": "World-class boutique PM",
+        "does": "One landlord path, vacant-day number, same-week lease review.",
+        "take": "Write those numbers."
+      }
+    ],
+    "capture_gap": "No Maps screenshot. 9-day average and 220+ reviews are their claims. Rent-roll size unknown — check band if large.",
+    "creative": "Reviews already say Daniel answers. Use the flat fee and 24-hour reply as the honest proof. Do not invent vacancy savings.",
+    "money": "Published fee is 5.45% + GST with inclusions listed. Planning question: of the last 20 free appraisals, how many signed, and days from appraisal to authority. Unknown.",
+    "money_assumptions": "ICP band estimated. A 220-review rent roll can sit near or above A$1.5M. Confirm before pursuit. Do not treat 9 days as verified.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Flat-fee story and free appraisal.",
+        "desired": "Planning: one front door for unhappy landlords.",
+        "demand": "Switch page with appraisal inside it.",
+        "ops": "Tag appraisal vs inbound call."
+      },
+      {
+        "title": "2 · Appraisal to authority",
+        "now": "Appraisal in 24 hours. Conversion not public.",
+        "desired": "Planning: count appraisals that never sign.",
+        "demand": "One follow-up next morning.",
+        "ops": "Own the unbooked appraisal list."
+      },
+      {
+        "title": "3 · Onboarding",
+        "now": "Three-step switch. Time-to-live unknown.",
+        "desired": "Planning: days from signed authority to first rent cycle, written down.",
+        "demand": "None.",
+        "ops": "Checklist Daniel already runs, shared."
+      },
+      {
+        "title": "4 · Lease and stay",
+        "now": "9-day average claim. Vacant list not public.",
+        "desired": "Planning: weekly vacant list with next action.",
+        "demand": "None until empty.",
+        "ops": "Monday meeting is the list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "220-plus reviews. Ask not on homepage.",
+        "desired": "Planning: ask after first settled lease under EZPZ.",
+        "demand": "Review link.",
+        "ops": "On lease checklist."
+      }
+    ],
+    "constraint": "The product and price are already clear. The unplug is appraisal-to-signed and vacant days, counted.",
+    "start": [
+      "List the last 20 appraisals: signed or not, days to authority.",
+      "List vacant properties this week with next action and owner.",
+      "Keep the fee line on the first screen. Do not add sales.",
+      "If the rent roll is well above A$1.5M, keep as pattern and do not chase."
+    ],
+    "one": "Count appraisals that never signed, and run a weekly vacant list.",
+    "decisions": [
+      "Size of the rent roll. Required before pursuit.",
+      "Whether Daniel still does every first call.",
+      "Real source mix of new managements."
+    ]
+  },
+  {
+    "slug": "nuts-and-volts-electrical",
+    "name": "Nuts & Volts Electrical",
+    "vertical": "Trades",
+    "place": "Adelaide / Southern Adelaide, SA",
+    "fit": "88",
+    "site": "https://nutsandvoltselectrical.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Cormac Callum. Public site and Google review widgets, 18 Dec 2026. Licence number not on the homepage fetch. Not sent.",
+    "headline": "Cormac is the product. Residential, commercial and industrial still share the menu.",
+    "lead": "Nuts & Volts is owner-operated electrical in Adelaide. Reviews and the homepage say you get Cormac from start to finish, with 5.0 from 127 Google reviews. The site then offers residential, commercial, industrial and rental-property maintenance as equal doors. The constraint is two offers that keep the diary full without pretending to be three businesses.",
+    "kpis": [
+      [
+        "5.0 · 127",
+        "Google reviews on the homepage"
+      ],
+      [
+        "Owner-operated",
+        "Cormac start to finish"
+      ],
+      [
+        "cormac@…",
+        "Direct email on the site"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        62
+      ],
+      [
+        "Reviews",
+        86
+      ],
+      [
+        "Offer clarity",
+        38
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        53
+      ]
+    ],
+    "score_method": "Website 62: phone, email and owner promise are public; licence and fees are not on the homepage fetch. Offer clarity 38: residential, commercial and industrial as equals. Reviews 86: 127 at 5.0 is strong. Tracking 24: no public quote-to-book rate. Overall is a straight mean. Solo-led trade fits the band; confirm commercial share.",
+    "search_lead": "Demand is job-shaped. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician southern Adelaide",
+        "Service area on the title",
+        "Not measured"
+      ],
+      [
+        "emergency electrician Adelaide",
+        "Emergency CTA on homepage",
+        "Not measured"
+      ],
+      [
+        "kitchen renovation electrician Adelaide",
+        "Reviews name reno and kitchen work",
+        "Not measured"
+      ],
+      [
+        "rental property electrician Adelaide",
+        "Named maintenance door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Same-day Adelaide sparkies",
+        "does": "Short list and a phone.",
+        "take": "Cormac already wins on being the person. Shorten the menu."
+      },
+      {
+        "name": "Multi-crew commercial firms",
+        "does": "Industrial scale.",
+        "take": "Park industrial unless it is already the diary."
+      },
+      {
+        "name": "Property-manager preferred lists",
+        "does": "Rental maintenance contracts.",
+        "take": "That can be the second offer if reply-time is kept."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "Two offers and a missed-call text.",
+        "take": "Write those two."
+      }
+    ],
+    "capture_gap": "No licence number on homepage fetch. No fees. Footer still has placeholder text. Surname Callum taken from a Google review naming 'Cormac Callum'.",
+    "creative": "Reviews say prompt, tidy, Cormac by name, fair price. Use that. Not full-service industrial.",
+    "money": "No prices published. Planning question: residential quotes last month that became jobs, and rental-manager leads that became retained work. Unknown.",
+    "money_assumptions": "ICP band estimated. Commercial/industrial share could change the band. Confirm.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Broad SEO site and reviews.",
+        "desired": "Planning: residential + rental maintenance only on the hero.",
+        "demand": "Commercial one click down.",
+        "ops": "Tag leads."
+      },
+      {
+        "title": "2 · Quote",
+        "now": "Email quotes mentioned in reviews. Kept rate unknown.",
+        "desired": "Planning: log time-to-quote.",
+        "demand": "Missed-call text.",
+        "ops": "Quote template."
+      },
+      {
+        "title": "3 · Booked job",
+        "now": "Cormac schedules.",
+        "desired": "Planning: weekly capacity.",
+        "demand": "None.",
+        "ops": "One calendar."
+      },
+      {
+        "title": "4 · Second job",
+        "now": "People save his number. No system.",
+        "desired": "Planning: maintenance date on invoice.",
+        "demand": "One line.",
+        "ops": "Date in system."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "127 reviews. Ask not coded.",
+        "desired": "Planning: ask day of job.",
+        "demand": "SMS review link.",
+        "ops": "Cormac sends it."
+      }
+    ],
+    "constraint": "Three sectors is a task list. Residential plus one retained channel is a system.",
+    "start": [
+      "Log next 10 quotes: time-to-first-reply and won/lost.",
+      "Promote residential and rental maintenance only for 30 days.",
+      "One missed-call text. Cormac still prices the job.",
+      "Review ask on the last invoice."
+    ],
+    "one": "Measure quote conversion on residential work, and keep one retained rental channel.",
+    "decisions": [
+      "Confirm full legal name and licence number.",
+      "Whether commercial/industrial is real revenue or homepage wishful.",
+      "Crew size beyond Cormac."
+    ]
   }
 ]
