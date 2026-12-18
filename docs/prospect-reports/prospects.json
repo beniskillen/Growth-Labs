@@ -76667,5 +76667,299 @@
       "Same-day reply SLA?",
       "Quote log owner?"
     ]
+  },
+  {
+    "slug": "dk-plumbing",
+    "name": "DK Plumbing",
+    "vertical": "Trades",
+    "place": "Wellington Point / Redlands, QLD",
+    "fit": "86",
+    "site": "https://dkplumbing.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dave Kiddy. Firm site, 18 Dec 2026. Not sent. Soft multi-service check.",
+    "headline": "Dave-named Redlands owner plumber is the wedge. Soft equal plumbing and gas pathways still compete.",
+    "lead": "DK Plumbing is Dave Kiddy's owner-operated practice based in Wellington Point QLD 4160, servicing Redlands and Brisbane bayside. info@dkplumbing.com.au; 07 4270 8901. Soft check-band: multi-service (plumbing + gas fitting). QBCC 53736; Gas Licence L91032; Plumbing and Drainage Licence 15010990; ABN 16 389 514 382. Solo named owner. Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-quoted job log.",
+    "kpis": [
+      [
+        "Dave Kiddy",
+        "Named owner"
+      ],
+      [
+        "Wellington Point Redlands",
+        "Base"
+      ],
+      [
+        "QBCC 53736",
+        "Licence"
+      ],
+      [
+        "Soft plumbing+gas",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        58
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        48
+      ]
+    ],
+    "score_method": "Website 58: clear owner site. Proof 68: named Dave. Offer clarity 40: equal pathways. Tracking 24: no public quote rate. Overall mean.",
+    "search_lead": "Locals search plumber Redlands and plumber Wellington Point. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Redlands",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "plumber Wellington Point",
+        "Suburb door",
+        "Not measured"
+      ],
+      [
+        "gas fitter Cleveland",
+        "Gas door",
+        "Not measured"
+      ],
+      [
+        "emergency plumber Capalaba",
+        "Emergency door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Redlands plumbers",
+        "does": "Same suburb race.",
+        "take": "Win on Dave reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-crew plumbing firms",
+        "does": "Scale race.",
+        "take": "Keep named owner continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft multi-service. Enquiry-to-quoted-job unknown.",
+    "creative": "Honest angle is Dave as the Redlands plumber you deal with. Do not invent equal service tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that quoted. Unknown.",
+    "money_assumptions": "Named Redlands owner plumber treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft multi-service check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Plumbing and gas listed as equals.",
+        "desired": "Planning: one hero job type for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / callback book path.",
+        "desired": "Planning: same-day reply; count enquiries that never quoted.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Job by call; pack not coded publicly.",
+        "desired": "Planning: named first-job scope after call.",
+        "demand": "One checklist.",
+        "ops": "Call note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-quoted job log Dave owns.",
+    "start": "Pick one hero job type for 30 days. Count enquiries that never quoted.",
+    "one": "Dave replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero job type for 30 days?",
+      "Same-day reply SLA?",
+      "Quote log owner?"
+    ]
+  },
+  {
+    "slug": "amplus-electrical-and-air",
+    "name": "Amplus Electrical & Air",
+    "vertical": "Trades",
+    "place": "Capalaba / Redlands, QLD",
+    "fit": "86",
+    "site": "https://ampluselectricalandair.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Aaron Ross. Firm site, 18 Dec 2026. Not sent. Soft dual-modality check.",
+    "headline": "Aaron-named Capalaba one-man electrician is the wedge. Soft equal electrical and AC pathways still compete.",
+    "lead": "Amplus Electrical & Air is Aaron Ross's one-man owner practice based in Capalaba QLD 4157, founded 2024, servicing Redlands and Brisbane Bayside. info@ampluselectricalandair.com.au; 0419 014 146. Soft check-band: dual modality (electrical + air conditioning / ARCtick). QLD Lic 1500996; ARC L183747. Google 5.0 from 67+ reviews claimed. Solo named owner. The constraint is one counted pathway strangers can choose — and an enquiry-to-quoted job log.",
+    "kpis": [
+      [
+        "Aaron Ross",
+        "Named owner"
+      ],
+      [
+        "Capalaba Redlands",
+        "Base"
+      ],
+      [
+        "Est. 2024",
+        "Tenure"
+      ],
+      [
+        "67+ Google reviews",
+        "Proof sample"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        64
+      ],
+      [
+        "Proof",
+        76
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        26
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 64: clear owner site. Proof 76: named Aaron + review sample. Offer clarity 40: equal electrical/AC. Tracking 26: no public quote rate. Overall mean.",
+    "search_lead": "Locals search electrician Capalaba and air conditioning Capalaba. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Capalaba",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "air conditioning Capalaba",
+        "AC door",
+        "Not measured"
+      ],
+      [
+        "electrician Cleveland",
+        "Suburb door",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Redlands",
+        "Upgrade door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Redlands electricians",
+        "does": "Same suburb race.",
+        "take": "Win on Aaron reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-crew electrical firms",
+        "does": "Scale race.",
+        "take": "Keep named owner continuity as measured."
+      },
+      {
+        "name": "Directory aggregators",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft dual-modality. Enquiry-to-quoted-job unknown.",
+    "creative": "Honest angle is Aaron as the Capalaba electrician you deal with. Do not invent equal service tiles as the hero.",
+    "money": "Upfront pricing claimed; amounts not published. Planning question: enquiries last month that quoted. Unknown.",
+    "money_assumptions": "Named Capalaba one-man electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft dual-modality check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Electrical and AC listed as equals.",
+        "desired": "Planning: one hero job type for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never quoted.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Upfront pricing claimed.",
+        "desired": "Planning: named first-job scope after call.",
+        "demand": "One checklist.",
+        "ops": "Call note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-quoted job log Aaron owns.",
+    "start": "Pick one hero job type for 30 days. Count enquiries that never quoted.",
+    "one": "Aaron replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero job type for 30 days?",
+      "Same-day reply SLA?",
+      "Quote log owner?"
+    ]
   }
 ]
