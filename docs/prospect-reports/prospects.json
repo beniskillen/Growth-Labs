@@ -47613,5 +47613,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether past dual-practice history needs a harder check before proposal."
     ]
+  },
+  {
+    "slug": "rd-chiro",
+    "name": "RD Chiro",
+    "vertical": "Chiropractic",
+    "place": "Leichhardt / Kingsgrove, NSW",
+    "fit": "88",
+    "site": "https://rdchiro.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Renato DeBari. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Renato-named clinic-director chiro is the wedge. Leichhardt and Kingsgrove addresses still compete — geography must be checked.",
+    "lead": "RD Chiro is Dr Renato DeBari's chiropractic practice. spine@rdchiro.com.au; 0450 771 369. Site and healthdirect list 2/151 Norton St, Leichhardt (inside Infit 24/7); contact page also shows Shop 4, 11 Mashman Ave, Kingsgrove — HARD check-band for dual-site / primary base. AHPRA CHI0002596689 claimed. Specialises in lower back, neck, headaches, sports injuries and rehab. Fees not published. The constraint is one counted pathway strangers can choose — and a new-patient-to-plan log.",
+    "kpis": [
+      [
+        "Dr Renato DeBari",
+        "Clinic director"
+      ],
+      [
+        "AHPRA CHI0002596689",
+        "Registration"
+      ],
+      [
+        "Leichhardt + Kingsgrove",
+        "Dual address check"
+      ],
+      [
+        "10+ years claimed",
+        "Tenure"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        82
+      ],
+      [
+        "Proof",
+        58
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 82: director named, phone and email public; dual addresses muddy geography. Proof 58: credentials claimed; review volume not verified. Offer clarity 40: back/neck/sports equal. Tracking 28: no public new-patient-to-plan rate. Overall is a straight mean. Principal chiro treated as inside ICP with HARD dual-site check-band.",
+    "search_lead": "Locals search chiropractor Leichhardt and chiropractor Kingsgrove. Volumes not measured.",
+    "keywords": [
+      [
+        "chiropractor Leichhardt",
+        "Norton St door",
+        "Not measured"
+      ],
+      [
+        "chiropractor Kingsgrove",
+        "South door",
+        "Not measured"
+      ],
+      [
+        "sports chiropractor Inner West",
+        "Sports door",
+        "Not measured"
+      ],
+      [
+        "sciatica chiropractor Leichhardt",
+        "Pain door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Leichhardt chiros",
+        "does": "Same tools race.",
+        "take": "Win on Renato reply SLA once geography is clear."
+      },
+      {
+        "name": "Multi-practitioner clinics",
+        "does": "Roster race.",
+        "take": "Keep clinic-director promise as measured."
+      },
+      {
+        "name": "Physio / osteo peers",
+        "does": "Category race.",
+        "take": "Name one counted door."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, plan log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Dual addresses unresolved. Fees not published. New-patient-to-plan unknown.",
+    "creative": "Honest angle is Renato as the clinic director — after confirming which suburb is primary. Do not invent equal specialty tiles.",
+    "money": "No fees on pages fetched. Planning question: new patients last month who started a plan. Unknown.",
+    "money_assumptions": "Principal chiro treated as inside A$200k–A$1.5M unless Ben has contrary evidence. HARD check-band on dual-site capacity/geography.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Back, neck, sports and headaches equal.",
+        "desired": "Planning: lower-back / sciatica as only hero for 30 days after primary suburb confirmed.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / 7-day availability claim.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Techniques listed; plan not coded.",
+        "desired": "Planning: named care plan after first visit.",
+        "demand": "One checklist.",
+        "ops": "Visit sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Recall assumed; system not coded.",
+        "desired": "Planning: past patients due without a booked revisit cue.",
+        "demand": "One reminder.",
+        "ops": "Patient list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed plan block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Renato-named director trust is claimed. Dual-site geography and equal engines hide which pathway fills the week.",
+    "start": [
+      "Confirm primary clinic suburb before any proposal.",
+      "Pick lower-back / sciatica as the only hero for 30 days if Leichhardt holds.",
+      "Log new-patient-to-plan for two weeks.",
+      "Same-day reply rule on spine@ / 0450."
+    ],
+    "one": "Confirm geography, name one pathway, count new-patient-to-plan, and ask for the referral.",
+    "decisions": [
+      "Is Leichhardt or Kingsgrove the primary site?",
+      "Ideal pathway for the 30-day hero."
+    ]
+  },
+  {
+    "slug": "tim-hulbert-osteopath",
+    "name": "Dr Tim Hulbert Osteopath",
+    "vertical": "Osteopathy",
+    "place": "Bondi Junction, NSW",
+    "fit": "90",
+    "site": "https://drtimhulbert.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Tim Hulbert. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Tim-named Bondi Junction osteopath is the wedge. Host clinics and equal treatment doors still compete.",
+    "lead": "Dr Tim Hulbert Osteopath is Tim Hulbert's practice based at Suite 809, 251 Oxford Street, Bondi Junction (Harley Place Health), with Whole Path Wellness also named on the site. timhulbert@rocketmail.com; 0411 516 282. Soft check-band for host-clinic rooms rather than a owned street-front. Osteopathy and acupuncture/THOR branding appear on booking pages. Fees not fully mapped here. The constraint is one counted pathway strangers can choose — and a new-patient-to-plan log.",
+    "kpis": [
+      [
+        "Dr Tim Hulbert",
+        "Named osteopath"
+      ],
+      [
+        "Bondi Junction Oxford St",
+        "Eastern Suburbs"
+      ],
+      [
+        "Harley Place / Whole Path hosts",
+        "Room check"
+      ],
+      [
+        "Email + phone public",
+        "Reach"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        86
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        53
+      ]
+    ],
+    "score_method": "Website 86: practitioner named, phone, email and suite address public. Proof 55: tenure/reviews not strongly evidenced on pages fetched. Offer clarity 42: osteopathy and adjunct doors equal. Tracking 28: no public new-patient-to-plan rate. Overall is a straight mean. Solo osteopath treated as inside ICP with soft host-clinic check-band.",
+    "search_lead": "Locals search osteopath Bondi Junction and osteopath Eastern Suburbs. Volumes not measured.",
+    "keywords": [
+      [
+        "osteopath Bondi Junction",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "osteopath Eastern Suburbs",
+        "Corridor",
+        "Not measured"
+      ],
+      [
+        "acupuncture Bondi Junction",
+        "Adjunct door",
+        "Not measured"
+      ],
+      [
+        "back pain osteopath Bondi",
+        "Pain door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Bondi Junction osteos",
+        "does": "Same tools race.",
+        "take": "Win on Tim reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-practitioner host clinics",
+        "does": "Roster race.",
+        "take": "Keep Tim-named continuity as measured promise."
+      },
+      {
+        "name": "Physio / chiro peers",
+        "does": "Category race.",
+        "take": "Name one counted door."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One pathway, plan log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Host vs owned rooms unclear. Fees not fully published. New-patient-to-plan unknown.",
+    "creative": "Honest angle is Tim as the Bondi Junction osteopath you book by name. Do not invent equal adjunct tiles as the hero.",
+    "money": "Fees not fully mapped on pages fetched. Planning question: new patients last month who started a plan. Unknown.",
+    "money_assumptions": "Solo osteopath treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft check-band on host-clinic model.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Osteopathy and adjunct doors equal.",
+        "desired": "Planning: back/neck pain osteopathy as only hero for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / online book.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Session types listed; plan not coded.",
+        "desired": "Planning: named care plan after first visit.",
+        "demand": "One checklist.",
+        "ops": "Visit sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Recall assumed; system not coded.",
+        "desired": "Planning: past patients due without a booked revisit cue.",
+        "demand": "One reminder.",
+        "ops": "Patient list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed plan block.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Tim-named trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick back/neck pain osteopathy as the only hero for 30 days.",
+      "Log new-patient-to-plan for two weeks.",
+      "Same-day reply rule on timhulbert@ / 0411.",
+      "One referral ask after each completed plan block."
+    ],
+    "one": "Name one pathway, count new-patient-to-plan, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether host-clinic model needs a harder check before proposal."
+    ]
   }
 ]
