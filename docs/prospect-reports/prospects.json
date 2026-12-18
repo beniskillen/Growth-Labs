@@ -73433,5 +73433,593 @@
       "Same-day reply SLA?",
       "Quote log owner?"
     ]
+  },
+  {
+    "slug": "emmi-coupe-osteopathy",
+    "name": "Emmi Coupe Osteopathy",
+    "vertical": "Osteopathy",
+    "place": "Cairns / Edge Hill, QLD",
+    "fit": "86",
+    "site": "https://www.emmicoupeosteopathy.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Emmi Coupe. Firm site, 18 Dec 2026. Not sent.",
+    "headline": "Emmi-named Cairns sole osteopath is the wedge. One counted pathway still needs to win the homepage.",
+    "lead": "Emmi Coupe Osteopathy is Dr Emmi Coupe's sole practice at 77 Woodward Street, Edge Hill, Cairns. emmicoupeosteopathy@gmail.com; 0418 723 227. Solo named practitioner on pages fetched. Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-booked consult log.",
+    "kpis": [
+      [
+        "Emmi Coupe",
+        "Named principal"
+      ],
+      [
+        "Edge Hill Cairns",
+        "Base"
+      ],
+      [
+        "Sole osteopath",
+        "Solo"
+      ],
+      [
+        "Phone + email",
+        "Book path"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        58
+      ],
+      [
+        "Proof",
+        66
+      ],
+      [
+        "Offer clarity",
+        44
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        48
+      ]
+    ],
+    "score_method": "Website 58: clear sole site. Proof 66: named Emmi. Offer clarity 44: single modality. Tracking 24: no public book rate. Overall mean.",
+    "search_lead": "Locals search osteopath Cairns and osteopath Edge Hill. Volumes not measured.",
+    "keywords": [
+      [
+        "osteopath Cairns",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "osteopath Edge Hill",
+        "Suburb door",
+        "Not measured"
+      ],
+      [
+        "back pain osteopath Cairns",
+        "Symptom door",
+        "Not measured"
+      ],
+      [
+        "sports osteopath Cairns",
+        "Sports door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Cairns osteopaths",
+        "does": "Same suburb race.",
+        "take": "Win on Emmi reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-practitioner clinics",
+        "does": "Menu race.",
+        "take": "Keep named principal continuity as measured."
+      },
+      {
+        "name": "Physio chains",
+        "does": "Scale race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo clinic",
+        "does": "One pathway, book log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Enquiry-to-booked-consult unknown.",
+    "creative": "Honest angle is Emmi as the Cairns osteopath you deal with. Do not invent equal modality tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Cairns sole osteopath treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Osteopathy as primary offer.",
+        "desired": "Planning: one hero presentation for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Consult by assessment; pack not coded publicly.",
+        "desired": "Planning: named first-consult scope.",
+        "demand": "One checklist.",
+        "ops": "Consult note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed course.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-booked consult log Emmi owns.",
+    "start": "Pick one hero presentation for 30 days. Count enquiries that never booked.",
+    "one": "Emmi replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero presentation for 30 days?",
+      "Same-day reply SLA?",
+      "Book log owner?"
+    ]
+  },
+  {
+    "slug": "life-performance-osteo",
+    "name": "Life Performance Osteo",
+    "vertical": "Osteopathy",
+    "place": "Townsville / Belgian Gardens, QLD",
+    "fit": "86",
+    "site": "https://www.lpo-tsv.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Phillip Murray. Firm site, 18 Dec 2026. Not sent. Soft dual-modality check.",
+    "headline": "Phillip-named Townsville founder osteopath is the wedge. Soft equal osteo and adjunct pathways still compete.",
+    "lead": "Life Performance Osteo is Dr Phillip Murray's founder practice at Shop 5, 34 Primrose Street, Belgian Gardens QLD 4810. Info@lifeperformanceosteo.com.au; 0477 970 565. Soft check-band: dual modality (osteopathy with craniosacral, advanced dry needling, myofascial cupping). Prior soft-tissue therapist background claimed. AHPRA / Osteopathy Board registration claimed. Solo named founder on pages fetched. Google review count not published on pages fetched. The constraint is one counted pathway strangers can choose — and an enquiry-to-booked consult log.",
+    "kpis": [
+      [
+        "Phillip Murray",
+        "Named founder"
+      ],
+      [
+        "Belgian Gardens Townsville",
+        "Base"
+      ],
+      [
+        "AHPRA claimed",
+        "Registration"
+      ],
+      [
+        "Soft dual-modality",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        60
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        38
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        48
+      ]
+    ],
+    "score_method": "Website 60: clear founder site. Proof 68: named Phillip. Offer clarity 38: equal adjunct pathways. Tracking 24: no public book rate. Overall mean.",
+    "search_lead": "Locals search osteopath Townsville and osteopath Belgian Gardens. Volumes not measured.",
+    "keywords": [
+      [
+        "osteopath Townsville",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "osteopath Belgian Gardens",
+        "Suburb door",
+        "Not measured"
+      ],
+      [
+        "dry needling Townsville",
+        "Adjunct door",
+        "Not measured"
+      ],
+      [
+        "back pain osteopath Townsville",
+        "Symptom door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Townsville osteopaths",
+        "does": "Same suburb race.",
+        "take": "Win on Phillip reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-practitioner clinics",
+        "does": "Menu race.",
+        "take": "Keep named founder continuity as measured."
+      },
+      {
+        "name": "Physio chains",
+        "does": "Scale race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo clinic",
+        "does": "One pathway, book log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft dual-modality. Enquiry-to-booked-consult unknown.",
+    "creative": "Honest angle is Phillip as the Townsville osteopath you deal with. Do not invent equal modality tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that booked. Unknown.",
+    "money_assumptions": "Named Townsville founder osteopath treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft dual-modality check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Osteopathy and adjunct techniques listed as equals.",
+        "desired": "Planning: one hero presentation for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Consult by assessment; pack not coded publicly.",
+        "desired": "Planning: named first-consult scope.",
+        "demand": "One checklist.",
+        "ops": "Consult note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed course.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted pathway — and an enquiry-to-booked consult log Phillip owns.",
+    "start": "Pick one hero presentation for 30 days. Count enquiries that never booked.",
+    "one": "Phillip replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero presentation for 30 days?",
+      "Same-day reply SLA?",
+      "Book log owner?"
+    ]
+  },
+  {
+    "slug": "hinton-law",
+    "name": "Hinton Law",
+    "vertical": "Legal",
+    "place": "Hervey Bay, QLD",
+    "fit": "85",
+    "site": "https://www.hintonlaw.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for David Hinton. Firm site, 18 Dec 2026. Not sent. Soft dual-location · soft multi-practice-area checks.",
+    "headline": "David-named Hervey Bay principal is the wedge. Soft equal family, TPD and estates pathways still compete.",
+    "lead": "Hinton Law is David Hinton's principal practice with Hervey Bay (07 4148 6444) and soft dual-location Caloundra (07 4148 6447). admin@hintonlaw.com.au. Soft check-band: dual-location geography; soft multi-practice-area (family law, insurance/TPD, will disputes and estate litigation). Admitted 1991; 25+ years experience claimed. Solo named principal on pages fetched. Google review count not published on pages fetched. The constraint is one counted matter type strangers can choose — and an enquiry-to-instruction log.",
+    "kpis": [
+      [
+        "David Hinton",
+        "Named principal"
+      ],
+      [
+        "Hervey Bay",
+        "Base"
+      ],
+      [
+        "Admitted 1991",
+        "Tenure"
+      ],
+      [
+        "Soft dual-location",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        56
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        34
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        46
+      ]
+    ],
+    "score_method": "Website 56: clear principal site. Proof 68: named David. Offer clarity 34: equal practice areas. Tracking 24: no public instruction rate. Overall mean.",
+    "search_lead": "Locals search family lawyer Hervey Bay and TPD lawyer Hervey Bay. Volumes not measured.",
+    "keywords": [
+      [
+        "family lawyer Hervey Bay",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "TPD lawyer Hervey Bay",
+        "TPD door",
+        "Not measured"
+      ],
+      [
+        "estate dispute lawyer Hervey Bay",
+        "Estates door",
+        "Not measured"
+      ],
+      [
+        "solicitor Hervey Bay",
+        "Brand door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Hervey Bay solos",
+        "does": "Same suburb race.",
+        "take": "Win on David reply SLA and one named matter type."
+      },
+      {
+        "name": "Multi-partner regional firms",
+        "does": "Menu race.",
+        "take": "Keep named principal continuity as measured."
+      },
+      {
+        "name": "Online legal marketplaces",
+        "does": "Lead auction.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, instruction log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft dual-location. Soft multi-practice-area. Enquiry-to-instruction unknown.",
+    "creative": "Honest angle is David as the Hervey Bay solicitor you deal with. Do not invent equal practice-area tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that instructed. Unknown.",
+    "money_assumptions": "Named Hervey Bay principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft dual-location and soft multi-practice-area checks.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Family, TPD and estates listed as equals.",
+        "desired": "Planning: one hero matter type for 30 days.",
+        "demand": "Other areas one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never instructed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Matter by consult; pack not coded publicly.",
+        "desired": "Planning: named first-matter scope after consult.",
+        "demand": "One checklist.",
+        "ops": "Consult note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed matter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted matter type — and an enquiry-to-instruction log David owns.",
+    "start": "Pick one hero matter type for 30 days. Count enquiries that never instructed.",
+    "one": "David replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero matter type for 30 days?",
+      "Same-day reply SLA?",
+      "Instruction log owner?"
+    ]
+  },
+  {
+    "slug": "townsville-mobile-solicitor",
+    "name": "Townsville Mobile Solicitor",
+    "vertical": "Legal",
+    "place": "Townsville / Currajong, QLD",
+    "fit": "84",
+    "site": "https://www.townsvillemobilesolicitor.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Chris Mills. Firm site, 18 Dec 2026. Not sent. Soft couple-owned admin · soft practice-area shift. Phone-primary.",
+    "headline": "Chris-named Townsville sole solicitor is the wedge. Soft equal conveyancing and wills/estates pathways still compete.",
+    "lead": "Townsville Mobile Solicitor is Chris Mills OAM RFD's sole practice at 6 Cooper Street, Currajong QLD 4812. Phone-primary 07 4700 1251 (no public email on pages fetched). Soft check-band: couple-owned admin (Nerolie Mills CPA provides administrative services); soft practice-area shift (conveyancing focus expanding into wills, EPAs, probate and estate management). Sole practitioner since 2002. ABN 82 515 934 861. Google review count not published on pages fetched. The constraint is one counted matter type strangers can choose — and an enquiry-to-instruction log.",
+    "kpis": [
+      [
+        "Chris Mills",
+        "Named principal"
+      ],
+      [
+        "Currajong Townsville",
+        "Base"
+      ],
+      [
+        "Sole since 2002",
+        "Tenure"
+      ],
+      [
+        "Phone-primary",
+        "Contact"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        50
+      ],
+      [
+        "Proof",
+        66
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        22
+      ],
+      [
+        "Overall",
+        44
+      ]
+    ],
+    "score_method": "Website 50: thin but named. Proof 66: named Chris. Offer clarity 40: conveyancing/estates dual. Tracking 22: no public instruction rate. Overall mean.",
+    "search_lead": "Locals search conveyancing Townsville and wills solicitor Townsville. Volumes not measured.",
+    "keywords": [
+      [
+        "conveyancing Townsville",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "wills solicitor Townsville",
+        "Wills door",
+        "Not measured"
+      ],
+      [
+        "mobile solicitor Townsville",
+        "Brand door",
+        "Not measured"
+      ],
+      [
+        "probate Townsville",
+        "Probate door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Townsville solos",
+        "does": "Same suburb race.",
+        "take": "Win on Chris reply SLA and one named matter type."
+      },
+      {
+        "name": "Multi-partner Townsville firms",
+        "does": "Menu race.",
+        "take": "Keep named principal continuity as measured."
+      },
+      {
+        "name": "Online conveyancers",
+        "does": "Price race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, instruction log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft couple-owned admin. Soft practice-area shift. Phone-primary. Enquiry-to-instruction unknown.",
+    "creative": "Honest angle is Chris as the Townsville solicitor you deal with. Do not invent equal practice-area tiles as the hero.",
+    "money": "Affordable/no-frills positioning claimed; fees not published. Planning question: enquiries last month that instructed. Unknown.",
+    "money_assumptions": "Named Townsville sole solicitor treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft couple-owned and soft practice-area checks.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Conveyancing and wills/estates listed as dual focus.",
+        "desired": "Planning: one hero matter type for 30 days.",
+        "demand": "Other areas one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone book path.",
+        "desired": "Planning: same-day reply; count enquiries that never instructed.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Matter by consult; pack not coded publicly.",
+        "desired": "Planning: named first-matter scope after consult.",
+        "demand": "One checklist.",
+        "ops": "Consult note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients implied; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed matter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted matter type — and an enquiry-to-instruction log Chris owns.",
+    "start": "Pick one hero matter type for 30 days. Count enquiries that never instructed.",
+    "one": "Chris replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero matter type for 30 days?",
+      "Same-day reply SLA?",
+      "Instruction log owner?"
+    ]
   }
 ]
