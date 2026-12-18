@@ -46707,5 +46707,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether Western Sydney geography changes fit."
     ]
+  },
+  {
+    "slug": "fix-up-electrical",
+    "name": "Fix Up Electrical",
+    "vertical": "Trades",
+    "place": "South Coogee / Eastern Suburbs, NSW",
+    "fit": "91",
+    "site": "https://www.fixupelectrical.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Sam Davies. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Sam-named South Coogee owner electrician is the wedge. Lighting, switchboards, rewiring and EV still compete as equals.",
+    "lead": "Fix Up Electrical Pty Ltd is Sam Davies's owner-electrician business based in South Coogee, serving Coogee, Randwick, Maroubra, Clovelly, Kensington, Bronte, Bondi and Waverley. sam@fixupelectrical.com; 0475 561 917. Site names 15+ years' experience and owner-run residential/commercial work: ceiling fans, lighting, power points, EV chargers, switchboard upgrades, rewiring, callouts, safety inspections and fault finding. Fees not published. The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Sam Davies",
+        "Owner on tools"
+      ],
+      [
+        "South Coogee base",
+        "Local corridor"
+      ],
+      [
+        "15+ years claimed",
+        "Tenure"
+      ],
+      [
+        "Eastern Suburbs focus",
+        "Geography"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        62
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 88: owner named, phone, email and suburb list public; licence number not on homepage fetched. Proof 62: tenure claim and named client quotes. Offer clarity 40: lighting/switchboard/rewire/EV equal. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Owner electrician treated as inside ICP.",
+    "search_lead": "Locals search electrician Coogee and electrician Randwick. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Coogee",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "electrician Randwick",
+        "Randwick door",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Maroubra",
+        "Switchboard door",
+        "Not measured"
+      ],
+      [
+        "EV charger electrician Bondi",
+        "EV door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Eastern Suburbs sole electricians",
+        "does": "Same tools race.",
+        "take": "Win on Sam reply SLA and one named pathway."
+      },
+      {
+        "name": "Franchise electricians",
+        "does": "Volume race.",
+        "take": "Keep owner-on-tools as measured promise."
+      },
+      {
+        "name": "EV-only installers",
+        "does": "Niche race.",
+        "take": "Name EV or switchboards as counted hero if chosen."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Licence number not on homepage fetched. Fees not published. Quote-to-book unknown.",
+    "creative": "Honest angle is Sam as the South Coogee owner electrician. Do not invent equal service tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Owner-operator electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Lighting, switchboards, rewiring and EV equal.",
+        "desired": "Planning: switchboard upgrades or EV chargers as only hero for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Clear quotes claimed.",
+        "desired": "Planning: named scope after first site visit.",
+        "demand": "One checklist.",
+        "ops": "Job sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients assumed; system not coded.",
+        "desired": "Planning: past clients due without a booked maintenance cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Sam-named owner trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick switchboard upgrades or EV chargers as the only hero for 30 days.",
+      "Log quote-to-book for two weeks.",
+      "Same-day reply rule on sam@ / 0475.",
+      "One referral ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether licence display should be tightened publicly."
+    ]
+  },
+  {
+    "slug": "dario-electrical",
+    "name": "Dario Electrical",
+    "vertical": "Trades",
+    "place": "St Peters, NSW",
+    "fit": "91",
+    "site": "https://darioelectrical.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dario Bustamante. Public site + ABN, 18 Dec 2026. Not sent.",
+    "headline": "Dario-named St Peters sole electrician is the wedge. EV chargers, batteries and general upgrades still compete as equals.",
+    "lead": "Dario Electrical is Dario Jose Bustamante's sole-trader electrical business at 84 Princes Hwy, St Peters NSW 2044. info@darioelectrical.com.au; 0405 324 406. ABN 90 431 833 579; NSW Lic 475813C; SAA S8381996; Tesla Certified Installer and Ocular Certified Partner claimed. Deal-directly-with-Dario promise. Site emphasises EV charger and home battery installs alongside fault finding and switchboard upgrades across Inner West and Sydney. Fees not published. The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Dario Bustamante",
+        "Sole trader on tools"
+      ],
+      [
+        "Lic 475813C",
+        "Electrical"
+      ],
+      [
+        "St Peters base",
+        "Inner West"
+      ],
+      [
+        "Tesla / Ocular certified",
+        "EV niche"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        92
+      ],
+      [
+        "Proof",
+        68
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        59
+      ]
+    ],
+    "score_method": "Website 92: owner named, ABN, licence, phone, email and certifications public. Proof 68: credentials and sole-trader claim; review volume not verified here. Offer clarity 48: EV/battery clearer than peers but general upgrades still equal. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Sole electrician treated as inside ICP.",
+    "search_lead": "Locals search electrician St Peters and EV charger electrician Inner West. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician St Peters",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "EV charger electrician Newtown",
+        "EV door",
+        "Not measured"
+      ],
+      [
+        "home battery electrician Marrickville",
+        "Battery door",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Erskineville",
+        "Switchboard door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West sole electricians",
+        "does": "Same tools race.",
+        "take": "Win on Dario reply SLA and EV niche."
+      },
+      {
+        "name": "Franchise electricians",
+        "does": "Volume race.",
+        "take": "Keep deal-directly promise."
+      },
+      {
+        "name": "OEM EV installers",
+        "does": "Brand race.",
+        "take": "Name Tesla/Ocular pathway as counted hero."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Quote-to-book unknown.",
+    "creative": "Honest angle is Dario as the St Peters sole electrician for EV/battery installs. Do not invent equal suburb tiles.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Sole-trader electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "EV chargers, batteries and general upgrades equal.",
+        "desired": "Planning: EV charger installs as only hero for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email; deal directly claim.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Clear advice claimed.",
+        "desired": "Planning: named scope after first site visit.",
+        "demand": "One checklist.",
+        "ops": "Job sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients assumed; system not coded.",
+        "desired": "Planning: past EV clients due without a booked service cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed install.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Dario-named sole-trader trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick EV charger installs as the only hero for 30 days.",
+      "Log quote-to-book for two weeks.",
+      "Same-day reply rule on info@ / 0405.",
+      "One referral ask after each completed install."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether battery stays a named secondary door."
+    ]
   }
 ]
