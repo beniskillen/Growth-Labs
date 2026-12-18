@@ -28285,5 +28285,307 @@
       "Whether Cabramatta West stays secondary.",
       "Whether whitening stays off the hero."
     ]
+  },
+  {
+    "slug": "moment-health",
+    "name": "Moment Health",
+    "vertical": "Physio",
+    "place": "Sydney (mobile), NSW",
+    "fit": "90",
+    "site": "https://www.momenthealth.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Marcus Ng. Public site, 18 Dec 2026. Not sent. Check-band: multi-region Sydney coverage.",
+    "headline": "Marcus-named mobile osteopath is the wedge. East, Inner West, North Shore and CBD still compete as equals.",
+    "lead": "Moment Health is Marcus Ng's sole-practitioner mobile osteopathy practice covering Sydney's Eastern Suburbs, Inner West, Lower North Shore and CBD. hello@momenthealth.au; 0481 867 836. Master of Osteopathy; AHPRA-registered. Published fees: initial $230/60 min; subsequent $200/45 min; household add-on $200/$175. Google ~5.0 from ~48–50 reviews. No clinic rooms — Marcus comes to the home or hotel. The constraint is one counted region strangers can choose — and a first-visit-to-rebook log. Check-band on Sydney-wide multi-region coverage.",
+    "kpis": [
+      [
+        "Marcus Ng",
+        "Sole osteopath"
+      ],
+      [
+        "Mobile only",
+        "Delivery model"
+      ],
+      [
+        "$230 initial",
+        "Published fee"
+      ],
+      [
+        "~5.0 · ~48–50 reviews",
+        "Proof"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        95
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        52
+      ],
+      [
+        "Tracking",
+        32
+      ],
+      [
+        "Overall",
+        63
+      ]
+    ],
+    "score_method": "Website 95: email, phone, fees, regions and sole promise public. Proof 72: ~48–50 Google reviews. Offer clarity 52: four regions equal on the map. Tracking 32: no public rebook rate. Overall is a straight mean. Sole mobile osteopath treated as inside ICP with check-band on multi-region coverage.",
+    "search_lead": "Locals search mobile osteopath Inner West and osteopath home visit Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "mobile osteopath Inner West Sydney",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "osteopath home visit Sydney",
+        "Model door",
+        "Not measured"
+      ],
+      [
+        "osteopath Balmain",
+        "Suburb door",
+        "Not measured"
+      ],
+      [
+        "mobile osteopath Eastern Suburbs",
+        "East door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer clinic osteos",
+        "does": "Same MSK race.",
+        "take": "Win on Marcus reply SLA and one named region."
+      },
+      {
+        "name": "Multi-osteo clinics",
+        "does": "Volume race.",
+        "take": "Keep sole mobile as measured promise."
+      },
+      {
+        "name": "Mobile physio brands",
+        "does": "Convenience race.",
+        "take": "Name Inner West or East as counted hero."
+      },
+      {
+        "name": "World-class small clinic",
+        "does": "One region, rebook log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Rebook rate unknown. Capacity vs four regions unknown.",
+    "creative": "Honest angle is Marcus alone arriving with the table. Do not lead with equal region tiles.",
+    "money": "Published fees ($230/$200). Planning question: first visits last month that rebooked. Unknown.",
+    "money_assumptions": "Sole mobile osteopath with published fees treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on multi-region.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "East, Inner West, North Shore and CBD equal.",
+        "desired": "Planning: one region as only hero for 30 days.",
+        "demand": "Other regions one click down.",
+        "ops": "Tag suburb."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Online book / phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Initial plan claimed.",
+        "desired": "Planning: named care plan after first visit.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Regular cycle named in FAQ.",
+        "desired": "Planning: first visits due without a booked rebook.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Household rate coded; referral ask not.",
+        "desired": "Planning: ask after first rebook.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Marcus-named mobile trust is claimed. Equal region doors hide which pathway fills the diary.",
+    "start": [
+      "Pick one region as the only hero for 30 days.",
+      "Log next 10 first visits: rebooked, stalled, or lost.",
+      "Same-day reply rule on hello@ / 0481.",
+      "One referral ask after each first rebook."
+    ],
+    "one": "Name one region, count first-visit-to-rebook, and ask for the referral.",
+    "decisions": [
+      "Ideal region for the 30-day hero.",
+      "Whether household stays secondary."
+    ]
+  },
+  {
+    "slug": "technica-electrical",
+    "name": "Technica Electrical",
+    "vertical": "Trades",
+    "place": "Rozelle, NSW",
+    "fit": "89",
+    "site": "https://www.technicaelectrical.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for John Otto. Public site, 18 Dec 2026. Not sent. No public email found.",
+    "headline": "John-named small Rozelle electrician is the wedge. Domestic and commercial job types still compete as equals.",
+    "lead": "Technica Electrical is John Otto's small owner-operated electrical business based in Rozelle, Sydney's Inner West (ABN 66 228 229 582; contractor licence 283876C). Phone 0408 833 759; no public email — quote form only. PO Box 2, Rozelle 2039. Focus Rozelle, Balmain and Lilyfield. Services include lighting, power points, ceiling and exhaust fans, ovens/cooktops, smoke alarms, RCDs, fault finding, repairs and test & tag. Fees not published. Google review count not confirmed on pages fetched. The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "John Otto",
+        "Owner on tools"
+      ],
+      [
+        "Licence 283876C",
+        "NSW contractor"
+      ],
+      [
+        "Rozelle / Balmain / Lilyfield",
+        "Local focus"
+      ],
+      [
+        "Quote form only",
+        "No public email"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        70
+      ],
+      [
+        "Proof",
+        48
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        48
+      ]
+    ],
+    "score_method": "Website 70: phone, ABN, owner story and services public; no email. Proof 48: on-site testimonials; Google count not confirmed. Offer clarity 48: domestic/commercial list equal. Tracking 25: no public quote-to-book rate. Overall is a straight mean. Owner electrician treated as inside ICP.",
+    "search_lead": "Locals search electrician Rozelle and electrician Balmain. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Rozelle",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "electrician Balmain",
+        "Balmain door",
+        "Not measured"
+      ],
+      [
+        "ceiling fan electrician Lilyfield",
+        "Fan door",
+        "Not measured"
+      ],
+      [
+        "oven installation electrician Inner West",
+        "Appliance door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West sole traders",
+        "does": "Same tools race.",
+        "take": "Win on John reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-electrician teams",
+        "does": "Volume race.",
+        "take": "Keep small owner-operated as measured promise."
+      },
+      {
+        "name": "Lead-gen electrical brands",
+        "does": "Marketing race.",
+        "take": "Name lighting/power as counted hero."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "No public email. Fees not published. Quote-to-book unknown. Google count not confirmed.",
+    "creative": "Honest angle is John alone from Rozelle on the tools. Do not lead with equal domestic/commercial tiles.",
+    "money": "No fees on pages fetched. Planning question: quote requests last month that booked. Unknown.",
+    "money_assumptions": "Small owner-operated electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Domestic and commercial services equal.",
+        "desired": "Planning: lighting/power or appliance install as only hero for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag job type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / quote form.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Quote after discussion claimed.",
+        "desired": "Planning: named scope after first call.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat not coded.",
+        "desired": "Planning: past clients due without a booked review.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "John-named small-practice trust is claimed. Equal service tiles hide which pathway fills the diary.",
+    "start": [
+      "Pick lighting/power or appliance install as the only hero for 30 days.",
+      "Log next 10 quote requests: booked, stalled, or lost.",
+      "Same-day reply rule on 0408.",
+      "One referral ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal job type for the 30-day hero.",
+      "Whether commercial stays secondary."
+    ]
   }
 ]
