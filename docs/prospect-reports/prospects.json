@@ -21943,5 +21943,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether prestige deal sizes change ICP check-band."
     ]
+  },
+  {
+    "slug": "matinee-coffee",
+    "name": "Matinee Coffee",
+    "vertical": "Hospitality",
+    "place": "Marrickville, NSW",
+    "fit": "89",
+    "site": "https://www.matineecoffee.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Charles Cameron. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Charles-named Marrickville owner cafe is the wedge. Walk-in brunch, weekday groups and liquor still compete as equals.",
+    "lead": "Matinee Coffee is Charles Cameron's owner-run cafe at Shop 1, 23-29 Addison Road, Marrickville NSW 2204. info@matineecoffee.com; (02) 9519 7591. Solo venture after founding role at Brewtown Newtown. Claims ~80 seats, in-house pastry/sodas/relishes, own roast and liquor licence. Open 7 days; weekday reservations and limited weekend booking windows claimed. Fees not published. The constraint is one counted pathway strangers can choose — and a booking-to-show (or cover) log. Check-band on ~80-seat capacity.",
+    "kpis": [
+      [
+        "Charles Cameron",
+        "Owner / manager"
+      ],
+      [
+        "Marrickville single site",
+        "Inner West"
+      ],
+      [
+        "~80 seats claimed",
+        "Check-band capacity"
+      ],
+      [
+        "Own roast + liquor",
+        "Offer breadth"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        88
+      ],
+      [
+        "Proof",
+        65
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        32
+      ],
+      [
+        "Overall",
+        57
+      ]
+    ],
+    "score_method": "Website 88: owner story, email, phone, address and hours public. Proof 65: owner tenure; Google count not confirmed. Offer clarity 42: walk-in vs bookings vs liquor equal. Tracking 32: reservations present; show rate not public. Overall is a straight mean. Owner cafe treated as inside ICP with check-band on seat count.",
+    "search_lead": "Locals search cafe Marrickville and brunch Addison Road. Volumes not measured.",
+    "keywords": [
+      [
+        "cafe Marrickville",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "brunch Addison Road Marrickville",
+        "Brunch door",
+        "Not measured"
+      ],
+      [
+        "group booking cafe Inner West",
+        "Group door",
+        "Not measured"
+      ],
+      [
+        "licensed cafe Marrickville",
+        "Liquor door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Marrickville cafes",
+        "does": "Brunch race.",
+        "take": "Win on Charles-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "Multi-site cafe groups",
+        "does": "Volume race.",
+        "take": "Keep solo owner cafe as measured promise."
+      },
+      {
+        "name": "Large brunch destinations",
+        "does": "Capacity race.",
+        "take": "Name weekday group booking or weekend brunch as counted hero."
+      },
+      {
+        "name": "World-class small cafe",
+        "does": "One pathway, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Booking-to-show unknown. Seat capacity is a check-band.",
+    "creative": "Honest angle is Charles owner + Marrickville milk-bar energy. Do not lead with three equal revenue doors.",
+    "money": "No fees on pages fetched. Planning question: bookings last month that showed. Unknown.",
+    "money_assumptions": "Owner-run cafe treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on ~80 seats.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Walk-in brunch, group bookings, liquor equal.",
+        "desired": "Planning: weekend brunch or weekday group booking as only hero for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone reservations windows.",
+        "desired": "Planning: same-day reply; count bookings that never showed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Broad all-day menu claimed.",
+        "desired": "Planning: named group package after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Community cafe claim.",
+        "desired": "Planning: past group hosts due without a booked date.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after brunch/group complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Charles-named Marrickville trust is claimed. Equal doors hide which pathway fills the week. Seat count is a check-band.",
+    "start": [
+      "Pick weekend brunch or weekday group booking as the only hero for 30 days.",
+      "Log next 10 bookings: showed, cancelled, or no-show.",
+      "Same-day reply rule on info@.",
+      "One review ask after each completed group booking."
+    ],
+    "one": "Name one pathway, count booking-to-show, and ask for the review.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether ~80 seats changes ICP check-band."
+    ]
+  },
+  {
+    "slug": "buddha-bowl-cafe",
+    "name": "Buddha Bowl Cafe",
+    "vertical": "Hospitality",
+    "place": "Newtown, NSW",
+    "fit": "90",
+    "site": "https://buddhabowlcafe.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Adam Chalk. Public listings, 18 Dec 2026. Not sent. Site returned 404 at research time.",
+    "headline": "Adam-named Newtown vegan cafe owner is the wedge. Brunch bowls, smoothies and takeaway still compete as equals.",
+    "lead": "Buddha Bowl Cafe is Adam Chalk's owner-led plant-based vegan cafe at Shop 1, 52-60 Enmore Road, Newtown NSW 2042, opened ~2017 and later relocated to Enmore Road. buddha@buddhabowlcafe.com.au; (02) 9517 9070. Known for bowls, brunch, smoothies and organic/fair-trade coffee; dog-friendly. Owner named as host in reviews/press. Primary website returned HTTP 404 at research time — check-band on current offers. Fees not published. The constraint is one counted pathway strangers can choose — and a visit-to-repeat log.",
+    "kpis": [
+      [
+        "Adam Chalk",
+        "Owner / host"
+      ],
+      [
+        "Newtown Enmore Rd",
+        "Single site"
+      ],
+      [
+        "Vegan bowls niche",
+        "Named offer"
+      ],
+      [
+        "Site 404 at research",
+        "Check-band offers"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        40
+      ],
+      [
+        "Proof",
+        72
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        46
+      ]
+    ],
+    "score_method": "Website 40: primary site 404; contact from public listings. Proof 72: press and owner-named reviews. Offer clarity 45: bowls/brunch/takeaway equal from listings. Tracking 28: no public visit-to-repeat rate. Overall is a straight mean. Owner cafe treated as inside ICP with check-band until site is reachable.",
+    "search_lead": "Locals search vegan cafe Newtown and buddha bowl Enmore Road. Volumes not measured.",
+    "keywords": [
+      [
+        "vegan cafe Newtown",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "buddha bowl Enmore Road",
+        "Niche door",
+        "Not measured"
+      ],
+      [
+        "brunch Newtown vegan",
+        "Brunch door",
+        "Not measured"
+      ],
+      [
+        "dog friendly cafe Newtown",
+        "Local door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Newtown vegan cafes",
+        "does": "Same bowl race.",
+        "take": "Win on Adam-owner reply SLA and one named pathway."
+      },
+      {
+        "name": "Chain healthy bowls",
+        "does": "Volume race.",
+        "take": "Keep owner-hosted cafe as measured promise."
+      },
+      {
+        "name": "Takeaway-only desks",
+        "does": "Convenience race.",
+        "take": "Name dine-in brunch bowls as counted hero."
+      },
+      {
+        "name": "World-class small cafe",
+        "does": "One pathway, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Primary site 404 at research. Fees not published. Visit-to-repeat unknown.",
+    "creative": "Honest angle is Adam owner + Newtown vegan bowls. Do not invent menu tiles the site could not confirm.",
+    "money": "No fees confirmed. Planning question: weekday covers last month that returned. Unknown.",
+    "money_assumptions": "Owner-run single-site cafe treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band until site is reachable.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Bowls, brunch, smoothies, takeaway equal (from listings).",
+        "desired": "Planning: dine-in brunch bowls as only hero for 30 days.",
+        "demand": "Takeaway one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count enquiries that never visited.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Menu not re-verified.",
+        "desired": "Planning: named first-visit offer after site restored.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Regulars implied in press.",
+        "desired": "Planning: past guests due without a return visit.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after visit complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Adam-named Newtown trust is claimed. Site outage hides which pathway fills the week. Check-band until offers re-verified.",
+    "start": [
+      "Pick dine-in brunch bowls as the only hero for 30 days.",
+      "Log next 10 email/phone enquiries: visited, stalled, or lost.",
+      "Same-day reply rule on buddha@.",
+      "One review ask after each completed visit where contact is known."
+    ],
+    "one": "Name one pathway, count visit-to-repeat, and ask for the review.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether site outage changes fit until re-verified."
+    ]
   }
 ]
