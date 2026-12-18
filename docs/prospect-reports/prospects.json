@@ -8720,5 +8720,300 @@
       "Confirm team size vs Jeremy-on-tools.",
       "Published call-out fee if added later."
     ]
+  },
+  {
+    "slug": "leichhardt-street-dental",
+    "name": "Leichhardt Street Dental",
+    "vertical": "Dental",
+    "place": "Spring Hill, QLD",
+    "fit": "90",
+    "site": "https://leichhardtstdental.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Dr Sandra Ximena Arellano. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Calm care under Dr Ximena's name is the wedge. General, cosmetic and sleep still compete as equals.",
+    "lead": "Leichhardt Street Dental is a single-site Spring Hill practice at Shop 4, 170 Leichhardt Street, co-owned by principal dentist Dr Sandra Ximena Arellano and Odette Robin after acquiring from the previous owners. Accredited practice; site claims over 15 years' experience and more than 13,000 lives transformed. info@leichhardtstdental.com.au / (07) 3839 7279. General and cosmetic dentistry, Invisalign, whitening, crowns/bridges/veneers, root canal and sleep apnea share equal doors. The constraint is one counted pathway strangers can book — and a recall list after treatment — without diluting the sleep-medicine wedge into a full menu.",
+    "kpis": [
+      [
+        "Dr Sandra Ximena Arellano",
+        "Principal / co-owner"
+      ],
+      [
+        "Spring Hill QLD",
+        "170 Leichhardt St"
+      ],
+      [
+        "13,000+",
+        "Lives claimed on site"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        84
+      ],
+      [
+        "Proof",
+        62
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        56
+      ]
+    ],
+    "score_method": "Website 84: principal named, address, phone, email and service list are public. Proof 62: 13,000+ lives claim and patient quotes; Google rating/count not on fetch. Offer clarity 48: general, cosmetic, sleep and restorative share equal doors. Tracking 28: no public new-patient or recall rate. Overall is a straight mean. Single-site Spring Hill dental treated as inside the ICP band.",
+    "search_lead": "Locals search dentist Spring Hill Brisbane and sleep apnea dentist Brisbane. Volumes not measured.",
+    "keywords": [
+      [
+        "dentist Spring Hill Brisbane",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "sleep apnea dentist Brisbane",
+        "Named specialty",
+        "Not measured"
+      ],
+      [
+        "Invisalign dentist Paddington Brisbane",
+        "Cosmetic door",
+        "Not measured"
+      ],
+      [
+        "anxious patient dentist Spring Hill",
+        "Calm-care wedge",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Boutique Dental Bondi / peer boutiques",
+        "does": "Owner-named calm care.",
+        "take": "Win on reply SLA and recall after treatment."
+      },
+      {
+        "name": "Multi-chair CBD clinics",
+        "does": "Volume chairs.",
+        "take": "Keep Dr Ximena-named as the measured promise."
+      },
+      {
+        "name": "Sleep-only clinics",
+        "does": "Narrow specialty.",
+        "take": "Time sleep as hero without dropping hygiene recall."
+      },
+      {
+        "name": "World-class small dental shop",
+        "does": "One pathway, recall list, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Chair count unclear. Google rating/count not on fetch. Co-owner Odette Robin's day-to-day role not detailed on site.",
+    "creative": "Honest angle is calm unhurried care + Dr Ximena sleep medicine. Do not lead with a five-tile catalogue.",
+    "money": "No fees on pages fetched. Planning question: new patients last month who completed a treatment plan. Unknown.",
+    "money_assumptions": "Single-site Spring Hill practice treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Equal general/cosmetic/sleep doors.",
+        "desired": "Planning: sleep apnea or calm-care hygiene as only hero for 30 days.",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone and email.",
+        "desired": "Planning: same-day reply; count enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Treat",
+        "now": "Unhurried experience claim.",
+        "desired": "Planning: treatment plans presented vs started this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Recall",
+        "now": "Implied hygiene cycle. System not coded on site.",
+        "desired": "Planning: patients due without a booked slot.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Patient quotes. Ask not coded.",
+        "desired": "Planning: ask after settled treatment.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Dr Ximena-named calm care is real. Equal tiles hide which pathway fills the diary.",
+    "start": [
+      "Pick sleep apnea or calm hygiene as the only hero for 30 days.",
+      "List last 20 new-patient enquiries: booked, stalled, or lost.",
+      "Same-day reply rule on info@.",
+      "One recall list for patients due without a slot."
+    ],
+    "one": "Name one pathway, count enquiry-to-book, and run recall.",
+    "decisions": [
+      "Chair count / capacity.",
+      "Published new-patient fee if added later.",
+      "Google review baseline."
+    ]
+  },
+  {
+    "slug": "miller-first-aid",
+    "name": "Miller First Aid",
+    "vertical": "Education",
+    "place": "Sydney, NSW",
+    "fit": "91",
+    "site": "https://www.millerfirstaid.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Zeb Miller. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Paramedic-taught on-site training under Zeb's name is the wedge. Course tiles still compete as equals.",
+    "lead": "Miller First Aid is Zeb Miller's owner-operated Sydney on-site first aid and CPR training business (founded Oct 2023). Zeb is an Extended Care / Specialist Paramedic with NSW Ambulance (since 2012) and Founder & Head Trainer. Training delivered on behalf of Allens Training Pty Ltd RTO 90909. Site claims 900+ certificates in 2026, 1800+ students trained, 15+ years experience, and 50+ five-star reviews. info@millerfirstaid.com.au / 1300 807 669. CPR, First Aid, education-care, advanced, asthma/anaphylaxis, spinal, oxygen and school programs share equal doors. The constraint is two counted hero offers that fill the diary — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Zeb Miller",
+        "Founder / Specialist Paramedic"
+      ],
+      [
+        "900+",
+        "Certificates claimed 2026"
+      ],
+      [
+        "50+",
+        "Five-star reviews claimed"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        90
+      ],
+      [
+        "Proof",
+        88
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        32
+      ],
+      [
+        "Overall",
+        64
+      ]
+    ],
+    "score_method": "Website 90: founder story, RTO partner, phone, email, course list and testimonials are public. Proof 88: 900+ certificates, 50+ reviews, named school/business testimonials. Offer clarity 45: many equal course tiles. Tracking 32: enquiry flow without a public win rate. Overall is a straight mean. Owner-led Sydney first-aid trainer treated as inside the ICP band.",
+    "search_lead": "Buyers search on site first aid training Sydney and HLTAID011 workplace first aid Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "on site first aid training Sydney",
+        "Core offer",
+        "Not measured"
+      ],
+      [
+        "HLTAID011 first aid Sydney workplace",
+        "Compliance door",
+        "Not measured"
+      ],
+      [
+        "first aid training childcare Sydney",
+        "Named industry",
+        "Not measured"
+      ],
+      [
+        "paramedic first aid trainer Sydney",
+        "Zeb wedge",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Noble / Waves / peer boutique trainers",
+        "does": "Owner-led first aid.",
+        "take": "Win on reply SLA and quote close rate."
+      },
+      {
+        "name": "National RTO brands",
+        "does": "Catalogue scale.",
+        "take": "Keep Zeb-paramedic as the measured promise."
+      },
+      {
+        "name": "In-house WHS trainers",
+        "does": "Internal delivery.",
+        "take": "Win on scenario realism and after-hours flexibility."
+      },
+      {
+        "name": "World-class small training shop",
+        "does": "Two offers, quote log, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Course fees not published. Exact team size vs Zeb-on-tools mix unclear. Quote-to-book rate unknown.",
+    "creative": "Honest angle is Zeb + paramedic trainers + 50+ reviews. Do not lead with a nine-tile course catalogue.",
+    "money": "No fees on pages fetched. Planning question: quotes last fortnight that became booked sessions. Unknown.",
+    "money_assumptions": "Owner-led Sydney on-site trainer treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Many equal course tiles.",
+        "desired": "Planning: workplace First Aid + childcare/education only for 30 days.",
+        "demand": "Other courses one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Quote",
+        "now": "Enquire / get a quote.",
+        "desired": "Planning: same-day quote reply; win/loss log.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Deliver",
+        "now": "Paramedic trainers come to you.",
+        "desired": "Planning: sessions delivered vs rescheduled this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Renew",
+        "now": "Certificates expire. System not coded on site.",
+        "desired": "Planning: workplaces due for refresh without a booked date.",
+        "demand": "One reminder.",
+        "ops": "Renewal list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "50+ reviews and named testimonials. Ask not coded.",
+        "desired": "Planning: ask after settled session.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Zeb-paramedic trust is real. Equal course tiles hide which two offers pay the week.",
+    "start": [
+      "Pick two hero offers for 30 days (e.g. workplace First Aid + childcare).",
+      "Log next 10 quotes: won, lost, or stalled.",
+      "Same-day reply rule on enquiries.",
+      "One renewal list for workplaces due without a date."
+    ],
+    "one": "Name two offers, count quote win rate, and run renewals.",
+    "decisions": [
+      "Confirm trainer bench vs Zeb-on-tools.",
+      "Published course starting fee if added later."
+    ]
   }
 ]
