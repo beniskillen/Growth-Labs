@@ -19527,5 +19527,307 @@
       "Ideal course for the 30-day hero.",
       "Whether unnamed founder changes outreach personalisation."
     ]
+  },
+  {
+    "slug": "dad-and-the-frog",
+    "name": "Dad and the Frog Cafe",
+    "vertical": "Hospitality",
+    "place": "Surry Hills, NSW",
+    "fit": "89",
+    "site": "https://www.dadandthefrog.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Daniel Ng. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Daniel-named Surry Hills award cafe is the wedge. Brunch, catering and events still compete as equals.",
+    "lead": "Dad and the Frog Cafe is Daniel Ng's independent Surry Hills cafe at 96 Fitzroy St, NSW 2010. contact@dadandthefrog.com.au; 0422 809 025. Opened ~2022. Serves breakfast, brunch and lunch daily with specialty coffee (Madding Crowd claimed), house sauces/jams/relishes, and full licensing. Also offers catering and private events. Awards: Best Café Local Business Awards 2025; Toby’s Estate Local Legends 2024 (runner-up 2025). Google ~4.7 from ~425–439 reviews. Fees not published. The constraint is one counted pathway strangers can choose — and a booking/enquiry-to-book log. Check-band on review volume.",
+    "kpis": [
+      [
+        "Daniel Ng",
+        "Founder / director"
+      ],
+      [
+        "Surry Hills 2022",
+        "Independent cafe"
+      ],
+      [
+        "~4.7 / ~430 reviews",
+        "Google proof"
+      ],
+      [
+        "Awards 2024–25",
+        "Local Legends / Best Café"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        90
+      ],
+      [
+        "Proof",
+        88
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        63
+      ]
+    ],
+    "score_method": "Website 90: founder contact, address, menu pathways and awards public. Proof 88: Google ~4.7 from ~430 reviews plus local awards. Offer clarity 42: dine-in, catering and events equal. Tracking 30: no public enquiry-to-book rate. Overall is a straight mean. Single-site cafe treated as inside ICP with check-band on review volume.",
+    "search_lead": "Locals search cafe Surry Hills and brunch Surry Hills. Volumes not measured.",
+    "keywords": [
+      [
+        "cafe Surry Hills",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "brunch Surry Hills",
+        "Brunch door",
+        "Not measured"
+      ],
+      [
+        "cafe catering Surry Hills",
+        "Catering door",
+        "Not measured"
+      ],
+      [
+        "private event cafe Surry Hills",
+        "Events door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Surry Hills cafes",
+        "does": "Brunch race.",
+        "take": "Win on Daniel-owner awards story and reply SLA."
+      },
+      {
+        "name": "Chain brunch desks",
+        "does": "Volume race.",
+        "take": "Keep independent hospitality as measured promise."
+      },
+      {
+        "name": "Dedicated caterers",
+        "does": "Event race.",
+        "take": "Name office catering as counted secondary after brunch hero."
+      },
+      {
+        "name": "World-class small cafe",
+        "does": "One pathway, diagnostic, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Enquiry-to-book unknown. Review volume is a check-band.",
+    "creative": "Honest angle is Daniel founder + award Surry Hills cafe. Do not lead with three equal revenue doors.",
+    "money": "No fees on pages fetched. Planning question: catering enquiries last month that booked. Unknown.",
+    "money_assumptions": "Single Surry Hills cafe treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on review volume.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Brunch, catering and events equal.",
+        "desired": "Planning: table booking/weekend brunch or office catering as only hero for 30 days.",
+        "demand": "Other offers one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email / book-a-table.",
+        "desired": "Planning: same-day reply; count catering enquiries that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Catering range claimed.",
+        "desired": "Planning: named catering package after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Locals/repeat visits implied.",
+        "desired": "Planning: past catering clients due without a booked date.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "~430 reviews. Ask not coded.",
+        "desired": "Planning: ask after brunch/catering complete.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Daniel-named Surry Hills trust is real. Equal doors hide which pathway fills the week. Review volume is a check-band.",
+    "start": [
+      "Pick table booking/weekend brunch or office catering as the only hero for 30 days.",
+      "Log next 10 catering enquiries: booked, stalled, or lost.",
+      "Same-day reply rule on contact@.",
+      "One review ask after each completed catering job."
+    ],
+    "one": "Name one pathway, count enquiry-to-book, and ask for the review.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether ~430 reviews changes ICP check-band."
+    ]
+  },
+  {
+    "slug": "action-first-aid-australia",
+    "name": "Action First Aid Australia",
+    "vertical": "Education",
+    "place": "Elanora Heights, NSW",
+    "fit": "90",
+    "site": "https://www.actionfirstaidaustralia.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Annette Anderson. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Annette-named Northern Beaches first-aid director is the wedge. CPR, first aid, childcare, advanced and occupational sets still compete as equals.",
+    "lead": "Action First Aid Australia is Annette Anderson's director-led training business based in Elanora Heights NSW 2101 (Northern Beaches), founded 2019 after a clinical nursing and corporate healthcare training career. info@actionfirstaidaustralia.com.au; +61 408 488 185. On-site groups of 5+ across Sydney; online + face-to-face assessment or full-day face-to-face. Delivers on behalf of Allens Training Pty Ltd RTO 90909. Claims 3,500–4,000 people trained in recent years — check-band. Published fees: CPR $65; First Aid from $125; Childcare First Aid $135; Advanced First Aid from $185; Advanced Resuscitation from $195; Occupational First Aid Skill Set from $500. Sales Manager Julian Walthew listed. Google rating/count not confirmed. The constraint is one counted course strangers can book — and a booking-to-show log.",
+    "kpis": [
+      [
+        "Annette Anderson",
+        "Director & lead trainer"
+      ],
+      [
+        "Elanora Heights 2019",
+        "Northern Beaches base"
+      ],
+      [
+        "Fees published",
+        "CPR $65 / FA from $125"
+      ],
+      [
+        "3.5k–4k trained claim",
+        "Check-band volume"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        92
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        42
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        55
+      ]
+    ],
+    "score_method": "Website 92: director, email, phone, address, fees and course menu public. Proof 55: volume claim strong; Google not confirmed. Offer clarity 42: many course tiles equal. Tracking 30: no public booking-to-show rate. Overall is a straight mean. Owner trainer treated as inside ICP with check-band on volume claim.",
+    "search_lead": "Prospects search first aid training Northern Beaches and childcare first aid Sydney. Volumes not measured.",
+    "keywords": [
+      [
+        "first aid training Northern Beaches",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "childcare first aid Sydney",
+        "Childcare door",
+        "Not measured"
+      ],
+      [
+        "workplace first aid Elanora Heights",
+        "Workplace door",
+        "Not measured"
+      ],
+      [
+        "CPR course Northern Beaches",
+        "CPR door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "National first-aid chains",
+        "does": "Volume race.",
+        "take": "Win on Annette-director energy and reply SLA."
+      },
+      {
+        "name": "Peer Allens partners",
+        "does": "Same certificates.",
+        "take": "Win on booking-to-show and one named course."
+      },
+      {
+        "name": "Online-only providers",
+        "does": "Convenience race.",
+        "take": "Keep face-to-face assessment as measured promise."
+      },
+      {
+        "name": "World-class small trainer",
+        "does": "One course, diagnostic, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Google proof thin. Booking-to-show unknown. Trained-volume claim is a check-band.",
+    "creative": "Honest angle is Annette director + Northern Beaches on-site. Do not lead with a six-tile course grid.",
+    "money": "Published fees from $65 CPR to $500+ occupational set. Planning question: course bookings last month that showed. Unknown.",
+    "money_assumptions": "Owner trainer with published fees treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on volume claim.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "CPR, first aid, childcare, advanced and occupational equal.",
+        "desired": "Planning: workplace HLTAID011 or childcare HLTAID012 as only hero for 30 days.",
+        "demand": "Other courses one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Email / phone.",
+        "desired": "Planning: same-day reply; count bookings that never showed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Group of 5+ on-site claim.",
+        "desired": "Planning: named scope after first enquiry.",
+        "demand": "One checklist.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat certificates implied.",
+        "desired": "Planning: past workplaces due without a booked refresher.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after course complete.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Annette-named Northern Beaches trust is claimed. Equal course tiles hide which pathway fills the week. Volume claim is a check-band.",
+    "start": [
+      "Pick workplace HLTAID011 or childcare HLTAID012 as the only hero for 30 days.",
+      "Log next 10 bookings: showed, cancelled, or no-show.",
+      "Same-day reply rule on info@.",
+      "One referral ask after each completed course."
+    ],
+    "one": "Name one course, count booking-to-show, and ask for the referral.",
+    "decisions": [
+      "Ideal course for the 30-day hero.",
+      "Whether trained-volume claim changes ICP fit."
+    ]
   }
 ]
