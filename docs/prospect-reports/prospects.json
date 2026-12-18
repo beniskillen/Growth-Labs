@@ -43083,5 +43083,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether Sydney-wide reach puts the firm outside ICP."
     ]
+  },
+  {
+    "slug": "pro-electrical",
+    "name": "Pro Electrical",
+    "vertical": "Electrical",
+    "place": "Ashbury, NSW",
+    "fit": "88",
+    "site": "https://proelectrical.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Daniel Vasilevski. Public site, 18 Dec 2026. Not sent. Check-band: named team (Nick, Alexis MD, Braeden, Brent) + Inner West / greater Sydney coverage.",
+    "headline": "Daniel-named Ashbury owner electrician is the wedge. Switchboards, Level 2 and emergencies still compete as equals.",
+    "lead": "Pro Electrical is Daniel Vasilevski's director-owned electrical business at 31 Roslyn Street, Ashbury NSW 2193. hello@proelectrical.com.au; 0485 900 302 / (02) 9167 9488. ABN 61 651 501 227; Level 2 electrical claimed; 15+ years. Site lists team members Nick, Alexis (Managing Director), Braeden and Brent — check-band on team capacity and Sydney-metro reach. The constraint is one counted pathway strangers can choose — and a quote-to-booked-job log.",
+    "kpis": [
+      [
+        "Daniel Vasilevski",
+        "Owner director"
+      ],
+      [
+        "Team · check-band",
+        "Capacity"
+      ],
+      [
+        "Ashbury Roslyn St",
+        "Local base"
+      ],
+      [
+        "Level 2 · switchboards",
+        "Offer"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        85
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        45
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        52
+      ]
+    ],
+    "score_method": "Website 85: phones, email, address and team bios public. Proof 55: tenure and Level 2 claimed; review volume not counted. Offer clarity 45: switchboard/Level 2/emergency equal. Tracking 25: no public quote-to-booked-job. Overall is a straight mean. Check-band team + coverage.",
+    "search_lead": "Locals search electrician Inner West and Level 2 electrician Ashbury. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Inner West",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "Level 2 electrician Ashbury",
+        "Level 2 door",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Marrickville",
+        "Switchboard door",
+        "Not measured"
+      ],
+      [
+        "emergency electrician Leichhardt",
+        "Emergency door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West electricians",
+        "does": "Same call-out race.",
+        "take": "Win on Daniel reply SLA and one named hero."
+      },
+      {
+        "name": "Larger electrical crews",
+        "does": "Scale race.",
+        "take": "Keep owner oversight as measured promise."
+      },
+      {
+        "name": "Lead-gen electrician ads",
+        "does": "Lead race.",
+        "take": "Name switchboards or Level 2 as counted hero if chosen."
+      },
+      {
+        "name": "World-class small electrical",
+        "does": "One pathway, job log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Team and Sydney-metro capacity unresolved. Quote-to-booked-job unknown. Fee schedule not public on pages fetched.",
+    "creative": "Honest angle is Daniel as the Ashbury owner electrician who leads the local team. Do not invent equal Sydney-suburb tiles.",
+    "money": "No confirmed fee schedule. Planning question: quotes last month that became booked jobs. Unknown.",
+    "money_assumptions": "Owner-led Ashbury electrical firm treated as inside A$200k–A$1.5M with check-band on team and coverage unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Switchboards, Level 2 and emergency equal.",
+        "desired": "Planning: switchboards or Level 2 as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / form.",
+        "desired": "Planning: same-day reply; count quotes that never became booked jobs.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Fixed pricing claimed.",
+        "desired": "Planning: named package after diagnosis.",
+        "demand": "One checklist.",
+        "ops": "Job sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients assumed; system not coded.",
+        "desired": "Planning: past clients due without a booked service.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Daniel-named owner trust is claimed. Equal engines and team capacity hide which pathway fills the week.",
+    "start": [
+      "Pick switchboards or Level 2 as the only hero for 30 days.",
+      "Log quote-to-booked-job for two weeks.",
+      "Same-day reply rule on hello@ / 0485.",
+      "One referral ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-booked-job, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether team size puts the firm outside ICP."
+    ]
+  },
+  {
+    "slug": "rozelle-plumbing",
+    "name": "Rozelle Plumbing",
+    "vertical": "Plumbing",
+    "place": "Rozelle, NSW",
+    "fit": "78",
+    "site": "https://rozelleplumbing.com/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Simon Wills. Public site + LinkedIn, 18 Dec 2026. Not sent. HARD check-band: dual businesses (The Heater Man) + LinkedIn/company ~$1–10M revenue band + Sydney-wide plumbing.",
+    "headline": "Simon-named Rozelle plumbing director is the wedge. Plumbing and gas heating still compete across two brands.",
+    "lead": "Rozelle Plumbing is Simon Wills's director-led plumbing business at 112 Victoria Road, Rozelle NSW 2039, since ~2011–2012. simon@rozelleplumbing.com / info@rozelleplumbing.com; 0413 790 780 / (02) 8060 6727. Simon is also director of The Heater Man (gas fireplace design/install). LinkedIn/company materials cite ~1–10 employees and a ~$1M–$10M revenue band — HARD check-band on size and dual businesses. The constraint is one counted pathway strangers can choose — and a quote-to-booked-job log.",
+    "kpis": [
+      [
+        "Simon Wills",
+        "Director"
+      ],
+      [
+        "The Heater Man · HARD",
+        "Second brand"
+      ],
+      [
+        "Rozelle Victoria Rd",
+        "Local base"
+      ],
+      [
+        "~$1–10M claim · HARD",
+        "Scale"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        75
+      ],
+      [
+        "Proof",
+        60
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        25
+      ],
+      [
+        "Overall",
+        50
+      ]
+    ],
+    "score_method": "Website 75: phones, emails and address public. Proof 60: longevity claimed; revenue band unverified. Offer clarity 40: plumbing and heating brands equal. Tracking 25: no public quote-to-booked-job. Overall is a straight mean. HARD check-band on dual brands and revenue claim.",
+    "search_lead": "Locals search plumber Rozelle and hot water Victoria Road. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber Rozelle",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "hot water plumber Balmain",
+        "Hot water door",
+        "Not measured"
+      ],
+      [
+        "bathroom renovation Rozelle",
+        "Reno door",
+        "Not measured"
+      ],
+      [
+        "gas fireplace install Sydney",
+        "Heater Man door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Rozelle plumbers",
+        "does": "Same call-out race.",
+        "take": "Win on Simon reply SLA and one named hero."
+      },
+      {
+        "name": "Larger Sydney plumbing crews",
+        "does": "Scale race.",
+        "take": "Keep local director continuity as measured promise if still ICP."
+      },
+      {
+        "name": "Lead-gen plumber ads",
+        "does": "Lead race.",
+        "take": "Name plumbing or heating as counted hero if chosen."
+      },
+      {
+        "name": "World-class small plumbing",
+        "does": "One pathway, job log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Revenue band and dual-brand capacity unresolved — may sit above A$1.5M. Quote-to-booked-job unknown.",
+    "creative": "Honest angle is Simon as the Rozelle plumbing director. Do not invent equal Heater Man tiles until ICP size is clear.",
+    "money": "No confirmed fee schedule. LinkedIn/company cite ~$1M–$10M band — unverified. Planning question: quotes last month that became booked jobs. Unknown.",
+    "money_assumptions": "HARD check-band: dual businesses and ~$1–10M claim may put the group above A$1.5M unless Ben has contrary evidence. Staged for Ben review.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Plumbing and heating brands equal.",
+        "desired": "Planning: domestic plumbing or gas heating as only hero for 30 days.",
+        "demand": "Other engines one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count quotes that never became booked jobs.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Transparent charging claimed.",
+        "desired": "Planning: named package after diagnosis.",
+        "demand": "One checklist.",
+        "ops": "Job sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "2-year labour warranty claimed; system not coded.",
+        "desired": "Planning: past clients due without a booked service.",
+        "demand": "One reminder.",
+        "ops": "Recall list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Simon-named director trust is claimed. Equal brands and HARD size band hide whether this is still ICP.",
+    "start": [
+      "Confirm revenue band vs A$1.5M ICP ceiling with Ben.",
+      "Pick domestic plumbing or gas heating as the only hero for 30 days if still inside.",
+      "Log quote-to-booked-job for two weeks.",
+      "Same-day reply rule on simon@ / 0413."
+    ],
+    "one": "Confirm ICP size first; then name one pathway, count quote-to-booked-job, and ask for the referral.",
+    "decisions": [
+      "Whether ~$1–10M dual-brand group is outside ICP.",
+      "Ideal pathway if still inside."
+    ]
   }
 ]
