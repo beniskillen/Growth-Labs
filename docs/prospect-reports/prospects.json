@@ -71081,5 +71081,299 @@
       "Same-day reply SLA?",
       "Book log owner?"
     ]
+  },
+  {
+    "slug": "dalzell-law",
+    "name": "Dalzell Law",
+    "vertical": "Legal",
+    "place": "New Lambton / Newcastle, NSW",
+    "fit": "88",
+    "site": "https://dalzell-law.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Elle Dalzell. Firm site, 18 Dec 2026. Not sent. Soft practice-areas · soft NSW-wide injury geography checks.",
+    "headline": "Elle-named Newcastle principal is the wedge. Soft equal PI, family and wills pathways still compete.",
+    "lead": "Dalzell Law is Elle Dalzell's principal and founder practice (postal PO Box 414, New Lambton NSW 2305). elle@dalzell-law.com.au; 0450 425 645. Soft check-band: practice areas (personal injury no-win-no-fee, family law, wills and estates) and soft geography (NSW injury matters regardless of where client lives). Accredited personal injury specialist; almost 20 years experience claimed; deal with one lawyer start to finish claimed; free claim assessment claimed. Solo named principal. Google review count not published on pages fetched. The constraint is one counted matter type strangers can choose — and an enquiry-to-instruction log.",
+    "kpis": [
+      [
+        "Elle Dalzell",
+        "Named principal"
+      ],
+      [
+        "Newcastle / New Lambton",
+        "Base"
+      ],
+      [
+        "PI accredited specialist",
+        "Proof"
+      ],
+      [
+        "Soft multi-area",
+        "Practice areas"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        60
+      ],
+      [
+        "Proof",
+        74
+      ],
+      [
+        "Offer clarity",
+        38
+      ],
+      [
+        "Tracking",
+        24
+      ],
+      [
+        "Overall",
+        49
+      ]
+    ],
+    "score_method": "Website 60: clear principal site. Proof 74: named Elle + PI specialist. Offer clarity 38: equal practice areas. Tracking 24: no public instruction rate. Overall mean.",
+    "search_lead": "Locals search personal injury lawyer Newcastle and family lawyer Newcastle. Volumes not measured.",
+    "keywords": [
+      [
+        "personal injury lawyer Newcastle",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "family lawyer Newcastle",
+        "Family door",
+        "Not measured"
+      ],
+      [
+        "wills solicitor New Lambton",
+        "Wills door",
+        "Not measured"
+      ],
+      [
+        "compensation lawyer Hunter",
+        "Region door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Newcastle PI solos",
+        "does": "Same matter race.",
+        "take": "Win on Elle reply SLA and one named matter type."
+      },
+      {
+        "name": "Multi-partner PI firms",
+        "does": "Menu race.",
+        "take": "Keep named principal continuity as measured."
+      },
+      {
+        "name": "No-win-no-fee aggregators",
+        "does": "Lead race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, instruction log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft practice areas. Soft NSW-wide injury geography. Enquiry-to-instruction unknown.",
+    "creative": "Honest angle is Elle as the Newcastle PI solicitor you deal with. Do not invent equal practice-area tiles as the hero.",
+    "money": "No-win-no-fee for PI claimed; free claim assessment claimed; fees otherwise not published. Planning question: enquiries last month that instructed. Unknown.",
+    "money_assumptions": "Named Newcastle principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft practice-areas and soft NSW-wide injury geography checks.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "PI, family and wills listed as equals.",
+        "desired": "Planning: one hero matter type for 30 days.",
+        "demand": "Other areas one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path; free claim assessment.",
+        "desired": "Planning: same-day reply; count enquiries that never instructed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Matter by assessment; pack not coded publicly.",
+        "desired": "Planning: named first-matter scope after assessment.",
+        "demand": "One checklist.",
+        "ops": "Assessment note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Long matters implied; system not coded.",
+        "desired": "Planning: open matters due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Matter list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each settled matter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted matter type — and an enquiry-to-instruction log Elle owns.",
+    "start": "Pick one hero matter type for 30 days. Count enquiries that never instructed.",
+    "one": "Elle replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero matter type for 30 days?",
+      "Same-day reply SLA?",
+      "Instruction log owner?"
+    ]
+  },
+  {
+    "slug": "pidcock-law",
+    "name": "Pidcock Law",
+    "vertical": "Legal",
+    "place": "Newcastle West, NSW",
+    "fit": "87",
+    "site": "https://www.pidcocklaw.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Nick Pidcock. Firm site, 18 Dec 2026. Not sent. Soft practice-areas check.",
+    "headline": "Nick-named Newcastle West principal is the wedge. Soft equal business, building and disputes pathways still compete.",
+    "lead": "Pidcock Law is Nick Pidcock's principal lawyer practice at Studio 9, 61-63 Parry Street, Newcastle West NSW 2302. nick@pidcocklaw.com.au; 0468 996 695. Soft check-band: practice areas (business/commercial, building and construction, advisory, disputes, reputational/defamation, professional negligence, estate/succession). Unrestricted principal practising certificate No. 32212; admitted NSW 1999 / High Court 2002. Solo named principal. Google review count not published on pages fetched. The constraint is one counted matter type strangers can choose — and an enquiry-to-instruction log.",
+    "kpis": [
+      [
+        "Nick Pidcock",
+        "Named principal"
+      ],
+      [
+        "Newcastle West Parry St",
+        "Base"
+      ],
+      [
+        "Principal cert 32212",
+        "Proof"
+      ],
+      [
+        "Soft multi-area",
+        "Practice areas"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        58
+      ],
+      [
+        "Proof",
+        70
+      ],
+      [
+        "Offer clarity",
+        34
+      ],
+      [
+        "Tracking",
+        22
+      ],
+      [
+        "Overall",
+        46
+      ]
+    ],
+    "score_method": "Website 58: clear principal site. Proof 70: named Nick + tenure. Offer clarity 34: equal practice areas. Tracking 22: no public instruction rate. Overall mean.",
+    "search_lead": "Locals search commercial lawyer Newcastle and construction lawyer Newcastle. Volumes not measured.",
+    "keywords": [
+      [
+        "commercial lawyer Newcastle",
+        "Hero door",
+        "Not measured"
+      ],
+      [
+        "construction lawyer Newcastle",
+        "Building door",
+        "Not measured"
+      ],
+      [
+        "business lawyer Newcastle West",
+        "Business door",
+        "Not measured"
+      ],
+      [
+        "defamation lawyer Newcastle",
+        "Reputation door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Newcastle commercial solos",
+        "does": "Same matter race.",
+        "take": "Win on Nick reply SLA and one named matter type."
+      },
+      {
+        "name": "Multi-partner commercial firms",
+        "does": "Menu race.",
+        "take": "Keep named principal continuity as measured."
+      },
+      {
+        "name": "National commercial boutiques",
+        "does": "Brand race.",
+        "take": "Own one counted hero pathway."
+      },
+      {
+        "name": "World-class solo practice",
+        "does": "One pathway, instruction log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Soft practice areas. Enquiry-to-instruction unknown.",
+    "creative": "Honest angle is Nick as the Newcastle commercial solicitor you deal with. Do not invent equal practice-area tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: enquiries last month that instructed. Unknown.",
+    "money_assumptions": "Named Newcastle West principal treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft practice-areas check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Business, building and disputes listed as equals.",
+        "desired": "Planning: one hero matter type for 30 days.",
+        "demand": "Other areas one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email book path.",
+        "desired": "Planning: same-day reply; count enquiries that never instructed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Matter by consult; pack not coded publicly.",
+        "desired": "Planning: named first-matter scope after consult.",
+        "demand": "One checklist.",
+        "ops": "Consult note."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Long matters implied; system not coded.",
+        "desired": "Planning: open matters due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Matter list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed matter.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One counted matter type — and an enquiry-to-instruction log Nick owns.",
+    "start": "Pick one hero matter type for 30 days. Count enquiries that never instructed.",
+    "one": "Nick replies same day to the hero pathway only — other doors one click down.",
+    "decisions": [
+      "Hero matter type for 30 days?",
+      "Same-day reply SLA?",
+      "Instruction log owner?"
+    ]
   }
 ]
