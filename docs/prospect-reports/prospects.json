@@ -13789,5 +13789,307 @@
       "Google review baseline.",
       "Team vs solo capacity."
     ]
+  },
+  {
+    "slug": "power-play-electrical",
+    "name": "Power Play Electrical",
+    "vertical": "Trades",
+    "place": "Jordan Springs, NSW",
+    "fit": "90",
+    "site": "https://powerplayelec.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Power Play owner-operator. Public site, 18 Dec 2026. First name not published. Not sent.",
+    "headline": "One-person owner-answers electrical is the wedge. Repairs, upgrades and solar still compete as equals.",
+    "lead": "Power Play Electrical is a one-person licensed electrical business at 4 Buchanan St, Jordan Springs (NSW Lic. 485016C, ABN 87 694 894 847), claiming no call centre and no subbies — the person who answers is the person who quotes and signs off. SAA-accredited solar; online estimate tool; CCEW lodged on notifiable jobs. admin@powerplayelec.com.au / 0466 798 672. First name not published on pages fetched. Google rating/count not verified. The constraint is two counted hero offers that fill the diary — and a quote-to-book log.",
+    "kpis": [
+      [
+        "One-person operator",
+        "No subbies claim"
+      ],
+      [
+        "Lic. 485016C",
+        "NSW contractor"
+      ],
+      [
+        "SAA-accredited solar",
+        "Named credential"
+      ],
+      [
+        "Online estimate tool",
+        "Transparent pricing claim"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        90
+      ],
+      [
+        "Proof",
+        48
+      ],
+      [
+        "Offer clarity",
+        55
+      ],
+      [
+        "Tracking",
+        38
+      ],
+      [
+        "Overall",
+        58
+      ]
+    ],
+    "score_method": "Website 90: licence, ABN, address, phone, email and process public. Proof 48: strong positioning; Google rating/count not verified; first name missing. Offer clarity 55: four things not nineteen claim helps; still multi-job. Tracking 38: online estimate without a public win rate. Overall is a straight mean. Sole Jordan Springs sparky treated as inside the ICP band (check-band).",
+    "search_lead": "Homeowners search electrician Jordan Springs and electrician Penrith Sydney Metro. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Jordan Springs",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "electrician Penrith Sydney Metro",
+        "Local door",
+        "Not measured"
+      ],
+      [
+        "solar electrician Jordan Springs",
+        "Solar door",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Penrith",
+        "Safety job",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Will Power / Wired World / peer owner brands",
+        "does": "Owner-on-tools sparkies.",
+        "take": "Win on reply SLA and quote close rate."
+      },
+      {
+        "name": "Franchise call-centre sparkies",
+        "does": "Dispatch model.",
+        "take": "Keep one-person answers as the measured promise."
+      },
+      {
+        "name": "Solar-only installers",
+        "does": "Niche installs.",
+        "take": "Time solar as secondary without losing repairs."
+      },
+      {
+        "name": "World-class small trade shop",
+        "does": "Two offers, quote log, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "First name not published. Google rating/count not verified. Quote-to-book rate unknown.",
+    "creative": "Honest angle is one-person + answers the phone + published licence. Do not lead with a long service catalogue.",
+    "money": "Online estimate tool; no fixed fees published. Planning question: quotes last fortnight that became booked jobs. Unknown.",
+    "money_assumptions": "Sole Jordan Springs electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Repairs, upgrades, solar and emergencies equal.",
+        "desired": "Planning: repairs + switchboard only for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag job type."
+      },
+      {
+        "title": "2 · Quote",
+        "now": "Online estimate + phone.",
+        "desired": "Planning: same-day quote reply; win/loss log.",
+        "demand": "None.",
+        "ops": "Own the phone."
+      },
+      {
+        "title": "3 · Deliver",
+        "now": "Owner on every job claim.",
+        "desired": "Planning: jobs completed vs rescheduled this week.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Next job",
+        "now": "System not coded.",
+        "desired": "Planning: one next-job ask on invoice.",
+        "demand": "Smoke alarm / RCD offer.",
+        "ops": "Invoice checklist."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after settled invoice.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "One-person trust is real. Equal tiles hide which two offers pay the week. First name unknown.",
+    "start": [
+      "Pick repairs + switchboard as the only heroes for 30 days.",
+      "Log next 10 quotes: won, lost, or stalled.",
+      "Same-day reply rule on 0466.",
+      "One review ask after each settled invoice."
+    ],
+    "one": "Name two offers, count quote win rate, and ask for the review.",
+    "decisions": [
+      "First name confirmation.",
+      "Google review baseline."
+    ]
+  },
+  {
+    "slug": "galetto-real-estate",
+    "name": "Galetto Real Estate",
+    "vertical": "Real estate",
+    "place": "Mosman, NSW",
+    "fit": "89",
+    "site": "https://www.galettorealestate.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Kate Galetto. Public site, 18 Dec 2026. Sales volume / rent roll not published — confirm before send. Not sent.",
+    "headline": "Kate-named Mosman principal care is the wedge. Vendor listings and buyer pathways still compete as equals.",
+    "lead": "Galetto Real Estate is Kate Galetto's principal/licensee boutique agency at 10 Kardinia Rd, Mosman. Long-standing Mosman resident positioning honesty and integrity for buyers and vendors. kate@galettorealestate.com.au / 0417 246 687. Directory snapshot 4.8 from 22 Google reviews; named testimonials. Public sales-volume trackers show a thin recent count — check-band before send. The constraint is one counted pathway — and an appraisal-to-signed log.",
+    "kpis": [
+      [
+        "Kate Galetto",
+        "Principal/Licensee"
+      ],
+      [
+        "Mosman",
+        "Boutique Lower North Shore"
+      ],
+      [
+        "4.8 / 22",
+        "Google reviews (directory)"
+      ],
+      [
+        "1-agent signals",
+        "Independent office"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        84
+      ],
+      [
+        "Proof",
+        75
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        30
+      ],
+      [
+        "Overall",
+        59
+      ]
+    ],
+    "score_method": "Website 84: Kate named as principal/licensee, address, phone and email public. Proof 75: 4.8 from 22 Google reviews + testimonials. Offer clarity 48: buyer and vendor equal. Tracking 30: no public appraisal-to-signed rate. Overall is a straight mean. Boutique Mosman principal treated as inside the ICP band (check-band; thin public sales count).",
+    "search_lead": "Locals search real estate agent Mosman and boutique estate agent Lower North Shore. Volumes not measured.",
+    "keywords": [
+      [
+        "real estate agent Mosman",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "sell house Mosman",
+        "Vendor door",
+        "Not measured"
+      ],
+      [
+        "buy apartment Mosman",
+        "Buyer door",
+        "Not measured"
+      ],
+      [
+        "boutique real estate agent Lower North Shore",
+        "Boutique door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Schickerling / Renford / peer boutiques",
+        "does": "Owner-principal brands.",
+        "take": "Win on reply SLA and appraisal-to-signed."
+      },
+      {
+        "name": "Franchise Mosman offices",
+        "does": "Junior hand-off.",
+        "take": "Keep Kate-direct as the measured promise."
+      },
+      {
+        "name": "Buyer-agent specialists",
+        "does": "Buyer niche.",
+        "take": "Time buyer work as secondary without losing vendor listings."
+      },
+      {
+        "name": "World-class small agency shop",
+        "does": "One pathway, signed log, review ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Sales volume / rent roll not published. Appraisal-to-signed rate unknown. Thin public sales tracker — check-band.",
+    "creative": "Honest angle is Kate + Mosman principal/licensee + 4.8/22. Do not lead with a franchise menu.",
+    "money": "No fees on pages fetched. Planning question: appraisals last month that signed. Unknown.",
+    "money_assumptions": "Boutique Mosman principal agency treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Check-band on volume.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Buyer and vendor equal.",
+        "desired": "Planning: vendor listings as only hero for 30 days.",
+        "demand": "Buyer one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Scope",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count appraisals that never signed.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Sign",
+        "now": "Seamless process claim.",
+        "desired": "Planning: listings signed vs stalled this month.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Post-purchase support praised.",
+        "desired": "Planning: past clients due for next move without a booked chat.",
+        "demand": "One reminder.",
+        "ops": "Calendar list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "22 reviews. Ask not coded.",
+        "desired": "Planning: ask after settled settlement.",
+        "demand": "Review link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Kate-named Mosman trust is real. Equal pathways hide which door fills the week. Volume is a check-band.",
+    "start": [
+      "Pick vendor listings as the only hero for 30 days.",
+      "Log next 10 appraisals: signed, stalled, or lost.",
+      "Same-day reply rule on kate@.",
+      "One review ask after each settled settlement."
+    ],
+    "one": "Name one pathway, count appraisal-to-signed, and ask for the review.",
+    "decisions": [
+      "Sales volume / capacity confirmation.",
+      "PM vs sales mix."
+    ]
   }
 ]
