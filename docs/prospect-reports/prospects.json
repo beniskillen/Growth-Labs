@@ -49123,5 +49123,307 @@
       "Ideal pathway for the 30-day hero.",
       "Whether cafe meals stay a named secondary door."
     ]
+  },
+  {
+    "slug": "city-power-electrical",
+    "name": "City Power Electrical",
+    "vertical": "Trades",
+    "place": "Sydenham, NSW",
+    "fit": "88",
+    "site": "https://hipages.com.au/connect/citypowerelectrical",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Phil Thompson. Public hipages listing, 18 Dec 2026. Not sent.",
+    "headline": "Phil-named Sydenham electrician is the wedge. Domestic and commercial work still compete as equals — web footprint is thin.",
+    "lead": "City Power Electrical is Phil Thompson's electrical contracting business based at 63 Park Road, Sydenham. city.power.electrical@live.com.au; 0412 060 854 (also (02) 9517 9543 on listing). Electrical contractors licence EC36903 and cabling registration S24950 claimed. Soft check-band: hipages subscription marked inactive; no dedicated modern website fetched. 30 years' experience claimed across domestic and commercial. Fees not published. The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Phil Thompson",
+        "Named electrician"
+      ],
+      [
+        "Sydenham Park Rd",
+        "Inner West base"
+      ],
+      [
+        "Lic EC36903",
+        "Electrical"
+      ],
+      [
+        "30 years claimed",
+        "Tenure"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        55
+      ],
+      [
+        "Proof",
+        48
+      ],
+      [
+        "Offer clarity",
+        35
+      ],
+      [
+        "Tracking",
+        20
+      ],
+      [
+        "Overall",
+        40
+      ]
+    ],
+    "score_method": "Website 55: phone and email public on thin listing; no strong site. Proof 48: tenure claim; reviews sparse/old. Offer clarity 35: domestic/commercial equal. Tracking 20: no public quote-to-book rate. Overall is a straight mean. Soft check-band inactive marketplace listing — stage for Ben review.",
+    "search_lead": "Locals search electrician Sydenham and electrician Marrickville. Volumes not measured.",
+    "keywords": [
+      [
+        "electrician Sydenham",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "electrician Marrickville",
+        "Corridor",
+        "Not measured"
+      ],
+      [
+        "switchboard upgrade Tempe",
+        "Switchboard door",
+        "Not measured"
+      ],
+      [
+        "electrician St Peters",
+        "Suburb door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West sole electricians",
+        "does": "Same tools race.",
+        "take": "Win on Phil reply SLA if listing is live."
+      },
+      {
+        "name": "Franchise electricians",
+        "does": "Volume race.",
+        "take": "Keep experience claim as measured."
+      },
+      {
+        "name": "hipages volume traders",
+        "does": "Lead race.",
+        "take": "Own one pathway off-marketplace."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Inactive hipages; thin web. Fees not published. Quote-to-book unknown.",
+    "creative": "Honest angle is Phil as the Sydenham electrician with three decades on the tools — after confirming the business is still taking work.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Sole electrician treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft check-band on active trading.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Domestic and commercial equal.",
+        "desired": "Planning: residential switchboards as only hero for 30 days if active.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone / email.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Services listed; scope not coded.",
+        "desired": "Planning: named scope after first visit.",
+        "demand": "One checklist.",
+        "ops": "Job sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients assumed; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Phil-named trust is claimed. Thin web and inactive listing hide whether a pathway can fill the week.",
+    "start": [
+      "Confirm City Power is still taking work.",
+      "Pick residential switchboards as the only hero for 30 days if yes.",
+      "Log quote-to-book for two weeks.",
+      "Same-day reply rule on live@ / 0412."
+    ],
+    "one": "Confirm trading, name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Is the business actively trading?",
+      "Ideal pathway if yes."
+    ]
+  },
+  {
+    "slug": "pav-plumbing",
+    "name": "PAV Plumbing",
+    "vertical": "Trades",
+    "place": "St Peters, NSW",
+    "fit": "88",
+    "site": "https://www.pavplumbing.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Tony Pavlich. Public site, 18 Dec 2026. Not sent.",
+    "headline": "Tony-named St Peters owner plumber is the wedge. Team language and metro coverage still need a soft check.",
+    "lead": "PAV Plumbing is Tony Pavlich's owner plumbing business at Unit 17/2 Bishop Street, St Peters. info@pavplumbing.com.au; 1300 479 100. Founded 2001 per LinkedIn. Soft check-band: site says plumbers (plural) ready to help and metro coverage; third-party listings suggest a small team (~3). Services include repairs, blocked drains, hot water, roofing and gasfitting. Fees not published. The constraint is one counted pathway strangers can choose — and a quote-to-book log.",
+    "kpis": [
+      [
+        "Tony Pavlich",
+        "Owner / plumber"
+      ],
+      [
+        "St Peters Bishop St",
+        "Base"
+      ],
+      [
+        "Since 2001",
+        "Tenure"
+      ],
+      [
+        "Small team claim",
+        "Check-band"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        82
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        40
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        51
+      ]
+    ],
+    "score_method": "Website 82: owner named, phone and email public. Proof 55: tenure; review volume not verified here. Offer clarity 40: drains/hot water/gas equal. Tracking 28: no public quote-to-book rate. Overall is a straight mean. Owner plumber with small team treated as inside ICP with soft team/metro check-band.",
+    "search_lead": "Locals search plumber St Peters and plumber Marrickville. Volumes not measured.",
+    "keywords": [
+      [
+        "plumber St Peters",
+        "Home base",
+        "Not measured"
+      ],
+      [
+        "plumber Marrickville",
+        "Corridor",
+        "Not measured"
+      ],
+      [
+        "blocked drain Inner West",
+        "Drain door",
+        "Not measured"
+      ],
+      [
+        "hot water plumber Sydenham",
+        "Hot water door",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Peer Inner West plumbers",
+        "does": "Same tools race.",
+        "take": "Win on Tony reply SLA and one named pathway."
+      },
+      {
+        "name": "24/7 volume brands",
+        "does": "Volume race.",
+        "take": "Keep owner-on-tools promise as measured."
+      },
+      {
+        "name": "Sole traders nearby",
+        "does": "Local race.",
+        "take": "Name one counted hero job type."
+      },
+      {
+        "name": "World-class small trade",
+        "does": "One pathway, quote log, referral ask.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Team size unclear. Fees not published. Quote-to-book unknown.",
+    "creative": "Honest angle is Tony as the St Peters owner who still turns up. Do not invent equal service tiles as the hero.",
+    "money": "No fees on pages fetched. Planning question: quotes last month that booked. Unknown.",
+    "money_assumptions": "Owner plumber with small team treated as inside A$200k–A$1.5M unless Ben has contrary evidence. Soft check-band on team/metro.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Drains, hot water and gas equal.",
+        "desired": "Planning: blocked drains as only hero for 30 days.",
+        "demand": "Other jobs one click down.",
+        "ops": "Tag enquiry type."
+      },
+      {
+        "title": "2 · Book",
+        "now": "1300 / email.",
+        "desired": "Planning: same-day reply; count quotes that never booked.",
+        "demand": "None.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Scope",
+        "now": "Services listed; scope not coded.",
+        "desired": "Planning: named scope after first visit.",
+        "demand": "One checklist.",
+        "ops": "Job sheet."
+      },
+      {
+        "title": "4 · Retain",
+        "now": "Repeat clients assumed; system not coded.",
+        "desired": "Planning: past clients due without a booked cue.",
+        "demand": "One reminder.",
+        "ops": "Client list."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "Ask not coded.",
+        "desired": "Planning: ask after each completed job.",
+        "demand": "Referral link.",
+        "ops": "Close-out checklist."
+      }
+    ],
+    "constraint": "Tony-named owner trust is claimed. Equal engines hide which pathway fills the week.",
+    "start": [
+      "Pick blocked drains as the only hero for 30 days.",
+      "Log quote-to-book for two weeks.",
+      "Same-day reply rule on info@ / 1300.",
+      "One referral ask after each completed job."
+    ],
+    "one": "Name one pathway, count quote-to-book, and ask for the referral.",
+    "decisions": [
+      "Ideal pathway for the 30-day hero.",
+      "Whether team size needs a harder check before proposal."
+    ]
   }
 ]
