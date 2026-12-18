@@ -1,12 +1,3 @@
-<!doctype html>
-<html lang="en-AU">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<link rel="icon" href="../favicon.svg">
-<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-</head>
-<body>
 <title>Growth Labs scaling map</title>
 <meta name="claude:search" content="An interactive scaling roadmap for small service businesses: enter funnel numbers to find the binding constraint, the revenue level from one to ten, and how automated the business is. Two ladders side by side, revenue and automation, with a growth trajectory chart, red-herring checks, an agent architecture guide and saved client readings. Similar to a business maturity model or theory of constraints calculator.">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -123,6 +114,18 @@ th{color:var(--steel);font-weight:500}
 footer{padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}
 .pill{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;background:var(--sigsoft);color:var(--ink);margin-left:6px;vertical-align:middle}
 .cell .al{display:none}
+.fitrules{margin-top:14px}
+.jobs{display:grid;gap:10px;margin-top:14px}
+.job{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;gap:10px}
+.job.top{border-color:var(--sig);box-shadow:0 0 0 1px var(--sig) inset}
+.jf{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1.5fr) repeat(3,minmax(0,1fr)) auto;gap:8px;align-items:end}
+.jf button{min-width:44px;padding:0 12px}
+.jout{font-size:14px;color:var(--soft);display:grid;gap:2px}
+.jout .tier{color:var(--ink);font-weight:600}
+.jout .tier i{font-style:normal;font-family:"Geist Mono",ui-monospace,monospace;color:var(--sig);margin-right:6px}
+.countlist{margin:8px 0 0;padding-left:18px;font-size:14px;color:var(--soft)}
+.countlist b{color:var(--ink);font-weight:600}
+@media(max-width:760px){.jf{grid-template-columns:repeat(2,minmax(0,1fr))}.jf .wide{grid-column:1/-1}}
 @media(max-width:600px){.ladders{padding:12px;gap:10px}.rung{flex-direction:column;align-items:flex-start;gap:0;padding:6px 8px;font-size:13px}.rung .num{font-size:11px}
 .matrix thead{display:none}.matrix tr{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:10px 0;border-bottom:1px solid var(--line)}.matrix td{border:0;padding:0}.matrix td:first-child{grid-column:1/-1;min-width:0}.cell .al{display:block;font-weight:600}.cell{font-size:11px;padding:2px}
 table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--steel)}.stack td:empty{display:none}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.stage{grid-template-columns:minmax(0,6.5em) minmax(0,1fr) minmax(0,5.5em)}}
@@ -136,7 +139,28 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
   "benchmarks": {"ctr": 2.5, "optin": 6, "book": 20, "show": 80, "close": 20, "referral": 20, "ltvcac": 3, "cashcac": 2},
   "example": {"revenue": 42000, "spend": 3000, "cpm": 12, "organic": 0, "ctr": 1.2, "optin": 9, "book": 35, "show": 62, "close": 45, "cash30": 600, "ltv": 2400, "referral": 8, "lifespan": 12, "growth": 5},
   "exampleMatrix": {"attention": 1, "capture": 2, "sales": 1, "delivery": 0, "retention": 0, "reporting": 1, "admin": 0},
-  "exampleHygiene": {"sot": true, "visible": false, "sops": false}
+  "exampleHygiene": {"sot": true, "visible": false, "sops": false, "reconciles": false},
+  "fit": {
+    "_note": "Starting thresholds (18 Dec 2026). Tune them as client readings come in. Runs = times a month one job happens.",
+    "tiers": [
+      {"f": 1, "name": "Write it down", "runs": "Under 20", "min": 0, "seen": "Under $250k a year · 1–3 people", "build": "An SOP and a checklist, maybe one trigger. No agents.", "pattern": "None: a person runs it", "a": 1},
+      {"f": 2, "name": "Automate", "runs": "20–100", "min": 20, "seen": "$250k–$1M a year · 3–10 people", "build": "Fixed workflows and templates (GHL, n8n). No agents.", "pattern": "Workflow, not agent", "a": 2},
+      {"f": 3, "name": "One agent per job", "runs": "100–500, and 15+ minutes each", "min": 100, "seen": "$1M–$3M a year · 10–25 people", "build": "One agent per workflow, a person checks every output, a written quality bar.", "pattern": "Prompt chaining, routing", "a": 3},
+      {"f": 4, "name": "Orchestrate", "runs": "500+, or 3+ people on every job", "min": 500, "seen": "$3M+ a year · 25+ people", "build": "A router, an orchestrator and workers, an evaluator, approval gates.", "pattern": "Orchestrator-workers, evaluator-optimiser", "a": 4}
+    ],
+    "agentMinMinutes": 15,
+    "heavy": {"minMinutes": 60, "minHours": 20},
+    "handoffPeople": 3,
+    "brain": "10+ staff, about $100k a month, and data spread across 5+ systems"
+  },
+  "exampleJobs": [
+    {"name": "Answer new enquiries", "fn": "capture", "runs": 120, "minutes": 10, "people": 1},
+    {"name": "Monthly client report", "fn": "reporting", "runs": 25, "minutes": 90, "people": 2},
+    {"name": "Proposal or strategy report", "fn": "sales", "runs": 6, "minutes": 240, "people": 1},
+    {"name": "Onboard a new client", "fn": "delivery", "runs": 8, "minutes": 180, "people": 3},
+    {"name": "Publish content posts", "fn": "attention", "runs": 40, "minutes": 30, "people": 1},
+    {"name": "Send and chase invoices", "fn": "admin", "runs": 30, "minutes": 10, "people": 1}
+  ]
 }
 </script>
 
@@ -145,6 +169,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
   <a href="#diagnose">Diagnose</a>
   <a href="#trajectory">Trajectory</a>
   <a href="#automation">Automation</a>
+  <a href="#focus">Where to focus</a>
   <a href="#levels">10 levels</a>
   <a href="#architecture">Agent architecture</a>
   <a href="#infrastructure">Infrastructure</a>
@@ -264,6 +289,45 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
         <div id="moves" class="levers"></div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="band" id="focus">
+  <div class="wrap">
+    <h2>Where to focus: automation fit</h2>
+    <p class="lede">Automation pays where a job repeats. For each job, count how many times a month it happens, how long a person spends on it each time, and how many people touch it. The count decides the build; revenue and headcount are only cross-checks. The most hours inside the constraint engine go first.</p>
+    <div class="tw"><table class="stack" id="fitTable"><thead><tr><th>Fit</th><th>Times a month (one job)</th><th>Usually seen at (one product line)</th><th>What to build</th><th>Agent pattern</th><th>Ladder</th></tr></thead><tbody></tbody></table></div>
+    <p class="small muted" id="fitNote"></p>
+    <div class="rules fitrules">
+      <div><h3>Data gate</h3><p class="small muted">If the key numbers don't match their source (CRM revenue against payments, members against the platform), build no further than fixed workflows. An evaluator can't catch wrong data. A daily reconciliation check can.</p></div>
+      <div><h3>Hours decide the order</h3><p class="small muted">Times a month × minutes each = hours a month. Rank by hours, and start with the biggest job inside the constraint engine, even if a bigger one sits elsewhere.</p></div>
+      <div><h3>One way to fulfil</h3><p class="small muted">If each product is delivered a different way, merge or cut products before automating. Variety is the most expensive thing to automate.</p></div>
+      <div><h3>Built for how people work</h3><p class="small muted">A system only counts if it sits on a path to revenue and people use it as delivered. Orchestrators and evaluators that need eight people in a meeting to run are cost, not leverage.</p></div>
+    </div>
+    <div class="grid2" style="margin-top:22px">
+      <div>
+        <h3>Count jobs, not tools</h3>
+        <p class="small muted">One run is one time the job happens. If nobody tracks it, multiply: active clients × times per client each month.</p>
+        <ul class="countlist">
+          <li><b>Attention:</b> posts published, ad variants made</li>
+          <li><b>Lead capture:</b> enquiries answered</li>
+          <li><b>Sales:</b> calls booked, proposals sent</li>
+          <li><b>Delivery:</b> onboardings, client deliverables</li>
+          <li><b>Retention:</b> review asks, check-ins, renewals</li>
+          <li><b>Reporting:</b> client reports, month-end closes</li>
+          <li><b>Admin:</b> invoices sent, inbox triage</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Start here</h3>
+        <div class="levers" id="fitRank"></div>
+        <p class="small muted" id="fitSum"></p>
+      </div>
+    </div>
+    <h3 style="margin-top:22px">Your jobs</h3>
+    <p class="small muted" id="jobsNote">Example jobs, not a real client. Edit them, or add the client's own.</p>
+    <div class="jobs" id="jobs"></div>
+    <div class="row" style="margin-top:10px"><button type="button" id="addJob">Add a job</button><button type="button" id="exampleJobs">Load the example jobs</button></div>
   </div>
 </section>
 
@@ -416,9 +480,10 @@ const ASSETS = [
 ];
 
 const KEYS = ['revenue','spend','cpm','organic','ctr','optin','book','show','close','cash30','ltv','referral','lifespan','growth'];
-let S = {inputs:{...MODEL.example}, matrix:{...MODEL.exampleMatrix}, hygiene:{...MODEL.exampleHygiene}, label:'example', selected:null};
-try { const saved = JSON.parse(localStorage.getItem('gl-scaling-map-v1')||'null'); if (saved && saved.inputs) S = {...S, ...saved, selected:null}; } catch(e) {}
-const persist = () => { try { localStorage.setItem('gl-scaling-map-v1', JSON.stringify({inputs:S.inputs,matrix:S.matrix,hygiene:S.hygiene,label:S.label})); } catch(e) {} };
+const cloneJobs = a => (Array.isArray(a) ? a : []).map(j => ({name:String(j.name||'').slice(0,60), fn:FUNCS.some(f=>f.k===j.fn)?j.fn:'delivery', runs:Math.max(0,+j.runs||0), minutes:Math.max(0,+j.minutes||0), people:Math.max(1,+j.people||1)}));
+let S = {inputs:{...MODEL.example}, matrix:{...MODEL.exampleMatrix}, hygiene:{...MODEL.exampleHygiene}, jobs:cloneJobs(MODEL.exampleJobs), jobsLabel:'example', label:'example', selected:null};
+try { const saved = JSON.parse(localStorage.getItem('gl-scaling-map-v1')||'null'); if (saved && saved.inputs) S = {...S, ...saved, jobs: saved.jobs ? cloneJobs(saved.jobs) : S.jobs, selected:null}; } catch(e) {}
+const persist = () => { try { localStorage.setItem('gl-scaling-map-v1', JSON.stringify({inputs:S.inputs,matrix:S.matrix,hygiene:S.hygiene,jobs:S.jobs,jobsLabel:S.jobsLabel,label:S.label})); } catch(e) {} };
 
 function compute(I, over) {
   const r = {...I, ...(over||{})};
@@ -475,7 +540,7 @@ $('inputs').addEventListener('input', e => {
 $('inputs').addEventListener('submit', e => e.preventDefault());
 $('growth').addEventListener('input', e => { S.inputs.growth = +e.target.value; $('growthOut').textContent = S.inputs.growth + '%'; persist(); drawTraj(); });
 $('useBench').addEventListener('click', () => { S.inputs = {revenue:96000,spend:10000,cpm:10,organic:0,ctr:B.ctr,optin:B.optin,book:B.book,show:B.show,close:B.close,cash30:2000,ltv:7000,referral:B.referral,lifespan:12,growth:5}; S.label='model'; bindInputs(); persist(); render(); });
-$('useExample').addEventListener('click', () => { S.inputs = {...MODEL.example}; S.matrix = {...MODEL.exampleMatrix}; S.hygiene = {...MODEL.exampleHygiene}; S.label='example'; bindInputs(); persist(); render(); });
+$('useExample').addEventListener('click', () => { S.inputs = {...MODEL.example}; S.matrix = {...MODEL.exampleMatrix}; S.hygiene = {...MODEL.exampleHygiene}; S.jobs = cloneJobs(MODEL.exampleJobs); S.jobsLabel = 'example'; jobsDirty = true; S.label='example'; bindInputs(); persist(); render(); });
 
 function render() {
   const A = analyse(), I = S.inputs, b = A.base;
@@ -505,7 +570,7 @@ function render() {
   // herrings
   const H = herrings(I, b);
   $('herrings').innerHTML = H.length ? H.map(h => `<div class="herring"><b>${esc(h[0])}</b><span class="small">${esc(h[1])}</span></div>`).join('') : '<div class="herring none"><b>No obvious traps</b><span class="small">The numbers hang together. Trust the constraint above.</span></div>';
-  renderMatrix(A); renderLevels(A); drawTraj(); renderLearned();
+  renderMatrix(A); renderFocus(A); renderLevels(A); drawTraj(); renderLearned();
 }
 
 function herrings(I, b) {
@@ -527,7 +592,7 @@ function renderMatrix(A) {
   const t = A.lvl.auto;
   $('matrix').innerHTML = `<thead><tr><th>Function</th>${AUTO.map(a=>`<th>A${a.a} ${esc(a.name)}</th>`).join('')}</tr></thead><tbody>` +
     FUNCS.map(f => `<tr><td><b>${esc(f.name)}</b>${f.k===A.constraint.fn?'<span class="pill">constraint</span>':''}<br><span class="small muted">${esc(f.sub)}</span></td>${AUTO.map(a => `<td><button type="button" class="cell${(S.matrix[f.k]??0)===a.a?' on':''}${a.a>=t[0]&&a.a<=t[1]?' tgt':''}" data-f="${f.k}" data-a="${a.a}" aria-pressed="${(S.matrix[f.k]??0)===a.a}" aria-label="${esc(f.name)}: ${esc(a.name)}"><span class="al">A${a.a}</span>${(S.matrix[f.k]??0)===a.a?'Now':a.a>=t[0]&&a.a<=t[1]?'Target':''}</button></td>`).join('')}</tr>`).join('') + '</tbody>';
-  $('hygiene').innerHTML = [['sot','One source of truth for customer data'],['visible','Funnel numbers visible without a spreadsheet hunt'],['sops','The top three jobs have written SOPs']].map(([k,l]) => `<label><input type="checkbox" data-h="${k}" ${S.hygiene[k]?'checked':''}> ${l}</label>`).join('');
+  $('hygiene').innerHTML = [['sot','One source of truth for customer data'],['visible','Funnel numbers visible without a spreadsheet hunt'],['sops','The top three jobs have written SOPs'],['reconciles','Key numbers match their source (CRM revenue vs payments)']].map(([k,l]) => `<label><input type="checkbox" data-h="${k}" ${S.hygiene[k]?'checked':''}> ${l}</label>`).join('');
   $('split').innerHTML = `<div class="m" style="width:${Math.max(A.index,8)}%">Systems ${A.index}%</div><div class="p" style="width:${Math.max(100-A.index,8)}%">People ${100-A.index}%</div>`;
   $('splitNote').textContent = 'Share of the automation ladder climbed across seven functions. Target for L' + A.lvl.n + ': A' + t[0] + (t[1]!==t[0]?'–A'+t[1]:'') + '.' + (A.hy < 2 ? ' Data hygiene caps the next rung at A2.' : '');
   const moves = FUNCS.map(f => {
@@ -541,6 +606,71 @@ function renderMatrix(A) {
 $('matrix').addEventListener('click', e => { const c = e.target.closest('.cell'); if (!c) return; S.matrix[c.dataset.f] = +c.dataset.a; persist(); render(); });
 $('hygiene').addEventListener('change', e => { const k = e.target.dataset.h; if (!k) return; S.hygiene[k] = e.target.checked; persist(); render(); });
 $('revLadder').addEventListener('click', e => { const r = e.target.closest('.rung'); if (!r) return; const c = document.querySelector('.lvl[data-l="'+r.dataset.l+'"]'); if (c) c.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'center'}); });
+
+const FIT = MODEL.fit;
+let jobsDirty = true;
+function fitOf(j, capped) {
+  const r = +j.runs||0, m = +j.minutes||0, p = +j.people||1, hours = r * m / 60;
+  const T = FIT.tiers;
+  let f = T.filter(t => r >= t.min).pop().f, why = 'count';
+  if (f >= 3 && m < FIT.agentMinMinutes) { f = 2; why = 'quick'; }
+  else if (f === 3 && p >= FIT.handoffPeople) { f = 4; why = 'handoffs'; }
+  if (f < 3 && m >= FIT.heavy.minMinutes && hours >= FIT.heavy.minHours) { f = 3; why = 'heavy'; }
+  const build = capped ? Math.min(f, 2) : f;
+  return {f, build, hours, why, tier:T[f-1], buildTier:T[build-1]};
+}
+const hrs = h => (Math.round(h*10)/10).toLocaleString('en-AU') + ' h';
+function fitWhy(j, x, capped) {
+  const r = +j.runs||0, m = +j.minutes||0, p = +j.people||1;
+  let t = x.why === 'quick' ? r + ' a month, but only ' + m + ' min each. Fixed workflows handle it; an agent costs more than it saves.'
+    : x.why === 'handoffs' ? p + ' people touch each one, so the handoffs need routing and gates.'
+    : x.why === 'heavy' ? 'Rare but heavy: ' + hrs(x.hours) + ' a month. One agent drafts, a person checks.'
+    : r + ' a month puts it in F' + x.f + '.';
+  if (capped && x.build < x.f) t += ' Data gate: build F2 until the key numbers match their source.';
+  return t;
+}
+function renderFocus(A) {
+  if (!$('fitTable').querySelector('tbody').children.length) {
+    $('fitTable').querySelector('tbody').innerHTML = FIT.tiers.map(t => `<tr><td data-l="Fit"><b>F${t.f} ${esc(t.name)}</b></td><td data-l="Times a month">${esc(t.runs)}</td><td data-l="Usually seen at">${esc(t.seen)}</td><td data-l="Build">${esc(t.build)}</td><td data-l="Pattern">${esc(t.pattern)}</td><td data-l="Ladder">A${t.a} ${esc(AUTO[t.a].name)}</td></tr>`).join('');
+    $('fitNote').textContent = 'Starting thresholds, tuned as client readings come in. A managed company brain fits at ' + FIT.brain + '; see When is the heavy stuff worth it.';
+  }
+  const capped = A.hy < 2 || !S.hygiene.reconciles;
+  if (jobsDirty) {
+    $('jobs').innerHTML = S.jobs.length ? S.jobs.map((j,i) => `<div class="job" data-i="${i}"><div class="jf">
+      <label class="f wide">Job<input data-k="name" value="${esc(j.name)}" maxlength="60" placeholder="e.g. Monthly client report"></label>
+      <label class="f wide">Engine<select data-k="fn">${FUNCS.map(f=>`<option value="${f.k}"${f.k===j.fn?' selected':''}>${esc(f.name)}</option>`).join('')}</select></label>
+      <label class="f">Times a month<input data-k="runs" type="number" min="0" step="1" inputmode="numeric" value="${esc(j.runs)}"></label>
+      <label class="f">Minutes each<input data-k="minutes" type="number" min="0" step="5" inputmode="numeric" value="${esc(j.minutes)}"></label>
+      <label class="f">People who touch it<input data-k="people" type="number" min="1" step="1" inputmode="numeric" value="${esc(j.people)}"></label>
+      <button type="button" data-rm="${i}" aria-label="Remove ${esc(j.name||'this job')}">Remove</button>
+    </div><div class="jout" aria-live="polite"></div></div>`).join('') : '<p class="note">No jobs yet. Add the client\'s most frequent jobs, one per row.</p>';
+    jobsDirty = false;
+  }
+  $('jobsNote').textContent = S.jobsLabel === 'example' ? 'Example jobs, not a real client. Edit them, or add the client\'s own.' : 'Jobs for this reading. Edit freely; save the reading to keep them.';
+  const ranked = S.jobs.map((j,i) => ({j, i, x:fitOf(j, capped), inC:j.fn===A.constraint.fn})).sort((a,b) => (b.inC - a.inC) || (b.x.hours - a.x.hours));
+  const topI = ranked.length && ranked[0].x.hours > 0 ? ranked[0].i : -1;
+  document.querySelectorAll('#jobs .job').forEach(el => {
+    const i = +el.dataset.i, j = S.jobs[i]; if (!j) return;
+    const x = fitOf(j, capped), inC = j.fn === A.constraint.fn;
+    el.classList.toggle('top', i === topI);
+    el.querySelector('.jout').innerHTML = `<span class="tier"><i>F${x.f}</i>${esc(x.tier.name)} · ${hrs(x.hours)} a month${x.build<x.f?' · build F'+x.build+' now':''}${i===topI?'<span class="pill">start here</span>':''}${inC?'<span class="pill">constraint</span>':''}</span><span>${esc(fitWhy(j, x, capped))}</span>`;
+  });
+  $('fitRank').innerHTML = ranked.length ? ranked.slice(0,5).map((r,n) => `<div class="lever${r.i===topI?' top':''}"><span><b>${n+1}. ${esc(r.j.name||'Untitled job')}</b> · build F${r.x.build} ${esc(r.x.buildTier.name.toLowerCase())}${r.inC?' <span class="pill">constraint</span>':''}</span><b class="num">${hrs(r.x.hours)}</b></div>`).join('') : '<div class="lever"><span>Add jobs below to rank them.</span><span></span></div>';
+  const total = ranked.reduce((a,r)=>a+r.x.hours,0), inCon = ranked.filter(r=>r.inC).reduce((a,r)=>a+r.x.hours,0);
+  const fnName = (FUNCS.find(f=>f.k===A.constraint.fn)||{}).name || '';
+  $('fitSum').textContent = ranked.length ? hrs(total) + ' a month of human time across these jobs, ' + hrs(inCon) + ' of it in ' + fnName.toLowerCase() + ', the constraint engine.' + (capped ? ' The data gate is on: tick the data hygiene checks above once the numbers reconcile.' : '') : '';
+}
+$('jobs').addEventListener('input', e => {
+  const el = e.target.closest('[data-k]'), card = e.target.closest('.job'); if (!el || !card) return;
+  const j = S.jobs[+card.dataset.i]; if (!j) return;
+  const k = el.dataset.k;
+  j[k] = k === 'name' ? el.value.slice(0,60) : k === 'fn' ? el.value : Math.max(k==='people'?1:0, +el.value||0);
+  if (S.jobsLabel === 'example') S.jobsLabel = 'custom';
+  persist(); renderFocus(analyse());
+});
+$('jobs').addEventListener('click', e => { const b = e.target.closest('[data-rm]'); if (!b) return; S.jobs.splice(+b.dataset.rm, 1); jobsDirty = true; persist(); renderFocus(analyse()); });
+$('addJob').addEventListener('click', () => { S.jobs.push({name:'', fn:analyse().constraint.fn, runs:0, minutes:30, people:1}); if (S.jobsLabel === 'example') S.jobsLabel = 'custom'; jobsDirty = true; persist(); renderFocus(analyse()); const all = document.querySelectorAll('#jobs .job input[data-k="name"]'); all[all.length-1]?.focus(); });
+$('exampleJobs').addEventListener('click', () => { S.jobs = cloneJobs(MODEL.exampleJobs); S.jobsLabel = 'example'; jobsDirty = true; persist(); renderFocus(analyse()); });
 
 function renderLevels(A) {
   const perImp = compute({spend:0,cpm:10,organic:1e6,ctr:B.ctr,optin:B.optin,book:B.book,show:B.show,close:B.close,cash30:2000,referral:0}).newCash / 1e6;
@@ -618,7 +748,7 @@ function renderLearned() {
 }
 $('savedList').addEventListener('click', async e => {
   const ld = e.target.closest('[data-load]'), dl = e.target.closest('[data-del]');
-  if (ld) { const r = READINGS.find(x => x.id === ld.dataset.load); if (!r) return; S.inputs = {...MODEL.example, ...r.inputs}; S.matrix = {...MODEL.exampleMatrix, ...(r.matrix||{})}; S.hygiene = {...MODEL.exampleHygiene, ...(r.hygiene||{})}; S.label = 'client:' + r.client; bindInputs(); persist(); render(); $('top').scrollIntoView(); }
+  if (ld) { const r = READINGS.find(x => x.id === ld.dataset.load); if (!r) return; S.inputs = {...MODEL.example, ...r.inputs}; S.matrix = {...MODEL.exampleMatrix, ...(r.matrix||{})}; S.hygiene = {...MODEL.exampleHygiene, ...(r.hygiene||{})}; S.jobs = cloneJobs(r.jobs); S.jobsLabel = 'client'; jobsDirty = true; S.label = 'client:' + r.client; bindInputs(); persist(); render(); $('top').scrollIntoView(); }
   if (dl && DB) {
     if (pendingDelete !== dl.dataset.del) { pendingDelete = dl.dataset.del; renderLearned(); return; }
     try { await DB.collection('readings').doc(dl.dataset.del).delete(); } catch(err) { $('saveMsg') && ($('saveMsg').textContent = 'Couldn\'t delete: ' + (err.message||err.code||'error')); }
@@ -634,7 +764,7 @@ function saveBox(state) {
       const A = analyse(); const d = new Date();
       const date = d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
       try {
-        await DB.collection('readings').add({client:name, note:$('clientNote').value.trim(), date, savedAt:Date.now(), inputs:{...S.inputs}, matrix:{...S.matrix}, hygiene:{...S.hygiene}, level:A.lvl.n, auto:A.autoNow, autoIndex:A.index, constraintShort:A.constraint.kind==='rate'?STAGES.find(s=>s.k===A.constraint.key).name+' rate':A.constraint.kind, modelVersion:MODEL.version});
+        await DB.collection('readings').add({client:name, note:$('clientNote').value.trim(), date, savedAt:Date.now(), inputs:{...S.inputs}, matrix:{...S.matrix}, hygiene:{...S.hygiene}, jobs:cloneJobs(S.jobs), level:A.lvl.n, auto:A.autoNow, autoIndex:A.index, constraintShort:A.constraint.kind==='rate'?STAGES.find(s=>s.k===A.constraint.key).name+' rate':A.constraint.kind, modelVersion:MODEL.version});
         $('saveMsg').textContent = 'Saved.'; $('clientName').value=''; $('clientNote').value=''; S.label = 'client:' + name; render();
       } catch(err) { $('saveMsg').textContent = err.code === 'quota_exceeded' ? 'The store is full. Delete old readings first.' : 'Couldn\'t save: ' + (err.message||err.code||'error'); }
     });
@@ -664,6 +794,3 @@ async function startLearning() {
 bindInputs(); renderArch(); render(); startLearning();
 }
 </script>
-
-</body>
-</html>
