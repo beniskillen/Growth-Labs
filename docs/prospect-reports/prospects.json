@@ -3402,5 +3402,301 @@
       "Whether sales is a material revenue line.",
       "Who owns the appraisal follow-up when both are on inspections."
     ]
+  },
+  {
+    "slug": "beach-street-general",
+    "name": "Beach Street General",
+    "vertical": "Hospitality",
+    "place": "Coogee, NSW",
+    "fit": "89",
+    "site": "https://beachstreetgeneral.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Tony and Amy. Public site and about page, 18 Dec 2026. Not sent.",
+    "headline": "Cafe by day and bistro by night already exist. One booking path does not.",
+    "lead": "Beach Street General is a Coogee neighbourhood cafe and weekend bistro run by Tony and Amy. Tony's background includes Café Sydney; Amy comes from premium events. The site publishes breakfast and lunch Tuesday to Sunday, Beach Street Bistro Friday and Saturday evenings, events/catering, hello@beachstreetgeneral.com.au and 0426 280 977. Day menu, evening menu and events still compete as equal doors. The constraint is one primary path counted from enquiry to booked cover or event deposit.",
+    "kpis": [
+      [
+        "Tony & Amy",
+        "Named owners on about page"
+      ],
+      [
+        "Tue–Sun / Fri–Sat",
+        "Cafe days / bistro nights"
+      ],
+      [
+        "One venue",
+        "104 Beach Street Coogee"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        72
+      ],
+      [
+        "Proof",
+        40
+      ],
+      [
+        "Offer clarity",
+        48
+      ],
+      [
+        "Tracking",
+        28
+      ],
+      [
+        "Overall",
+        47
+      ]
+    ],
+    "score_method": "Website 72: owners, hours, phone and email are public; Google review count not on the pages fetched. Offer clarity 48: cafe, bistro and events as equals. Proof 40: story is strong, review metric absent from fetch. Tracking 28: no public cover or event conversion rate. Overall is a straight mean. Single-venue coastal cafe sits inside the ICP band on public evidence.",
+    "search_lead": "Locals search Coogee brunch and nearby dinner. Volumes not measured.",
+    "keywords": [
+      [
+        "best brunch Coogee",
+        "Beach Street address is the wedge",
+        "Not measured"
+      ],
+      [
+        "Coogee cafe pet friendly",
+        "Neighbourhood gather claim",
+        "Not measured"
+      ],
+      [
+        "Coogee bistro Friday Saturday",
+        "Bistro nights named",
+        "Not measured"
+      ],
+      [
+        "private dining Coogee",
+        "Events block on homepage",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Coogee strip cafes",
+        "does": "Brunch menus and queues.",
+        "take": "Win on booked evening covers and events, not another breakfast tile."
+      },
+      {
+        "name": "Hotel restaurants nearby",
+        "does": "Dinner for visitors.",
+        "take": "Keep neighbourhood tone; count local return rate."
+      },
+      {
+        "name": "Event-only kitchens",
+        "does": "One deposit path.",
+        "take": "Copy the deposit ask for private bookings."
+      },
+      {
+        "name": "World-class single venue",
+        "does": "One hero meal occasion and a weekly vacant-cover list.",
+        "take": "Write those two."
+      }
+    ],
+    "capture_gap": "Google review count not on homepage/about fetch. Cover capacity and average spend unknown. Owner surnames not on about page.",
+    "creative": "Honest angle is Coogee gather spot, produce-led bistro nights, Cafe Sydney pedigree without sounding corporate. Do not lead with events if weekday covers are the engine.",
+    "money": "No published cover price or event package on the pages fetched. Planning question: Friday/Saturday covers booked vs walk-in, and event enquiries that never deposited. Unknown.",
+    "money_assumptions": "Single venue Coogee hospitality is treated as inside A$200k–A$1.5M unless Ben has contrary evidence.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Cafe, bistro and events share the first screen.",
+        "desired": "Planning: one hero occasion for 30 days.",
+        "demand": "Other doors one click down.",
+        "ops": "Tag source: Maps, Instagram, walk-in."
+      },
+      {
+        "title": "2 · Book",
+        "now": "Phone and email. Booking UX not clear on fetch.",
+        "desired": "Planning: one book path for bistro nights.",
+        "demand": "Confirmation with deposit rule written.",
+        "ops": "Own the enquiry list."
+      },
+      {
+        "title": "3 · Cover night",
+        "now": "Monthly produce menu claimed.",
+        "desired": "Planning: covers vs no-shows each Friday/Saturday.",
+        "demand": "None until empty.",
+        "ops": "Monday list."
+      },
+      {
+        "title": "4 · Return",
+        "now": "Neighbourhood story. Return ask not coded.",
+        "desired": "Planning: next bistro menu to last week's diners.",
+        "demand": "One SMS/email.",
+        "ops": "Capture emails at the table."
+      },
+      {
+        "title": "5 · Events",
+        "now": "Events named. Conversion unknown.",
+        "desired": "Planning: deposit within 48 hours of enquiry.",
+        "demand": "One proposal template.",
+        "ops": "Log every enquiry."
+      }
+    ],
+    "constraint": "Three doors on one site. Pick cafe covers or bistro nights as the counted engine for 30 days.",
+    "start": [
+      "Choose bistro nights or weekday cafe as the only hero for 30 days.",
+      "List last 20 event enquiries: deposited or not.",
+      "Friday/Saturday: booked covers vs walk-in vs no-show.",
+      "Capture one review ask after a settled evening."
+    ],
+    "one": "Name one occasion, count the bookings, and make events earn a deposit within 48 hours.",
+    "decisions": [
+      "Whether Tony still leads the kitchen day to day.",
+      "Google review baseline. Not on pages fetched.",
+      "Whether events are material revenue or a distraction."
+    ]
+  },
+  {
+    "slug": "vantage-tax-solutions",
+    "name": "Vantage Tax Solutions SYD",
+    "vertical": "Accounting",
+    "place": "Waterloo / Rosebery, NSW",
+    "fit": "90",
+    "site": "https://www.vantagesyd.com.au/",
+    "date": "18 Dec 2026",
+    "banner": "Draft for Robin Yang (Zhaoyuxi Yang). Public site, 18 Dec 2026. Claims 200+ active clients — confirm fee mix before assuming mid-band. Not sent.",
+    "headline": "Direct-to-practitioner is the wedge. Four service pillars still compete as equals.",
+    "lead": "Vantage Tax Solutions SYD is a boutique Sydney tax and accounting practice run by Robin Yang CA, Registered Tax Agent 26356518, est. 2019. The site publishes 10+ years private-client experience, 200+ active clients across individuals, SMEs and SMSFs, and a three-step engagement from discussion to ongoing advisory. RobinYang@Vantagesyd.com.au and 0434 365 325 are public. Accounting, virtual CFO, tax advisory and governance sit as equal pillars. The constraint is one measured path from enquiry to signed engagement for a named client type.",
+    "kpis": [
+      [
+        "Robin Yang CA",
+        "Sole practitioner named"
+      ],
+      [
+        "200+ clients",
+        "Claimed active book — check mix"
+      ],
+      [
+        "RTA 26356518",
+        "Registered Tax Agent number public"
+      ]
+    ],
+    "dials": [
+      [
+        "Website",
+        80
+      ],
+      [
+        "Proof",
+        55
+      ],
+      [
+        "Offer clarity",
+        50
+      ],
+      [
+        "Tracking",
+        32
+      ],
+      [
+        "Overall",
+        54
+      ]
+    ],
+    "score_method": "Website 80: practitioner, credentials, phone, email and offices are public. Proof 55: credentials and client-count claim; no Google review count on fetch. Offer clarity 50: four pillars as equals. Tracking 32: no public enquiry-to-engagement rate. 200+ clients can sit inside or above band depending on average fee.",
+    "search_lead": "Owners search tax agent Sydney and SMSF accountant. Volumes not measured.",
+    "keywords": [
+      [
+        "tax agent Waterloo Sydney",
+        "Home office suburb",
+        "Not measured"
+      ],
+      [
+        "SMSF accountant Rosebery",
+        "Client types named",
+        "Not measured"
+      ],
+      [
+        "small business CGT concessions Sydney",
+        "Technical page section",
+        "Not measured"
+      ],
+      [
+        "boutique accountant Sydney CA",
+        "Direct practitioner claim",
+        "Not measured"
+      ]
+    ],
+    "competitors": [
+      {
+        "name": "Warren Smith–style boutiques",
+        "does": "One advisor, full menu.",
+        "take": "Differentiate on counted engagement speed for one niche."
+      },
+      {
+        "name": "Mid-tier firms",
+        "does": "Juniors on the file.",
+        "take": "Keep direct access as the hero; measure it."
+      },
+      {
+        "name": "Bookkeeping-only shops",
+        "does": "Compliance cheap.",
+        "take": "Do not compete on price; win on structure decisions."
+      },
+      {
+        "name": "World-class boutique tax",
+        "does": "One niche, reply SLA, signed engagement checklist.",
+        "take": "Write those."
+      }
+    ],
+    "capture_gap": "Fees not published. Google review count not on fetch. 200+ clients without average fee leaves band provisional.",
+    "creative": "Honest angle is considered advice from the practitioner, CGT/Div 7A depth, no vague retainer. Avoid sounding like a virtual CFO marketplace.",
+    "money": "No fees on the site. Planning question: enquiries last month that signed, and which client type converted. Unknown.",
+    "money_assumptions": "200+ clients can push revenue above A$1.5M if average fees are high. Treat as high-fit with a quiet band check.",
+    "engines": [
+      {
+        "title": "1 · Attraction",
+        "now": "Four pillars on one page.",
+        "desired": "Planning: one niche hero for 30 days (e.g. SME owners or SMSF).",
+        "demand": "Other services one click down.",
+        "ops": "Tag enquiry niche."
+      },
+      {
+        "title": "2 · Enquiry",
+        "now": "Phone and email. Discussion promised.",
+        "desired": "Planning: reply within one business day, written.",
+        "demand": "Calendar link optional.",
+        "ops": "Own the inbox."
+      },
+      {
+        "title": "3 · Proposal",
+        "now": "Tailored proposal claimed.",
+        "desired": "Planning: days from first chat to signed engagement.",
+        "demand": "One proposal template.",
+        "ops": "Log every open proposal."
+      },
+      {
+        "title": "4 · Delivery",
+        "now": "Ongoing advisory named. Capacity unknown.",
+        "desired": "Planning: capacity hours this week vs booked.",
+        "demand": "None until full.",
+        "ops": "Simple weekly board."
+      },
+      {
+        "title": "5 · Referral",
+        "now": "No public referral ask.",
+        "desired": "Planning: ask after first clean lodgement or structure win.",
+        "demand": "One intro email.",
+        "ops": "Checklist item."
+      }
+    ],
+    "constraint": "Boutique access is real. Four equal pillars hide which client type actually signs.",
+    "start": [
+      "Pick one niche for 30 days (SME owners or SMSF).",
+      "List last 20 enquiries: signed, stalled, or lost.",
+      "Write a one-business-day reply SLA.",
+      "If average fee × 200 implies above A$1.5M, park as pattern."
+    ],
+    "one": "Name one client type, count enquiry-to-signed, and keep Robin on the first call.",
+    "decisions": [
+      "Average fee and true active client count.",
+      "Whether virtual CFO is a real product or a page tile.",
+      "Who covers lodgement peaks when Robin is in advisory meetings."
+    ]
   }
 ]
