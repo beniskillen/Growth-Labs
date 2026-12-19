@@ -2,6 +2,8 @@ import type { CaseStudy } from "../types";
 
 export const study = {
   slug: "your-corner-360",
+  vertical: "local" as const,
+  servicesUsed: ["Demand Engine Build + Warm Outreach", "CRM Pipeline install", "Category Kings"],
   meta: {
     title: "Your Corner 360 — One offer, the mortgage",
     description:

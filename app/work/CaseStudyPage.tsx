@@ -1,8 +1,8 @@
 import {
-  AuditButton,
   Eyebrow,
   SectionHeading,
   SiteFrame,
+  StrategyCta,
 } from "../components";
 import { SiteLink } from "../SiteLink";
 import { LeakSchematic } from "../offer/diagrams";
@@ -10,7 +10,7 @@ import { Pathway } from "./Pathway";
 import type { CaseStudy } from "./types";
 
 function StrategyButton() {
-  return <AuditButton>BOOK A STRATEGY SESSION</AuditButton>;
+  return <StrategyCta>BOOK A STRATEGY SESSION</StrategyCta>;
 }
 
 export function CaseStudyPage({ study }: { study: CaseStudy }) {
@@ -48,6 +48,17 @@ export function CaseStudyPage({ study }: { study: CaseStudy }) {
           ))}
         </div>
       </section>
+
+      {study.servicesUsed && study.servicesUsed.length > 0 ? (
+        <section className="section offer-section work-services" aria-label="Services used">
+          <Eyebrow>WHAT WE INSTALLED</Eyebrow>
+          <div className="work-service-chips">
+            {study.servicesUsed.map((service) => (
+              <span key={service}>{service}</span>
+            ))}
+          </div>
+        </section>
+      ) : null}
 
       <section className="section offer-section">
         <SectionHeading

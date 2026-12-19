@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Arrow, AuditButton, PageHero, SiteFrame } from "../components";
+import { Arrow, PageHero, SiteFrame, StrategyCta } from "../components";
 import { SiteLink } from "../SiteLink";
 import { studies } from "./catalog";
 
@@ -20,7 +20,7 @@ export default function WorkIndex() {
           </>
         }
         copy="MTP Health is the one I point at first. These are the others, written the same way: the real constraint, the category, the number I will actually stand behind."
-        action={<AuditButton>BOOK A STRATEGY SESSION</AuditButton>}
+        action={<StrategyCta>BOOK A STRATEGY SESSION</StrategyCta>}
       />
       <section className="section offer-section">
         <div className="case-grid">

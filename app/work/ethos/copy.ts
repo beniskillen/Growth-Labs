@@ -2,6 +2,8 @@ import type { CaseStudy } from "../types";
 
 export const study = {
   slug: "ethos",
+  vertical: "local" as const,
+  servicesUsed: ["Offer design", "Funnel build", "Category Kings"],
   meta: {
     title: "Ethos Performance — Sell the outcome, not the hour",
     description:

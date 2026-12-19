@@ -1,6 +1,10 @@
 export type CaseStudy = {
   slug: string;
   meta: { title: string; description: string };
+  /** Optional vertical for mock homepage grouping. */
+  vertical?: "local" | "ecommerce" | "launches";
+  /** GHL / service modules used — names only, no invented fees. */
+  servicesUsed?: readonly string[];
   card: {
     eyebrow: string;
     title: string;

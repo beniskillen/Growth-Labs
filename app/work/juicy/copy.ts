@@ -2,6 +2,13 @@ import type { CaseStudy } from "../types";
 
 export const study = {
   slug: "juicy",
+  vertical: "launches" as const,
+  servicesUsed: [
+    "Sponsorship Talent packaging",
+    "COO Ops systems",
+    "CRM Pipeline install",
+    "Category Kings",
+  ],
   meta: {
     title: "The RAW × Juicy — 100,000 tickets",
     description:
@@ -144,7 +151,7 @@ export const study = {
       step: "Keep the other stories in their box",
       title: "Youfoodz is not this sentence",
       copy: [
-        "There is team portfolio work, including a launch role on the Youfoodz repositioning, later tied to a company revenue story around $250m a year. That is a launch-team fact. It is not “we built the $250m,” and it does not belong in the same breath as the ticket count.",
+        "There is team portfolio work, including a launch role on the Youfoodz freedom repositioning — Media Kit: $21M monthly revenue in 4 years. That is a launch-team fact. It is not “we built the $21M,” and it does not belong in the same breath as the ticket count.",
       ],
     },
     {
@@ -168,10 +175,11 @@ export const study = {
   ],
   resultsTitle: "The tickets are the result. The system is why there is a next one.",
   results: [
-    "100,000 tickets for Juicy Fest.",
-    "44,000 of them in four hours.",
+    "100,000 tickets for Juicy Fest (Psycho Strategy Media Kit PDF).",
+    "44,000 of them in four hours (same PDF).",
     "Eight cities across Australia and New Zealand.",
     "A commercial seat that packages sponsorship and scope, so the night is not the whole business.",
+    "Unproven from PDF text: team-kit README extras ($7M / 4 hrs, $30M+ total) — not published as site claims until image proof is verified.",
   ],
   now: {
     eyebrow: "WHERE THIS SITS",
@@ -179,13 +187,13 @@ export const study = {
     intro: "Public where Rah is happy for it to be public. Not before.",
     copy: [
       "Juicy remains the spike I point at when someone thinks culture work is just content. The RAW’s job after that is boring on purpose: pipeline, scope, the next brand, the next city.",
-      "Network lines and anything about launches tied to very large revenue stay with Rah’s say-so. I would rather leave a number off this page than borrow someone else’s.",
+      "Network lines and anything about launches tied to very large revenue stay with Rah’s say-so. I would rather leave a number off this page than borrow someone else’s. Agency roll-up “over a hundred million” in the Media Kit is aggregate Psycho involvement — not a per-client or Growth Labs P&L claim.",
     ],
     facts: [
       ["My seat", "Operator. Pipeline, scope, sponsorship packaging."],
       ["Rah", "Network and talent gravity."],
-      ["Juicy", "100k tickets. 44k in 4 hours. 8 cities."],
-      ["Youfoodz", "Launch-team role only. Not this result."],
+      ["Juicy", "100k tickets. 44k in 4 hours. 8 cities · PDF-backed."],
+      ["Youfoodz", "Launch-team · $21M monthly / 4 yrs · Media Kit."],
     ],
   },
   close: {

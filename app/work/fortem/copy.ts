@@ -2,6 +2,13 @@ import type { CaseStudy } from "../types";
 
 export const study = {
   slug: "fortem",
+  vertical: "launches" as const,
+  servicesUsed: [
+    "Category Kings",
+    "Paid Ads partner",
+    "Cold Engine Bolt-On",
+    "Sponsorship Talent packaging",
+  ],
   meta: {
     title: "Fortem Media — The room the buyer walked into",
     description:
