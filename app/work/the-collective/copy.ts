@@ -13,6 +13,7 @@ export const study = {
     oneLiner:
       "This one is mine. Not a client trophy. An environment for operators: community, offer, content and partners under one category. The membership number is still the design.",
     proof: "Owned ecosystem · One environment · 50 members / $150k is the pathway, not the result",
+    image: "/work/the-collective/hero.jpg",
   },
   hero: {
     eyebrow: "Category King · Owned build",
@@ -29,7 +30,12 @@ export const study = {
     panelStat: "1 room",
     panelLabel: "Not a chat, a calendar and a shop.",
     caption: "Ecosystem · The Collective · build stage",
+    image: "/work/the-collective/hero.jpg",
   },
+  galleryTitle: "From the room",
+  gallery: [
+    { src: "/work/the-collective/hero.jpg", alt: "The Collective Solution case hero" },
+  ],
   snapshot: {
     caption:
       "I have watched rooms fail in a familiar way. A chat, then a calendar of events, then offers that do not share a point of view. People come for a night and never become members of anything. Partners have nothing specific to attach to. The person running it becomes the product. That is the same ceiling as a clinic where everyone wants the founder.",

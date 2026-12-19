@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import { Arrow, AuditButton, PageHero, SiteFrame } from "../components";
 import { SiteLink } from "../SiteLink";
+import { withAssetPath } from "../studio/paths";
+import { AnimatedStat } from "./AnimatedStat";
 import { studies } from "./catalog";
 
 export const metadata: Metadata = {
   title: "Case studies",
   description:
-    "The Category King work, in my voice. MTP Health is the flagship. The rest are the same read on other businesses.",
+    "Team and operator case studies. Juicy, Youfoodz and the Category King work — proof first, roles explicit.",
 };
 
 export default function WorkIndex() {
@@ -16,21 +18,34 @@ export default function WorkIndex() {
         eyebrow="WORK"
         title={
           <>
-            The same read. <em>Different businesses.</em>
+            Proof first. <em>Roles explicit.</em>
           </>
         }
-        copy="MTP Health is the one I point at first. These are the others, written the same way: the real constraint, the category, the number I will actually stand behind."
+        copy="Team case studies with The RAW sit beside operator seats. MTP Health is the flagship system story. Juicy is the culture spike. Every card leads with the number we will actually stand behind."
         action={<AuditButton>BOOK A STRATEGY SESSION</AuditButton>}
       />
       <section className="section offer-section">
-        <div className="case-grid">
+        <div className="case-grid case-grid-premium">
           {studies.map((study) => (
-            <article className="case-card" key={study.href}>
+            <article className="case-card case-card-premium" key={study.href}>
               <div className="case-card-top">
                 <span>{study.eyebrow}</span>
               </div>
-              <h3>{study.title}</h3>
+              <h3 className="case-card-highlight">
+                {(study.highlight || study.proof).split(" · ").map((part, index, parts) => (
+                  <span key={`${study.href}-${part}`}>
+                    <AnimatedStat value={part.trim()} />
+                    {index < parts.length - 1 ? <span className="case-card-sep"> · </span> : null}
+                  </span>
+                ))}
+              </h3>
+              <p className="case-card-title">{study.title}</p>
               <p>{study.oneLiner}</p>
+              {study.image ? (
+                <figure className="case-card-media">
+                  <img src={withAssetPath(study.image)} alt="" loading="lazy" />
+                </figure>
+              ) : null}
               <div className="case-proof">
                 <span>PROOF</span>
                 <strong>{study.proof}</strong>

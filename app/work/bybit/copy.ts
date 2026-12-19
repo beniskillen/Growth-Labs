@@ -13,6 +13,7 @@ export const study = {
     oneLiner:
       "The market was not short of creators. It was short of a system. I built the partner motion so Bybit could be infrastructure, not another link in a bio.",
     proof: "50 outreaches a week · One CRM · A proposal factory",
+    image: "/work/bybit/featured.jpg",
   },
   hero: {
     eyebrow: "Category King · Crypto exchange",
@@ -29,7 +30,15 @@ export const study = {
     panelStat: "50 / wk",
     panelLabel: "KOL outreach as an operating rhythm.",
     caption: "Growth consultant · KOL, affiliate, VIP",
+    image: "/work/bybit/featured.jpg",
   },
+  galleryTitle: "From the room — Bybit",
+  gallery: [
+    { src: "/work/bybit/featured.jpg", alt: "Bybit presentation — partner and product motion in the room" },
+    { src: "/work/bybit/affiliates.png", alt: "Bybit Affiliates landing — influence into lasting revenue" },
+    { src: "/work/bybit/ben-bybit.jpg", alt: "Ben with Bybit in-market" },
+    { src: "/work/bybit/hero.jpg", alt: "Network / infrastructure visual used on the prior live case page" },
+  ],
   snapshot: {
     caption:
       "Bybit did not need me to invent demand. Trading communities already existed. What did not exist was a repeatable way to become the obvious venue inside them. I have watched this in every partner-led business. If the process dies when someone is on a plane, you do not have a category. You have a chase.",

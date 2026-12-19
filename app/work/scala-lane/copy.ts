@@ -13,6 +13,7 @@ export const study = {
     oneLiner:
       "Property ads usually get ignored. This one clicked at 9%. I use it as the receipt that specific creative earns the click the generic line never will.",
     proof: "9% CTR · ~300% above a 2–2.5% benchmark",
+    image: "/work/scala-lane/live-og.jpg",
   },
   hero: {
     eyebrow: "Category King · One campaign",
@@ -29,7 +30,13 @@ export const study = {
     panelStat: "9%",
     panelLabel: "CTR. Specific creative.",
     caption: "Commercial proof · Scala Lane via Fortem",
+    image: "/work/scala-lane/live-og.jpg",
   },
+  galleryTitle: "From the room — Scala Lane",
+  gallery: [
+    { src: "/work/scala-lane/live-og.jpg", alt: "Scala Lane — live property creative from scalalane.com" },
+    { src: "/work/scala-lane/hero.jpg", alt: "Scala Lane case hero from the live site" },
+  ],
   snapshot: {
     caption:
       "I keep this page short on purpose. A click-through rate is not a company. It is evidence. The company story is Fortem, and the reach story is Unofficial Run Club. Scala Lane answers the other half of the original complaint: when we were specific, the click showed up.",

@@ -13,6 +13,7 @@ export const study = {
     oneLiner:
       "Generic recruitment is a fee conversation. Frontier hiring is a category. I am installing the commercial system. The $30k month is the design, not the trophy.",
     proof: "A named lane · A weekly rhythm · A model, labelled as a model",
+    image: "/work/jobited/hero.jpg",
   },
   hero: {
     eyebrow: "Category King · Recruitment",
@@ -29,7 +30,12 @@ export const study = {
     panelStat: "1,000",
     panelLabel: "Employer emails a month. Designed.",
     caption: "Commercial system · Jobited · 2026",
+    image: "/work/jobited/hero.jpg",
   },
+  galleryTitle: "From the room",
+  gallery: [
+    { src: "/work/jobited/hero.jpg", alt: "Jobited case hero" },
+  ],
   snapshot: {
     caption:
       "Employers hiring frontier talent are not short of recruiters. They are short of people who understand the work. If Jobited cannot be the obvious firm for that, outreach is spam with a friendlier subject line.",

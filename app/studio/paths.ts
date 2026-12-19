@@ -23,4 +23,11 @@ export function withBasePath(path: string) {
   return `${next}${suffix}`;
 }
 
+/** Prefix static asset paths without forcing a trailing slash. */
+export function withAssetPath(path: string) {
+  if (!path.startsWith("/")) return path;
+  if (!basePath || path === basePath || path.startsWith(`${basePath}/`)) return path;
+  return `${basePath}${path}`;
+}
+
 export const studioHomeHref = withBasePath("/?studio=1");

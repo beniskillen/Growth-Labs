@@ -1,3 +1,13 @@
+export type CaseHighlight = {
+  value: string;
+  label: string;
+};
+
+export type CaseMedia = {
+  src: string;
+  alt: string;
+};
+
 export type CaseStudy = {
   slug: string;
   meta: { title: string; description: string };
@@ -6,6 +16,8 @@ export type CaseStudy = {
     title: string;
     oneLiner: string;
     proof: string;
+    image?: string;
+    highlight?: string;
   };
   hero: {
     eyebrow: string;
@@ -17,7 +29,14 @@ export type CaseStudy = {
     panelStat: string;
     panelLabel: string;
     caption: string;
+    video?: string;
+    image?: string;
+    poster?: string;
   };
+  highlights?: readonly CaseHighlight[];
+  gallery?: readonly CaseMedia[];
+  galleryTitle?: string;
+  teamNote?: string;
   snapshot: {
     caption: string;
     rows: readonly { metric: string; before: string; after: string }[];

@@ -13,6 +13,7 @@ export const study = {
     oneLiner:
       "A generalist agency, a menu, a price conversation. We named LinkedIn relationship-based BD as the category. Revenue doubled in 12 months.",
     proof: "2X revenue in 12 months · One channel · Career proof",
+    image: "/work/introvert/featured.jpg",
   },
   hero: {
     eyebrow: "Category King · B2B agency",
@@ -29,7 +30,12 @@ export const study = {
     panelStat: "2X",
     panelLabel: "Revenue in 12 months.",
     caption: "Head of Growth · Introvert Agency · 2022",
+    image: "/work/introvert/featured.jpg",
   },
+  galleryTitle: "From the room",
+  gallery: [
+    { src: "/work/introvert/featured.jpg", alt: "Introvert case featured visual" },
+  ],
   snapshot: {
     caption:
       "I still see this agency every week. Good people, a wide service list, and a pipeline that depends on explaining everything. The double did not come from shouting louder. It came from being obvious to one kind of buyer on one channel.",
