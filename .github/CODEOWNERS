@@ -1,0 +1,21 @@
+# Who gets asked to review what. GitHub reads this from .github/CODEOWNERS.
+# Mirrors the high-risk list in .github/lanes.json: keep the two in step.
+# The merge gate itself is the ben-gate status; this file makes GitHub request
+# Ben's review on the same paths, so they show up in his review queue.
+
+/.github/            @beniskillen
+/app/                @beniskillen
+/public/             @beniskillen
+/worker/             @beniskillen
+/db/                 @beniskillen
+/drizzle/            @beniskillen
+/build/              @beniskillen
+/scripts/            @beniskillen
+/.openai/            @beniskillen
+package.json         @beniskillen
+pnpm-lock.yaml       @beniskillen
+pnpm-workspace.yaml  @beniskillen
+*.config.ts          @beniskillen
+*.config.mjs         @beniskillen
+tsconfig.json        @beniskillen
+*.env*               @beniskillen

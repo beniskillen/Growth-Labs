@@ -1,0 +1,27 @@
+name: Repo hygiene
+
+# Every Monday morning (Sydney), refresh one issue that lists what needs Ben,
+# what is merging itself and which branches never came home. Lists only; never
+# deletes. Run it any time from the Actions tab.
+
+on:
+  schedule:
+    - cron: "17 21 * * 0"   # Sunday 21:17 UTC = Monday 08:17 in Sydney (AEDT)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Write the hygiene report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/hygiene_report.py

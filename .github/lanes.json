@@ -1,0 +1,32 @@
+{
+  "_about": "Lanes for a live website repo (e.g. Growth-Labs). A path matching any high_risk pattern needs Ben. Everything else merges itself once checks pass. Patterns are shell-style: * matches across folders. Read from the base branch, so a PR can't loosen its own lane.",
+  "owner": "beniskillen",
+  "merge_method": "squash",
+  "max_low_risk_files": 50,
+  "high_risk": [
+    ".github/*",
+    "app/*",
+    "public/*",
+    "worker/*",
+    "db/*",
+    "drizzle/*",
+    "build/*",
+    "scripts/*",
+    "examples/*",
+    ".openai/*",
+    "*package.json",
+    "*pnpm-lock.yaml",
+    "*pnpm-workspace.yaml",
+    "*.config.ts",
+    "*.config.mjs",
+    "*.config.js",
+    "tsconfig.json",
+    "*.env",
+    "*.env.*",
+    "*secret*",
+    "*credential*",
+    "*.pem",
+    "*.key",
+    "CODEOWNERS"
+  ]
+}
