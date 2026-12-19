@@ -468,16 +468,7 @@ const SOURCES = [
   ['HubMind','https://hubmind.com.au/'],
   ['Nous Research: Hermes Agent','https://github.com/NousResearch/hermes-agent']
 ];
-const ASSETS = [
-  ['GLCP Run Dashboard (Notion)','https://app.notion.com/p/43a94a6ff38f8105a9c1d5eb89cbd203'],
-  ['Run logging rules (Notion)','https://app.notion.com/p/43a94a6ff38f812d9fe3f3e9e2df5516'],
-  ['HubMind partnership trial (Notion)','https://app.notion.com/p/43194a6ff38f817b9325ce48882b3e35'],
-  ['Growth Labs Product page, incl. Discoverability Scope (Notion)','https://app.notion.com/p/3ab94a6ff38f8013bbb1ea1860e8afcd'],
-  ['Growth Labs AI Diagnostic Funnel','https://claude.ai/artifact/NaXUCHPmAghQbCvtFJE4F5'],
-  ['GHL Snapshot and Prospecting Engine Plan','https://claude.ai/artifact/FRKtNsEiZSxP6WQa9REwc7'],
-  ['Category Kings Sales Page','https://claude.ai/artifact/Rw4QGXYz2R7iRLnrkawoj4'],
-  ['Growth Labs site repo','https://github.com/beniskillen/Growth-Labs']
-];
+const ASSETS = []; // Internal links stay in the private copy, not the public repo.
 
 const KEYS = ['revenue','spend','cpm','organic','ctr','optin','book','show','close','cash30','ltv','referral','lifespan','growth'];
 const cloneJobs = a => (Array.isArray(a) ? a : []).map(j => ({name:String(j.name||'').slice(0,60), fn:FUNCS.some(f=>f.k===j.fn)?j.fn:'delivery', runs:Math.max(0,+j.runs||0), minutes:Math.max(0,+j.minutes||0), people:Math.max(1,+j.people||1)}));
