@@ -13,8 +13,13 @@ const isCodexSeatbeltSandbox = process.env.CODEX_SANDBOX === "seatbelt";
 
 const localBindingConfig = {
   main: "./worker/index.ts",
-  // nodejs_compat already lives in wrangler.jsonc. Passing it again makes
-  // workerd refuse to start ("Compatibility flag specified multiple times").
+  // Matches the production Worker. Without these a deploy drops nodejs_compat
+  // and the IMAGES binding.
+  name: "growth-labs",
+  compatibility_date: "2026-10-06",
+  compatibility_flags: ["nodejs_compat"],
+  assets: { binding: "ASSETS" },
+  images: { binding: "IMAGES" },
   workers_dev: true,
   routes: [
     { pattern: "growthlabsconsulting.xyz", custom_domain: true },
@@ -61,7 +66,6 @@ export default defineConfig(async ({ command }) => {
         config: () => ({
           ...localBindingConfig,
           // The installed workerd binary only accepts dates through 2026-05-22.
-          // Keep the production date in wrangler.jsonc; this override is dev-only.
           ...(command === "serve" ? { compatibility_date: "2026-05-22" } : {}),
         }),
       }),
