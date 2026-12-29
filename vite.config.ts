@@ -13,7 +13,18 @@ const isCodexSeatbeltSandbox = process.env.CODEX_SANDBOX === "seatbelt";
 
 const localBindingConfig = {
   main: "./worker/index.ts",
+  // Matches the production Worker. Without these a deploy drops nodejs_compat
+  // and the IMAGES binding.
+  name: "growth-labs",
+  compatibility_date: "2026-10-06",
   compatibility_flags: ["nodejs_compat"],
+  assets: { binding: "ASSETS" },
+  images: { binding: "IMAGES" },
+  workers_dev: true,
+  routes: [
+    { pattern: "growthlabsconsulting.xyz", custom_domain: true },
+    { pattern: "www.growthlabsconsulting.xyz", custom_domain: true },
+  ],
   d1_databases: d1
     ? [
         {
@@ -33,7 +44,7 @@ const localBindingConfig = {
     : [],
 };
 
-export default defineConfig(async () => {
+export default defineConfig(async ({ command }) => {
   // Keep Wrangler and Miniflare state project-local. These are non-secret tool
   // settings; application environment belongs in ignored `.env*` files.
   process.env.WRANGLER_WRITE_LOGS ??= "false";
@@ -52,7 +63,11 @@ export default defineConfig(async () => {
       sites(),
       cloudflare({
         viteEnvironment: { name: "rsc", childEnvironments: ["ssr"] },
-        config: localBindingConfig,
+        config: () => ({
+          ...localBindingConfig,
+          // The installed workerd binary only accepts dates through 2026-05-22.
+          ...(command === "serve" ? { compatibility_date: "2026-05-22" } : {}),
+        }),
       }),
     ],
   };
