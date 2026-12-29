@@ -1,6 +1,7 @@
 import { AuditButton, Eyebrow, SiteFrame, TrustBar } from "../components";
 import { CategoryKing } from "../presentations/secrets-of-unicorn-growth/Ingredients";
 import { SiteLink } from "../SiteLink";
+import { CommunityLink, CommunityNavLink, CommunitySection } from "./Community";
 import "./guarantee.css";
 
 const LOOM = "https://www.loom.com/embed/3a9f9fc4977c40dba0c92f7dc9e059e5";
@@ -90,17 +91,22 @@ const faqs = [
   },
 ] as const;
 
-function ScheduleCall() {
+function ScheduleCall({ community = false }: { community?: boolean }) {
   return (
     <div className="g-cta g-wrap">
       <AuditButton arrow={false}>Get a Growth Strategy</AuditButton>
+      {community ? <CommunityLink /> : null}
     </div>
   );
 }
 
-export default function GuaranteeLanding() {
+export default function GuaranteeLanding({
+  community = false,
+}: {
+  community?: boolean;
+}) {
   return (
-    <SiteFrame conversion>
+    <SiteFrame conversion nav={community ? <CommunityNavLink /> : undefined}>
       <article className="guarantee">
         <section className="g-hero">
           <div className="g-wrap">
@@ -150,6 +156,7 @@ export default function GuaranteeLanding() {
             </p>
             <div className="g-cta">
               <AuditButton arrow={false}>Get a Growth Strategy</AuditButton>
+              {community ? <CommunityLink /> : null}
             </div>
           </div>
         </section>
@@ -232,6 +239,7 @@ export default function GuaranteeLanding() {
           <div className="g-cta g-wrap">
             <h2>Want guaranteed growth for your business?</h2>
             <AuditButton arrow={false}>Get a Growth Strategy</AuditButton>
+            {community ? <CommunityLink /> : null}
           </div>
           <TrustBar caption="We've worked with" />
         </section>
@@ -307,9 +315,11 @@ export default function GuaranteeLanding() {
             </div>
           </div>
           <div className="g-follow">
-            <ScheduleCall />
+            <ScheduleCall community={community} />
           </div>
         </section>
+
+        {community ? <CommunitySection /> : null}
 
         <section className="g-block" aria-labelledby="faq-heading">
           <div className="g-wrap">
@@ -326,7 +336,7 @@ export default function GuaranteeLanding() {
             </div>
           </div>
           <div className="g-follow-lg">
-            <ScheduleCall />
+            <ScheduleCall community={community} />
           </div>
         </section>
 

@@ -41,11 +41,15 @@ function MainNavLinks() {
 export function SiteHeader({
   conversion = false,
   homeOnly = false,
+  nav,
 }: {
   conversion?: boolean;
   homeOnly?: boolean;
+  nav?: ReactNode;
 }) {
-  const variant = conversion
+  const variant = nav
+    ? " site-header-home-only"
+    : conversion
     ? " site-header-conversion"
     : homeOnly
       ? " site-header-home-only"
@@ -54,7 +58,11 @@ export function SiteHeader({
   return (
     <header className={`site-header${variant}`}>
       <Wordmark />
-      {homeOnly ? (
+      {nav ? (
+        <nav className="site-nav" aria-label="Main navigation">
+          {nav}
+        </nav>
+      ) : homeOnly ? (
         <nav className="site-nav" aria-label="Main navigation">
           <SiteLink href="/">Home</SiteLink>
         </nav>
@@ -275,15 +283,17 @@ export function SiteFrame({
   conversion = false,
   homeOnly = false,
   className,
+  nav,
 }: {
   children: ReactNode;
   conversion?: boolean;
   homeOnly?: boolean;
   className?: string;
+  nav?: ReactNode;
 }) {
   return (
     <>
-      <SiteHeader conversion={conversion} homeOnly={homeOnly} />
+      <SiteHeader conversion={conversion} homeOnly={homeOnly} nav={nav} />
       <main className={className}>{children}</main>
       <Footer conversion={conversion} homeOnly={homeOnly} />
     </>

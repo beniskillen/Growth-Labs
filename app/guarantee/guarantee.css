@@ -665,6 +665,146 @@
   line-height: 1.55;
 }
 
+.site-header-home-only:has(.g-community-nav) {
+  grid-template-columns: 1fr auto auto;
+  column-gap: 12px;
+}
+
+.site-header-home-only:has(.g-community-nav) .site-nav {
+  margin-right: 0;
+}
+
+.site-header .site-nav a.g-community-nav {
+  min-height: 40px;
+  padding: 0 18px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.g-community-link {
+  color: var(--ink-soft);
+  font-size: 15px;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-wrap: balance;
+  transition: color 180ms ease;
+}
+
+.g-community-link:hover {
+  color: var(--signal);
+}
+
+#community .g-kicker {
+  margin: 0 0 18px;
+}
+
+.g-community {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+}
+
+.g-community-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.g-community-list li {
+  padding: 28px;
+}
+
+.g-community-list li:nth-child(odd) {
+  border-right: 1px solid var(--line);
+}
+
+.g-community-list li:nth-child(-n + 2) {
+  border-bottom: 1px solid var(--line);
+}
+
+.g-community-list span,
+.g-community-tags,
+.g-community-card dt {
+  color: var(--signal);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.g-community-list h3 {
+  margin: 12px 0 8px;
+  font-size: 20px;
+  font-weight: 510;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.g-community-list p,
+.g-community-card > p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.g-community-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 28px;
+  border-left: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(102, 124, 255, 0.14), transparent 60%);
+}
+
+.g-community-card .g-community-tags {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--steel);
+  font-size: 11px;
+}
+
+.g-community-card h3 {
+  margin: 4px 0 0;
+  font-size: 28px;
+  font-weight: 520;
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+}
+
+.g-community-card dl {
+  display: grid;
+  margin: 8px 0 12px;
+}
+
+.g-community-card dl div {
+  display: grid;
+  gap: 4px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+
+.g-community-card dt {
+  color: var(--steel);
+}
+
+.g-community-card dd {
+  margin: 0;
+  color: var(--paper);
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.g-community-card .button {
+  margin-top: auto;
+}
+
 .g-faq {
   display: grid;
   gap: 0;
@@ -802,6 +942,15 @@
   .g-steps {
     grid-template-columns: 1fr 1fr;
   }
+
+  .g-community {
+    grid-template-columns: 1fr;
+  }
+
+  .g-community-card {
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
 }
 
 @media (max-width: 720px) {
@@ -821,8 +970,22 @@
   }
 
   .g-results,
-  .g-steps {
+  .g-steps,
+  .g-community-list {
     grid-template-columns: 1fr;
+  }
+
+  .g-community-list li,
+  .g-community-card {
+    padding: 22px 20px;
+  }
+
+  .g-community-list li:nth-child(odd) {
+    border-right: 0;
+  }
+
+  .g-community-list li:not(:last-child) {
+    border-bottom: 1px solid var(--line);
   }
 
   .g-video figcaption,
@@ -846,5 +1009,45 @@
 
   .guarantee .king-state {
     font-size: 14px;
+  }
+}
+
+@media (max-width: 760px) {
+  .site-header .site-nav a.g-community-nav {
+    min-height: 38px;
+    padding: 0 12px;
+    font-size: var(--fs-label-sm);
+  }
+}
+
+/* On phones the wordmark keeps its mark only, so both actions fit on one row. */
+@media (max-width: 520px) {
+  .site-header-home-only:has(.g-community-nav) {
+    column-gap: 8px;
+    padding: 0 12px;
+  }
+
+  .site-header-home-only:has(.g-community-nav) .wordmark span:last-child {
+    display: none;
+  }
+
+  .site-header-home-only:has(.g-community-nav) .button-small,
+  .site-header .site-nav a.g-community-nav {
+    padding: 0 10px;
+    letter-spacing: 0.04em;
+  }
+}
+
+@media (max-width: 359px) {
+  .site-header-home-only:has(.g-community-nav) {
+    column-gap: 6px;
+    padding: 0 8px;
+  }
+
+  .site-header-home-only:has(.g-community-nav) .button-small,
+  .site-header .site-nav a.g-community-nav {
+    padding: 0 8px;
+    font-size: 9px;
+    letter-spacing: 0.02em;
   }
 }

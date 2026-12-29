@@ -54,6 +54,43 @@ test("server-renders the guarantee offer as the home page", async () => {
   assert.doesNotMatch(html, developmentPreviewMeta);
 });
 
+test("adds the Category Kings community to the home page only", async () => {
+  const communityUrl =
+    "https://portal.growthlabsconsulting.xyz/communities/groups/category-kings/about";
+  const html = await (await render("/")).text();
+  assert.match(
+    html,
+    /Get a Growth Strategy[\s\S]{0,200}class="g-community-link" href="https:\/\/portal\.growthlabsconsulting\.xyz\/communities\/groups\/category-kings\/about"/,
+  );
+  const paired = html.match(
+    /Get a Growth Strategy<\/span><\/a>(<!-- -->)?<a class="g-community-link"/g,
+  );
+  assert.equal(paired?.length, 4);
+  assert.match(html, /class="g-community-nav"[^>]*>Free Community</);
+  assert.match(html, /id="community"/);
+  assert.ok(html.indexOf('id="community"') < html.indexOf('id="faq-heading"'));
+
+  const guarantee = await render("/guarantee");
+  assert.equal(guarantee.status, 200);
+  assert.ok(!(await guarantee.text()).includes(communityUrl));
+});
+
+test("serves every web font from a built asset", async () => {
+  const { existsSync } = await import("node:fs");
+  const html = await (await render("/")).text();
+  assert.doesNotMatch(html, /\.vinext\/fonts/);
+
+  const faces = [...html.matchAll(/src: url\(([^)]+)\)/g)].map((m) => m[1]);
+  assert.ok(faces.length > 0, "no self-hosted fonts found");
+  for (const face of faces) {
+    assert.match(face, /^\/assets\/_vinext_fonts\/\S+\.woff2$/);
+    assert.ok(
+      existsSync(new URL(`../dist/client${face}`, import.meta.url)),
+      `${face} is missing from the build`,
+    );
+  }
+});
+
 test("keeps the 30-day offer hidden at /growth-partnership", async () => {
   const response = await render("/growth-partnership");
   assert.equal(response.status, 200);
